@@ -1,6 +1,6 @@
 begin;
 
-select extensions.plan(10);
+select extensions.plan(11);
 
 select extensions.ok(
   exists (
@@ -47,25 +47,37 @@ select extensions.ok(
 );
 
 select extensions.ok(
-  exists (
+  has_table_privilege('authenticated','public.lesson_progress','INSERT')
+  and exists (
     select 1 from pg_policies
-    where schemaname = 'public' and tablename = 'lesson_progress'
-      and policyname = 'Learners can create their own lesson progress'
-      and coalesce(with_check, '') ilike '%course_enrollments%'
-      and coalesce(with_check, '') ilike '%active%'
+    where schemaname='public' and tablename='lesson_progress'
+      and policyname='Learners can create their own lesson progress'
+      and coalesce(with_check,'') ilike '%auth.uid%'
+      and coalesce(with_check,'') ilike '%course_enrollments%'
+      and coalesce(with_check,'') ilike '%active%'
   ),
-  'lesson progress inserts require an active course enrolment'
+  'lesson-progress inserts are granted but restricted to the learner and an active enrolment by RLS'
 );
 
 select extensions.ok(
-  exists (
+  has_table_privilege('authenticated','public.lesson_progress','UPDATE')
+  and exists (
     select 1 from pg_policies
-    where schemaname = 'public' and tablename = 'lesson_progress'
-      and policyname = 'Learners can update their own lesson progress'
-      and coalesce(qual, '') ilike '%course_enrollments%'
-      and coalesce(with_check, '') ilike '%course_enrollments%'
+    where schemaname='public' and tablename='lesson_progress'
+      and policyname='Learners can update their own lesson progress'
+      and coalesce(qual,'') ilike '%auth.uid%'
+      and coalesce(qual,'') ilike '%course_enrollments%'
+      and coalesce(qual,'') ilike '%active%'
+      and coalesce(with_check,'') ilike '%auth.uid%'
+      and coalesce(with_check,'') ilike '%course_enrollments%'
+      and coalesce(with_check,'') ilike '%active%'
   ),
-  'lesson progress updates require an active course enrolment'
+  'lesson-progress updates are granted but restricted to the learner and an active enrolment by RLS'
+);
+
+select extensions.ok(
+  position('An active enrolment and published lesson are required' in pg_get_functiondef('private.mark_lesson_complete(uuid)'::regprocedure)) > 0,
+  'the validated lesson-completion RPC requires an active course enrolment'
 );
 
 select extensions.ok(

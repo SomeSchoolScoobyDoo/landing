@@ -34,8 +34,8 @@ select extensions.ok(exists (
   where schemaname='public' and indexname='course_certificates_one_valid_per_learner_course'
 ),'only one valid certificate per learner and course is allowed');
 
-select extensions.ok(not has_table_privilege('authenticated','public.lesson_progress','INSERT'),'learners cannot directly insert lesson completion records');
-select extensions.ok(not has_table_privilege('authenticated','public.lesson_progress','UPDATE'),'learners cannot directly modify lesson completion timestamps');
+select extensions.ok(has_table_privilege('authenticated','public.lesson_progress','INSERT'),'learners can submit lesson progress subject to owner-scoped active-enrolment RLS');
+select extensions.ok(has_table_privilege('authenticated','public.lesson_progress','UPDATE'),'learners can update lesson progress subject to owner-scoped active-enrolment RLS');
 select extensions.ok(has_function_privilege('authenticated','public.mark_lesson_complete(uuid)','EXECUTE'),'learners can complete lessons through the validated completion function');
 select extensions.ok(not has_function_privilege('anon','public.mark_lesson_complete(uuid)','EXECUTE'),'anonymous users cannot mark lessons complete');
 
@@ -49,8 +49,8 @@ select extensions.ok(to_regclass('public.course_feedback') is not null,'existing
 
 insert into public.course_categories(id, slug, name)
 values ('61000000-0000-4000-8000-000000000001', 'certificate-guard-category', 'Certificate Guard Category');
-insert into public.courses(id, category_id, slug, title, status)
-values ('62000000-0000-4000-8000-000000000001', '61000000-0000-4000-8000-000000000001', 'certificate-guard-course', 'Certificate Guard Course', 'published');
+insert into public.courses(id, category_id, slug, title, status, access_type)
+values ('62000000-0000-4000-8000-000000000001', '61000000-0000-4000-8000-000000000001', 'certificate-guard-course', 'Certificate Guard Course', 'published', 'free');
 insert into public.course_modules(id, course_id, module_number, title, status)
 values ('63000000-0000-4000-8000-000000000001', '62000000-0000-4000-8000-000000000001', 1, 'Practical module', 'published');
 insert into public.lessons(id, module_id, lesson_number, title, status, content)

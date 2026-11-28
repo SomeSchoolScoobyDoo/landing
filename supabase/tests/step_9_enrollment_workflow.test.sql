@@ -15,8 +15,8 @@ insert into auth.users (
 insert into public.course_categories (slug, name)
 values ('step9-workflow-test-category', 'Step 9 Workflow Test');
 
-insert into public.courses (category_id, slug, title, status)
-select id, 'step9-workflow-test-course', 'Step 9 Workflow Test Course', 'published'
+insert into public.courses (category_id, slug, title, status, access_type)
+select id, 'step9-workflow-test-course', 'Step 9 Workflow Test Course', 'published', 'free'
 from public.course_categories
 where slug = 'step9-workflow-test-category';
 

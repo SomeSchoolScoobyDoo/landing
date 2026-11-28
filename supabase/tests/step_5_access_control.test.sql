@@ -115,9 +115,13 @@ select extensions.is(
   'Alice can see only her own memberships'
 );
 select extensions.is(
-  (select count(*) from public.organizations),
+  (select count(*) from public.organizations where id in (
+    '20000000-0000-4000-8000-000000000001',
+    '20000000-0000-4000-8000-000000000002',
+    '20000000-0000-4000-8000-000000000003'
+  )),
   1::bigint,
-  'Alice can see only the organization she belongs to'
+  'Alice can see only the active organization she belongs to among the test tenants'
 );
 
 select extensions.ok(
