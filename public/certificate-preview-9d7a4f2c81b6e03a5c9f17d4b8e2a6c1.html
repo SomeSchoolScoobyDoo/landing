@@ -1,69 +1,90 @@
 <!doctype html>
 <html lang="en-NG">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-  <meta name="googlebot" content="noindex, nofollow, noarchive">
-  <meta name="theme-color" content="#112E5D">
-  <title>Private Certificate Preview | Kaizora AI Academy</title>
-  <style>
-    :root{color-scheme:light;--navy:#112e5d;--orange:#f28c28;--ink:#18243a;--muted:#65738a;--line:#dce3ec;--paper:#f5f7fa}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    header{background:var(--navy);color:#fff;padding:30px 20px}
-    .wrap{width:min(1120px,100% - 36px);margin:0 auto}
-    .eyebrow{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#ffd2a1;font-weight:700}
-    h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:10px 0}
-    header p{color:#e1e8f2;max-width:680px;line-height:1.6;margin:0}
-    main{padding:34px 0 56px}
-    .notice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:15px 18px;margin-bottom:24px;color:var(--muted);line-height:1.55}
-    .gallery{display:grid;gap:24px}
-    article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 28px rgba(17,46,93,.06);min-width:0}
-    h2{font-size:1.1rem;margin:0 0 5px;color:var(--navy)}
-    .description{font-size:.9rem;color:var(--muted);margin:0 0 16px}
-    .artwork{display:flex;align-items:center;justify-content:center;background:#f7f8fa;border:1px solid #e7ebf1;border-radius:10px;padding:12px;min-height:220px;overflow:hidden}
-    img{display:block;max-width:100%;height:auto;object-fit:contain}
-    .landscape img{width:100%;max-height:720px}
-    .square img{width:min(100%,560px)}
-    footer{color:var(--muted);font-size:.82rem;text-align:center;padding:0 18px 30px}
-    @media(min-width:850px){.gallery{gap:28px}article{padding:24px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="googlebot" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#112e5d">
+<title>Private Certificate Layout Preview | Kaizora AI Academy</title>
+<style>
+:root{color-scheme:light;--navy:#112e5d;--orange:#f28c28;--ink:#18243a;--muted:#65738a;--line:#dce3ec;--paper:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--navy);color:#fff;padding:28px 18px}.wrap{width:min(1180px,100% - 32px);margin:auto}.eyebrow{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#ffd2a1;font-weight:700}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);margin:8px 0}header p{max-width:760px;color:#e1e8f2;line-height:1.55;margin:0}
+main{padding:26px 0 56px}.notice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:14px 16px;color:var(--muted);line-height:1.5;margin-bottom:20px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:22px}
+label{display:grid;gap:6px;font-size:.84rem;font-weight:650;color:var(--navy)}input{width:100%;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 11px;font:inherit;color:var(--ink);background:#fff}
+article{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;margin:18px 0;box-shadow:0 7px 24px rgba(17,46,93,.05)}
+h2{font-size:1.08rem;color:var(--navy);margin:0 0 4px}.desc{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.stage{width:100%;position:relative;overflow:hidden;background:#f7f8fa;border:1px solid #e7ebf1;border-radius:9px;line-height:1}
+.stage img{display:block;width:100%;height:auto}.overlay{position:absolute;text-align:center;display:flex;align-items:center;justify-content:center;line-height:1.12;overflow-wrap:anywhere;font-weight:700}
+.completion-name{left:0;top:35.56%;height:5.5%;width:100%;padding:0 14%;font:700 clamp(12px,2.4vw,30px)/1.12 Georgia,serif;color:#142f57}
+.completion-course{left:25%;top:47.2%;height:7%;width:50%;padding:0 2%;font:700 clamp(11px,2vw,25px)/1.12 Georgia,serif;color:#142f57}
+.completion-date{left:7%;top:76.5%;height:4.5%;width:20%;font:700 clamp(8px,1.2vw,14px)/1.1 Arial,sans-serif;color:#80613a}
+.completion-number{left:75%;top:76.5%;height:4.5%;width:19%;font:700 clamp(7px,1.05vw,12px)/1.1 Arial,sans-serif;color:#80613a}
+.appreciation-name{left:0;top:43.6%;height:7%;width:100%;padding:0 14%;font:700 clamp(12px,2.4vw,30px)/1.12 Georgia,serif;color:#142f57}
+.appreciation-date{left:8%;top:70.5%;height:4.5%;width:22%;font:700 clamp(8px,1.2vw,14px)/1.1 Arial,sans-serif;color:#80613a}
+.appreciation-number{left:75%;top:70.5%;height:4.5%;width:19%;font:700 clamp(7px,1.05vw,12px)/1.1 Arial,sans-serif;color:#80613a}
+.badge-name{left:10%;top:53.5%;height:6%;width:80%;font:700 clamp(17px,4vw,41px)/1.2 Georgia,serif;color:#49301d}
+.badge-course{left:10%;top:60%;height:5%;width:80%;font:600 clamp(12px,2.8vw,28px)/1.3 Arial,sans-serif;color:#49301d}
+.badge-date{position:absolute;left:10%;top:66%;height:5%;width:80%;display:flex;align-items:center;justify-content:center;text-align:center;font:700 clamp(9px,1.7vw,18px)/1.2 Arial,sans-serif;color:#49301d;letter-spacing:.04em}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.78rem}.pill{border:1px solid var(--line);border-radius:999px;padding:5px 9px;background:#fafbfc}
+.download{margin-top:12px;border:0;border-radius:7px;padding:11px 15px;background:var(--navy);color:#fff;font-size:.82rem;font-weight:700;cursor:pointer}
+a{color:#fff;font-weight:700}.preview-link{display:inline-block;margin-top:14px;color:#ffd2a1;text-decoration:none;font-size:.85rem}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 18px 30px}
+@media(max-width:560px){article{padding:10px}.controls{padding:12px}.wrap{width:min(100% - 22px,1180px)}.completion-course{left:24%;width:52%}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <div class="eyebrow">Kaizora AI Academy · Private review</div>
-      <h1>Original certificate and badge artwork</h1>
-      <p>This page displays the three supplied image files as they are. No replacement designs, PowerPoint conversions, or generated certificates.</p>
-    </div>
-  </header>
-  <main class="wrap">
-    <div class="notice"><strong>Review page only.</strong> This route is not linked from the public website, navigation, or sitemap and is marked no-index. Anyone who obtains the exact URL may still be able to open it unless Vercel preview access protection is enabled.</div>
-    <div class="gallery">
-      <article>
-        <h2>Certificate of Completion</h2>
-        <p class="description">Original artwork for learners who complete paid courses.</p>
-        <div class="artwork landscape">
-          <img src="/certificate-preview-assets/completion.jpg" alt="Original Kaizora Certificate of Completion artwork" loading="eager">
-        </div>
-      </article>
-      <article>
-        <h2>Certificate of Appreciation</h2>
-        <p class="description">Original tester-recognition artwork for approved Eagle Eye testers.</p>
-        <div class="artwork landscape">
-          <img src="/certificate-preview-assets/appreciation.jpg" alt="Original Kaizora Certificate of Appreciation artwork" loading="lazy">
-        </div>
-      </article>
-      <article>
-        <h2>Badge of Completion</h2>
-        <p class="description">Original digital badge artwork for the free courses.</p>
-        <div class="artwork square">
-          <img src="/certificate-preview-assets/badge.jpg" alt="Original Kaizora Badge of Completion artwork" loading="lazy">
-        </div>
-      </article>
-    </div>
-  </main>
-  <footer>Original Kaizora artwork · Display-only preview · No certificate is being issued here</footer>
-</body>
-</html>
+<header><div class="wrap"><div class="eyebrow">Kaizora AI Academy · Private review</div><h1>Certificate and badge layout preview</h1><p>Test sample names, course titles, issue dates and credential numbers on the exact original Kaizora artwork. This is a visual review only; it does not issue or save credentials.</p><a class="preview-link" href="/eagle-eye-preview-20261128-7a4c9d2e.html">View Eagle Eye dashboard preview →</a></div></header>
+<main class="wrap">
+<div class="notice"><strong>Private review page.</strong> This route is no-index and is not linked from public navigation. All values below are sample data. Real student credentials come from the learner certificate workflow; appreciation awards are restricted to approved beta testers after public launch.</div>
+<section class="controls" aria-label="Preview details">
+<label>Student name<input id="studentName" value="Ada Okafor" autocomplete="off"></label>
+<label>Course name<input id="courseName" value="Introduction to AI Automation" autocomplete="off"></label>
+<label>Issue date<input id="issueDate" type="date" value="2026-11-28"></label>
+<label>Completion certificate number<input id="certificateNumber" value="KZA-0123456789ABCDEF0123" autocomplete="off"></label>
+<label>Tester name<input id="testerName" value="Sample founding tester" autocomplete="off"></label>
+<label>Appreciation certificate number<input id="testerCertificateNumber" value="KZA-AAAAAAAAAAAAAAAAAAAA" autocomplete="off"></label>
+</section>
+<article><h2>Certificate of Completion</h2><p class="desc">Learner name on the presentation line; course title after the completion wording; date and credential number in their printed fields.</p>
+<div class="stage"><img src="/certificate-preview-assets/completion.jpg" alt="Original Kaizora Certificate of Completion artwork"><div class="overlay completion-name" data-bind="studentName">Ada Okafor</div><div class="overlay completion-course" data-bind="courseName">Introduction to AI Automation</div><div class="overlay completion-date" data-bind="issueDate">28 November 2026</div><div class="overlay completion-number" data-bind="certificateNumber">KZA-0123456789ABCDEF0123</div></div>
+<div class="meta"><span class="pill">Original JPG retained</span><span class="pill">Learner-specific values overlaid in the PDF</span></div></article>
+<article><h2>Certificate of Appreciation</h2><p class="desc">For authorised beta testers only. It is separate from learner course completion and remains locked until public launch.</p>
+<div class="stage"><img src="/certificate-preview-assets/appreciation.jpg" alt="Original Kaizora Certificate of Appreciation artwork"><div class="overlay appreciation-name" data-bind="testerName">Sample founding tester</div><div class="overlay appreciation-date" data-bind="issueDate">28 November 2026</div><div class="overlay appreciation-number" data-bind="testerCertificateNumber">KZA-AAAAAAAAAAAAAAAAAAAA</div></div>
+<div class="meta"><span class="pill">Separate beta tester registry</span><span class="pill">One-time issuance after launch</span></div></article>
+<article><h2>Badge of Completion</h2><p class="desc">The downloaded PNG must contain the learner name, course title and issue date inside the image itself.</p>
+<div class="stage"><img data-artwork="badge" src="/certificate-preview-assets/badge.jpg" alt="Original Kaizora Badge of Completion artwork"><div class="overlay badge-name" data-bind="studentName">Ada Okafor</div><div class="overlay badge-course" data-bind="courseName">Introduction to AI Automation</div><div class="badge-date" data-bind="issueDate">28 November 2026</div></div>
+<button class="download" id="downloadBadge" type="button">Download flattened badge PNG</button>
+<div class="meta"><span class="pill">Name embedded</span><span class="pill">Course embedded</span><span class="pill">Issue date embedded</span></div></article>
+</main>
+<footer>Original Kaizora artwork · Sample-only visual review · No credential is issued on this page</footer>
+<script>
+(function(){
+ const ids=["studentName","courseName","issueDate","certificateNumber","testerName","testerCertificateNumber"];
+ const fields={};ids.forEach(id=>fields[id]=document.getElementById(id));
+ function dateLabel(value){if(!value)return "Issue date";const d=new Date(value+"T12:00:00");return new Intl.DateTimeFormat("en-GB",{day:"2-digit",month:"long",year:"numeric"}).format(d)}
+ function fallback(key){return ({studentName:"Student name",courseName:"Course name",testerName:"Tester name",certificateNumber:"Certificate number",testerCertificateNumber:"Certificate number"}[key]||"")}
+ function render(){document.querySelectorAll("[data-bind]").forEach(el=>{const key=el.dataset.bind;const value=key==="issueDate"?dateLabel(fields.issueDate.value):fields[key].value.trim();el.textContent=value||fallback(key)})}
+ ids.forEach(id=>fields[id].addEventListener("input",render));render();
+ document.getElementById("downloadBadge").addEventListener("click",async function(){
+   const image=document.querySelector("[data-artwork='badge']");
+   try{
+     if(image.decode)await image.decode();
+     const canvas=document.createElement("canvas");canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;
+     const ctx=canvas.getContext("2d");if(!ctx)throw new Error("Canvas is unavailable.");
+     ctx.drawImage(image,0,0,canvas.width,canvas.height);ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle="#49301d";
+     const maxWidth=canvas.width*.80,center=canvas.width/2;
+     function fit(value,family,weight,size){ctx.font=weight+" "+size+"px "+family;while(ctx.measureText(value).width>maxWidth&&size>16){size--;ctx.font=weight+" "+size+"px "+family}ctx.fillText(value,center,canvas.height*.565,maxWidth)}
+     fit(fields.studentName.value.trim()||"Student name","Georgia, serif","700",canvas.width*.041);
+     fit(fields.courseName.value.trim()||"Course name","Arial, sans-serif","600",canvas.width*.027);
+     ctx.font="700 "+Math.max(14,canvas.width*.017)+"px Arial, sans-serif";
+     ctx.fillText("COMPLETED · "+dateLabel(fields.issueDate.value).toUpperCase(),center,canvas.height*.69,maxWidth);
+     const blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error("Badge export failed.")),"image/png"));
+     const url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download="kaizora-badge-of-completion-preview.png";document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);
+   }catch(error){alert(error.message||"Badge export failed.")}
+ });
+})();
+</script>
+</body></html>
