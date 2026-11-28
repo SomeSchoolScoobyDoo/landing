@@ -1,5 +1,3 @@
--- Secure organisation-account creation and visibility for pending applicants.
-
 create or replace function public.create_organization_account(
   p_name text,
   p_organization_type text
