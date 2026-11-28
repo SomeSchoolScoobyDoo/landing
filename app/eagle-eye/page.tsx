@@ -46,6 +46,8 @@ export default async function EagleEyePage() {
           <a href="#operations">Support & moderation</a>
           <a href="#platform">Platform health</a>
           <a href="#revenue">Revenue</a>
+          <a href="/eagle-eye/testers">Beta tester recognition</a>
+          <a href="/admin/certificates">Course certificate controls</a>
           <div className="eagle-sidebar-footer"><span>KAIZORA AI ACADEMY</span><small>Owner access only</small></div>
         </aside>
 

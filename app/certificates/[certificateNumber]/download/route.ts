@@ -47,7 +47,7 @@ export async function GET(
     });
   } catch (renderError) {
     if (renderError instanceof CertificateTemplateNotReadyError) {
-      return NextResponse.json({ error: "The approved certificate artwork is not installed yet." }, { status: 503 });
+      return NextResponse.json({ error: "The original Kaizora certificate artwork is not installed yet." }, { status: 503 });
     }
     return NextResponse.json({ error: "The certificate PDF could not be generated." }, { status: 500 });
   }
