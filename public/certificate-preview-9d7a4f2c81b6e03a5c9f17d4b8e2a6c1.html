@@ -70,7 +70,7 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 18px 30
  ids.forEach(id=>fields[id].addEventListener("input",render));render();
  const status=document.getElementById("downloadStatus");
  async function downloadArtwork(kind){
-   const image=document.querySelector("[data-artwork='badge']") || document.querySelector(".stage img[alt*='"+(kind==="badge"?"Badge":kind==="completion"?"Completion":"Appreciation")+"']");
+   const image=kind==="badge"?document.querySelector("[data-artwork='badge']"):document.querySelector(kind==="completion"?".stage img[alt*='Completion certificate']":".stage img[alt*='Appreciation artwork']");
    try{
      status.textContent="Preparing "+kind+" image…";
      if(!image)throw new Error("The artwork image was not found.");
