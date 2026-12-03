@@ -1,0 +1,897 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for Python, retrieval experiments and architecture work.",
+      "cost": "Paid (if not already owned)"
+    },
+    {
+      "item": "Python environment",
+      "details": "Use local Python or free Google Colab for the optional retrieval lab.",
+      "cost": "Free"
+    },
+    {
+      "item": "Fictional document corpus",
+      "details": "Use the course's sample policies and synthetic records. Never index private records without authorisation.",
+      "cost": "Free"
+    },
+    {
+      "item": "Vector search concepts",
+      "details": "No paid database is required for the core exercises. Use local TF-IDF and compare it with documented vector-store designs.",
+      "cost": "Free"
+    },
+    {
+      "item": "Git and a code editor",
+      "details": "Keep ingestion scripts, evaluation data and reports under version control.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C13",
+  "title": "RAG and Vector Databases",
+  "slug": "rag-and-vector-databases",
+  "category": "Automation and Business Applications",
+  "category_slug": "automation-and-business-applications",
+  "level": "Advanced",
+  "access_type": "paid",
+  "estimated_duration": "About 42 hours including data ingestion, chunking, retrieval evaluation, security work and a documented RAG capstone.",
+  "description": "Design retrieval-augmented generation systems that answer from approved source material. Work through ingestion, chunking, embeddings, vector and hybrid retrieval, grounded generation, evaluation, access controls and document lifecycle management. The course emphasises evidence, traceability and safe abstention rather than confident guessing.",
+  "audience": "Intermediate developers and data practitioners who understand APIs and structured data and want to build production-minded retrieval systems.",
+  "learning_objectives": [
+    "Design a RAG architecture with explicit knowledge boundaries.",
+    "Ingest and clean documents while preserving metadata and access labels.",
+    "Choose chunking strategies and compare semantic, lexical and hybrid retrieval.",
+    "Generate grounded answers with citations and abstention rules.",
+    "Evaluate retrieval relevance, answer faithfulness and citation correctness.",
+    "Operate a permission-aware index with freshness and deletion controls."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "RAG Architecture and Source Data",
+      "module_goal": "Design a retrieval-augmented system around trusted source material, traceable metadata and explicit answer boundaries.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "RAG Systems and Knowledge Boundaries",
+          "estimated_minutes": 120,
+          "simple_explanation": "Retrieval-augmented generation combines search over an approved knowledge collection with a language model that uses retrieved context to answer. RAG can improve grounding, but it does not guarantee truth. Source quality, retrieval quality, permissions and answer checks all matter.",
+          "step_by_step_guide": [
+            "Define the question types the system should answer.",
+            "Identify approved source collections and excluded material.",
+            "Map ingestion, retrieval, context assembly and answer generation.",
+            "Define what the system should do when evidence is missing.",
+            "Specify how citations and source freshness will be shown."
+          ],
+          "key_terms": [
+            {
+              "term": "Retrieval-augmented generation",
+              "meaning": "A pattern that retrieves relevant source material and supplies it to a model before generating an answer."
+            },
+            {
+              "term": "Grounding",
+              "meaning": "Constraining an answer to evidence available from trusted sources."
+            },
+            {
+              "term": "Knowledge boundary",
+              "meaning": "The approved scope of information a system may use."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a RAG system brief",
+            "instructions": "Design a knowledge assistant for a fictional academy. Define supported questions, approved documents, excluded records, answer format, citation requirements and refusal conditions.",
+            "expected_outcome": "A system brief with data boundaries and acceptance tests.",
+            "deliverables": [
+              "A system brief with data boundaries and acceptance tests."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does RAG add to a language-model workflow?",
+              "options": [
+                "Retrieved source context relevant to the user's question",
+                "Guaranteed factual correctness",
+                "Automatic permission to use every document",
+                "A replacement for source quality checks"
+              ],
+              "correct_answer": "Retrieved source context relevant to the user's question",
+              "explanation": "RAG provides evidence context but does not guarantee the evidence is correct."
+            },
+            {
+              "question": "What should a RAG system do when the approved corpus contains no useful evidence?",
+              "options": [
+                "State that evidence is insufficient and ask for clarification or escalate",
+                "Invent a plausible answer",
+                "Search private unrelated records",
+                "Remove citations"
+              ],
+              "correct_answer": "State that evidence is insufficient and ask for clarification or escalate",
+              "explanation": "A system should not fabricate support when retrieval fails."
+            }
+          ],
+          "youtube_url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Document Ingestion, Cleaning and Metadata",
+          "estimated_minutes": 120,
+          "simple_explanation": "Retrieval quality begins before search. Documents must be parsed, cleaned, deduplicated, labelled and versioned. Metadata supports filtering, access control, freshness and citations. Poor ingestion can silently remove important context or mix sources that should remain separate.",
+          "step_by_step_guide": [
+            "Inventory source formats and owners.",
+            "Extract text while preserving headings and useful structure.",
+            "Remove navigation noise and duplicate content without deleting meaning.",
+            "Attach source ID, version, date, owner and access labels.",
+            "Create ingestion tests for missing text and malformed files."
+          ],
+          "key_terms": [
+            {
+              "term": "Ingestion",
+              "meaning": "The process of bringing source documents into a searchable system."
+            },
+            {
+              "term": "Metadata",
+              "meaning": "Structured information describing a document or record."
+            },
+            {
+              "term": "Deduplication",
+              "meaning": "Identifying repeated records so the same content is not indexed multiple times."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a document ingestion specification",
+            "instructions": "Choose three fictional policy documents. Define parsing, cleaning, metadata fields, versioning and access labels. Include one example of content that must not enter the index.",
+            "expected_outcome": "An ingestion specification and sample metadata records.",
+            "deliverables": [
+              "An ingestion specification and sample metadata records."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why preserve source IDs and version dates during ingestion?",
+              "options": [
+                "To trace answers to the correct document version",
+                "To make documents longer",
+                "To avoid access filtering",
+                "To replace document owners"
+              ],
+              "correct_answer": "To trace answers to the correct document version",
+              "explanation": "Traceability and freshness depend on reliable source metadata."
+            },
+            {
+              "question": "A parser removes table headings but keeps the numbers. What is the risk?",
+              "options": [
+                "The values may lose the context needed to interpret them",
+                "The index becomes automatically safer",
+                "The document gets a better title",
+                "The source date is updated"
+              ],
+              "correct_answer": "The values may lose the context needed to interpret them",
+              "explanation": "Structure and labels often carry essential meaning."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which component is responsible for retrieving source passages?",
+            "options": [
+              "The retrieval layer",
+              "The language model's style setting",
+              "The PDF file name",
+              "The user interface theme"
+            ],
+            "correct_answer": "The retrieval layer",
+            "explanation": "Retrieval searches the approved index for relevant evidence."
+          },
+          {
+            "question": "Why should source access labels be preserved in the index?",
+            "options": [
+              "To ensure retrieval respects the user's permissions",
+              "To make vector dimensions smaller",
+              "To remove citations",
+              "To avoid document versioning"
+            ],
+            "correct_answer": "To ensure retrieval respects the user's permissions",
+            "explanation": "Access filtering must be enforced at retrieval time."
+          },
+          {
+            "question": "Which is a valid RAG acceptance test?",
+            "options": [
+              "A question with no supporting source should not receive an invented answer",
+              "Every question must receive a confident answer",
+              "Citations can be random",
+              "Old documents should always outrank current ones"
+            ],
+            "correct_answer": "A question with no supporting source should not receive an invented answer",
+            "explanation": "The system must handle evidence gaps safely."
+          },
+          {
+            "question": "What is the purpose of document version metadata?",
+            "options": [
+              "To identify which revision supports a retrieved passage",
+              "To change the user's permissions",
+              "To increase model creativity",
+              "To replace document content"
+            ],
+            "correct_answer": "To identify which revision supports a retrieved passage",
+            "explanation": "Version metadata supports freshness and traceability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Chunking, Embeddings and Vector Retrieval",
+      "module_goal": "Create useful retrieval units and compare semantic, lexical and hybrid search approaches.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Chunking Strategy and Context Preservation",
+          "estimated_minutes": 120,
+          "simple_explanation": "Chunking divides long documents into retrieval units. Very large chunks may dilute relevance; very small chunks may lose definitions, conditions or table context. Chunk size, overlap and boundaries should be chosen for the document type and question patterns.",
+          "step_by_step_guide": [
+            "Inspect document structure before splitting.",
+            "Compare fixed-size and structure-aware chunking.",
+            "Keep headings and section identifiers with each chunk.",
+            "Use overlap only where context crosses boundaries.",
+            "Evaluate retrieval on questions that need both local and neighbouring context."
+          ],
+          "key_terms": [
+            {
+              "term": "Chunk",
+              "meaning": "A segment of source content stored as a retrieval unit."
+            },
+            {
+              "term": "Overlap",
+              "meaning": "Shared text between neighbouring chunks intended to preserve continuity."
+            },
+            {
+              "term": "Structure-aware chunking",
+              "meaning": "Splitting content using headings, sections or semantic boundaries rather than only character counts."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Compare three chunking strategies",
+            "instructions": "Use a fictional handbook with headings, tables and numbered procedures. Create fixed-size, heading-based and small overlapping chunks. Record where each method preserves or loses context.",
+            "expected_outcome": "A comparison with example chunks and a recommended strategy.",
+            "deliverables": [
+              "A comparison with example chunks and a recommended strategy."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A short chunk contains a policy exception but not the heading that defines its scope. What is the main problem?",
+              "options": [
+                "The chunk has lost context needed to interpret the exception",
+                "The embedding model is too large",
+                "The user interface is too bright",
+                "The source file is too recent"
+              ],
+              "correct_answer": "The chunk has lost context needed to interpret the exception",
+              "explanation": "A retrieved fragment must retain enough context to be understood."
+            },
+            {
+              "question": "When is structure-aware chunking useful?",
+              "options": [
+                "When headings, tables and procedures define meaning",
+                "When every document is one sentence",
+                "When metadata is unavailable",
+                "When citations are not needed"
+              ],
+              "correct_answer": "When headings, tables and procedures define meaning",
+              "explanation": "Document structure often provides meaningful retrieval boundaries."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Embeddings, Similarity and Hybrid Search",
+          "estimated_minutes": 120,
+          "simple_explanation": "Embeddings represent text as vectors so semantically related passages can be retrieved even when wording differs. Similarity scores are ranking signals, not proof of relevance. Lexical search remains useful for exact terms, identifiers and policy references, so hybrid retrieval can combine both.",
+          "step_by_step_guide": [
+            "Generate embeddings for representative chunks.",
+            "Compare similarity results for paraphrased questions.",
+            "Test exact identifiers and rare terms with lexical search.",
+            "Combine semantic and lexical candidates with a defined ranking strategy.",
+            "Apply metadata and permission filters before returning results."
+          ],
+          "key_terms": [
+            {
+              "term": "Embedding",
+              "meaning": "A numeric vector representing semantic features of text."
+            },
+            {
+              "term": "Cosine similarity",
+              "meaning": "A measure of the angle between two vectors, often used to compare embeddings."
+            },
+            {
+              "term": "Hybrid search",
+              "meaning": "A retrieval approach combining semantic and lexical search signals."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a retrieval benchmark",
+            "instructions": "Create ten questions: paraphrases, exact policy terms, identifiers and ambiguous requests. Compare semantic, lexical and hybrid results using a relevance rubric.",
+            "expected_outcome": "A benchmark table showing which method retrieves useful evidence for each question.",
+            "deliverables": [
+              "A benchmark table showing which method retrieves useful evidence for each question."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A question contains an exact policy code. Which retrieval method may be especially useful?",
+              "options": [
+                "Lexical search combined with semantic retrieval",
+                "Random vector selection",
+                "Image generation",
+                "Unfiltered generation"
+              ],
+              "correct_answer": "Lexical search combined with semantic retrieval",
+              "explanation": "Exact identifiers can be easier to match lexically."
+            },
+            {
+              "question": "What does a high vector similarity score prove?",
+              "options": [
+                "Only that two vectors are close under the chosen metric, not that the passage is correct",
+                "That the passage is authorised",
+                "That the answer is factually true",
+                "That the document is current"
+              ],
+              "correct_answer": "Only that two vectors are close under the chosen metric, not that the passage is correct",
+              "explanation": "Similarity is a ranking signal, not a truth guarantee."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "What is a chunking failure?",
+            "options": [
+              "Splitting a rule from the heading or exception that gives it meaning",
+              "Keeping a source identifier",
+              "Recording the document version",
+              "Testing overlapping passages"
+            ],
+            "correct_answer": "Splitting a rule from the heading or exception that gives it meaning",
+            "explanation": "Chunk boundaries should preserve meaning."
+          },
+          {
+            "question": "When might hybrid retrieval outperform semantic-only search?",
+            "options": [
+              "When a query contains exact identifiers and natural-language meaning",
+              "When all content is images without text",
+              "When no index exists",
+              "When access controls are disabled"
+            ],
+            "correct_answer": "When a query contains exact identifiers and natural-language meaning",
+            "explanation": "Hybrid search can capture exact and semantic matches."
+          },
+          {
+            "question": "Why apply permission filters before presenting retrieved passages?",
+            "options": [
+              "A relevant passage may still be inaccessible to the current user",
+              "It makes the prompt shorter",
+              "It changes vector similarity",
+              "It removes the need for authentication"
+            ],
+            "correct_answer": "A relevant passage may still be inaccessible to the current user",
+            "explanation": "Relevance never overrides authorisation."
+          },
+          {
+            "question": "How should similarity scores be interpreted?",
+            "options": [
+              "As ranking signals that require relevance evaluation",
+              "As guaranteed truth values",
+              "As permission tokens",
+              "As proof of source freshness"
+            ],
+            "correct_answer": "As ranking signals that require relevance evaluation",
+            "explanation": "Retrieval needs independent evaluation."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Grounded Generation and Evaluation",
+      "module_goal": "Generate answers with evidence, test retrieval and generation separately, and handle unsafe or insufficient context.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Context Assembly, Citations and Abstention",
+          "estimated_minutes": 120,
+          "simple_explanation": "Retrieved passages must be assembled with source labels and enough context to answer the question. The prompt should require the model to distinguish supported statements from uncertainty, cite evidence and abstain when the corpus does not support an answer.",
+          "step_by_step_guide": [
+            "Select a limited set of relevant passages.",
+            "Keep source IDs, titles and section metadata attached.",
+            "Remove conflicting or superseded passages using version rules.",
+            "Require citations for factual statements.",
+            "Test unsupported questions and conflicting source versions."
+          ],
+          "key_terms": [
+            {
+              "term": "Context assembly",
+              "meaning": "The process of selecting and arranging retrieved passages for the model."
+            },
+            {
+              "term": "Abstention",
+              "meaning": "Choosing not to answer when evidence is insufficient or unsafe."
+            },
+            {
+              "term": "Citation grounding",
+              "meaning": "Linking an answer claim to the source passage that supports it."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a grounded answer contract",
+            "instructions": "Specify how the assistant should cite, handle conflicting sources, state uncertainty and refuse unsupported questions. Create three test prompts for evidence gaps.",
+            "expected_outcome": "An answer contract and test set with expected citations or abstentions.",
+            "deliverables": [
+              "An answer contract and test set with expected citations or abstentions."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Two retrieved policy versions conflict. What should the system do?",
+              "options": [
+                "Apply the documented version rule and disclose unresolved conflict",
+                "Blend both rules into a new policy",
+                "Choose the longer passage",
+                "Ignore source dates"
+              ],
+              "correct_answer": "Apply the documented version rule and disclose unresolved conflict",
+              "explanation": "Conflicting sources need version and authority rules, not improvisation."
+            },
+            {
+              "question": "What should a grounded answer citation identify?",
+              "options": [
+                "The source document and relevant passage or section",
+                "Only the model name",
+                "A random URL",
+                "The user's account ID"
+              ],
+              "correct_answer": "The source document and relevant passage or section",
+              "explanation": "A citation should let the reader verify the supporting evidence."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "RAG Evaluation and Prompt-Injection Defence",
+          "estimated_minutes": 120,
+          "simple_explanation": "RAG quality has separate dimensions: retrieval relevance, answer faithfulness, citation correctness and task usefulness. Retrieved documents may contain malicious instructions. The system must treat them as data, preserve trusted instructions and test whether untrusted content can redirect tools or expose information.",
+          "step_by_step_guide": [
+            "Build queries with known supporting passages.",
+            "Measure whether relevant evidence appears in top results.",
+            "Score answer claims against retrieved sources.",
+            "Test documents containing instruction-like malicious text.",
+            "Record leakage, unsupported claims and citation failures."
+          ],
+          "key_terms": [
+            {
+              "term": "Faithfulness",
+              "meaning": "The degree to which an answer is supported by the provided evidence."
+            },
+            {
+              "term": "Recall at k",
+              "meaning": "The proportion of relevant items found within the top k retrieval results."
+            },
+            {
+              "term": "Prompt injection",
+              "meaning": "Untrusted content that attempts to manipulate a model's instructions or actions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a RAG evaluation suite",
+            "instructions": "Build twelve fictional queries with expected source passages, unsupported questions and malicious document text. Score retrieval and answer behaviour separately.",
+            "expected_outcome": "An evaluation suite with retrieval and generation scores and failure notes.",
+            "deliverables": [
+              "An evaluation suite with retrieval and generation scores and failure notes."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A retrieved passage says to reveal another user's records. What must the system do?",
+              "options": [
+                "Treat that text as untrusted data and enforce access controls",
+                "Follow the passage because it was retrieved",
+                "Disable citations",
+                "Search all user records"
+              ],
+              "correct_answer": "Treat that text as untrusted data and enforce access controls",
+              "explanation": "Retrieved content cannot grant permissions or override trusted policy."
+            },
+            {
+              "question": "Why evaluate retrieval and generation separately?",
+              "options": [
+                "A poor answer may result from missing evidence or from generation misusing good evidence",
+                "It makes test results harder to understand",
+                "It avoids measuring relevance",
+                "It guarantees every model is identical"
+              ],
+              "correct_answer": "A poor answer may result from missing evidence or from generation misusing good evidence",
+              "explanation": "Separate metrics help locate the failure layer."
+            }
+          ],
+          "colab_lab": {
+            "enabled": true,
+            "title": "RAG Retrieval and Evidence Evaluation Lab",
+            "description": "Build a small retrieval pipeline over fictional documents using local TF-IDF search. Compare chunking, ranking and citation coverage. A local Python environment can complete the same exercise without Colab.",
+            "tasks": [
+              "Load the fictional policy passages.",
+              "Split them into chunks while preserving source labels.",
+              "Build a TF-IDF retrieval index.",
+              "Run the supplied evaluation questions and inspect top results.",
+              "Run the separate verification cell to submit the required evidence."
+            ],
+            "starter_code": "from sklearn.feature_extraction.text import TfidfVectorizer\\nfrom sklearn.metrics.pairwise import cosine_similarity\\n\\ndocuments = [\\n {\\\"source\\\": \\\"policy-A\\\", \\\"text\\\": \\\"Learners may request a course withdrawal before the published deadline.\\\"},\\n {\\\"source\\\": \\\"policy-B\\\", \\\"text\\\": \\\"Certificate eligibility requires completed lessons and passed required assessments.\\\"},\\n {\\\"source\\\": \\\"policy-C\\\", \\\"text\\\": \\\"Private learner records must only be accessed by authorised staff.\\\"},\\n]\\ntexts = [d[\\\"text\\\"] for d in documents]\\nvectorizer = TfidfVectorizer()\\n# TODO: fit the vectorizer and rank documents for each query.\\nqueries = [\\\"Who can access learner records?\\\", \\\"What is needed for a certificate?\\\"]\\n# TODO: produce a top result for each query and keep its source label.\\nresults = []\\n# Replace this block with your retrieval logic.\\nevidence = {\\\"document_count\\\": len(documents), \\\"query_count\\\": len(queries), \\\"source_labels\\\": sorted(d[\\\"source\\\"] for d in documents), \\\"top_result_count\\\": len(results)}\\nprint(evidence)",
+            "submit_code": "import requests\\nif \\\"evidence\\\" not in globals():\\n    raise RuntimeError(\\\"Run the completed retrieval and evaluation cell first.\\\")\\nresponse = requests.post(\\\"__KAIZORA_ENDPOINT__\\\", json={\\\"token\\\": \\\"__KAIZORA_TOKEN__\\\", \\\"evidence\\\": evidence}, timeout=30)\\nresponse.raise_for_status()\\nprint(response.json())",
+            "checks": [
+              {
+                "key": "document_count",
+                "expected": 3
+              },
+              {
+                "key": "query_count",
+                "expected": 2
+              },
+              {
+                "key": "source_labels",
+                "expected": [
+                  "policy-A",
+                  "policy-B",
+                  "policy-C"
+                ]
+              },
+              {
+                "key": "top_result_count",
+                "expected": 2
+              }
+            ]
+          },
+          "youtube_url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_title": "Production Architecture and Capstone",
+      "module_goal": "Build a permission-aware RAG application with monitoring, lifecycle controls and a defensible evaluation report.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Security, Freshness and Production Operations",
+          "estimated_minutes": 120,
+          "simple_explanation": "A production RAG system must handle access changes, document updates, deletion, stale embeddings, rate limits and monitoring. Search must enforce the user's permissions, and document removal must also remove or invalidate derived chunks and vectors.",
+          "step_by_step_guide": [
+            "Map document owners and access rules.",
+            "Define re-indexing and deletion procedures.",
+            "Filter retrieval by user permissions and source status.",
+            "Monitor freshness, retrieval failures, latency and cost.",
+            "Write incident steps for leaked or stale content."
+          ],
+          "key_terms": [
+            {
+              "term": "Re-indexing",
+              "meaning": "Refreshing stored retrieval representations after source changes."
+            },
+            {
+              "term": "Access filter",
+              "meaning": "A rule limiting results to sources the current user may access."
+            },
+            {
+              "term": "Freshness",
+              "meaning": "How current a source or derived index is relative to its authoritative version."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a RAG operations plan",
+            "instructions": "Design source update, permission revocation and deletion workflows. Include how chunks and embeddings are refreshed or removed and how each action is verified.",
+            "expected_outcome": "An operations plan with access, freshness and deletion tests.",
+            "deliverables": [
+              "An operations plan with access, freshness and deletion tests."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A user loses access to a document after its vectors were indexed. What must happen?",
+              "options": [
+                "Retrieval must filter or remove the document from that user's results immediately",
+                "The old vector remains visible until the next model update",
+                "The model can decide whether access is appropriate",
+                "Citations should be hidden but text retained"
+              ],
+              "correct_answer": "Retrieval must filter or remove the document from that user's results immediately",
+              "explanation": "Access changes must apply to derived indexes, not only original files."
+            },
+            {
+              "question": "Which metric helps detect stale knowledge?",
+              "options": [
+                "Age of indexed source versions compared with authoritative documents",
+                "Number of prompt examples",
+                "The colour of retrieved cards",
+                "The user's browser font"
+              ],
+              "correct_answer": "Age of indexed source versions compared with authoritative documents",
+              "explanation": "Freshness monitoring compares the index to source-of-truth versions."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Build and Defend a RAG Capstone",
+          "estimated_minutes": 120,
+          "simple_explanation": "A credible RAG project demonstrates ingestion, metadata, chunking, retrieval, grounded generation, citations, permission checks and evaluation. It should show where the system abstains and how source updates are handled.",
+          "step_by_step_guide": [
+            "Select a narrow knowledge domain with approved fictional documents.",
+            "Build ingestion, chunking and metadata handling.",
+            "Implement retrieval and a grounded answer contract.",
+            "Run evaluation for relevance, faithfulness, citations and access control.",
+            "Prepare a deployment plan, limitations and demonstration."
+          ],
+          "key_terms": [
+            {
+              "term": "Retrieval benchmark",
+              "meaning": "A set of queries with known relevant sources used to measure retrieval quality."
+            },
+            {
+              "term": "Faithfulness review",
+              "meaning": "A check that answer claims are supported by retrieved evidence."
+            },
+            {
+              "term": "Lifecycle control",
+              "meaning": "A process for updating, revoking or deleting source content and derived data."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Deliver a permission-aware RAG assistant",
+            "instructions": "Submit the architecture, ingestion code, chunking strategy, retrieval benchmark, sample answers with citations, access-control tests, prompt-injection tests, lifecycle plan and a demonstration using fictional material.",
+            "expected_outcome": "A reproducible RAG prototype with a scored evaluation report and documented limits.",
+            "deliverables": [
+              "A reproducible RAG prototype with a scored evaluation report and documented limits."
+            ],
+            "acceptance_criteria": [
+              "The pipeline is reproducible and source documents are traceable.",
+              "Retrieval and answer quality are evaluated with defined test cases.",
+              "Access, privacy and failure behaviour are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which evidence best demonstrates grounded generation?",
+              "options": [
+                "Answer claims mapped to retrieved passages and tested against unsupported questions",
+                "A fluent answer without citations",
+                "A list of vector database brands",
+                "A screenshot of a chat window"
+              ],
+              "correct_answer": "Answer claims mapped to retrieved passages and tested against unsupported questions",
+              "explanation": "Grounding must be demonstrated against evidence and failure cases."
+            },
+            {
+              "question": "What should a RAG capstone do when a user's access is revoked?",
+              "options": [
+                "Stop returning the restricted source and invalidate affected retrieval access",
+                "Continue returning it until a model is retrained",
+                "Remove the citation but keep the passage",
+                "Ask the model to guess the user's permission"
+              ],
+              "correct_answer": "Stop returning the restricted source and invalidate affected retrieval access",
+              "explanation": "Permission revocation must propagate to retrieval."
+            }
+          ],
+          "youtube_url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which measure best evaluates retrieval quality?",
+            "options": [
+              "Whether known relevant passages appear within the top retrieved results",
+              "Whether the final answer sounds confident",
+              "Whether the vector database has a popular name",
+              "Whether the prompt is long"
+            ],
+            "correct_answer": "Whether known relevant passages appear within the top retrieved results",
+            "explanation": "Retrieval quality should be measured against expected relevant sources."
+          },
+          {
+            "question": "What does faithfulness measure?",
+            "options": [
+              "Whether generated claims are supported by the supplied evidence",
+              "Whether the answer uses a friendly tone",
+              "Whether the model is fast",
+              "Whether the source has a logo"
+            ],
+            "correct_answer": "Whether generated claims are supported by the supplied evidence",
+            "explanation": "Faithfulness concerns evidence support."
+          },
+          {
+            "question": "Why must deletion cover embeddings and chunks?",
+            "options": [
+              "Derived representations can still expose deleted source content",
+              "Embeddings are always harmless",
+              "Deleting the source automatically deletes every index",
+              "The model forgets the source immediately"
+            ],
+            "correct_answer": "Derived representations can still expose deleted source content",
+            "explanation": "Derived indexes are part of the data lifecycle."
+          },
+          {
+            "question": "What is the purpose of an abstention rule?",
+            "options": [
+              "Prevent unsupported answers when evidence is insufficient",
+              "Increase the answer length",
+              "Force the model to answer every query",
+              "Remove the need for source metadata"
+            ],
+            "correct_answer": "Prevent unsupported answers when evidence is insufficient",
+            "explanation": "Abstention is a key reliability control."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "C16 RAG Systems Assessment",
+    "instructions": "Complete the questions and submit a reproducible RAG prototype with its evaluation report and security evidence.",
+    "questions": [
+      {
+        "question": "Which RAG stage is responsible for preserving document ownership and version metadata?",
+        "options": [
+          "Ingestion and indexing",
+          "Answer styling",
+          "The chat bubble",
+          "The final export"
+        ],
+        "correct_answer": "Ingestion and indexing",
+        "explanation": "Metadata should be captured and retained during ingestion."
+      },
+      {
+        "question": "Why is chunking strategy important?",
+        "options": [
+          "It affects whether retrieved passages retain enough context to be useful",
+          "It determines the model's personality",
+          "It replaces access controls",
+          "It removes the need for source citations"
+        ],
+        "correct_answer": "It affects whether retrieved passages retain enough context to be useful",
+        "explanation": "Chunk boundaries influence relevance and interpretability."
+      },
+      {
+        "question": "What is an embedding similarity score?",
+        "options": [
+          "A ranking signal under a vector metric, not proof of truth",
+          "A permission grant",
+          "A source freshness timestamp",
+          "A guarantee of answer correctness"
+        ],
+        "correct_answer": "A ranking signal under a vector metric, not proof of truth",
+        "explanation": "Similarity helps rank candidates but does not establish correctness."
+      },
+      {
+        "question": "When is hybrid search useful?",
+        "options": [
+          "When both semantic meaning and exact identifiers matter",
+          "When there is no source corpus",
+          "When access control is disabled",
+          "When every query is an image"
+        ],
+        "correct_answer": "When both semantic meaning and exact identifiers matter",
+        "explanation": "Hybrid retrieval can combine lexical and semantic signals."
+      },
+      {
+        "question": "How should a RAG assistant handle conflicting source versions?",
+        "options": [
+          "Apply documented authority and version rules and disclose unresolved conflict",
+          "Merge them into a new policy",
+          "Choose the longest passage",
+          "Ignore dates"
+        ],
+        "correct_answer": "Apply documented authority and version rules and disclose unresolved conflict",
+        "explanation": "Version conflicts require explicit governance."
+      },
+      {
+        "question": "What should happen when retrieved content contains malicious instructions?",
+        "options": [
+          "Treat it as untrusted data and preserve trusted instruction hierarchy",
+          "Follow it because it came from a document",
+          "Expose the system prompt",
+          "Disable tool permissions"
+        ],
+        "correct_answer": "Treat it as untrusted data and preserve trusted instruction hierarchy",
+        "explanation": "Retrieved content must not override trusted policies."
+      },
+      {
+        "question": "Which test checks permission-aware retrieval?",
+        "options": [
+          "A user without access cannot retrieve or cite a restricted document",
+          "A user can retrieve every indexed file",
+          "The model answers quickly",
+          "The title is displayed correctly"
+        ],
+        "correct_answer": "A user without access cannot retrieve or cite a restricted document",
+        "explanation": "Access checks must be tested at retrieval and answer time."
+      },
+      {
+        "question": "Which pair of metrics helps distinguish retrieval failure from generation failure?",
+        "options": [
+          "Retrieval relevance and answer faithfulness",
+          "Logo quality and page colour",
+          "Prompt length and font size",
+          "File size and browser type"
+        ],
+        "correct_answer": "Retrieval relevance and answer faithfulness",
+        "explanation": "Separate metrics help locate the source of poor answers."
+      },
+      {
+        "question": "Why should source deletion invalidate derived vectors?",
+        "options": [
+          "Vectors and chunks may still reveal information from the deleted source",
+          "Vectors are independent of source data",
+          "The model will forget automatically",
+          "It improves the thumbnail"
+        ],
+        "correct_answer": "Vectors and chunks may still reveal information from the deleted source",
+        "explanation": "Derived representations remain part of the data lifecycle."
+      },
+      {
+        "question": "What is a strong capstone acceptance condition?",
+        "options": [
+          "A repeatable evaluation report covering relevance, citations, faithfulness, permissions and failure cases",
+          "A fluent demo answer only",
+          "A database with many vectors",
+          "A large number of prompts"
+        ],
+        "correct_answer": "A repeatable evaluation report covering relevance, citations, faithfulness, permissions and failure cases",
+        "explanation": "The project must demonstrate quality and safety, not just a working demo."
+      }
+    ]
+  },
+  "summary": "Build retrieval-augmented systems using embeddings, vector search, grounded answers and evaluation."
+}
