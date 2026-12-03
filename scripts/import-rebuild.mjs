@@ -3,7 +3,7 @@ import path from "node:path";
 import zlib from "node:zlib";
 const root=process.cwd();
 const dir=path.join(root,"scripts","rebuild-parts");
-const parts=fs.readdirSync(dir).filter(x=>/^part-\\d+\\.b64$/.test(x)).sort();
+const parts=fs.readdirSync(dir).filter(x=>/^part-\d+\.b64$/.test(x)).sort();
 let count=0;
 for(const part of parts){
  const bundle=JSON.parse(zlib.gunzipSync(Buffer.from(fs.readFileSync(path.join(dir,part),"utf8"),"base64")).toString("utf8"));
