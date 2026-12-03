@@ -17,8 +17,8 @@
     }
   ],
   "course_id": "S5",
-  "title": "Git and GitHub Foundations",
-  "slug": "git-and-github-foundations",
+  "title": "Git & GitHub Foundations",
+  "slug": "github-essentials-version-control-collaboration",
   "category": "Setup Courses",
   "category_slug": "setup-courses",
   "level": "Beginner",
@@ -693,5 +693,6 @@
     "max_attempts": 3,
     "passing_score_percentage": 70
   },
-  "summary": "Learn version control, repositories, commits, branches and collaborative workflows before starting development courses."
+  "summary": "Learn Git, GitHub, commits, branches and collaborative workflows before starting development courses.",
+  "estimated_duration": "4 hours"
 }
