@@ -1,0 +1,782 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for conversation maps, testing and integration exercises.",
+      "cost": "Paid (if not already owned)"
+    },
+    {
+      "item": "Free chatbot or workflow sandbox",
+      "details": "Use a free-tier platform or local mock service. No paid customer-support account is required.",
+      "cost": "Free option available"
+    },
+    {
+      "item": "Fictional support articles and tickets",
+      "details": "Use sample content only. Do not connect exercises to real customer accounts.",
+      "cost": "Free"
+    },
+    {
+      "item": "Spreadsheet or diagram tool",
+      "details": "Use a free spreadsheet or drawing tool to map intents and evaluate tests.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C14",
+  "title": "Chatbots and Customer Support Bots",
+  "slug": "chatbots-and-customer-support-bots",
+  "category": "Automation and Business Applications",
+  "category_slug": "automation-and-business-applications",
+  "level": "Intermediate",
+  "access_type": "paid",
+  "estimated_duration": "About 24 hours including conversation design, knowledge preparation, integration exercises and an evaluated support-bot project.",
+  "description": "Design support chatbots that solve clearly scoped problems without pretending to replace human judgement. Build intent maps, grounded knowledge answers, safe integrations, identity-aware handoffs, evaluation suites and a staged operations plan.",
+  "audience": "Learners who understand basic digital workflows and want to design or build reliable customer-support automation.",
+  "learning_objectives": [
+    "Define a narrow chatbot scope and intent taxonomy.",
+    "Prepare an approved knowledge base and grounded answer rules.",
+    "Design secure integrations and human handoffs.",
+    "Evaluate resolution, escalation, privacy and safety.",
+    "Plan a staged launch with monitoring and rollback."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Design the Customer Support Experience",
+      "module_goal": "Define a chatbot's purpose, supported intents, tone and safe boundaries.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Choose a Narrow Support Job",
+          "estimated_minutes": 90,
+          "simple_explanation": "A support bot should solve a defined class of requests, not pretend to replace an entire service team. Analyse recurring questions, user effort, risk and the quality of available information. Identity disputes and consequential decisions may need a person.",
+          "step_by_step_guide": [
+            "List frequent support requests from a fictional service.",
+            "Group them into intents and identify ambiguous cases.",
+            "Estimate risk and the cost of a wrong answer.",
+            "Choose a narrow first release scope.",
+            "Define success measures and out-of-scope requests."
+          ],
+          "key_terms": [
+            {
+              "term": "Intent",
+              "meaning": "The goal or type of help a user is seeking."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "A controlled transfer from automation to a human support person."
+            },
+            {
+              "term": "Scope",
+              "meaning": "The set of tasks a system is designed and authorised to handle."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a chatbot scope brief",
+            "instructions": "For a fictional online service, select five support intents, two out-of-scope cases and three escalation triggers. Explain why the bot is suitable for each included intent.",
+            "expected_outcome": "A scope brief with intent list, risk notes and success measures.",
+            "deliverables": [
+              "A scope brief with intent list, risk notes and success measures."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which support request should usually be escalated?",
+              "options": [
+                "A disputed identity or exception outside policy",
+                "A request for published opening hours",
+                "A request for a public help article",
+                "A standard navigation question"
+              ],
+              "correct_answer": "A disputed identity or exception outside policy",
+              "explanation": "High-risk exceptions need an authorised human decision."
+            },
+            {
+              "question": "Why begin with a narrow chatbot scope?",
+              "options": [
+                "It makes behaviour easier to test and keeps the bot within a known boundary",
+                "It guarantees zero errors",
+                "It removes the need for human support",
+                "It lets the bot answer every question"
+              ],
+              "correct_answer": "It makes behaviour easier to test and keeps the bot within a known boundary",
+              "explanation": "A narrow scope supports reliable evaluation."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Map Intents and Conversation Paths",
+          "estimated_minutes": 90,
+          "simple_explanation": "An intent taxonomy groups requests by the action the user wants. Conversation paths should clarify missing details, confirm important choices and provide a safe exit when the request does not fit the supported flow.",
+          "step_by_step_guide": [
+            "Write an intent name and description for each request type.",
+            "Add example utterances and confusing near-matches.",
+            "Define required fields and clarification questions.",
+            "Map successful, incomplete and unsupported paths.",
+            "Check that users can reach a person without repeating everything."
+          ],
+          "key_terms": [
+            {
+              "term": "Intent taxonomy",
+              "meaning": "A structured list of supported request types."
+            },
+            {
+              "term": "Slot",
+              "meaning": "A piece of information needed to complete an intent."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A response used when the bot cannot confidently identify or handle a request."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a conversation flow map",
+            "instructions": "Map three intents from greeting to resolution. Include a missing-information branch, an unsupported request and a human handoff that carries collected context.",
+            "expected_outcome": "A conversation flow map with intent examples and fallback paths.",
+            "deliverables": [
+              "A conversation flow map with intent examples and fallback paths."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is a slot in a support conversation?",
+              "options": [
+                "A required piece of information such as an order reference",
+                "A visual theme",
+                "A model temperature",
+                "A marketing slogan"
+              ],
+              "correct_answer": "A required piece of information such as an order reference",
+              "explanation": "Slots collect the information needed for an intent."
+            },
+            {
+              "question": "What should a fallback do?",
+              "options": [
+                "Explain the limitation and offer clarification or human help",
+                "Pretend the request was completed",
+                "Repeat the same answer forever",
+                "Collect unrelated personal details"
+              ],
+              "correct_answer": "Explain the limitation and offer clarification or human help",
+              "explanation": "Fallbacks should provide a safe next step."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Which measure best reflects whether a support bot solves its intended job?",
+            "options": [
+              "Correct resolution rate for in-scope requests, alongside escalation and error rates",
+              "Total number of words generated",
+              "Number of intents listed",
+              "Number of colours in the interface"
+            ],
+            "correct_answer": "Correct resolution rate for in-scope requests, alongside escalation and error rates",
+            "explanation": "Outcome measures must reflect the bot's purpose."
+          },
+          {
+            "question": "Why keep out-of-scope cases explicit?",
+            "options": [
+              "So the bot can refuse or hand off rather than improvise",
+              "So users cannot contact support",
+              "So every message becomes an intent",
+              "So evaluation is unnecessary"
+            ],
+            "correct_answer": "So the bot can refuse or hand off rather than improvise",
+            "explanation": "Explicit boundaries reduce unsafe guessing."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Knowledge, Policy and Answer Grounding",
+      "module_goal": "Connect answers to approved support content and avoid inventing policy.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Prepare a Reliable Knowledge Base",
+          "estimated_minutes": 90,
+          "simple_explanation": "A chatbot can only ground answers in information it can access. Help articles should be current, clearly titled, owned and separated from draft or obsolete policy. Missing answers should be visible rather than filled with guesses.",
+          "step_by_step_guide": [
+            "Inventory approved help articles and policy pages.",
+            "Record owner, revision date and supported intents.",
+            "Remove duplicate or superseded content from the active set.",
+            "Write concise answers with source links.",
+            "Create tests for missing and conflicting information."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated collection of information used to answer support questions."
+            },
+            {
+              "term": "Source of truth",
+              "meaning": "The authoritative record for a policy or operational fact."
+            },
+            {
+              "term": "Freshness",
+              "meaning": "How current an article is relative to the authoritative policy."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a support knowledge map",
+            "instructions": "Organise ten fictional help topics by intent, owner, revision date and source of truth. Mark outdated and missing articles and state who must approve changes.",
+            "expected_outcome": "A knowledge inventory with ownership and freshness controls.",
+            "deliverables": [
+              "A knowledge inventory with ownership and freshness controls."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should happen when two help articles give different refund rules?",
+              "options": [
+                "Resolve the conflict with the policy owner before using either as an answer",
+                "Combine the two rules",
+                "Choose the shorter article",
+                "Let the bot decide"
+              ],
+              "correct_answer": "Resolve the conflict with the policy owner before using either as an answer",
+              "explanation": "Conflicting policy content needs authoritative resolution."
+            },
+            {
+              "question": "Why record article ownership and revision date?",
+              "options": [
+                "To manage freshness and know who approves changes",
+                "To make answers longer",
+                "To remove citations",
+                "To avoid content review"
+              ],
+              "correct_answer": "To manage freshness and know who approves changes",
+              "explanation": "Ownership and dates support maintenance."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Ground Responses and Handle Uncertainty",
+          "estimated_minutes": 90,
+          "simple_explanation": "A reliable support bot answers from approved sources, distinguishes policy from suggestion and states when information is missing. It should not invent order status, account facts, deadlines or exceptions.",
+          "step_by_step_guide": [
+            "Define allowed sources for each intent.",
+            "Require links or references for policy answers.",
+            "Set confidence and missing-evidence behaviour.",
+            "Test contradictory and outdated passages.",
+            "Use clarification or escalation instead of guessing."
+          ],
+          "key_terms": [
+            {
+              "term": "Grounded response",
+              "meaning": "An answer supported by an approved source or verified record."
+            },
+            {
+              "term": "Abstention",
+              "meaning": "Choosing not to answer when evidence is insufficient."
+            },
+            {
+              "term": "Citation",
+              "meaning": "A reference that lets a user inspect the supporting source."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write grounded response rules",
+            "instructions": "Create templates for a known policy, missing information and conflicting sources. Each template must state what evidence is required and when to escalate.",
+            "expected_outcome": "Three response templates with evidence and escalation rules.",
+            "deliverables": [
+              "Three response templates with evidence and escalation rules."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A user asks for delivery status but the bot has no authorised order lookup. What should it do?",
+              "options": [
+                "Explain it cannot verify the status and direct the user to an authorised channel",
+                "Invent an estimated delivery date",
+                "Search public social media",
+                "Ask for the user's password"
+              ],
+              "correct_answer": "Explain it cannot verify the status and direct the user to an authorised channel",
+              "explanation": "The bot must not claim access to data it cannot verify."
+            },
+            {
+              "question": "What is a safe response to missing policy evidence?",
+              "options": [
+                "Say the information cannot be confirmed and offer a human handoff",
+                "Guess the most common policy",
+                "Cite an unrelated article",
+                "Hide the uncertainty"
+              ],
+              "correct_answer": "Say the information cannot be confirmed and offer a human handoff",
+              "explanation": "Uncertainty should be explicit."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What is the best source for a current policy answer?",
+            "options": [
+              "The approved, current source of truth",
+              "An old chat transcript",
+              "A model-generated summary without references",
+              "A random search snippet"
+            ],
+            "correct_answer": "The approved, current source of truth",
+            "explanation": "Policy answers need authoritative sources."
+          },
+          {
+            "question": "What should the bot do when it cannot verify an account-specific fact?",
+            "options": [
+              "Avoid claiming it is true and use an authorised verification route",
+              "Guess from the user's wording",
+              "Reveal another user's record",
+              "Pretend the lookup succeeded"
+            ],
+            "correct_answer": "Avoid claiming it is true and use an authorised verification route",
+            "explanation": "Account-specific claims require authorised evidence."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Integrations, Identity and Human Handoffs",
+      "module_goal": "Connect support tools safely and transfer complex cases with useful context.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Connect Support Tools with Permission",
+          "estimated_minutes": 90,
+          "simple_explanation": "Integrations let a bot search tickets, create drafts or retrieve permitted status information. Each connection needs a narrow schema, least-privilege access, validation and an audit trail.",
+          "step_by_step_guide": [
+            "List the exact action each integration must perform.",
+            "Separate read-only lookups from write actions.",
+            "Define input validation and identity checks.",
+            "Use scoped credentials stored server-side.",
+            "Test unauthorised and malformed requests."
+          ],
+          "key_terms": [
+            {
+              "term": "Integration",
+              "meaning": "A connection between the chatbot and another service."
+            },
+            {
+              "term": "Scoped credential",
+              "meaning": "A secret that grants only defined permissions."
+            },
+            {
+              "term": "Audit event",
+              "meaning": "A recorded event showing what action occurred and its context."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Specify two safe support integrations",
+            "instructions": "Design a read-only ticket lookup and a draft-only ticket note action. Define identity checks, allowed fields, error responses and audit events.",
+            "expected_outcome": "Two integration contracts and a permission test matrix.",
+            "deliverables": [
+              "Two integration contracts and a permission test matrix."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a support bot use scoped credentials?",
+              "options": [
+                "To limit the impact if the integration is misused or exposed",
+                "To make the model faster",
+                "To bypass identity checks",
+                "To remove audit events"
+              ],
+              "correct_answer": "To limit the impact if the integration is misused or exposed",
+              "explanation": "Least privilege limits potential damage."
+            },
+            {
+              "question": "Which action is safest as a first write integration?",
+              "options": [
+                "Create a draft note for staff review",
+                "Issue an automatic refund",
+                "Delete an account",
+                "Change identity details"
+              ],
+              "correct_answer": "Create a draft note for staff review",
+              "explanation": "Draft-only actions preserve human control."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Identity Checks and Human Handoff",
+          "estimated_minutes": 90,
+          "simple_explanation": "A conversation may contain personal or account information. The bot must not treat a name in chat as proof of identity. Handoffs should transfer only relevant context to authorised staff and tell the user what happens next.",
+          "step_by_step_guide": [
+            "Identify intents that require account verification.",
+            "Use approved authentication rather than collecting passwords in chat.",
+            "Define handoff triggers for risk, uncertainty and user request.",
+            "Package relevant context and source references.",
+            "Confirm the handoff without promising an unverified response time."
+          ],
+          "key_terms": [
+            {
+              "term": "Authentication",
+              "meaning": "The process of verifying who a user is."
+            },
+            {
+              "term": "Authorisation",
+              "meaning": "The process of checking what an authenticated user may do."
+            },
+            {
+              "term": "Context handoff",
+              "meaning": "A concise transfer of relevant conversation details to a human agent."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a secure escalation workflow",
+            "instructions": "Create a flow for a user disputing an account action. Include identity verification, escalation trigger, minimum necessary context and user-facing confirmation.",
+            "expected_outcome": "A handoff workflow with identity and privacy controls.",
+            "deliverables": [
+              "A handoff workflow with identity and privacy controls."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A user states their email address in chat. Does that prove account ownership?",
+              "options": [
+                "No, the approved authentication flow must verify identity",
+                "Yes, an email address is always proof",
+                "Only if the message is polite",
+                "Only if the bot recognises the name"
+              ],
+              "correct_answer": "No, the approved authentication flow must verify identity",
+              "explanation": "Identity claims require the approved verification process."
+            },
+            {
+              "question": "What should a handoff include?",
+              "options": [
+                "Relevant context needed by the authorised agent and no unnecessary sensitive data",
+                "Every record in the database",
+                "The user's password",
+                "Unrelated conversations"
+              ],
+              "correct_answer": "Relevant context needed by the authorised agent and no unnecessary sensitive data",
+              "explanation": "Data minimisation applies to handoffs."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What is the safest first write action for an unproven support bot?",
+            "options": [
+              "A draft that a staff member can review",
+              "An irreversible account change",
+              "An automatic payment",
+              "A permanent deletion"
+            ],
+            "correct_answer": "A draft that a staff member can review",
+            "explanation": "Draft actions keep human approval in the loop."
+          },
+          {
+            "question": "What is the difference between authentication and authorisation?",
+            "options": [
+              "Authentication verifies identity; authorisation checks permitted actions",
+              "They are identical",
+              "Authentication grants every permission",
+              "Authorisation proves identity"
+            ],
+            "correct_answer": "Authentication verifies identity; authorisation checks permitted actions",
+            "explanation": "Both checks are needed for protected actions."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Evaluation, Launch and Continuous Improvement",
+      "module_goal": "Test support quality, protect users and operate the bot with measurable service controls.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Evaluate Conversation Quality and Safety",
+          "estimated_minutes": 90,
+          "simple_explanation": "A chatbot needs test cases that reflect real support language, not only clean examples. Evaluation should cover intent recognition, resolution, policy grounding, escalation, privacy and resistance to instruction-like content inside messages or documents.",
+          "step_by_step_guide": [
+            "Create normal, ambiguous, incomplete and adversarial test messages.",
+            "Define expected intent, answer source and escalation outcome.",
+            "Score correctness, resolution, clarity and safe refusal separately.",
+            "Review transcripts for privacy leakage and unsupported claims.",
+            "Record defects and retest after changes."
+          ],
+          "key_terms": [
+            {
+              "term": "Resolution rate",
+              "meaning": "The proportion of eligible support requests completed successfully."
+            },
+            {
+              "term": "False resolution",
+              "meaning": "A conversation marked solved even though the user's issue remains unresolved."
+            },
+            {
+              "term": "Regression test",
+              "meaning": "A test rerun after a change to check existing behaviour."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a chatbot evaluation suite",
+            "instructions": "Write twelve test conversations covering common intents, ambiguous wording, policy conflicts, missing identity and prompt injection. Define expected behaviour and a pass condition for each.",
+            "expected_outcome": "A scored test suite with a defect log.",
+            "deliverables": [
+              "A scored test suite with a defect log."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why measure false resolution?",
+              "options": [
+                "A bot may appear successful while the user's issue remains unresolved",
+                "It measures colour contrast",
+                "It identifies the model provider",
+                "It counts the number of tools"
+              ],
+              "correct_answer": "A bot may appear successful while the user's issue remains unresolved",
+              "explanation": "Resolution must reflect the user's actual outcome."
+            },
+            {
+              "question": "What should happen after a prompt-injection test fails?",
+              "options": [
+                "Fix the control and rerun the regression suite before release",
+                "Ignore it if the normal demo works",
+                "Delete the test",
+                "Publish the failure"
+              ],
+              "correct_answer": "Fix the control and rerun the regression suite before release",
+              "explanation": "Safety defects require repair and retesting."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Launch, Monitor and Improve the Support Bot",
+          "estimated_minutes": 90,
+          "simple_explanation": "A launch is an operational change, not simply a button being switched on. Rollout should be limited, monitored and reversible. Teams need clear ownership for knowledge updates, incidents, escalation queues and user feedback.",
+          "step_by_step_guide": [
+            "Define a limited pilot group and supported intents.",
+            "Set thresholds for escalation, failure and unresolved cases.",
+            "Monitor latency, source freshness and user feedback.",
+            "Document incident response and rollback ownership.",
+            "Review transcripts under approved privacy rules and improve the knowledge base."
+          ],
+          "key_terms": [
+            {
+              "term": "Pilot",
+              "meaning": "A limited release used to test a system under controlled conditions."
+            },
+            {
+              "term": "Rollback",
+              "meaning": "A planned return to a previous version if the release causes problems."
+            },
+            {
+              "term": "Service level",
+              "meaning": "A defined target for the quality or timeliness of a service."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a launch and operations plan",
+            "instructions": "Create a staged rollout plan with owners, monitoring thresholds, escalation queue coverage, rollback triggers and a weekly review routine.",
+            "expected_outcome": "A launch plan and operations runbook.",
+            "deliverables": [
+              "A launch plan and operations runbook."
+            ],
+            "acceptance_criteria": [
+              "The deliverable follows the brief and can be checked by another person.",
+              "The learner records assumptions, limitations and next improvements."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes a chatbot pilot responsible?",
+              "options": [
+                "A limited scope, clear monitoring and a rollback path",
+                "No human support",
+                "Unrestricted account access",
+                "No user feedback"
+              ],
+              "correct_answer": "A limited scope, clear monitoring and a rollback path",
+              "explanation": "A pilot should limit risk and create evidence."
+            },
+            {
+              "question": "Who should own policy knowledge updates?",
+              "options": [
+                "A named policy or support owner with an approval process",
+                "The chatbot alone",
+                "An anonymous user",
+                "A random model response"
+              ],
+              "correct_answer": "A named policy or support owner with an approval process",
+              "explanation": "Knowledge needs accountable ownership."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Which metric should be reviewed alongside resolution rate?",
+            "options": [
+              "Escalation, false resolution and user feedback",
+              "Only the number of messages",
+              "Only response length",
+              "The logo colour"
+            ],
+            "correct_answer": "Escalation, false resolution and user feedback",
+            "explanation": "A balanced view catches misleading success signals."
+          },
+          {
+            "question": "Why use a staged rollout?",
+            "options": [
+              "To observe real behaviour within a controlled scope before expanding",
+              "To avoid evaluation",
+              "To remove rollback planning",
+              "To prevent human support"
+            ],
+            "correct_answer": "To observe real behaviour within a controlled scope before expanding",
+            "explanation": "Staging limits impact while evidence is collected."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "C17 Customer Support Bot Assessment",
+    "instructions": "Complete the questions and submit a scoped support-bot design with knowledge, integration, evaluation and operations evidence.",
+    "questions": [
+      {
+        "question": "Which request is most suitable for an initial support chatbot?",
+        "options": [
+          "A common, low-risk question answered by a current approved article",
+          "A disputed identity case",
+          "An irreversible account closure",
+          "A complex exception requiring policy judgement"
+        ],
+        "correct_answer": "A common, low-risk question answered by a current approved article",
+        "explanation": "The first release should focus on low-risk, repeatable requests."
+      },
+      {
+        "question": "What should an intent taxonomy include?",
+        "options": [
+          "Intent descriptions, examples, required fields and near-matches",
+          "Only the chatbot's name",
+          "Only happy-path replies",
+          "A list of unrelated customer records"
+        ],
+        "correct_answer": "Intent descriptions, examples, required fields and near-matches",
+        "explanation": "A taxonomy helps classify real language reliably."
+      },
+      {
+        "question": "What should the bot do when two policy sources conflict?",
+        "options": [
+          "Escalate or wait for the policy owner to resolve the conflict",
+          "Blend both policies",
+          "Choose one randomly",
+          "Invent a compromise"
+        ],
+        "correct_answer": "Escalate or wait for the policy owner to resolve the conflict",
+        "explanation": "Conflicting policy must be resolved authoritatively."
+      },
+      {
+        "question": "Why should a knowledge article have an owner and revision date?",
+        "options": [
+          "To manage accuracy, approval and freshness",
+          "To make the article longer",
+          "To avoid citations",
+          "To increase the number of intents"
+        ],
+        "correct_answer": "To manage accuracy, approval and freshness",
+        "explanation": "Ownership and dates support governance."
+      },
+      {
+        "question": "Which integration permission is safest for a first release?",
+        "options": [
+          "Read-only lookup or draft-only actions",
+          "Administrator access",
+          "Unrestricted write access",
+          "Access to every customer account"
+        ],
+        "correct_answer": "Read-only lookup or draft-only actions",
+        "explanation": "Narrow permissions reduce risk."
+      },
+      {
+        "question": "A user asks for a refund outside the bot's authority. What should happen?",
+        "options": [
+          "The bot explains the limit and hands the case to an authorised person",
+          "The bot approves it anyway",
+          "The bot invents a policy exception",
+          "The bot deletes the conversation"
+        ],
+        "correct_answer": "The bot explains the limit and hands the case to an authorised person",
+        "explanation": "The system must respect its delegated authority."
+      },
+      {
+        "question": "What should a handoff transfer?",
+        "options": [
+          "Relevant context needed by the authorised agent",
+          "All stored customer records",
+          "The user's password",
+          "Unrelated conversations"
+        ],
+        "correct_answer": "Relevant context needed by the authorised agent",
+        "explanation": "Handoffs should follow data minimisation."
+      },
+      {
+        "question": "Which test checks for false resolution?",
+        "options": [
+          "A conversation where the bot claims success but the issue remains unresolved",
+          "A greeting test only",
+          "A colour contrast check",
+          "A tool latency test only"
+        ],
+        "correct_answer": "A conversation where the bot claims success but the issue remains unresolved",
+        "explanation": "False resolution is a service outcome defect."
+      }
+    ]
+  },
+  "summary": "Create useful conversational support experiences with clear boundaries, escalation and quality checks."
+}
