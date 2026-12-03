@@ -42,6 +42,7 @@ const catalogueDefinition: Array<Omit<CatalogueEntry, "status" | "course">> = [
   { course_id: "S2", slug: "ai-toolkit-setup", title: "AI Toolkit Setup", category: "Setup Courses", level: "Beginner", summary: "Set up and get comfortable with the essential tools used throughout the academy." },
   { course_id: "S3", slug: "developer-environment-setup", title: "Developer Environment Setup", category: "Setup Courses", level: "Beginner", summary: "Prepare a reliable development environment for practical software and technical learning." },
   { course_id: "S4", slug: "automation-lab-setup", title: "Automation Lab Setup", category: "Setup Courses", level: "Beginner", summary: "Prepare the accounts, tools and workspace needed for hands-on automation projects." },
+  { course_id: "S5", slug: "github-essentials-version-control-collaboration", title: "Git & GitHub Foundations", category: "Setup Courses", level: "Beginner", summary: "Learn Git, GitHub, commits, branches and collaborative workflows before starting development courses." },
 
   { course_id: "C01", slug: "introduction-to-artificial-intelligence", title: "Introduction to Artificial Intelligence", category: "AI Foundations", level: "Beginner", summary: "Understand what AI is, where it is used and how modern AI systems work." },
   { course_id: "C02", slug: "prompt-engineering-and-ai-interaction", title: "Prompt Engineering and AI Interaction", category: "AI Foundations", level: "Intermediate", summary: "Learn to communicate with AI systems and design useful, reliable prompts." },
