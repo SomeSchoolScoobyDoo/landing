@@ -459,7 +459,7 @@
           "lesson_number": "3.3",
           "lesson_title": "How Large Language Models Produce Text",
           "estimated_minutes": 40,
-          "youtube_url": "https://www.youtube.com/watch?v=88xbqrB6qeA",
+          "youtube_url": "",
           "simple_explanation": "A large language model processes text as tokens and uses learned patterns to predict likely next tokens. It can generate language and transform information, but it does not automatically know whether a statement is true. Context, training data, model design and decoding settings influence responses. A plausible completion is not verified knowledge.",
           "step_by_step_guide": [
             "Read the explanation of tokens and next-token prediction.",
@@ -727,7 +727,7 @@
           "lesson_number": "5.1",
           "lesson_title": "Hallucinations, Uncertainty and Verification",
           "estimated_minutes": 35,
-          "youtube_url": "https://www.youtube.com/watch?v=88xbqrB6qeA",
+          "youtube_url": "",
           "simple_explanation": "AI systems can produce incorrect details, invented sources, outdated information or confident explanations unsupported by evidence. Verification means checking important claims against reliable independent sources, not asking the same model to confirm itself. The more consequential the decision, the stronger the evidence and human review required.",
           "step_by_step_guide": [
             "Ask an AI system a low-stakes public question.",
