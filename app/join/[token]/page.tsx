@@ -13,7 +13,8 @@ type InvitePreview = {
   unit_name: string | null;
   unit_type: "class" | "team" | null;
   invite_role: string;
-  invited_email: string | null;
+  email_restricted: boolean;
+  email_matches_current_user: boolean;
   expires_at: string;
   status: "ready" | "expired" | "revoked" | "full" | "awaiting_verification";
 };
@@ -33,16 +34,30 @@ export default async function JoinWorkspacePage({
 
   const tokenHash = createHash("sha256").update(token, "utf8").digest("hex");
   const supabase = await createClient();
-  const [{ data: invite, error }, { data: auth }] = await Promise.all([
-    supabase.rpc("preview_organization_invite", { p_token_hash: tokenHash }),
-    supabase.auth.getUser(),
-  ]);
+  const { data: auth } = await supabase.auth.getUser();
+  if (!auth.user) {
+    const next = "/join/" + token;
+    return (
+      <main className="workspace-page workspace-join-page">
+        <header className="site-header"><Brand /><Link className="workspace-header-link" href="/courses">Explore courses</Link></header>
+        <section className="workspace-join-card">
+          <p className="eyebrow">KAIZORA WORKSPACE INVITATION</p>
+          <h1>You have an invitation <span>waiting.</span></h1>
+          <p className="workspace-join-footnote">Sign in or create your learner account to view the invitation details. We only reveal the organisation and group after you authenticate.</p>
+          <div className="workspace-join-actions">
+            <Link className="workspace-primary-link" href={"/login?next=" + encodeURIComponent(next)}>Sign in to continue</Link>
+            <Link className="workspace-secondary-link" href={"/signup?next=" + encodeURIComponent(next)}>Create an account</Link>
+          </div>
+        </section>
+      </main>
+    );
+  }
+  const { data: invite, error } = await supabase.rpc("preview_organization_invite", { p_token_hash: tokenHash });
   if (error || !invite) notFound();
 
   const details = invite as InvitePreview;
   const user = auth.user;
-  const emailMismatch = Boolean(user?.email && details.invited_email
-    && user.email.toLowerCase() !== details.invited_email.toLowerCase());
+  const emailMismatch = details.email_matches_current_user === false;
   const isSchool = details.organization_type === "school";
 
   return (
@@ -78,9 +93,10 @@ export default async function JoinWorkspacePage({
           </div>
         )}
 
+        {details.email_restricted && !emailMismatch && <p className="workspace-join-footnote">This invitation is restricted to the email address it was issued to.</p>}
         {emailMismatch && (
           <div className="workspace-banner workspace-banner-warning">
-            This invitation is restricted to <strong>{details.invited_email}</strong>. Sign out and sign in with that email address to continue.
+            This invitation is restricted to a different email address. Sign out and sign in with the intended account to continue.
           </div>
         )}
 
