@@ -12,12 +12,12 @@
     },
     {
       "item": "Optional ArtCraft applications",
-      "details": "ArtCraft Studio, PhotoCraft, VectorCraft, FigCraft, DesignCraft and WordCraft are introduced by task. Some apps are marked early alpha or in development. Do not depend on an experimental build for a deadline; use the listed fallback.",
+      "details": "Explore the official family at https://getartcraft.com/. ArtCraft Studio, PhotoCraft, VectorCraft, FigCraft, DesignCraft and WordCraft are introduced by task. Some apps are marked early alpha or in development. Do not depend on an experimental build for a deadline; use the listed fallback.",
       "cost": "Free and open-source apps; AI generation may use credits"
     },
     {
       "item": "Concat or an equivalent video editor",
-      "details": "Used only for the short motion/video deliverable. Concat is free and open source; check device compatibility and the current release before installing.",
+      "details": "Used only for the short motion/video deliverable. Concat is free and open source. Official site: https://concat.fun/ . Releases: https://github.com/jub0t/concat/releases . Check device compatibility and the current release before installing.",
       "cost": "Free"
     },
     {
@@ -157,25 +157,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What should come before logo design?",
+              "question": "What should come before logo design?",
+              "options": [
                 "The brand purpose, audience and offer",
                 "A random colour palette",
                 "A trending font",
                 "An AI-generated symbol"
               ],
-              "options": [
-                "The identity must solve a communication problem before visual execution.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "The identity must solve a communication problem before visual execution.",
-              "explanation": false
+              "correct_answer": "The brand purpose, audience and offer",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -313,25 +308,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Which is a sound research practice?",
+              "question": "Which is a sound research practice?",
+              "options": [
                 "Validate assumptions with real evidence",
                 "Treat generated personas as verified customers",
                 "Use stereotypes to save time",
                 "Copy competitor positioning"
               ],
-              "options": [
-                "AI-generated summaries are hypotheses until checked against actual evidence.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "AI-generated summaries are hypotheses until checked against actual evidence.",
-              "explanation": false
+              "correct_answer": "Validate assumptions with real evidence",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -483,25 +473,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What makes positioning credible?",
+              "question": "What makes positioning credible?",
+              "options": [
                 "A specific audience, value and supportable distinction",
                 "A list of fashionable adjectives",
                 "A claim that cannot be verified",
                 "A copied slogan"
               ],
-              "options": [
-                "Strong positioning is specific and supported by evidence.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Strong positioning is specific and supported by evidence.",
-              "explanation": false
+              "correct_answer": "A specific audience, value and supportable distinction",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -657,25 +642,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is a moodboard for?",
+              "question": "What is a moodboard for?",
+              "options": [
                 "Communicating and comparing a visual direction",
                 "Replacing audience research",
                 "Proving image ownership",
                 "Choosing a final logo automatically"
               ],
-              "options": [
-                "Moodboards support direction-setting, but do not replace the design process.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Moodboards support direction-setting, but do not replace the design process.",
-              "explanation": false
+              "correct_answer": "Communicating and comparing a visual direction",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -811,25 +791,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Why test contrast?",
+              "question": "Why test contrast?",
+              "options": [
                 "To ensure text and important elements remain perceivable",
                 "To make every colour equally bright",
                 "To add more colours",
                 "To follow a trend"
               ],
-              "options": [
-                "A beautiful palette that makes text unreadable is a failed palette.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A beautiful palette that makes text unreadable is a failed palette.",
-              "explanation": false
+              "correct_answer": "To ensure text and important elements remain perceivable",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -959,25 +934,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What creates useful visual hierarchy?",
+              "question": "What creates useful visual hierarchy?",
+              "options": [
                 "Clear differences in scale, weight, spacing and placement",
                 "Using the same size for every element",
                 "Adding shadows everywhere",
                 "Using as many fonts as possible"
               ],
-              "options": [
-                "Hierarchy helps people scan and understand content efficiently.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Hierarchy helps people scan and understand content efficiently.",
-              "explanation": false
+              "correct_answer": "Clear differences in scale, weight, spacing and placement",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -1131,25 +1101,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Which logo type is primarily the brand name?",
+              "question": "Which logo type is primarily the brand name?",
+              "options": [
                 "Wordmark",
                 "Mascot",
                 "Emblem",
                 "Pattern"
               ],
-              "options": [
-                "A wordmark uses distinctive typography to represent the name.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A wordmark uses distinctive typography to represent the name.",
-              "explanation": false
+              "correct_answer": "Wordmark",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -1287,25 +1252,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Why use vector artwork for a logo?",
+              "question": "Why use vector artwork for a logo?",
+              "options": [
                 "It can scale cleanly across different sizes",
                 "It guarantees trademark approval",
                 "It always creates better ideas",
                 "It removes the need for testing"
               ],
-              "options": [
-                "Vector paths remain sharp at different output sizes.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Vector paths remain sharp at different output sizes.",
-              "explanation": false
+              "correct_answer": "It can scale cleanly across different sizes",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -1437,25 +1397,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is the purpose of a responsive logo system?",
+              "question": "What is the purpose of a responsive logo system?",
+              "options": [
                 "To preserve recognition across different contexts",
                 "To create unrelated logos for every platform",
                 "To avoid clear-space rules",
                 "To make the logo more complicated"
               ],
-              "options": [
-                "A logo system adapts while keeping its core identity recognisable.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A logo system adapts while keeping its core identity recognisable.",
-              "explanation": false
+              "correct_answer": "To preserve recognition across different contexts",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -1611,25 +1566,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What makes a visual prompt useful?",
+              "question": "What makes a visual prompt useful?",
+              "options": [
                 "A clear purpose, subject, composition, format and constraints",
                 "A long list of unrelated adjectives",
                 "A request to copy a famous brand",
                 "No audience or usage context"
               ],
-              "options": [
-                "Specific constraints make outputs easier to compare and evaluate.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Specific constraints make outputs easier to compare and evaluate.",
-              "explanation": false
+              "correct_answer": "A clear purpose, subject, composition, format and constraints",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -1672,11 +1622,11 @@
           "estimated_minutes": 60,
           "simple_explanation": "ArtCraft is a family of separate tools, not one universal design application. ArtCraft Studio supports generative image and video scene creation. PhotoCraft focuses on layered image editing; VectorCraft on vector illustration; FigCraft on interface design; DesignCraft on page layout; and WordCraft on documents. Their development status differs, so choose by task and keep alternative tools available.",
           "step_by_step_guide": [
-            "Open the official ArtCraft site and distinguish Studio from the Craft Apps.",
-            "Use Studio to explore a campaign image or scene concept, checking generation costs and terms.",
-            "Use PhotoCraft for layered image correction and compositing when available.",
-            "Use VectorCraft for editable vector exploration, noting its in-development status.",
-            "Use FigCraft for digital interface mockups, DesignCraft for page layout and WordCraft for written guidelines; do not confuse their roles."
+            "Open https://getartcraft.com/ and distinguish ArtCraft Studio from the separate Craft Apps.",
+            "Use ArtCraft Studio at https://app.getartcraft.com/ to explore a campaign image or scene concept, checking generation costs and terms.",
+            "Use PhotoCraft at https://getartcraft.com/apps/photocraft for layered image correction and compositing when available; it is labelled early alpha.",
+            "Use VectorCraft at https://getartcraft.com/apps/vectorcraft for editable vector exploration and SVG/PDF output, noting its in-development status.",
+            "Use FigCraft at https://getartcraft.com/apps/figcraft for interface mockups, DesignCraft at https://getartcraft.com/apps/designcraft for page layout and WordCraft at https://getartcraft.com/apps/wordcraft for written guidelines; do not confuse their roles."
           ],
           "key_terms": [
             {
@@ -1852,25 +1802,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Which ArtCraft tool is most appropriate for written brand guidelines?",
+              "question": "Which ArtCraft tool is most appropriate for written brand guidelines?",
+              "options": [
                 "WordCraft",
                 "VectorCraft",
                 "PhotoCraft",
                 "FilmCraft"
               ],
-              "options": [
-                "WordCraft is the document editor; the other apps serve different creative tasks.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "WordCraft is the document editor; the other apps serve different creative tasks.",
-              "explanation": false
+              "correct_answer": "WordCraft",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2032,25 +1977,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Why use layers and masks?",
+              "question": "Why use layers and masks?",
+              "options": [
                 "To make edits reversible and easier to refine",
                 "To permanently flatten every element",
                 "To remove the original file",
                 "To guarantee copyright ownership"
               ],
-              "options": [
-                "Non-destructive editing makes later revisions safer.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Non-destructive editing makes later revisions safer.",
-              "explanation": false
+              "correct_answer": "To make edits reversible and easier to refine",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2202,25 +2142,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What should remain consistent across social posts?",
+              "question": "What should remain consistent across social posts?",
+              "options": [
                 "Core identity rules and message hierarchy",
                 "Every post's exact layout",
                 "The same photograph",
                 "The same headline regardless of context"
               ],
-              "options": [
-                "Consistency comes from shared rules, not identical layouts.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Consistency comes from shared rules, not identical layouts.",
-              "explanation": false
+              "correct_answer": "Core identity rules and message hierarchy",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2383,25 +2318,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is bleed used for?",
+              "question": "What is bleed used for?",
+              "options": [
                 "To extend artwork beyond the trim edge for printing",
                 "To make text bolder",
                 "To reduce the file size",
                 "To centre a logo"
               ],
-              "options": [
-                "Bleed prevents unwanted unprinted edges after trimming.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Bleed prevents unwanted unprinted edges after trimming.",
-              "explanation": false
+              "correct_answer": "To extend artwork beyond the trim edge for printing",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2564,25 +2494,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Which tool in the ArtCraft family is designed for interface prototypes?",
+              "question": "Which tool in the ArtCraft family is designed for interface prototypes?",
+              "options": [
                 "FigCraft",
                 "WordCraft",
                 "PhotoCraft",
                 "SoundCraft"
               ],
-              "options": [
-                "FigCraft is the interface design and prototyping application.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "FigCraft is the interface design and prototyping application.",
-              "explanation": false
+              "correct_answer": "FigCraft",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2708,25 +2633,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What should motion do in a brand asset?",
+              "question": "What should motion do in a brand asset?",
+              "options": [
                 "Support the message and guide attention",
                 "Compete with the message",
                 "Make every element move",
                 "Replace readable text"
               ],
-              "options": [
-                "Motion should reinforce communication, not overwhelm it.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Motion should reinforce communication, not overwhelm it.",
-              "explanation": false
+              "correct_answer": "Support the message and guide attention",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -2769,7 +2689,7 @@
           "estimated_minutes": 65,
           "simple_explanation": "Concat is a free, open-source video editor designed for local editing. Its published feature set includes multi-track cutting, captions, titles, keyframes, effects, text-to-speech and background removal. It can be useful for short-form branded content, but learners should check the current release, device support and performance before choosing it for a deadline.",
           "step_by_step_guide": [
-            "Download Concat only from its official project or release page.",
+            "Download Concat only from https://concat.fun/ or its official releases at https://github.com/jub0t/concat/releases.",
             "Create a project in the aspect ratio required by the platform.",
             "Import footage and arrange clips on the timeline.",
             "Add captions, branded titles and restrained transitions.",
@@ -2884,25 +2804,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "Which task is Concat best suited for?",
+              "question": "Which task is Concat best suited for?",
+              "options": [
                 "Editing a branded short video with captions and titles",
                 "Creating a vector logo master",
                 "Writing a brand policy document",
                 "Building a spreadsheet"
               ],
-              "options": [
-                "Concat focuses on video editing and related timeline work.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Concat focuses on video editing and related timeline work.",
-              "explanation": false
+              "correct_answer": "Editing a branded short video with captions and titles",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3049,25 +2964,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is the best approach to multi-platform design?",
+              "question": "What is the best approach to multi-platform design?",
+              "options": [
                 "Recompose each format while preserving core identity and message",
                 "Stretch one image to every size",
                 "Remove the CTA on mobile",
                 "Use unrelated colours on each platform"
               ],
-              "options": [
-                "Adapt the composition, not the brand's core identity.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Adapt the composition, not the brand's core identity.",
-              "explanation": false
+              "correct_answer": "Recompose each format while preserving core identity and message",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3227,25 +3137,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What makes a brand guideline useful?",
+              "question": "What makes a brand guideline useful?",
+              "options": [
                 "Clear rules, examples and editable source assets",
                 "Only a large logo on the cover",
                 "Unexplained colour swatches",
                 "A list of AI prompts only"
               ],
-              "options": [
-                "A guideline should support consistent real-world use.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A guideline should support consistent real-world use.",
-              "explanation": false
+              "correct_answer": "Clear rules, examples and editable source assets",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3395,25 +3300,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What should a designer do before commercial use of a font?",
+              "question": "What should a designer do before commercial use of a font?",
+              "options": [
                 "Check the font licence and permitted use",
                 "Assume every free download allows commercial use",
                 "Remove the font creator's name",
                 "Ask AI whether the font is legal"
               ],
-              "options": [
-                "Licence terms determine how an asset may be used.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Licence terms determine how an asset may be used.",
-              "explanation": false
+              "correct_answer": "Check the font licence and permitted use",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3576,25 +3476,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is useful design feedback?",
+              "question": "What is useful design feedback?",
+              "options": [
                 "Specific observations tied to objectives and user needs",
                 "Personal preference with no explanation",
                 "A vague rating only",
                 "A request to copy another brand"
               ],
-              "options": [
-                "Evidence-based critique improves the work and makes decisions explainable.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "Evidence-based critique improves the work and makes decisions explainable.",
-              "explanation": false
+              "correct_answer": "Specific observations tied to objectives and user needs",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3762,25 +3657,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What prevents scope confusion?",
+              "question": "What prevents scope confusion?",
+              "options": [
                 "A clear brief, deliverables and acceptance criteria",
                 "Starting design before agreeing the task",
                 "Adding unlimited deliverables",
                 "Avoiding written decisions"
               ],
-              "options": [
-                "A defined scope makes the project manageable and reviewable.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A defined scope makes the project manageable and reviewable.",
-              "explanation": false
+              "correct_answer": "A clear brief, deliverables and acceptance criteria",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -3965,25 +3855,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What is the strongest evidence of a complete identity system?",
+              "question": "What is the strongest evidence of a complete identity system?",
+              "options": [
                 "A set of related assets governed by documented rules",
                 "One attractive logo only",
                 "A folder of unrelated AI images",
                 "A social post with no source file"
               ],
-              "options": [
-                "A brand system is a connected, documented set of assets and rules.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "A brand system is a connected, documented set of assets and rules.",
-              "explanation": false
+              "correct_answer": "A set of related assets governed by documented rules",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -4185,25 +4070,20 @@
               ".",
               "The learner explains the choices made and checks the result.",
               "The source and exported files are clearly named and organised."
-            ]
+            ],
+            "verification_required": true
           },
           "lesson_quiz": [
             {
-              "question": [
-                "What should a capstone presentation demonstrate?",
+              "question": "What should a capstone presentation demonstrate?",
+              "options": [
                 "The brief, evidence, design rationale, final work and handover readiness",
                 "Only the final logo mockup",
                 "The number of prompts used",
                 "A list of favourite design tools"
               ],
-              "options": [
-                "The capstone assesses the whole professional workflow, not a single graphic.",
-                "The most popular trend regardless of the brief",
-                "An unverified AI suggestion",
-                "A competitor's design copied exactly"
-              ],
-              "correct_answer": "The capstone assesses the whole professional workflow, not a single graphic.",
-              "explanation": true
+              "correct_answer": "The brief, evidence, design rationale, final work and handover readiness",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
             },
             {
               "question": "Which action best demonstrates professional design practice in this lesson?",
@@ -4248,21 +4128,15 @@
     "instructions": "Complete the knowledge assessment and submit the required capstone package. The knowledge score alone does not establish practical competence. The capstone must meet the stated acceptance criteria and include editable source evidence, exports, guideline and rights/asset records.",
     "questions": [
       {
-        "question": [
-          "What should come before logo design?",
+        "question": "What should come before logo design?",
+        "options": [
           "The brand purpose, audience and offer",
           "A random colour palette",
           "A trending font",
           "An AI-generated symbol"
         ],
-        "options": [
-          "The identity must solve a communication problem before visual execution.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "The identity must solve a communication problem before visual execution.",
-        "explanation": false
+        "correct_answer": "The brand purpose, audience and offer",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4298,21 +4172,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What is a moodboard for?",
+        "question": "What is a moodboard for?",
+        "options": [
           "Communicating and comparing a visual direction",
           "Replacing audience research",
           "Proving image ownership",
           "Choosing a final logo automatically"
         ],
-        "options": [
-          "Moodboards support direction-setting, but do not replace the design process.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "Moodboards support direction-setting, but do not replace the design process.",
-        "explanation": false
+        "correct_answer": "Communicating and comparing a visual direction",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4348,21 +4216,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "Which logo type is primarily the brand name?",
+        "question": "Which logo type is primarily the brand name?",
+        "options": [
           "Wordmark",
           "Mascot",
           "Emblem",
           "Pattern"
         ],
-        "options": [
-          "A wordmark uses distinctive typography to represent the name.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "A wordmark uses distinctive typography to represent the name.",
-        "explanation": false
+        "correct_answer": "Wordmark",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4398,21 +4260,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What makes a visual prompt useful?",
+        "question": "What makes a visual prompt useful?",
+        "options": [
           "A clear purpose, subject, composition, format and constraints",
           "A long list of unrelated adjectives",
           "A request to copy a famous brand",
           "No audience or usage context"
         ],
-        "options": [
-          "Specific constraints make outputs easier to compare and evaluate.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "Specific constraints make outputs easier to compare and evaluate.",
-        "explanation": false
+        "correct_answer": "A clear purpose, subject, composition, format and constraints",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4448,21 +4304,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What should remain consistent across social posts?",
+        "question": "What should remain consistent across social posts?",
+        "options": [
           "Core identity rules and message hierarchy",
           "Every post's exact layout",
           "The same photograph",
           "The same headline regardless of context"
         ],
-        "options": [
-          "Consistency comes from shared rules, not identical layouts.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "Consistency comes from shared rules, not identical layouts.",
-        "explanation": false
+        "correct_answer": "Core identity rules and message hierarchy",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4498,21 +4348,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What should motion do in a brand asset?",
+        "question": "What should motion do in a brand asset?",
+        "options": [
           "Support the message and guide attention",
           "Compete with the message",
           "Make every element move",
           "Replace readable text"
         ],
-        "options": [
-          "Motion should reinforce communication, not overwhelm it.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "Motion should reinforce communication, not overwhelm it.",
-        "explanation": false
+        "correct_answer": "Support the message and guide attention",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4548,21 +4392,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What makes a brand guideline useful?",
+        "question": "What makes a brand guideline useful?",
+        "options": [
           "Clear rules, examples and editable source assets",
           "Only a large logo on the cover",
           "Unexplained colour swatches",
           "A list of AI prompts only"
         ],
-        "options": [
-          "A guideline should support consistent real-world use.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "A guideline should support consistent real-world use.",
-        "explanation": false
+        "correct_answer": "Clear rules, examples and editable source assets",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
@@ -4598,21 +4436,15 @@
         "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
       },
       {
-        "question": [
-          "What prevents scope confusion?",
+        "question": "What prevents scope confusion?",
+        "options": [
           "A clear brief, deliverables and acceptance criteria",
           "Starting design before agreeing the task",
           "Adding unlimited deliverables",
           "Avoiding written decisions"
         ],
-        "options": [
-          "A defined scope makes the project manageable and reviewable.",
-          "The most popular trend regardless of the brief",
-          "An unverified AI suggestion",
-          "A competitor's design copied exactly"
-        ],
-        "correct_answer": "A defined scope makes the project manageable and reviewable.",
-        "explanation": false
+        "correct_answer": "A clear brief, deliverables and acceptance criteria",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
         "question": "Which item strengthens a professional handover?",
