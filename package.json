@@ -13,9 +13,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test:certificate-render": "node --experimental-strip-types --conditions=react-server scripts/verify-certificate-render.mjs",
-    "validate:course-content": "node scripts/validate-course-json.mjs",
-    "import-rebuild": "node scripts/import-rebuild.mjs"
+    "validate:course-content": "node scripts/validate-course-json.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
