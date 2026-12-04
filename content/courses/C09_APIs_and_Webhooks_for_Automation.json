@@ -2,8 +2,8 @@
   "course_id": "C09",
   "title": "APIs and Webhooks for Automation",
   "category": "Category 3: Automation and Business Applications",
-  "level": "Intermediate",
-  "audience": "Learners who can use a browser and want to connect applications safely. No prior programming experience is required; basic digital confidence is expected.",
+  "level": "Beginner",
+  "audience": "Learners who can use a browser and want to understand how apps communicate. No programming background is required; basic digital confidence is expected.",
   "estimated_duration": "Approximately 14 to 18 hours including guided lessons, API-client practice, webhook testing, troubleshooting and the integration mini-project.",
   "description": "Learn how applications exchange information through APIs and webhooks. Practise reading documentation, sending safe requests, understanding JSON, handling errors and connecting simple workflows. No paid API key or programming experience is required for the core course.",
   "what_you_will_need": [
