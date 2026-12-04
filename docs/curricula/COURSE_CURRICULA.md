@@ -144,7 +144,7 @@ Level calibration:
 ## Category 2: AI Content and Creativity
 
 ### C05 — AI Marketing and Creative Production
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 20–24 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–36 hours  
 **Learner outcome:** plan, produce, test and measure an ethical campaign.
 1. Audience, customer problem, offer and research.
 2. Positioning, message hierarchy and brand voice.
