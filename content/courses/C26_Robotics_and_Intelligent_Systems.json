@@ -1,0 +1,674 @@
+{
+  "course_id": "C26",
+  "title": "Robotics and Intelligent Systems",
+  "category": "Category 7: Emerging Technology",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "20 hours",
+  "description": "Explore robotics through sensing, control, simulation and safe intelligent-system design using free software and optional low-cost hardware.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Robotics Foundations and System Thinking",
+      "module_goal": "Identify robot components, coordinate frames and the difference between sensing, planning and acting.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "What Makes a System a Robot?",
+          "estimated_minutes": 90,
+          "youtube_url": "https://www.youtube.com/watch?v=luyg3plGujg",
+          "simple_explanation": "A robot combines a physical or simulated body, sensors, actuators and a controller. Automation alone does not make a system intelligent. A useful design begins with the task, environment, constraints and people who may be affected.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "What Makes a System a Robot?",
+            "deliverables": [
+              "A one-page robot system map."
+            ],
+            "instructions": "Choose a familiar task such as sorting objects or navigating a room. Identify the robot's body, sensors, actuators, controller and environment.",
+            "expected_outcome": "A one-page robot system map.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Safety Cases and Human Oversight\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to identify hazards, define safe states and specify when a human must intervene.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Coordinate Frames and Robot Motion",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Robotics uses coordinate frames to describe positions and directions. A mobile robot may use x and y position plus heading, while an arm uses joint angles and link lengths. Units and reference frames must be stated clearly.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Coordinate Frames and Robot Motion",
+            "deliverables": [
+              "A labelled coordinate map with three poses."
+            ],
+            "instructions": "Draw a top-down map of a small room and describe three robot poses using metres and degrees. State the origin and direction convention.",
+            "expected_outcome": "A labelled coordinate map with three poses.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Sensors, Actuators and Feedback",
+      "module_goal": "Interpret sensor readings and explain how actuators respond to control signals.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Sensors and Measurement",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Sensors estimate properties of the world, such as distance, light, orientation or contact. Readings contain noise, delay and limits. A robot should not treat one measurement as unquestionable truth.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Sensors and Measurement",
+            "deliverables": [
+              "A sensor selection table with limitations."
+            ],
+            "instructions": "Compare three sensor types for a low-cost obstacle-alert robot. Record range, likely noise, cost and a safe fallback if a reading is missing.",
+            "expected_outcome": "A sensor selection table with limitations.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Actuators, Motors and Power",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Actuators turn control signals into movement or other physical action. Motors need suitable drivers and power supplies; a microcontroller pin should not directly power a motor. Current draw, heat, mechanical load and emergency stop behaviour matter.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Actuators, Motors and Power",
+            "deliverables": [
+              "A safe wiring-level block diagram and component explanation."
+            ],
+            "instructions": "Create a block diagram for a two-wheel robot using a microcontroller, motor driver, battery and two motors. Explain why the motor supply is separate from logic power.",
+            "expected_outcome": "A safe wiring-level block diagram and component explanation.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Programming and Simulation",
+      "module_goal": "Model robot movement and test simple control logic in a free software environment.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Robot Programming and State Machines",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "A state machine makes behaviour explicit. States might include idle, moving, obstacle detected, stopping and fault. Clear transitions prevent confusing behaviour and make testing easier.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Robot Programming and State Machines",
+            "deliverables": [
+              "A state diagram and pseudocode with at least four states."
+            ],
+            "instructions": "Write pseudocode for a robot that moves forward, stops when an obstacle is close and resumes only after the path is clear.",
+            "expected_outcome": "A state diagram and pseudocode with at least four states.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Simulating Motion and Feedback",
+          "estimated_minutes": 90,
+          "youtube_url": "https://www.youtube.com/watch?v=ebGJzymXv-o",
+          "simple_explanation": "Simulation lets you test geometry and control logic before buying hardware. A simple differential-drive model estimates movement from left and right wheel speeds. Feedback compares a target with a measured value and adjusts control output.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Simulating Motion and Feedback",
+            "deliverables": [
+              "A notebook with two experiments, plots or printed results and an interpretation."
+            ],
+            "instructions": "Run the supplied Colab simulation. Change wheel speeds and obstacle distance, then explain how the simulated robot's path changes.",
+            "expected_outcome": "A notebook with two experiments, plots or printed results and an interpretation.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Set left and right wheel speeds.",
+              "Simulate the robot pose over time.",
+              "Compare straight motion with a turn.",
+              "Add an obstacle-distance stop condition.",
+              "Explain why simulation is not proof of hardware safety."
+            ],
+            "title": "Mobile Robot Motion Simulation",
+            "checks": [
+              {
+                "key": "simulation_steps",
+                "expected": 100
+              },
+              {
+                "key": "turn_changes_heading",
+                "expected": true
+              },
+              {
+                "key": "obstacle_stop_triggered",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Simulate a two-wheel mobile robot with simple differential-drive kinematics. This is a software-only lab; no robot kit or paid simulator is required.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import math\nx=y=theta=0.0\ndt=0.1; wheel_base=0.5; radius=0.1\nleft_speed=1.0; right_speed=1.5\nposes=[]\nfor step in range(100):\n    v=radius*(left_speed+right_speed)/2\n    omega=radius*(right_speed-left_speed)/wheel_base\n    x += v*math.cos(theta)*dt\n    y += v*math.sin(theta)*dt\n    theta += omega*dt\n    poses.append((x,y,theta))\nturn_changes_heading=abs(theta)>0.01\nobstacle_distance=0.25; stop_threshold=0.30\nobstacle_stop_triggered=obstacle_distance<stop_threshold\nevidence={'simulation_steps':len(poses),'turn_changes_heading':turn_changes_heading,'obstacle_stop_triggered':obstacle_stop_triggered}\nprint('Final pose:',poses[-1]); print(evidence)\nassert evidence['simulation_steps']==100 and all([turn_changes_heading,obstacle_stop_triggered])"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain how a robot combines sensing, decision-making and action.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Safety, Evaluation and Intelligent Behaviour",
+      "module_goal": "Evaluate a small robot concept against measurable requirements and safety constraints.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Testing, Reliability and Robot Safety",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Robot tests should cover normal operation, boundaries, sensor failure and emergency stops. Safety includes physical hazards, power isolation, unexpected motion, privacy when cameras or microphones are used, and clear operator control.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Testing, Reliability and Robot Safety",
+            "deliverables": [
+              "A test matrix with expected results and failure responses."
+            ],
+            "instructions": "Create a test plan for a small indoor delivery robot. Include at least five normal tests, three fault tests and a safe shutdown procedure.",
+            "expected_outcome": "A test matrix with expected results and failure responses.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Intelligent Systems Design Capstone",
+          "estimated_minutes": 240,
+          "youtube_url": "",
+          "simple_explanation": "Design and simulate a low-cost robot for a specific, realistic task. A physical build is optional. A good project explains what the robot can and cannot do, how it senses the environment, how it decides, and how it fails safely.",
+          "step_by_step_guide": [
+            "Read the task and identify the robot, environment and constraints.",
+            "Draw the system boundary and label inputs, outputs and assumptions.",
+            "Use a simulation or paper design before purchasing hardware.",
+            "Complete the practical exercise and record the result.",
+            "Test a normal case and a fault or boundary case.",
+            "Explain the safety implications and limitations.",
+            "Use Webots to simulate the robot and test its motion before considering physical hardware.",
+            "Optionally explore ArtCraft CADCraft for mechanical drafting and TextureCraft or MaterialCraft for 3D appearance work.",
+            "Use FreeCAD as the reliable free CAD route if ArtCraft tools are unavailable or unstable.",
+            "Submit simulation evidence and design files; no physical robot kit is required."
+          ],
+          "key_terms": [
+            {
+              "term": "Sensor",
+              "meaning": "A component that measures something about the environment."
+            },
+            {
+              "term": "Actuator",
+              "meaning": "A component that creates movement or physical action."
+            },
+            {
+              "term": "Feedback control",
+              "meaning": "Using measurements to adjust an output toward a target."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "System design and component reasoning: 25 points",
+              "Simulation or prototype evidence: 30 points",
+              "Testing and fault handling: 25 points",
+              "Safety and cost awareness: 20 points"
+            ],
+            "task_title": "Low-Cost Robotics Simulation Project",
+            "deliverables": [
+              "A reproducible simulation or build plan, source code, system diagram, test evidence, bill of materials and safety note."
+            ],
+            "instructions": "Build a simulation or detailed prototype plan for an obstacle-aware mobile robot. Include a system diagram, sensor choice, state machine, motion simulation, test matrix, bill of materials with local low-cost alternatives and safety review.",
+            "pass_criteria": "Badge task is complete when the simulation or build plan is reproducible, the system diagram is clear, at least five tests are recorded, and a safety review is included.",
+            "expected_outcome": "A reproducible simulation or build plan, source code, system diagram, test evidence, bill of materials and safety note.",
+            "acceptance_criteria": [
+              "The project demonstrates the stated learning outcomes.",
+              "The learner submits a reproducible demo or clear design evidence.",
+              "At least one failure or edge case is tested.",
+              "The learner documents privacy, safety and cost limitations."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must explain how a robot combines sensing, decision-making and action.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must understand sensor readings, noise and basic perception decisions.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how feedback and planning support controlled robot movement.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must test robot behaviour in simulation before considering physical deployment.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how a robot combines sensing, decision-making and action.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must understand sensor readings, noise and basic perception decisions.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how feedback and planning support controlled robot movement.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must test robot behaviour in simulation before considering physical deployment.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Low-Cost Robotics Simulation Project. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "System design and component reasoning",
+        "weight": 25,
+        "description": "System design and component reasoning is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Simulation or prototype evidence",
+        "weight": 30,
+        "description": "Simulation or prototype evidence is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing and fault handling",
+        "weight": 25,
+        "description": "Testing and fault handling is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Safety and cost awareness",
+        "weight": 20,
+        "description": "Safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
