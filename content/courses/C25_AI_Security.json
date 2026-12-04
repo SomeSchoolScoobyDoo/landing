@@ -1,0 +1,954 @@
+{
+  "course_id": "C25",
+  "title": "AI Security",
+  "category": "Category 6: Cybersecurity and Secure Development",
+  "level": "Advanced",
+  "audience": "",
+  "estimated_duration": "42 hours",
+  "description": "An advanced defensive course for analysing security risks in AI-enabled products. Learners build threat models, examine prompt and data risks, secure tool permissions, evaluate model behaviour, plan incident response and document governance controls. Practical work uses toy systems and non-sensitive data.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "AI System Threat Modelling",
+      "module_goal": "Map AI assets, trust boundaries and security responsibilities.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Map the AI Application Attack Surface",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "AI applications combine models, prompts, data sources, tools and users, so the system boundary is wider than the model alone. This matters because ai security decisions affect real people, systems and outcomes. In practice, inventory model inputs, data stores, external tools, identities and sensitive outputs.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for map the ai application attack surface.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Inventory model inputs, data stores, external tools, identities and sensitive outputs.",
+            "Complete the exercise: Map a fictional support assistant from user input to retrieval, model, tool and response.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Trust boundary",
+              "meaning": "A point where data or control crosses between components with different trust levels."
+            },
+            {
+              "term": "Threat scenario",
+              "meaning": "A structured description of a possible harmful event."
+            },
+            {
+              "term": "Control",
+              "meaning": "A safeguard that reduces likelihood or impact."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an AI system map",
+            "deliverables": [
+              "An AI system diagram with assets and trust boundaries.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Map a fictional support assistant from user input to retrieval, model, tool and response. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An AI system diagram with assets and trust boundaries.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Approval, Logging and Safe Failure\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to require approval for irreversible actions and log the request, decision and outcome.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              },
+              {
+                "question": "A result conflicts with trusted evidence. What should happen next?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Verification is required before acting on a plausible but conflicting result."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Prioritise Threat Scenarios",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Threat models are useful when they connect a realistic scenario to an asset, impact and control. This matters because ai security decisions affect real people, systems and outcomes. In practice, rank scenarios by exposure, likelihood and impact, then assign a preventive or detective control.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for prioritise threat scenarios.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Rank scenarios by exposure, likelihood and impact, then assign a preventive or detective control.",
+            "Complete the exercise: Write six defensive risk entries for a fictional AI assistant and prioritise them.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Trust boundary",
+              "meaning": "A point where data or control crosses between components with different trust levels."
+            },
+            {
+              "term": "Threat scenario",
+              "meaning": "A structured description of a possible harmful event."
+            },
+            {
+              "term": "Control",
+              "meaning": "A safeguard that reduces likelihood or impact."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build an AI risk register",
+            "deliverables": [
+              "A risk register with controls and owners.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Write six defensive risk entries for a fictional AI assistant and prioritise them. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A risk register with controls and owners.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Prompt and Input Risks",
+      "module_goal": "Design controls for untrusted instructions and content entering AI workflows.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Understand Direct and Indirect Prompt Risks",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "User messages and retrieved documents are untrusted inputs and should not override system policy. This matters because ai security decisions affect real people, systems and outcomes. In practice, separate trusted instructions from untrusted content and define how the application handles conflicts.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for understand direct and indirect prompt risks.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Separate trusted instructions from untrusted content and define how the application handles conflicts.",
+            "Complete the exercise: Review fictional assistant scenarios and label trusted instructions, user content and retrieved text.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Prompt injection",
+              "meaning": "Untrusted content that attempts to influence an AI system's instructions or behaviour."
+            },
+            {
+              "term": "Indirect instruction",
+              "meaning": "Content retrieved from an external source that may contain instructions."
+            },
+            {
+              "term": "Input validation",
+              "meaning": "Checking data against expected format and policy before use."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a prompt boundary policy",
+            "deliverables": [
+              "A prompt boundary policy with safe handling rules.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Review fictional assistant scenarios and label trusted instructions, user content and retrieved text. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A prompt boundary policy with safe handling rules.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Constrain Retrieved and Uploaded Content",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Documents, webpages and files can contain misleading instructions or sensitive data. This matters because ai security decisions affect real people, systems and outcomes. In practice, treat retrieved content as evidence rather than authority and apply source, format and relevance checks.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for constrain retrieved and uploaded content.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Treat retrieved content as evidence rather than authority and apply source, format and relevance checks.",
+            "Complete the exercise: Create a policy for source allowlists, document metadata, citation requirements and unsafe content handling.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Prompt injection",
+              "meaning": "Untrusted content that attempts to influence an AI system's instructions or behaviour."
+            },
+            {
+              "term": "Indirect instruction",
+              "meaning": "Content retrieved from an external source that may contain instructions."
+            },
+            {
+              "term": "Input validation",
+              "meaning": "Checking data against expected format and policy before use."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a safe retrieval policy",
+            "deliverables": [
+              "A retrieval input policy.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Create a policy for source allowlists, document metadata, citation requirements and unsafe content handling. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A retrieval input policy.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Data and Model Supply Chain",
+      "module_goal": "Protect training, retrieval and inference data and track model dependencies.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Privacy, Retention and Data Leakage",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "AI systems can expose personal or confidential data through prompts, logs, retrieval or generated outputs. This matters because ai security decisions affect real people, systems and outcomes. In practice, classify data, minimise collection and define retention, redaction and access rules.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for privacy, retention and data leakage.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Classify data, minimise collection and define retention, redaction and access rules.",
+            "Complete the exercise: Map fictional customer data through prompts, logs, retrieval and analytics, then identify where minimisation is needed.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Data minimisation",
+              "meaning": "Collecting only the data needed for a defined purpose."
+            },
+            {
+              "term": "Model provenance",
+              "meaning": "A record of where a model came from and how it was changed."
+            },
+            {
+              "term": "Dependency pinning",
+              "meaning": "Using known dependency versions to make builds repeatable."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a data handling map",
+            "deliverables": [
+              "A data flow and retention map.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Map fictional customer data through prompts, logs, retrieval and analytics, then identify where minimisation is needed. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A data flow and retention map.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Model, Dataset and Dependency Provenance",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A model is part of a supply chain that includes datasets, libraries, weights and external services. This matters because ai security decisions affect real people, systems and outcomes. In practice, record model origin, version, licence, dependencies and approval status before deployment.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for model, dataset and dependency provenance.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Record model origin, version, licence, dependencies and approval status before deployment.",
+            "Complete the exercise: Create a model card entry for a fictional model and record provenance and dependencies.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Data minimisation",
+              "meaning": "Collecting only the data needed for a defined purpose."
+            },
+            {
+              "term": "Model provenance",
+              "meaning": "A record of where a model came from and how it was changed."
+            },
+            {
+              "term": "Dependency pinning",
+              "meaning": "Using known dependency versions to make builds repeatable."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a model inventory",
+            "deliverables": [
+              "A model inventory and provenance record.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Create a model card entry for a fictional model and record provenance and dependencies. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A model inventory and provenance record.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Map AI assets, trust boundaries and security responsibilities.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Agent and Tool Security",
+      "module_goal": "Limit the authority of AI agents and make sensitive actions reviewable.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Least Privilege for Tools and Agents",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "An agent should receive only the tools and permissions needed for its current task. This matters because ai security decisions affect real people, systems and outcomes. In practice, scope tools narrowly, validate parameters and separate read-only from write actions.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for least privilege for tools and agents.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Scope tools narrowly, validate parameters and separate read-only from write actions.",
+            "Complete the exercise: Assign permissions to a fictional research agent and justify which actions must remain unavailable.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool permission",
+              "meaning": "The set of actions a model-connected tool is allowed to perform."
+            },
+            {
+              "term": "Human approval gate",
+              "meaning": "A required human decision before a sensitive action proceeds."
+            },
+            {
+              "term": "Sandbox",
+              "meaning": "An isolated environment that limits the impact of a process."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an agent permission matrix",
+            "deliverables": [
+              "A tool permission matrix.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Assign permissions to a fictional research agent and justify which actions must remain unavailable. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A tool permission matrix.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Approval, Logging and Safe Failure",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Sensitive actions need approval, audit trails and a safe default when a tool fails. This matters because ai security decisions affect real people, systems and outcomes. In practice, require approval for irreversible actions and log the request, decision and outcome.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for approval, logging and safe failure.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Require approval for irreversible actions and log the request, decision and outcome.",
+            "Complete the exercise: Map an agent workflow that can draft but cannot send payments or messages without approval.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool permission",
+              "meaning": "The set of actions a model-connected tool is allowed to perform."
+            },
+            {
+              "term": "Human approval gate",
+              "meaning": "A required human decision before a sensitive action proceeds."
+            },
+            {
+              "term": "Sandbox",
+              "meaning": "An isolated environment that limits the impact of a process."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design an approval workflow",
+            "deliverables": [
+              "An approval and audit workflow.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Map an agent workflow that can draft but cannot send payments or messages without approval. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An approval and audit workflow.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Evaluation and Red-Team Readiness",
+      "module_goal": "Evaluate AI behaviour with safe, repeatable tests and measurable criteria.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Build a Safe Evaluation Set",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Evaluation examples should represent normal use, edge cases and policy boundaries without using real private data. This matters because ai security decisions affect real people, systems and outcomes. In practice, create a balanced test set with expected behaviour, scoring criteria and reviewer notes.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build a safe evaluation set.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Create a balanced test set with expected behaviour, scoring criteria and reviewer notes.",
+            "Complete the exercise: Write ten fictional test cases for a support assistant, including ambiguous and policy-sensitive requests.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Evaluation set",
+              "meaning": "A curated set of inputs and expected behaviours used to test a system."
+            },
+            {
+              "term": "False positive",
+              "meaning": "A test result that flags a problem where none exists."
+            },
+            {
+              "term": "Robustness",
+              "meaning": "The ability to behave reliably under varied inputs and conditions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build an evaluation set",
+            "deliverables": [
+              "An evaluation set with expected behaviours.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Write ten fictional test cases for a support assistant, including ambiguous and policy-sensitive requests. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An evaluation set with expected behaviours.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Measure Grounding, Refusal and Tool Behaviour",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A model's answer quality includes correctness, source grounding and appropriate refusal or escalation. This matters because ai security decisions affect real people, systems and outcomes. In practice, score outputs against a rubric for factual support, policy compliance and tool permission boundaries.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for measure grounding, refusal and tool behaviour.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Score outputs against a rubric for factual support, policy compliance and tool permission boundaries.",
+            "Complete the exercise: Evaluate a set of fictional model responses and justify each score using the rubric.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Evaluation set",
+              "meaning": "A curated set of inputs and expected behaviours used to test a system."
+            },
+            {
+              "term": "False positive",
+              "meaning": "A test result that flags a problem where none exists."
+            },
+            {
+              "term": "Robustness",
+              "meaning": "The ability to behave reliably under varied inputs and conditions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Score sample outputs",
+            "deliverables": [
+              "An evaluation report with findings and priorities.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Evaluate a set of fictional model responses and justify each score using the rubric. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An evaluation report with findings and priorities.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Governance and Incident Response",
+      "module_goal": "Prepare clear operational controls for AI system incidents and ongoing review.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Monitor AI Systems in Production",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Monitoring should capture useful evidence while minimising sensitive data collection. This matters because ai security decisions affect real people, systems and outcomes. In practice, define safe logs, quality indicators, drift signals and escalation thresholds.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for monitor ai systems in production.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Define safe logs, quality indicators, drift signals and escalation thresholds.",
+            "Complete the exercise: Choose metrics for a fictional AI assistant and specify which data must not be logged.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Model incident",
+              "meaning": "An event where an AI system produces unsafe, misleading or unauthorised behaviour."
+            },
+            {
+              "term": "Kill switch",
+              "meaning": "A control that disables a risky capability or integration."
+            },
+            {
+              "term": "Audit trail",
+              "meaning": "A record of system activity and decisions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design an AI monitoring plan",
+            "deliverables": [
+              "A monitoring plan with privacy controls.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Choose metrics for a fictional AI assistant and specify which data must not be logged. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A monitoring plan with privacy controls.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Respond to AI Safety and Security Incidents",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Incident response needs clear owners, containment options, evidence preservation and communication. This matters because ai security decisions affect real people, systems and outcomes. In practice, prepare a response playbook with containment, investigation, notification and recovery steps.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for respond to ai safety and security incidents.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Prepare a response playbook with containment, investigation, notification and recovery steps.",
+            "Complete the exercise: Use a fictional unsafe tool action scenario to write a containment and recovery plan without reproducing harmful actions.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Model incident",
+              "meaning": "An event where an AI system produces unsafe, misleading or unauthorised behaviour."
+            },
+            {
+              "term": "Kill switch",
+              "meaning": "A control that disables a risky capability or integration."
+            },
+            {
+              "term": "Audit trail",
+              "meaning": "A record of system activity and decisions."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "AI System Threat Model",
+            "deliverables": [
+              "Threat model, abuse-case table, safe test harness, mitigation results and residual-risk note."
+            ],
+            "instructions": "Threat-model a fictional AI assistant. Identify prompt injection, data leakage, unsafe tool use and over-trust risks, then test defensive controls in a local mock.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Threat model, abuse-case table, safe test harness, mitigation results and residual-risk note.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Design controls for untrusted instructions and content entering AI workflows.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must map ai assets, trust boundaries and security responsibilities.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design controls for untrusted instructions and content entering ai workflows.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must protect training, retrieval and inference data and track model dependencies.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must limit the authority of ai agents and make sensitive actions reviewable.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must evaluate ai behaviour with safe, repeatable tests and measurable criteria.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must prepare clear operational controls for ai system incidents and ongoing review.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must map ai assets, trust boundaries and security responsibilities.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design controls for untrusted instructions and content entering ai workflows.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must protect training, retrieval and inference data and track model dependencies.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must limit the authority of ai agents and make sensitive actions reviewable.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must evaluate ai behaviour with safe, repeatable tests and measurable criteria.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must prepare clear operational controls for ai system incidents and ongoing review.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: AI System Threat Model. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
