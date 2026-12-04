@@ -2338,22 +2338,10 @@
   "video_language_policy": "Core instruction and assessment remain in English. Include relevant Yoruba, Hausa and Nigerian Pidgin resources as optional language support where their content can be verified. Non-English videos do not replace the written lesson.",
   "resources": [
     {
-      "title": "Digital Marketing Introduction in Yoruba",
-      "url": "https://www.youtube.com/watch?v=Ll58bv64GxI",
-      "language": "Yoruba",
-      "use": "Optional support for the digital marketing foundations module."
-    },
-    {
       "title": "Social Media Marketing for Small Business",
       "url": "https://www.youtube.com/watch?v=xKhqCA5ob4s",
       "language": "English",
       "use": "Nigeria-specific platform and WhatsApp Business strategy example."
-    },
-    {
-      "title": "Different Marketing wey fit help your business",
-      "url": "https://academy.pob.ng/different-marketing-wey-fit-help-your-business-how-you-fit-take-use-them/",
-      "language": "Nigerian Pidgin",
-      "use": "Optional Pidgin-language explanation of practical marketing approaches."
     },
     {
       "title": "WordCraft by ArtCraft",
