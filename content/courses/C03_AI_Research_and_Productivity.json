@@ -4,8 +4,8 @@
   "category": "Category 1: AI Foundations",
   "level": "Intermediate",
   "audience": "Intermediate. Made for students, professionals and business owners who are comfortable with the web and everyday apps and who have used an AI assistant. No coding is needed.",
-  "estimated_duration": "About 12 hours in total. Spread it over 3 weeks at around 1 hour a day.",
-  "description": "This course teaches you to research properly with AI as a helper, not a replacement for your judgement. You will learn a research workflow, search with operators and AI tools, check sources and claims like a fact-checker, and catch AI invented references. You will form strong research questions, search academic literature, synthesise sources, find gaps, and use tools that answer from your own documents. You will also build a note system and finish with a short, well-sourced research brief and an honest AI use disclosure.",
+  "estimated_duration": "Approximately 24 to 30 hours including source discovery, verification, synthesis, writing and the final research portfolio. Plan for 4 to 5 weeks.",
+  "description": "An intermediate research and productivity course. Learn to ask answerable questions, find and verify sources, screen literature, synthesise evidence, use AI transparently and produce a traceable research report.",
   "what_you_will_need": [
     {
       "item": "A laptop or desktop computer",
@@ -204,7 +204,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which job should stay with the human in AI-assisted research?",
@@ -399,7 +399,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which search finds PDF documents on Nigerian government sites about the digital economy?",
@@ -658,7 +658,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What is lateral reading?",
@@ -993,7 +993,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which is the strongest research question?",
@@ -1263,7 +1263,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which statement best describes synthesis?",
@@ -1460,7 +1460,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What is a main benefit of a document-grounded AI tool?",
@@ -1656,7 +1656,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What does a research plan help you decide?",
@@ -1718,7 +1718,7 @@
     }
   ],
   "final_assessment": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 85,
     "questions": [
       {
         "question": "You ask an AI assistant for ten references and cannot find three of them anywhere. What should you do with those three?",
@@ -1939,20 +1939,148 @@
         ],
         "correct_answer": "Citations can point to pages that do not support the claim, so you must check them",
         "explanation": "A citation is a lead, not proof."
+      },
+      {
+        "question": "An AI research assistant cites a paper that does not exist. What is the correct response?",
+        "options": [
+          "Verify the paper in a scholarly index or publisher site and exclude it if untraceable",
+          "Cite it because the model supplied a DOI",
+          "Ask the same assistant to confirm it",
+          "Use the title without checking"
+        ],
+        "correct_answer": "Verify the paper in a scholarly index or publisher site and exclude it if untraceable",
+        "explanation": "References must be independently verified."
+      },
+      {
+        "question": "Two credible studies reach different conclusions. What should a synthesis do?",
+        "options": [
+          "Compare methods, populations, measures and limitations before explaining the disagreement",
+          "Choose the newer title automatically",
+          "Average the conclusions",
+          "Ignore the study with the smaller sample without explanation"
+        ],
+        "correct_answer": "Compare methods, populations, measures and limitations before explaining the disagreement",
+        "explanation": "Synthesis explains differences in evidence rather than flattening them."
+      },
+      {
+        "question": "Which is the strongest search strategy for an academic literature review?",
+        "options": [
+          "Combine concept synonyms with Boolean operators and document the search date and database",
+          "Search one broad phrase once",
+          "Use only AI-generated citations",
+          "Search social media only"
+        ],
+        "correct_answer": "Combine concept synonyms with Boolean operators and document the search date and database",
+        "explanation": "A documented search strategy is more transparent and repeatable."
+      },
+      {
+        "question": "A summary accurately describes each paper but does not compare them. What is missing?",
+        "options": [
+          "Synthesis across findings, methods and gaps",
+          "More adjectives",
+          "A longer abstract",
+          "A new font"
+        ],
+        "correct_answer": "Synthesis across findings, methods and gaps",
+        "explanation": "Synthesis identifies relationships and patterns across sources."
+      },
+      {
+        "question": "A learner uses AI to draft a literature review. What should the AI use log record?",
+        "options": [
+          "The tool, task, material supplied, output used and verification performed",
+          "Only the tool's logo",
+          "The learner's password",
+          "Nothing if the draft sounds academic"
+        ],
+        "correct_answer": "The tool, task, material supplied, output used and verification performed",
+        "explanation": "A transparent log makes AI assistance auditable."
       }
     ]
   },
   "completion_requirements": {
     "complete_all_lessons": true,
-    "lesson_knowledge_checks": "Ungraded. They help you learn and can be repeated.",
-    "module_quiz_passing_score_percentage": 70,
-    "final_assessment_passing_score_percentage": 80,
-    "practical_exercises": "Recommended. You check your own work against the expected outcome. They are not graded and are not part of the final assessment."
+    "lesson_knowledge_checks": "Formative and repeatable; not a substitute for graded assessment.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Learners submit the defined evidence for all core practical exercises, not just lesson completion ticks.",
+    "final_project": "Required: submit the course portfolio using the project rubric.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision attempt is available after feedback. Critical accuracy, privacy, safety or integrity issues must be corrected before passing.",
+    "credential": "Certificate eligibility depends on passing every module quiz, the final assessment and the weighted project rubric. Watching lessons alone does not qualify."
   },
   "certificate": {
     "eligible": true,
     "type": "Certificate of completion",
-    "requirements": "Complete all lessons, pass every module quiz and pass the final assessment.",
-    "verification": "Each certificate carries a unique ID so anyone can check that it is genuine."
+    "requirements": "Complete every lesson; pass every module quiz at 80%; score at least 85% on the final assessment; submit all required practical evidence; and score at least 80% on the course project rubric. Lesson viewing alone does not qualify.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "resources": [
+    {
+      "title": "Introduction to Data Science in Yoruba",
+      "url": "https://www.youtube.com/watch?v=NGcvBV82IIg",
+      "language": "Yoruba",
+      "subtitles": "English subtitles",
+      "use": "Optional support for research data and analysis concepts."
+    },
+    {
+      "title": "Data Analysis in Yoruba (Part 1 and Part 2)",
+      "url": "https://techinyoruba.com/",
+      "language": "Yoruba",
+      "subtitles": "English subtitles",
+      "use": "Optional language support for practical data analysis."
+    },
+    {
+      "title": "Zotero",
+      "url": "https://www.zotero.org/",
+      "language": "English",
+      "use": "Free reference manager for collecting, organising and citing sources."
+    },
+    {
+      "title": "OpenAlex",
+      "url": "https://openalex.org/",
+      "language": "English",
+      "use": "Open scholarly index for discovering research works and authors."
+    }
+  ],
+  "video_language_policy": "Core teaching remains available in English. Non-English videos are optional language-support resources and must not replace written explanations, practical instructions or assessment criteria. Include Nigerian language resources where a relevant, verifiable lesson exists.",
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Research question and scope",
+        "weight": 10,
+        "description": "Focused, answerable question with clear inclusion and exclusion boundaries."
+      },
+      {
+        "criterion": "Search strategy and traceability",
+        "weight": 15,
+        "description": "Documented databases, keywords, Boolean strings, dates and selection decisions."
+      },
+      {
+        "criterion": "Source quality and verification",
+        "weight": 20,
+        "description": "Verifies all citations and evaluates authority, methods, relevance and limitations."
+      },
+      {
+        "criterion": "Extraction and synthesis",
+        "weight": 20,
+        "description": "Accurate evidence matrix that compares findings rather than merely summarising sources."
+      },
+      {
+        "criterion": "AI use transparency",
+        "weight": 10,
+        "description": "AI use log records tools, prompts, outputs used and independent checks."
+      },
+      {
+        "criterion": "Written report and citations",
+        "weight": 15,
+        "description": "Clear structured report with traceable citations and no invented references."
+      },
+      {
+        "criterion": "Reflection and reproducibility",
+        "weight": 10,
+        "description": "Documents uncertainty, limitations and how another person could repeat the search."
+      }
+    ]
   }
 }
