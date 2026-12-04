@@ -217,7 +217,7 @@
           "lesson_number": "2.2",
           "lesson_title": "Supervised, Unsupervised and Reinforcement Learning",
           "estimated_minutes": 40,
-          "youtube_url": "https://www.youtube.com/watch?v=xZpBqVfHk14",
+          "youtube_url": "",
           "simple_explanation": "Supervised learning uses examples paired with target labels, such as messages marked spam or not spam. Unsupervised learning finds structure without supplied target labels, such as grouping similar records. Reinforcement learning trains an agent through actions and feedback from an environment. These are learning setups, not levels of intelligence.",
           "step_by_step_guide": [
             "Match spam classification to supervised learning.",
