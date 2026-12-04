@@ -659,6 +659,41 @@
                 "explanation": "Reconciliation helps detect omissions and errors."
               }
             ]
+          },
+          "colab_lab": {
+            "enabled": true,
+            "title": "Synthetic Cash-Flow Analysis",
+            "description": "Use fictional transactions to validate records, calculate inflows and outflows, compare scenarios and create a short evidence receipt.",
+            "tasks": [
+              "Run the supplied synthetic dataset and validate its fields.",
+              "Calculate total inflows, total outflows and net cash flow.",
+              "Add a scenario and explain what changes.",
+              "Run the final verification cell copied from Kaizora."
+            ],
+            "starter_code": "import pandas as pd\nfrom io import StringIO\n\ncsv_data = \"\"\"date,category,direction,amount,reference\n2026-01-05,Sales,inflow,4200,TX001\n2026-01-08,Software,outflow,450,TX002\n2026-01-12,Services,inflow,1800,TX003\n2026-01-18,Transport,outflow,220,TX004\n2026-02-03,Sales,inflow,5100,TX005\n2026-02-07,Utilities,outflow,380,TX006\n2026-02-14,Services,inflow,2100,TX007\n2026-02-21,Marketing,outflow,600,TX008\n2026-03-04,Sales,inflow,4700,TX009\n2026-03-10,Equipment,outflow,900,TX010\n2026-03-15,Services,inflow,1950,TX011\n2026-03-20,Transport,outflow,260,TX012\n\"\"\"\ndf = pd.read_csv(StringIO(csv_data))\nassert df[\"reference\"].is_unique\nassert set(df[\"direction\"].unique()) == {\"inflow\", \"outflow\"}\ninflow_total = int(df.loc[df.direction == \"inflow\", \"amount\"].sum())\noutflow_total = int(df.loc[df.direction == \"outflow\", \"amount\"].sum())\nnet_cash_flow = inflow_total - outflow_total\n\nevidence = {\n    \"row_count\": int(len(df)),\n    \"inflow_total\": inflow_total,\n    \"outflow_total\": outflow_total,\n    \"net_cash_flow\": net_cash_flow,\n    \"unique_refs\": bool(df[\"reference\"].is_unique),\n}\nprint(evidence)\n",
+            "submit_code": "import requests\n\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\n\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())\n",
+            "checks": [
+              {
+                "key": "row_count",
+                "expected": 12
+              },
+              {
+                "key": "inflow_total",
+                "expected": 19850
+              },
+              {
+                "key": "outflow_total",
+                "expected": 2810
+              },
+              {
+                "key": "net_cash_flow",
+                "expected": 17040
+              },
+              {
+                "key": "unique_refs",
+                "expected": true
+              }
+            ]
           }
         },
         {
