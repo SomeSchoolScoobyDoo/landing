@@ -62,23 +62,23 @@
               {
                 "question": "A team is working on \"Tables, Rows, Columns and Data Types\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose suitable tables, columns and data types for a clearly scoped information problem.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose suitable tables, columns and data types for a clearly scoped information problem.",
                 "explanation": "The lesson focuses on a relational database stores related facts in tables with defined columns and data types. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Tables, Rows, Columns and Data Types\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -132,23 +132,23 @@
               {
                 "question": "A team is working on \"Primary Keys, Foreign Keys and Relationships\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Assign stable primary keys and connect related tables with foreign keys."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Assign stable primary keys and connect related tables with foreign keys.",
                 "explanation": "The lesson focuses on keys preserve identity and relationships without duplicating the same facts everywhere. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Primary Keys, Foreign Keys and Relationships\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -157,41 +157,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Translate a real-world information problem into a clean relational schema.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -247,23 +213,23 @@
               {
                 "question": "A team is working on \"SELECT, WHERE, ORDER BY and LIMIT\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Write SELECT queries with filters, sorting and limits that match a stated question."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Write SELECT queries with filters, sorting and limits that match a stated question.",
                 "explanation": "The lesson focuses on a useful query asks a precise question and returns only the columns and rows needed. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"SELECT, WHERE, ORDER BY and LIMIT\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -317,23 +283,23 @@
               {
                 "question": "A team is working on \"INSERT, UPDATE and DELETE Safely\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Use explicit columns, narrow WHERE clauses and transactions for changes to records.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use explicit columns, narrow WHERE clauses and transactions for changes to records.",
                 "explanation": "The lesson focuses on data-changing statements need narrow conditions and a clear recovery plan. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"INSERT, UPDATE and DELETE Safely\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -342,41 +308,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Use SQL to retrieve, insert and update records predictably.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -432,23 +364,23 @@
               {
                 "question": "A team is working on \"INNER JOIN and LEFT JOIN\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Choose INNER or LEFT JOIN based on whether unmatched records must be preserved.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose INNER or LEFT JOIN based on whether unmatched records must be preserved.",
                 "explanation": "The lesson focuses on joins connect related records, but the join type changes which rows remain in the result. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"INNER JOIN and LEFT JOIN\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -502,23 +434,23 @@
               {
                 "question": "A team is working on \"COUNT, SUM, AVG and GROUP BY\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "State the unit of analysis, group records correctly and check for duplicate counting.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "State the unit of analysis, group records correctly and check for duplicate counting.",
                 "explanation": "The lesson focuses on aggregates answer questions about groups, totals and averages when the data grain is understood. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"COUNT, SUM, AVG and GROUP BY\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -529,36 +461,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which sequence best supports the goal \"Combine related tables and summarise records without double counting.\"?",
+            "question": "Which sequence best supports the goal \"Translate a real-world information problem into a clean relational schema.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the result, follow the module workflow and verify it with evidence.",
+              "Choose a tool first, then invent a reason to use it.",
+              "Build everything at once and test only after release.",
+              "Skip documentation because the work is understandable to its author."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the result, follow the module workflow and verify it with evidence.",
             "explanation": "The module goal is achieved through a deliberate sequence and verification."
           },
           {
             "question": "Which artifact provides the strongest evidence of success?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A screenshot without the inputs or context.",
+              "A confident summary with no reproducible result.",
+              "A tool log that does not show whether the outcome is correct.",
+              "A working deliverable plus a short test record mapped to acceptance criteria."
             ],
-            "correct_answer": "",
+            "correct_answer": "A working deliverable plus a short test record mapped to acceptance criteria.",
             "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
           },
           {
             "question": "Which shortcut creates the greatest risk in this module?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a realistic edge case.",
+              "Keeping a short decision log.",
+              "Treating an unverified tool or AI output as fact.",
+              "Recording assumptions before work begins."
             ],
-            "correct_answer": "",
+            "correct_answer": "Treating an unverified tool or AI output as fact.",
             "explanation": "Verification is essential when tools can produce plausible but incorrect results."
           }
         ]
@@ -617,23 +549,23 @@
               {
                 "question": "A team is working on \"Constraints and Data Integrity\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Apply NOT NULL, UNIQUE, CHECK and foreign-key constraints that reflect business rules.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Apply NOT NULL, UNIQUE, CHECK and foreign-key constraints that reflect business rules.",
                 "explanation": "The lesson focuses on constraints make invalid states harder to store and protect the quality of the data. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Constraints and Data Integrity\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -687,23 +619,23 @@
               {
                 "question": "A team is working on \"Indexes, Transactions and Query Plans\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Use indexes for measured query patterns and group related changes in transactions.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use indexes for measured query patterns and group related changes in transactions.",
                 "explanation": "The lesson focuses on indexes and transactions solve different problems: lookup performance and safe multi-step changes. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Indexes, Transactions and Query Plans\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -712,41 +644,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Protect data correctness and understand the basics of query performance.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -802,23 +700,23 @@
               {
                 "question": "A team is working on \"Migrations and Application Integration\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Write a small migration, test it against a development database and document its rollback or recovery plan.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Write a small migration, test it against a development database and document its rollback or recovery plan.",
                 "explanation": "The lesson focuses on migrations make schema changes reviewable and repeatable across environments. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Migrations and Application Integration\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -879,23 +777,23 @@
               {
                 "question": "A team is working on \"Roles, Permissions and Row-Level Security\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Define user roles and row-access rules, then test both allowed and denied cases."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define user roles and row-access rules, then test both allowed and denied cases.",
                 "explanation": "The lesson focuses on database permissions must reflect who owns a record and what each role is allowed to do. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Roles, Permissions and Row-Level Security\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -904,41 +802,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Connect application behaviour to database permissions and safe schema changes.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -948,89 +812,89 @@
       {
         "question": "A real project needs to translate a real-world information problem into a clean relational schema.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Use the practice \"Choose suitable tables, columns and data types for a clearly scoped information problem.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Choose suitable tables, columns and data types for a clearly scoped information problem.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to use sql to retrieve, insert and update records predictably.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Use explicit columns, narrow WHERE clauses and transactions for changes to records.\", then test the deliverable against acceptance criteria and record the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Use explicit columns, narrow WHERE clauses and transactions for changes to records.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to combine related tables and summarise records without double counting.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Choose INNER or LEFT JOIN based on whether unmatched records must be preserved.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Choose INNER or LEFT JOIN based on whether unmatched records must be preserved.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to protect data correctness and understand the basics of query performance.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Use indexes for measured query patterns and group related changes in transactions.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Use indexes for measured query patterns and group related changes in transactions.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to connect application behaviour to database permissions and safe schema changes.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Use the practice \"Write a small migration, test it against a development database and document its rollback or recovery plan.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Write a small migration, test it against a development database and document its rollback or recovery plan.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to translate a real-world information problem into a clean relational schema.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Assign stable primary keys and connect related tables with foreign keys.\", then test the deliverable against acceptance criteria and record the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Assign stable primary keys and connect related tables with foreign keys.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to use sql to retrieve, insert and update records predictably.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Write SELECT queries with filters, sorting and limits that match a stated question.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Write SELECT queries with filters, sorting and limits that match a stated question.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to combine related tables and summarise records without double counting.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"State the unit of analysis, group records correctly and check for duplicate counting.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"State the unit of analysis, group records correctly and check for duplicate counting.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       }
     ]
