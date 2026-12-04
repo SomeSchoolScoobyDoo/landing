@@ -105,7 +105,7 @@ Level calibration:
 **Assessment:** guided use-case audit with a short evidence-based recommendation. Keep this a badge-level applied exercise, not a heavyweight professional certificate.
 
 ### C02 — Prompt Engineering and AI Interaction
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 18–22 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–34 hours  
 **Learner outcome:** design, test and maintain prompts and context for repeatable work.
 1. Model interaction, tokens, instruction hierarchy and prompt anatomy.
 2. Clear objectives, context, constraints and output contracts.
