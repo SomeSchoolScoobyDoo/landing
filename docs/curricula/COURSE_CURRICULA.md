@@ -117,7 +117,7 @@ Level calibration:
 **Assessment:** quizzes at 80%, 25+ question final exam at 85%, prompt library and evaluated workflow rubric at 80%, evidence review. Include blind test cases so learners cannot pass by presenting one cherry-picked output.
 
 ### C03 — AI Research and Productivity
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 18–22 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 24–30 hours  
 **Learner outcome:** produce reliable research and productivity deliverables with transparent evidence.
 1. Research questions, scope, search strategy and source quality.
 2. AI-assisted discovery, note-taking and information extraction.
