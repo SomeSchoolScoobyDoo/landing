@@ -13,8 +13,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "validate:course-content": "node scripts/validate-course-json.mjs",
-    "restore-homepage-assets": "node scripts/restore-homepage-assets.mjs"
+    "validate:course-content": "node scripts/validate-course-json.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
