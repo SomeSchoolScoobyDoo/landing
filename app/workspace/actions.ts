@@ -90,8 +90,9 @@ export async function createOrganizationInviteAction(
   const requestedUses = Number(formData.get("maxUses") ?? 25);
   const expiryDays = Number(formData.get("expiryDays") ?? 7);
 
-  if (!UUID_PATTERN.test(organizationId) || !UUID_PATTERN.test(unitId)) {
-    return { error: "Choose a valid class or team." };
+  const isGeneralAdminInvite = role === "school_admin" || role === "corporate_admin";
+  if (!UUID_PATTERN.test(organizationId) || (!isGeneralAdminInvite && !UUID_PATTERN.test(unitId))) {
+    return { error: "Choose a valid workspace and class or team." };
   }
   if (invitedEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(invitedEmail)) {
     return { error: "Enter a valid email address or leave it blank." };
@@ -102,19 +103,19 @@ export async function createOrganizationInviteAction(
   if (!Number.isInteger(requestedUses) || requestedUses < 1 || requestedUses > 500) {
     return { error: "Use limits must be between 1 and 500." };
   }
-  if (!["student", "lecturer", "class_admin", "employee", "team_lead"].includes(role)) {
+  if (!["school_admin", "corporate_admin", "student", "lecturer", "class_admin", "employee", "team_lead"].includes(role)) {
     return { error: "Choose a valid invitation role." };
   }
 
   const { supabase } = await requireUser();
   const token = randomBytes(32).toString("base64url");
   const tokenHash = sha256(token);
-  const maxUses = ["class_admin", "team_lead"].includes(role) ? 1 : requestedUses;
+  const maxUses = ["school_admin", "corporate_admin", "class_admin", "team_lead"].includes(role) ? 1 : requestedUses;
   const expiresAt = new Date(Date.now() + expiryDays * 24 * 60 * 60 * 1000).toISOString();
 
   const { error } = await supabase.rpc("create_organization_invite", {
     p_organization_id: organizationId,
-    p_unit_id: unitId,
+    p_unit_id: unitId && UUID_PATTERN.test(unitId) ? unitId : null,
     p_token_hash: tokenHash,
     p_invite_role: role,
     p_invited_email: invitedEmail || null,
