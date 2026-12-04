@@ -32,7 +32,7 @@
           "lesson_number": "1.1",
           "lesson_title": "Brand Identity Is More Than a Logo",
           "estimated_minutes": 35,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=mhUMNu7XeTE",
           "simple_explanation": "A brand is the set of expectations and associations people form from repeated experiences with an organisation, product or creator. A visual identity helps people recognise the brand, but a logo alone cannot create trust. Strong branding connects audience needs, positioning, promise, voice, service quality and visual choices. Design decisions should follow a clear strategy rather than personal taste alone.",
           "step_by_step_guide": [
             "Choose a real or fictional organisation.",
@@ -166,7 +166,7 @@
           "lesson_number": "2.1",
           "lesson_title": "Visual Hierarchy, Layout and Typography",
           "estimated_minutes": 40,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=bBU6Z3nlATg",
           "simple_explanation": "Visual hierarchy guides attention through size, contrast, placement, spacing and typography. A viewer should understand the most important message before noticing decorative details. Typography affects tone and readability. A small, consistent type scale is usually more effective than many unrelated fonts and sizes. Layout should work on phone screens as well as larger displays.",
           "step_by_step_guide": [
             "Choose one design brief and identify its single most important message.",
@@ -567,7 +567,7 @@
           "lesson_number": "5.1",
           "lesson_title": "Logo Systems, Variations and File Formats",
           "estimated_minutes": 40,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=IAdxjZcFm78",
           "simple_explanation": "A logo system may include a primary mark, a compact mark, a wordmark and approved monochrome versions. A logo should remain legible at small sizes and on different backgrounds. Vector formats such as SVG are useful for scalable artwork, while PNG is useful for transparent raster exports. Do not stretch, recolour or add effects outside the documented rules.",
           "step_by_step_guide": [
             "Sketch or build a primary logo concept from the approved brief.",
@@ -751,7 +751,7 @@
           "lesson_number": "6.2",
           "lesson_title": "Produce, Review and Handover the Brand",
           "estimated_minutes": 90,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=XPv5RDtiCXE",
           "simple_explanation": "Complete the identity system and test it in realistic situations. Ask another person to review whether the message is clear and the assets are readable. Correct issues before delivery. A professional brand package includes not only attractive visuals but also clear rules, accessible choices, usable files and an organised handover.",
           "step_by_step_guide": [
             "Produce the identity package from your approved plan.",
@@ -1162,6 +1162,30 @@
       "url": "https://www.gimp.org/",
       "language": "Multiple",
       "use": "Established free and open-source raster image editor alternative."
+    },
+    {
+      "title": "Complete Brand Identity Design from Zero to Mockups",
+      "url": "https://www.youtube.com/watch?v=mhUMNu7XeTE",
+      "language": "English",
+      "use": "English-language practical brand identity walkthrough."
+    },
+    {
+      "title": "Typography in Branding: How to Choose Fonts",
+      "url": "https://www.youtube.com/watch?v=bBU6Z3nlATg",
+      "language": "English",
+      "use": "English-language lesson on selecting brand typography."
+    },
+    {
+      "title": "How to Build a Brand Identity System",
+      "url": "https://www.youtube.com/watch?v=IAdxjZcFm78",
+      "language": "English",
+      "use": "English-language intermediate walkthrough of a complete brand identity system."
+    },
+    {
+      "title": "How to Create a Brand Identity Guide for Clients",
+      "url": "https://www.youtube.com/watch?v=XPv5RDtiCXE",
+      "language": "English",
+      "use": "English-language guide to brand guideline handover."
     }
   ]
 }
