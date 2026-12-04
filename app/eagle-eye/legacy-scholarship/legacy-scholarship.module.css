@@ -1,0 +1,34 @@
+.notice { margin: 0 0 18px; padding: 12px 15px; border: 1px solid #d8e7dc; border-radius: 8px; background: #f1f8f2; color: #235a35; font-size: 13px; }
+.launchGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-bottom: 18px; }
+.launchGrid h3 { margin: 0 0 10px; color: var(--navy); font: 700 17px Manrope,sans-serif; }
+.launchGrid p { margin: 6px 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.settingsForm { display: grid; gap: 14px; padding: 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.settingsForm > label:first-child { display: grid; gap: 7px; color: var(--navy); font-size: 13px; font-weight: 700; }
+.settingsForm input[type="datetime-local"],.reinstateForm input[type="text"] { width: 100%; max-width: 360px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font: 400 14px 'DM Sans',Arial,sans-serif; }
+.toggleLabel { display: flex; align-items: center; gap: 9px; color: var(--navy); font-size: 13px; font-weight: 700; }
+.toggleLabel input { accent-color: var(--orange); width: 17px; height: 17px; }
+.muted { color: var(--muted); font-size: 12px; line-height: 1.65; }
+.invitationAction { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 18px; padding: 18px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.invitationAction h3 { margin: 0 0 7px; color: var(--navy); font: 700 17px Manrope,sans-serif; }
+.invitationAction p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; max-width: 560px; }
+.lockNotice { margin-top: 12px; color: #80520c; font-size: 12px; }
+.memberList { display: grid; gap: 12px; }
+.memberCard { padding: 17px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
+.memberTop { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.memberTop h3 { margin: 0 0 4px; color: var(--navy); font: 700 16px Manrope,sans-serif; }
+.memberTop p { margin: 3px 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.memberMeta { font-size: 11px !important; }
+.statusPill { flex: 0 0 auto; padding: 5px 9px; border-radius: 999px; background: #f1f3f6; color: #475569; font-size: 10px; font-weight: 800; text-transform: uppercase; }
+.statusSuccess { background: #e9f5ed; color: #28643d; }
+.statusExpired { background: #fff1e7; color: #9b4c18; }
+.deadlineRow { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 12px; color: var(--muted); font-size: 11px; }
+.deadlineRow strong { color: var(--ink); }
+.failure { margin: 10px 0 0; color: #a23c28; font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+.emailHistory { display: grid; gap: 5px; margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+.emailHistory strong { color: var(--navy); }
+.emailHistory span { overflow-wrap: anywhere; }
+.reinstateForm { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.reinstateForm label { display: grid; flex: 1 1 240px; gap: 6px; color: var(--navy); font-size: 12px; font-weight: 700; }
+.secondaryButton { border: 1px solid var(--line); border-radius: 999px; padding: 10px 15px; background: var(--soft); color: var(--navy); font: 700 12px 'DM Sans',Arial,sans-serif; cursor: pointer; }
+@media(max-width:760px) { .launchGrid { grid-template-columns: 1fr; } .invitationAction { display: grid; } .invitationAction form,.invitationAction button { width: 100%; } }
+@media(max-width:520px) { .memberTop { display: block; } .statusPill { display: inline-block; margin-top: 8px; } }
