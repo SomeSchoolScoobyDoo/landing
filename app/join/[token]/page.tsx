@@ -9,9 +9,9 @@ type InvitePreview = {
   organization_id: string;
   organization_name: string;
   organization_type: "school" | "corporation";
-  unit_id: string;
-  unit_name: string;
-  unit_type: "class" | "team";
+  unit_id: string | null;
+  unit_name: string | null;
+  unit_type: "class" | "team" | null;
   invite_role: string;
   invited_email: string | null;
   expires_at: string;
@@ -52,7 +52,7 @@ export default async function JoinWorkspacePage({
         <p className="eyebrow">KAIZORA WORKSPACE INVITATION</p>
         <h1>You have been invited to join <span>{details.organization_name}.</span></h1>
         <div className="workspace-invite-summary">
-          <div><span>Learning group</span><strong>{details.unit_name}</strong></div>
+          <div><span>Learning group</span><strong>{details.unit_name || "General workspace administration"}</strong></div>
           <div><span>Workspace type</span><strong>{isSchool ? "Institute class" : "Organisation team"}</strong></div>
           <div><span>Your role</span><strong>{details.invite_role.replaceAll("_", " ")}</strong></div>
           <div><span>Invitation expires</span><strong>{new Date(details.expires_at).toLocaleDateString("en-NG", { day: "numeric", month: "long", year: "numeric" })}</strong></div>
@@ -70,7 +70,7 @@ export default async function JoinWorkspacePage({
 
         {details.status === "ready" && user && !emailMismatch && (
           <div className="workspace-join-actions">
-            <p>You are signed in as <strong>{user.email}</strong>. Accepting adds you to {details.unit_name} as a {details.invite_role.replaceAll("_", " ")}.</p>
+            <p>You are signed in as <strong>{user.email}</strong>. Accepting adds you to {details.organization_name}{details.unit_name ? ` · ${details.unit_name}` : ""} as a {details.invite_role.replaceAll("_", " ")}.</p>
             <form action={acceptOrganizationInviteAction}>
               <input type="hidden" name="token" value={token} />
               <button className="workspace-primary-button" type="submit">Accept invitation and join</button>
