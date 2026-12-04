@@ -72,6 +72,7 @@ export default async function OrganizationWorkspacePage({
   const invites = (Array.isArray(inviteData) ? inviteData : []) as Invite[];
   const units = (Array.isArray(workspace.units) ? workspace.units : []) as Unit[];
   const isAdmin = workspace.is_org_admin === true;
+  const showUnitRoster = !isAdmin || workspace.organization.organization_type === "school";
 
   return (
     <main className="workspace-page">
@@ -122,15 +123,22 @@ export default async function OrganizationWorkspacePage({
           </div>
           {units.length ? (
             <div className="workspace-unit-grid">
-              {units.map((unit) => (
-                <Link className="workspace-unit-card" href={`/workspace/${organizationId}/units/${unit.id}`} key={unit.id}>
-                  <span className="workspace-card-type">{unit.unit_type.toUpperCase()}</span>
-                  <h3>{unit.name}</h3>
-                  <p>{unit.description || (unitType === "class" ? "A class in your institute." : "A team in your organisation.")}</p>
-                  <div className="workspace-unit-stats"><span><strong>{unit.member_count}</strong> people</span><span><strong>{unit.active_learners}</strong> active learners</span><span><strong>{unit.completed_lessons}</strong> lessons completed</span></div>
-                  <strong className="workspace-open-link">Open {unitLabel.toLowerCase()} roster →</strong>
-                </Link>
-              ))}
+              {units.map((unit) => {
+                const cardContent = (
+                  <>
+                    <span className="workspace-card-type">{unit.unit_type.toUpperCase()}</span>
+                    <h3>{unit.name}</h3>
+                    <p>{unit.description || (unitType === "class" ? "A class in your institute." : "A team in your organisation.")}</p>
+                    <div className="workspace-unit-stats"><span><strong>{unit.member_count}</strong> people</span><span><strong>{unit.active_learners}</strong> active learners</span><span><strong>{unit.completed_lessons}</strong> lessons completed</span></div>
+                    <strong className="workspace-open-link">{showUnitRoster ? `Open ${unitLabel.toLowerCase()} roster →` : "Team progress overview"}</strong>
+                  </>
+                );
+                return showUnitRoster ? (
+                  <Link className="workspace-unit-card" href={`/workspace/${organizationId}/units/${unit.id}`} key={unit.id}>{cardContent}</Link>
+                ) : (
+                  <article className="workspace-unit-card" key={unit.id}>{cardContent}</article>
+                );
+              })}
             </div>
           ) : (
             <div className="workspace-empty"><h3>{isAdmin ? `No ${pluralLabel.toLowerCase()} yet.` : "No assigned groups yet."}</h3><p>{isAdmin ? `Create your first ${unitLabel.toLowerCase()} to organise ${inviteRole} and assign a class administrator or team lead.` : "A general administrator will assign you to a class or team."}</p></div>
