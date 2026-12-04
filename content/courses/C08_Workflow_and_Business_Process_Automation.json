@@ -4,7 +4,7 @@
   "category": "Category 3: Automation and Business Applications",
   "level": "Intermediate",
   "audience": "Learners who can use common web applications and spreadsheets and want to design and build practical automations for business processes. Basic computer confidence is expected. Prior n8n experience is helpful but not required if you complete the Automation Lab Setup course or equivalent practice.",
-  "estimated_duration": "About 25 hours in total: approximately 24 hours of lessons and practical work, plus one hour for the final assessment, capstone review and handover.",
+  "estimated_duration": "About 25 hours including lessons, practical workflow builds, tests, capstone review and handover.",
   "description": "Learn to analyse business processes, identify suitable automation opportunities and build reliable workflows that connect everyday tools. You will map processes, define rules, work with structured data, build in n8n, connect services through APIs and webhooks, add decisions and exception handling, protect business information and complete a practical capstone. A guided Google Colab lab supports the data-validation module with fictional records; the core workflow remains built and tested in n8n. The course focuses on useful, maintainable automations rather than complicated demos. You will keep human approval in place for sensitive or high-impact decisions.",
   "what_you_will_need": [
     {
