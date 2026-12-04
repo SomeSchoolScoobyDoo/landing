@@ -1,0 +1,633 @@
+{
+  "course_id": "C19",
+  "title": "Vibe Coding",
+  "category": "Category 4: Software and Development",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "22 hours",
+  "description": "Use AI coding tools to turn a product idea into working software while keeping control of scope, quality and security. The course teaches a repeatable build loop: brief, plan, implement small changes, test, review and hand over.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Turn an Idea into a Build Brief",
+      "module_goal": "Define a small product that solves one clear user problem.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Choose a Real Problem and User",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A strong build starts with one user, one pain point and a result that can be observed. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, describe the user, current workaround, problem cost and the outcome the product should improve.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from choose a real problem and user and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Describe the user, current workaround, problem cost and the outcome the product should improve.",
+            "Complete the exercise: Choose a fictional small business problem and write a one-page brief with user, pain point and success measure.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Problem statement",
+              "meaning": "A concise description of the user problem and its context."
+            },
+            {
+              "term": "MVP",
+              "meaning": "The smallest useful version that can be tested with real users."
+            },
+            {
+              "term": "Constraint",
+              "meaning": "A limit such as time, cost, data or platform support."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a product one-pager",
+            "deliverables": [
+              "A product brief with one target user and one measurable outcome.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Choose a fictional small business problem and write a one-page brief with user, pain point and success measure. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A product brief with one target user and one measurable outcome.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Deploy and Document the Result\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on a deployment is useful only when its configuration, limitations and maintenance steps are clear. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Deploy and Document the Result\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Define the MVP and Non-Goals",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A small first release reduces confusion and makes testing possible. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, select the smallest set of features that proves the core value and write explicit non-goals.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from define the mvp and non-goals and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Select the smallest set of features that proves the core value and write explicit non-goals.",
+            "Complete the exercise: Separate must-have, later and out-of-scope features for the product brief.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Problem statement",
+              "meaning": "A concise description of the user problem and its context."
+            },
+            {
+              "term": "MVP",
+              "meaning": "The smallest useful version that can be tested with real users."
+            },
+            {
+              "term": "Constraint",
+              "meaning": "A limit such as time, cost, data or platform support."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an MVP scope",
+            "deliverables": [
+              "An MVP scope with acceptance criteria and non-goals.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Separate must-have, later and out-of-scope features for the product brief. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "An MVP scope with acceptance criteria and non-goals.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Prompt and Plan the Build",
+      "module_goal": "Give AI tools enough context to produce bounded and reviewable changes.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Write a Strong Build Prompt",
+          "estimated_minutes": 150,
+          "youtube_url": "https://www.youtube.com/watch?v=jOGtu3Y2yBQ",
+          "simple_explanation": "A good coding prompt describes the goal, relevant context, constraints, files and tests. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, create a prompt that asks the tool to inspect before editing and to report its assumptions and changes.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from write a strong build prompt and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Create a prompt that asks the tool to inspect before editing and to report its assumptions and changes.",
+            "Complete the exercise: Write a prompt for one feature and include the user story, files to inspect, constraints and test expectations.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Context",
+              "meaning": "The project information a coding tool needs to make a useful change."
+            },
+            {
+              "term": "Task decomposition",
+              "meaning": "Breaking a large job into smaller pieces with clear outputs."
+            },
+            {
+              "term": "Acceptance test",
+              "meaning": "A check that demonstrates a requirement has been met."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Draft a build prompt",
+            "deliverables": [
+              "A bounded build prompt with a review checklist.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Write a prompt for one feature and include the user story, files to inspect, constraints and test expectations. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A bounded build prompt with a review checklist.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Plan Tasks and Checkpoints",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A plan makes it easier to detect when an AI tool has misunderstood the product. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, break the mvp into short tasks with a visible completion check for each task.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from plan tasks and checkpoints and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Break the MVP into short tasks with a visible completion check for each task.",
+            "Complete the exercise: Create a six-step implementation plan and identify the checkpoint that must pass before the next step.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Context",
+              "meaning": "The project information a coding tool needs to make a useful change."
+            },
+            {
+              "term": "Task decomposition",
+              "meaning": "Breaking a large job into smaller pieces with clear outputs."
+            },
+            {
+              "term": "Acceptance test",
+              "meaning": "A check that demonstrates a requirement has been met."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a build sequence",
+            "deliverables": [
+              "A task plan with checkpoints and dependencies.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Create a six-step implementation plan and identify the checkpoint that must pass before the next step. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A task plan with checkpoints and dependencies.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Build in Controlled Increments",
+      "module_goal": "Make progress through small changes that can be reviewed and reversed.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Build One Vertical Slice at a Time",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A vertical slice delivers one complete user workflow rather than many unfinished screens. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, implement one small user journey from interface to data, then test it before adding the next journey.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from build one vertical slice at a time and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Implement one small user journey from interface to data, then test it before adding the next journey.",
+            "Complete the exercise: Plan one create-view-update workflow and list the UI, data and validation changes it needs.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Version control",
+              "meaning": "A system for recording and comparing changes over time."
+            },
+            {
+              "term": "Diff",
+              "meaning": "A view of the lines changed by a commit or patch."
+            },
+            {
+              "term": "Rollback",
+              "meaning": "Returning to a previously known working state."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a vertical slice",
+            "deliverables": [
+              "A working workflow plan with test cases.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Plan one create-view-update workflow and list the UI, data and validation changes it needs. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A working workflow plan with test cases.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Use Git to Protect Your Work",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "Version control creates checkpoints and makes it possible to inspect or reverse AI-generated changes. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, commit a known-good state before risky changes and review the diff before accepting a tool's work.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from use git to protect your work and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Commit a known-good state before risky changes and review the diff before accepting a tool's work.",
+            "Complete the exercise: Write a sequence of commits for a small feature and identify the rollback point.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Version control",
+              "meaning": "A system for recording and comparing changes over time."
+            },
+            {
+              "term": "Diff",
+              "meaning": "A view of the lines changed by a commit or patch."
+            },
+            {
+              "term": "Rollback",
+              "meaning": "Returning to a previously known working state."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a safe change history",
+            "deliverables": [
+              "A commit plan with meaningful messages.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Write a sequence of commits for a small feature and identify the rollback point. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A commit plan with meaningful messages.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Define a small product that solves one clear user problem.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Test, Secure and Ship",
+      "module_goal": "Check the product before release and prepare a handover another person can use.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Test the Product Beyond the Happy Path",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A product that works only for ideal input is not ready for real users. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, test empty states, invalid input, permissions, slow responses and a recovery path.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from test the product beyond the happy path and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Test empty states, invalid input, permissions, slow responses and a recovery path.",
+            "Complete the exercise: Write test cases for one workflow, including at least three failure or edge conditions.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Regression test",
+              "meaning": "A test that checks existing behaviour still works after a change."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Designing an experience that people with different abilities can use."
+            },
+            {
+              "term": "Handover",
+              "meaning": "The information another person needs to operate and maintain the work."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a test checklist",
+            "deliverables": [
+              "A practical QA checklist with pass conditions.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Write test cases for one workflow, including at least three failure or edge conditions. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A practical QA checklist with pass conditions.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Deploy and Document the Result",
+          "estimated_minutes": 150,
+          "youtube_url": "",
+          "simple_explanation": "A deployment is useful only when its configuration, limitations and maintenance steps are clear. This matters because vibe coding work has to be understandable, testable and useful outside the lesson. In practice, document setup, environment variables, known issues, release steps and how to roll back.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from deploy and document the result and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Document setup, environment variables, known issues, release steps and how to roll back.",
+            "Complete the exercise: Create a README and release note for the fictional product.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Regression test",
+              "meaning": "A test that checks existing behaviour still works after a change."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Designing an experience that people with different abilities can use."
+            },
+            {
+              "term": "Handover",
+              "meaning": "The information another person needs to operate and maintain the work."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Prompt-to-Product Prototype",
+            "deliverables": [
+              "Product brief, prompt log, working prototype, issue list, test evidence and a reflection on what the AI got wrong."
+            ],
+            "instructions": "Turn a small idea into a working prototype through iterative prompts. Keep scope small, inspect every generated change and test it.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Product brief, prompt log, working prototype, issue list, test evidence and a reflection on what the AI got wrong.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A real project needs to define a small product that solves one clear user problem.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to give ai tools enough context to produce bounded and reviewable changes.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to make progress through small changes that can be reviewed and reversed.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to check the product before release and prepare a handover another person can use.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to define a small product that solves one clear user problem.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to give ai tools enough context to produce bounded and reviewable changes.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to make progress through small changes that can be reviewed and reversed.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to check the product before release and prepare a handover another person can use.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Prompt-to-Product Prototype. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
