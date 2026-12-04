@@ -117,7 +117,7 @@ Level calibration:
 **Assessment:** quizzes at 80%, 25+ question final exam at 85%, prompt library and evaluated workflow rubric at 80%, evidence review. Include blind test cases so learners cannot pass by presenting one cherry-picked output.
 
 ### C03 — AI Research and Productivity
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 24–30 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 12–16 hours  
 **Learner outcome:** produce reliable research and productivity deliverables with transparent evidence.
 1. Research questions, scope, search strategy and source quality.
 2. AI-assisted discovery, note-taking and information extraction.
@@ -129,7 +129,7 @@ Level calibration:
 **Assessment:** evidence-backed dossier, reproducible workflow, source audit and final exam. Optional Colab notebook only for structured text/data analysis, not required for general research tasks.
 
 ### C04 — Responsible AI and AI Safety
-**Level:** Beginner · **Current credential:** Badge · **Target effort:** 14–16 hours  
+**Level:** Beginner · **Current credential:** Badge · **Target effort:** 11–13 hours  
 **Learner outcome:** identify common AI risks and apply practical safeguards.
 1. Responsible AI principles and system limitations.
 2. Hallucinations, uncertainty and verification.
@@ -144,7 +144,7 @@ Level calibration:
 ## Category 2: AI Content and Creativity
 
 ### C05 — AI Marketing and Creative Production
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–36 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 22–24 hours  
 **Learner outcome:** plan, produce, test and measure an ethical campaign.
 1. Audience, customer problem, offer and research.
 2. Positioning, message hierarchy and brand voice.
@@ -156,7 +156,7 @@ Level calibration:
 **Assessment:** campaign rubric at 80%, final exam at 85%, rights and factual checks. Use open/free design and analytics first; paid ad platforms are discussed but not required.
 
 ### C06 — AI Branding and Design
-**Level:** Intermediate · **Current credential:** Badge (database setting) · **Target effort:** 20–24 hours  
+**Level:** Intermediate · **Current credential:** Badge (database setting) · **Target effort:** 9–12 hours  
 **Learner outcome:** create a coherent brand identity using strategy, human design judgement and AI assistance.
 1. Brand foundations: audience, positioning, promise and personality.
 2. Research, moodboards, references and visual direction.
