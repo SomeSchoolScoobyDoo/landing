@@ -1399,9 +1399,9 @@
     "practical_exercises": "Recommended. You check your own work against the expected outcome. They are not graded."
   },
   "certificate": {
-    "eligible": true,
-    "type": "Certificate of completion",
-    "requirements": "Complete all lessons, pass every module quiz and pass the final assessment.",
-    "verification": "Each certificate carries a unique ID so anyone can check that it is genuine."
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons, pass the module knowledge checks and pass the final readiness assessment. Practical setup exercises are checked against the expected outcome; no professional certificate is issued for this setup course.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
   }
 }
