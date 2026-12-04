@@ -13,6 +13,7 @@ type Workspace = {
   verification_status: string;
   plan_tier: string;
   membership_role: string;
+  can_administer: boolean;
   created_at: string;
 };
 
@@ -54,7 +55,7 @@ export default async function WorkspaceIndexPage({
           {workspaces.length > 0 ? (
             <div className="workspace-card-grid">
               {workspaces.map((workspace) => (
-                <Link className="workspace-card" href={`/workspace/${workspace.id}`} key={workspace.id}>
+                <Link className="workspace-card" href={workspace.can_administer ? `/workspace/${workspace.id}` : "/dashboard"} key={workspace.id}>
                   <span className="workspace-card-type">{workspace.organization_type === "school" ? "INSTITUTE" : "ORGANISATION"}</span>
                   <h3>{workspace.name}</h3>
                   <p>{workspace.membership_role.replaceAll("_", " ")}</p>
@@ -63,7 +64,7 @@ export default async function WorkspaceIndexPage({
                     <span>{workspace.plan_tier} plan</span>
                   </div>
                   {workspace.verification_status !== "verified" && <small>Verification: {workspace.verification_status.replaceAll("_", " ")}</small>}
-                  <strong>Open workspace <span aria-hidden="true">→</span></strong>
+                  <strong>{workspace.can_administer ? "Open workspace" : "Open learner dashboard"} <span aria-hidden="true">→</span></strong>
                 </Link>
               ))}
             </div>
