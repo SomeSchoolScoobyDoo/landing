@@ -1,0 +1,1079 @@
+{
+  "course_id": "C09",
+  "title": "APIs and Webhooks for Automation",
+  "category": "Category 3: Automation and Business Applications",
+  "level": "Intermediate",
+  "audience": "Learners who can use a browser and want to connect applications safely. No prior programming experience is required; basic digital confidence is expected.",
+  "estimated_duration": "Approximately 14 to 18 hours including guided lessons, API-client practice, webhook testing, troubleshooting and the integration mini-project.",
+  "description": "Learn how applications exchange information through APIs and webhooks. Practise reading documentation, sending safe requests, understanding JSON, handling errors and connecting simple workflows. No paid API key or programming experience is required for the core course.",
+  "what_you_will_need": [
+    "A laptop or desktop computer for practical request testing; lessons can be read on a phone.",
+    "A modern browser such as Chrome, Firefox or Edge.",
+    "Hoppscotch or Bruno as a free API client; curl is an optional command-line route.",
+    "A public test API or local mock endpoint. Do not test services without permission.",
+    "A notebook or document for request logs and test evidence."
+  ],
+  "learning_objectives": [
+    "Explain what an API does and identify client, endpoint, request and response.",
+    "Recognise HTTP methods, headers, query parameters and common status codes.",
+    "Read JSON objects, arrays, nested fields and optional values.",
+    "Send documented read-only test requests and inspect responses.",
+    "Explain webhooks, polling, event payloads and receiver validation.",
+    "Protect API keys, minimise data and troubleshoot common failures.",
+    "Build and document a small, safe API integration with test evidence."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "API Fundamentals and HTTP",
+      "module_goal": "Explain how clients and services communicate and choose methods that match the intended action.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "What an API Is and Why Applications Use One",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "An API is a documented agreement that lets one software system request a service or information from another. It defines what can be requested, what information must be sent and what response may come back. An API is not automatically public or free. Access, permissions and limits are set by its owner.",
+          "step_by_step_guide": [
+            "Choose a familiar app such as a weather app or food delivery app.",
+            "Identify the app feature that needs information from another system.",
+            "Write the client, service, request and expected response.",
+            "Mark which parts are visible to the user and which happen in the background.",
+            "Describe one reason the service might reject the request."
+          ],
+          "key_terms": [
+            {
+              "term": "API",
+              "meaning": "A defined interface that allows software systems to communicate."
+            },
+            {
+              "term": "Client",
+              "meaning": "The application making a request."
+            },
+            {
+              "term": "Endpoint",
+              "meaning": "A documented address for a particular API resource or action."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a familiar API interaction",
+            "instructions": "Create a one-page diagram for a weather app requesting a forecast. Label the client, endpoint, request information, response and one possible failure.",
+            "expected_outcome": "A labelled request-response map with a realistic failure case.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Request-response diagram",
+              "Short explanation of the data exchanged"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which statement best describes an API?",
+              "options": [
+                "A secret password used by every website",
+                "A documented interface that lets software systems exchange requests and responses",
+                "A database table visible to everyone",
+                "A guarantee that two applications will always work together"
+              ],
+              "correct_answer": "A documented interface that lets software systems exchange requests and responses",
+              "explanation": "An API defines how a client can request a service and what response to expect."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "HTTP Requests, Responses and Methods",
+          "estimated_minutes": 45,
+          "youtube_url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
+          "simple_explanation": "HTTP is a common protocol used for communication on the web. A request includes a method, URL, headers and sometimes a body. A response includes a status code, headers and often a body. GET commonly reads data, POST submits or creates data, PUT replaces a resource, PATCH changes selected fields and DELETE requests removal. The API documentation determines the exact behaviour.",
+          "step_by_step_guide": [
+            "Inspect a documented practice endpoint.",
+            "Identify the method and endpoint path.",
+            "Separate path parameters, query parameters, headers and body.",
+            "Choose a method for reading, creating and updating a fictional record.",
+            "Explain why a DELETE request should not be tested against a real service without permission."
+          ],
+          "key_terms": [
+            {
+              "term": "HTTP method",
+              "meaning": "A request instruction such as GET, POST, PUT, PATCH or DELETE."
+            },
+            {
+              "term": "Header",
+              "meaning": "Metadata sent with a request or response."
+            },
+            {
+              "term": "Request body",
+              "meaning": "Data sent as part of a request, commonly with POST or PATCH."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Choose the right method",
+            "instructions": "For six fictional tasks, choose an HTTP method and explain what data belongs in the URL, query string, headers or body.",
+            "expected_outcome": "A method-selection table with six justified choices.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Six method choices",
+              "Short reasoning for each"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which method is normally used to retrieve a resource without changing it?",
+              "options": [
+                "GET",
+                "DELETE",
+                "PATCH",
+                "POST"
+              ],
+              "correct_answer": "GET",
+              "explanation": "GET is commonly used to read a resource. The API contract still defines exact behaviour."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which statement best describes an API?",
+            "options": [
+              "A documented interface for software communication",
+              "A database password",
+              "A web page design",
+              "A guarantee of uptime"
+            ],
+            "correct_answer": "A documented interface for software communication",
+            "explanation": "An API defines how software systems exchange requests and responses."
+          },
+          {
+            "question": "Which HTTP method is commonly used to read a resource?",
+            "options": [
+              "GET",
+              "POST",
+              "DELETE",
+              "PATCH"
+            ],
+            "correct_answer": "GET",
+            "explanation": "GET is commonly used for retrieval."
+          },
+          {
+            "question": "What is an endpoint?",
+            "options": [
+              "A documented address for an API resource or action",
+              "A password reset email",
+              "A browser extension",
+              "A JSON data type"
+            ],
+            "correct_answer": "A documented address for an API resource or action",
+            "explanation": "An endpoint identifies where a request is sent."
+          },
+          {
+            "question": "Why read API documentation before sending a request?",
+            "options": [
+              "To learn required methods, parameters, permissions and response structure",
+              "To avoid checking the response",
+              "To discover private user passwords",
+              "To bypass provider limits"
+            ],
+            "correct_answer": "To learn required methods, parameters, permissions and response structure",
+            "explanation": "Documentation describes the API contract."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "JSON and API Contracts",
+      "module_goal": "Read structured responses and use documentation to identify required fields and data types.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Read JSON Objects, Arrays and Data Types",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "JSON is a text format for structured data. Objects contain key-value pairs, arrays contain ordered lists, and values may be strings, numbers, booleans, null, objects or arrays. A valid JSON response can still be incomplete or unsuitable for the task, so inspect its structure instead of assuming fields exist.",
+          "step_by_step_guide": [
+            "Open a sample JSON response in a readable viewer.",
+            "Identify the outer object and any arrays.",
+            "Mark each field's data type.",
+            "Find a nested object and a list of records.",
+            "Write down which fields are required for your exercise."
+          ],
+          "key_terms": [
+            {
+              "term": "JSON object",
+              "meaning": "A collection of key-value pairs inside curly braces."
+            },
+            {
+              "term": "Array",
+              "meaning": "An ordered list of values inside square brackets."
+            },
+            {
+              "term": "Null",
+              "meaning": "A value indicating that data is absent or unknown."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a small JSON record",
+            "instructions": "Create a fictional support-request JSON object with an ID, category, priority, contact preference and a list of tags. Include one optional field set to null.",
+            "expected_outcome": "Valid JSON with appropriate types and clearly named fields.",
+            "estimated_minutes": 30,
+            "deliverables": [
+              "JSON file or code block",
+              "Field and data-type notes"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which JSON value represents an ordered list?",
+              "options": [
+                "An array",
+                "A header",
+                "A status code",
+                "A URL path"
+              ],
+              "correct_answer": "An array",
+              "explanation": "JSON arrays hold ordered collections of values."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Nested Responses, Parameters and Documentation",
+          "estimated_minutes": 45,
+          "youtube_url": "",
+          "simple_explanation": "API responses often contain nested objects and arrays. Documentation explains the endpoint, required parameters, response fields, authentication, limits and errors. Follow the documented structure from the outer response to the value you need. Never assume a nested field or array item exists in every response.",
+          "step_by_step_guide": [
+            "Choose a public practice API with clear documentation.",
+            "Read its endpoint and example response.",
+            "Identify required and optional parameters.",
+            "Trace one nested value from the outer response.",
+            "Record what your client should do when the field is missing."
+          ],
+          "key_terms": [
+            {
+              "term": "Query parameter",
+              "meaning": "A named value added to a URL to filter or control a request."
+            },
+            {
+              "term": "Path parameter",
+              "meaning": "A value embedded in the endpoint path, often identifying a resource."
+            },
+            {
+              "term": "Schema",
+              "meaning": "A description of the expected structure and types of data."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Read a nested response",
+            "instructions": "Use a sample response with nested objects and an array. Write the exact path to three values and define a safe fallback for a missing optional field.",
+            "expected_outcome": "A small response map that identifies paths, data types and missing-field handling.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Three field paths",
+              "Missing-value handling note"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a client inspect the API response structure instead of guessing a field path?",
+              "options": [
+                "Fields may be nested, optional or absent",
+                "All APIs use identical response shapes",
+                "The URL always contains every response value",
+                "A field name never changes"
+              ],
+              "correct_answer": "Fields may be nested, optional or absent",
+              "explanation": "A documented response schema is more reliable than assumptions."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "What is a JSON array?",
+            "options": [
+              "An ordered list of values",
+              "A request header",
+              "A status code",
+              "A URL fragment"
+            ],
+            "correct_answer": "An ordered list of values",
+            "explanation": "Arrays hold ordered collections."
+          },
+          {
+            "question": "What does null usually represent in JSON?",
+            "options": [
+              "An absent or unknown value",
+              "A successful HTTP status",
+              "An API key",
+              "A list of headers"
+            ],
+            "correct_answer": "An absent or unknown value",
+            "explanation": "Null represents no value."
+          },
+          {
+            "question": "What should you do if an optional response field is missing?",
+            "options": [
+              "Handle the missing value explicitly using a safe fallback",
+              "Assume the response is corrupt and delete it",
+              "Invent a value silently",
+              "Send the whole response to an unrelated service"
+            ],
+            "correct_answer": "Handle the missing value explicitly using a safe fallback",
+            "explanation": "Optional fields may be absent and should be handled deliberately."
+          },
+          {
+            "question": "What is an API schema useful for?",
+            "options": [
+              "Describing expected fields and data types",
+              "Changing a user's password",
+              "Hiding an endpoint",
+              "Increasing the request rate"
+            ],
+            "correct_answer": "Describing expected fields and data types",
+            "explanation": "A schema describes the expected data structure."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Test APIs Safely",
+      "module_goal": "Use an API client to send requests, inspect results and troubleshoot common failures.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Send a Read-Only GET Request with Hoppscotch or curl",
+          "estimated_minutes": 50,
+          "youtube_url": "https://www.youtube.com/watch?v=NUz8qpP0Jv8",
+          "simple_explanation": "An API client lets you send a request and inspect the response without building a full application. Begin with a documented public test endpoint and a read-only GET request. Inspect the URL, status, headers, response body and elapsed time. Public test services are for learning and may change or impose limits.",
+          "step_by_step_guide": [
+            "Open Hoppscotch or a terminal with curl.",
+            "Choose a public test endpoint documented for practice.",
+            "Send a GET request without credentials.",
+            "Inspect the status code, response headers and JSON body.",
+            "Save a redacted request record and explain what the response means."
+          ],
+          "key_terms": [
+            {
+              "term": "API client",
+              "meaning": "A tool used to compose, send and inspect API requests."
+            },
+            {
+              "term": "curl",
+              "meaning": "A command-line tool for transferring data using network protocols."
+            },
+            {
+              "term": "Response body",
+              "meaning": "The data returned by the service."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Send and record a GET request",
+            "instructions": "Send one read-only request to a public practice API. Submit the endpoint, method, status code, a redacted response sample and a short explanation.",
+            "expected_outcome": "A reproducible request record with a valid response and no private credentials.",
+            "estimated_minutes": 40,
+            "deliverables": [
+              "Request details",
+              "Status and response evidence"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should you inspect after sending a GET request?",
+              "options": [
+                "Status code, response headers and response body",
+                "Only the colour of the API client's theme",
+                "Only the browser tab title",
+                "Only the time on your computer"
+              ],
+              "correct_answer": "Status code, response headers and response body",
+              "explanation": "These parts help you understand whether the request succeeded and what the service returned."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Status Codes, Timeouts and Troubleshooting",
+          "estimated_minutes": 50,
+          "youtube_url": "",
+          "simple_explanation": "HTTP status codes provide clues about a request result. A 2xx code commonly indicates success, 4xx indicates a client-side issue such as invalid input or missing permission, and 5xx indicates a server-side problem. A timeout means the client did not receive a response in time. Troubleshooting should follow evidence: inspect the URL, method, parameters, permissions, response body and provider status.",
+          "step_by_step_guide": [
+            "Record the status code from a successful practice request.",
+            "Use a deliberately incorrect path on a public test API to observe a 404 response.",
+            "Review examples of 400, 401, 403, 404, 429 and 500.",
+            "Separate authentication problems from permission problems.",
+            "Write a safe troubleshooting sequence that does not expose tokens."
+          ],
+          "key_terms": [
+            {
+              "term": "Status code",
+              "meaning": "A numeric response value that summarises the result of an HTTP request."
+            },
+            {
+              "term": "Timeout",
+              "meaning": "A request that takes longer than the configured waiting period."
+            },
+            {
+              "term": "Rate limit",
+              "meaning": "A provider rule restricting how often a client can make requests."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Troubleshooting decision cards",
+            "instructions": "Create a decision card for 400, 401, 403, 404, 429 and 500. For each, record one likely cause and one safe next check.",
+            "expected_outcome": "A troubleshooting guide that distinguishes request, authentication, permission, limit and server errors.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Six status-code cards",
+              "Safe troubleshooting sequence"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "A request returns HTTP 401. What should you check first?",
+              "options": [
+                "Whether the required authentication is present and valid",
+                "Whether the page uses a dark theme",
+                "Whether the response array is sorted",
+                "Whether the server's logo has changed"
+              ],
+              "correct_answer": "Whether the required authentication is present and valid",
+              "explanation": "401 commonly indicates that valid authentication is missing or was not accepted."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "What is the first safe request to try against a practice API?",
+            "options": [
+              "A documented read-only GET request",
+              "A DELETE request against a real account",
+              "An undocumented request with an unknown token",
+              "A request that changes production records"
+            ],
+            "correct_answer": "A documented read-only GET request",
+            "explanation": "Read-only requests reduce the risk of unintended changes."
+          },
+          {
+            "question": "What does HTTP 404 commonly mean?",
+            "options": [
+              "The requested resource or route was not found",
+              "Authentication succeeded",
+              "The service is rate-limiting the client",
+              "The request is always safe"
+            ],
+            "correct_answer": "The requested resource or route was not found",
+            "explanation": "404 indicates a missing resource or route."
+          },
+          {
+            "question": "What does HTTP 429 commonly indicate?",
+            "options": [
+              "The client has exceeded a rate limit",
+              "The request was deleted",
+              "The API has no documentation",
+              "The response is valid JSON"
+            ],
+            "correct_answer": "The client has exceeded a rate limit",
+            "explanation": "429 signals rate limiting."
+          },
+          {
+            "question": "What is a good troubleshooting habit?",
+            "options": [
+              "Inspect the URL, method, response code and body before changing settings",
+              "Change several things at once",
+              "Share the full token in a public forum",
+              "Retry every error forever"
+            ],
+            "correct_answer": "Inspect the URL, method, response code and body before changing settings",
+            "explanation": "Evidence-led troubleshooting avoids introducing new problems."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Webhooks and Event-Driven Workflows",
+      "module_goal": "Explain event-driven notifications and design a safe webhook receiver.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "What Webhooks Are and When to Use Them",
+          "estimated_minutes": 45,
+          "youtube_url": "https://www.youtube.com/watch?v=97rNQsvoyCA",
+          "simple_explanation": "A webhook is an event-triggered HTTP request sent to a configured URL when something happens. It can notify another application about a form submission, order update or repository event. Polling repeatedly asks whether something changed; a webhook sends a notification when the event occurs. A webhook receiver must validate incoming data and handle retries safely.",
+          "step_by_step_guide": [
+            "Choose a fictional event such as a new enquiry.",
+            "Draw the sender, event, webhook URL and receiving workflow.",
+            "List the fields in the example payload.",
+            "Mark which fields are required and which are optional.",
+            "Describe what should happen if the receiver is unavailable."
+          ],
+          "key_terms": [
+            {
+              "term": "Webhook",
+              "meaning": "An HTTP notification sent to a configured URL when an event occurs."
+            },
+            {
+              "term": "Payload",
+              "meaning": "The data included in a request or event."
+            },
+            {
+              "term": "Polling",
+              "meaning": "Repeatedly checking a service to see whether something changed."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a form-to-task webhook",
+            "instructions": "Design a webhook for a fictional enquiry form. Include an example payload, required fields, a validation step, a success response and a safe failure path.",
+            "expected_outcome": "A webhook design with a clear event, payload, validation and response.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Webhook flow diagram",
+              "Sample fictional payload",
+              "Validation checklist"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the main difference between a webhook and polling?",
+              "options": [
+                "A webhook sends an event notification while polling repeatedly asks for updates",
+                "A webhook is a password while polling is a username",
+                "Polling always requires a paid API",
+                "A webhook cannot contain data"
+              ],
+              "correct_answer": "A webhook sends an event notification while polling repeatedly asks for updates",
+              "explanation": "Webhooks are event-driven; polling uses repeated requests."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Receive, Validate and Respond to a Webhook",
+          "estimated_minutes": 50,
+          "youtube_url": "",
+          "simple_explanation": "A webhook endpoint receives an HTTP request from another system. A safe receiver checks the method, content type, expected fields and authenticity where the provider supports signatures or shared secrets. It should return a suitable response, log only what is needed and avoid processing the same event twice.",
+          "step_by_step_guide": [
+            "Create a local or test webhook endpoint in n8n or a mock service.",
+            "Send a sample event containing fictional data.",
+            "Check the method, content type and required fields.",
+            "Return a clear success or validation-error response.",
+            "Send the same event twice and note how duplicate processing should be prevented."
+          ],
+          "key_terms": [
+            {
+              "term": "Webhook receiver",
+              "meaning": "The endpoint that accepts an incoming event request."
+            },
+            {
+              "term": "Signature",
+              "meaning": "A cryptographic value used to help verify that a request came from the expected sender."
+            },
+            {
+              "term": "Idempotency",
+              "meaning": "A design property that makes repeated requests safe without repeating unintended side effects."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a safe webhook receiver",
+            "instructions": "Create a test-only webhook receiver using fictional data. Validate a required field, return a response and record how duplicate event IDs are handled. Do not publish a production endpoint.",
+            "expected_outcome": "A local or sandbox receiver that accepts valid test events and rejects invalid or duplicate events safely.",
+            "estimated_minutes": 45,
+            "deliverables": [
+              "Test workflow or mock receiver",
+              "Three sample payloads",
+              "Validation and duplicate-handling notes"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a webhook receiver check whether an event ID has already been processed?",
+              "options": [
+                "To prevent duplicate side effects when a provider retries delivery",
+                "To make every event create a new record",
+                "To avoid returning any response",
+                "To hide errors from the workflow owner"
+              ],
+              "correct_answer": "To prevent duplicate side effects when a provider retries delivery",
+              "explanation": "Webhook providers may retry events, so stable event IDs help make processing idempotent."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "What causes a webhook request to be sent?",
+            "options": [
+              "A configured event occurs in the sending system",
+              "A learner refreshes a local page",
+              "A database table changes colour",
+              "A browser closes"
+            ],
+            "correct_answer": "A configured event occurs in the sending system",
+            "explanation": "Webhooks notify receivers when configured events occur."
+          },
+          {
+            "question": "Why validate a webhook payload?",
+            "options": [
+              "To check that expected fields and values are present before processing",
+              "To make the payload larger",
+              "To skip authentication",
+              "To avoid logging any result"
+            ],
+            "correct_answer": "To check that expected fields and values are present before processing",
+            "explanation": "Validation prevents unexpected data from silently entering the workflow."
+          },
+          {
+            "question": "Why should a webhook receiver handle duplicate event IDs?",
+            "options": [
+              "Providers may retry delivery and duplicate processing can repeat side effects",
+              "Event IDs are always random passwords",
+              "Duplicate events cannot happen",
+              "The receiver must ignore all requests"
+            ],
+            "correct_answer": "Providers may retry delivery and duplicate processing can repeat side effects",
+            "explanation": "Idempotency protects against repeated event delivery."
+          },
+          {
+            "question": "What is a safe way to test a webhook?",
+            "options": [
+              "Use a local or test endpoint with fictional payloads",
+              "Send real customer data to a public URL",
+              "Publish an unprotected production endpoint",
+              "Use another person's account"
+            ],
+            "correct_answer": "Use a local or test endpoint with fictional payloads",
+            "explanation": "Test endpoints and synthetic data reduce exposure."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Credentials, Reliability and Integration Project",
+      "module_goal": "Protect credentials, respect provider limits and deliver a documented, testable integration.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "API Keys, Permissions and Data Minimisation",
+          "estimated_minutes": 45,
+          "youtube_url": "",
+          "simple_explanation": "API keys and tokens are credentials. Store them in a protected credential manager or server-side environment, give them only the permissions needed and never place them in public code, screenshots or learner submissions. Send only the data required for the task. For exercises, use public or fictional data and read-only permissions whenever possible.",
+          "step_by_step_guide": [
+            "Identify whether the practice API requires authentication.",
+            "Use a test credential only if the provider explicitly offers one.",
+            "Store credentials in the API client's protected environment feature or an approved secret store.",
+            "Remove secrets from screenshots, logs and exported files.",
+            "Write a short data-minimisation rule for the integration."
+          ],
+          "key_terms": [
+            {
+              "term": "API key",
+              "meaning": "A credential used to identify or authorise an application."
+            },
+            {
+              "term": "Least privilege",
+              "meaning": "Giving an application only the permissions required for its task."
+            },
+            {
+              "term": "Data minimisation",
+              "meaning": "Sending or storing only the information necessary for a defined purpose."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Credential and privacy review",
+            "instructions": "Review a fictional API integration and identify where a key could leak. Redesign it to use protected storage, minimum permissions, redacted logs and only required fields.",
+            "expected_outcome": "A short credential-handling and data-minimisation checklist.",
+            "estimated_minutes": 35,
+            "deliverables": [
+              "Credential storage diagram",
+              "Privacy checklist"
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "Where should an API key normally be stored in an application workflow?",
+              "options": [
+                "In a protected credential manager or server-side secret store",
+                "In a public GitHub repository",
+                "In a screenshot shared with classmates",
+                "In the URL of a public link"
+              ],
+              "correct_answer": "In a protected credential manager or server-side secret store",
+              "explanation": "Secrets should not be embedded in public code, URLs or screenshots."
+            }
+          ]
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Build and Document a Small API Integration",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "A useful integration combines a clear task, documented endpoint, safe request, response parsing, validation and an understandable failure path. A good project can use a public mock API and a local workflow. It does not need a paid API key or a production account. The handover should explain how to reproduce and test the work.",
+          "step_by_step_guide": [
+            "Choose a small task such as reading fictional posts from a public test API.",
+            "Write the API contract: endpoint, method, parameters, expected response and limits.",
+            "Build the request in Hoppscotch, curl, Python requests or n8n.",
+            "Parse the response and validate required fields before using them.",
+            "Test success, missing fields, invalid paths, timeout and duplicate-event behaviour.",
+            "Document the result, limitations and next steps."
+          ],
+          "key_terms": [
+            {
+              "term": "API contract",
+              "meaning": "The documented request and response rules for an API."
+            },
+            {
+              "term": "Mock API",
+              "meaning": "A test service that returns sample data for development and learning."
+            },
+            {
+              "term": "Integration test",
+              "meaning": "A test that checks whether connected components work together as expected."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "API integration mini-project",
+            "instructions": "Build a small read-only integration using a public test API or local mock. Submit a request collection or script, response parsing, at least five test cases, an error-handling note and a short handover. Do not use real user data or production credentials.",
+            "expected_outcome": "A reproducible integration that reads and validates sample data and explains its failure behaviour.",
+            "estimated_minutes": 120,
+            "deliverables": [
+              "Request collection or source code",
+              "Sample response and parsed output",
+              "Five test cases with results",
+              "Credential and privacy note",
+              "Short handover"
+            ],
+            "acceptance_criteria": [
+              "The request follows published API documentation.",
+              "The learner identifies the method, endpoint, parameters and expected response.",
+              "The integration handles missing or unexpected fields without silently guessing.",
+              "Credentials are not exposed.",
+              "The submission includes at least five test cases and a clear limitation note."
+            ]
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes an API integration project reproducible?",
+              "options": [
+                "Documented request details, sample data, test cases and setup instructions",
+                "A screenshot of a successful response only",
+                "A secret API key pasted into the README",
+                "A claim that the workflow works without evidence"
+              ],
+              "correct_answer": "Documented request details, sample data, test cases and setup instructions",
+              "explanation": "A reproducible handover lets another person run and check the integration."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Where should API credentials be stored?",
+            "options": [
+              "In protected credential storage or server-side secrets",
+              "In a public code repository",
+              "In a screenshot",
+              "In a public URL"
+            ],
+            "correct_answer": "In protected credential storage or server-side secrets",
+            "explanation": "Credentials must be protected."
+          },
+          {
+            "question": "What does least privilege mean?",
+            "options": [
+              "Granting only the permissions needed for the task",
+              "Giving every integration administrator access",
+              "Sharing credentials with the whole class",
+              "Removing authentication"
+            ],
+            "correct_answer": "Granting only the permissions needed for the task",
+            "explanation": "Least privilege limits the impact of compromise."
+          },
+          {
+            "question": "What should a reliable integration do when a request times out?",
+            "options": [
+              "Use bounded retries where appropriate and record unresolved failures",
+              "Retry forever without delay",
+              "Mark the request successful without a response",
+              "Delete the original record"
+            ],
+            "correct_answer": "Use bounded retries where appropriate and record unresolved failures",
+            "explanation": "Bounded retries and visible failures make integrations maintainable."
+          },
+          {
+            "question": "Which submission best demonstrates a finished integration?",
+            "options": [
+              "A reproducible request, validated response, test evidence and handover",
+              "A list of tool names",
+              "A screenshot with no explanation",
+              "A secret key and a success claim"
+            ],
+            "correct_answer": "A reproducible request, validated response, test evidence and handover",
+            "explanation": "The project must be testable and understandable by another person."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "Which component identifies where an API request should be sent?",
+        "options": [
+          "Endpoint",
+          "Status code",
+          "Response body",
+          "Browser cache"
+        ],
+        "correct_answer": "Endpoint",
+        "explanation": "The endpoint is the address for the resource or action."
+      },
+      {
+        "question": "Which method is commonly used to partially update a resource?",
+        "options": [
+          "PATCH",
+          "GET",
+          "TRACE",
+          "OPTIONS"
+        ],
+        "correct_answer": "PATCH",
+        "explanation": "PATCH commonly applies partial changes."
+      },
+      {
+        "question": "Where are query parameters usually placed?",
+        "options": [
+          "After a question mark in the URL",
+          "Inside the response status code",
+          "In the browser title",
+          "In a JSON array only"
+        ],
+        "correct_answer": "After a question mark in the URL",
+        "explanation": "Query parameters are part of the URL query string."
+      },
+      {
+        "question": "What is the purpose of an HTTP header?",
+        "options": [
+          "To carry request or response metadata",
+          "To replace the endpoint",
+          "To store the whole database",
+          "To guarantee a 200 response"
+        ],
+        "correct_answer": "To carry request or response metadata",
+        "explanation": "Headers carry metadata such as content type and authentication."
+      },
+      {
+        "question": "Which JSON value represents true or false?",
+        "options": [
+          "Boolean",
+          "Array",
+          "Null",
+          "Object"
+        ],
+        "correct_answer": "Boolean",
+        "explanation": "Boolean values are true or false."
+      },
+      {
+        "question": "A response includes an array named results. What should you check before reading its first item?",
+        "options": [
+          "Whether the array exists and contains an item",
+          "Whether the URL uses HTTPS only",
+          "Whether the API logo has changed",
+          "Whether the request was made on a phone"
+        ],
+        "correct_answer": "Whether the array exists and contains an item",
+        "explanation": "Arrays may be empty or missing."
+      },
+      {
+        "question": "What does HTTP 403 commonly indicate?",
+        "options": [
+          "The server understood the request but refuses permission",
+          "The endpoint was not found",
+          "The request timed out",
+          "The JSON is an array"
+        ],
+        "correct_answer": "The server understood the request but refuses permission",
+        "explanation": "403 commonly indicates access is forbidden."
+      },
+      {
+        "question": "What does HTTP 500 commonly indicate?",
+        "options": [
+          "A server-side error",
+          "A successful request",
+          "A missing query parameter only",
+          "A client-side browser theme problem"
+        ],
+        "correct_answer": "A server-side error",
+        "explanation": "5xx responses indicate server-side problems."
+      },
+      {
+        "question": "What is the difference between polling and a webhook?",
+        "options": [
+          "Polling repeatedly asks for updates; a webhook sends an event notification",
+          "Polling is always secure; webhooks are never secure",
+          "A webhook only works with databases",
+          "They are the same thing"
+        ],
+        "correct_answer": "Polling repeatedly asks for updates; a webhook sends an event notification",
+        "explanation": "Webhooks are event-driven notifications."
+      },
+      {
+        "question": "Why should webhook payloads be validated?",
+        "options": [
+          "To check structure and values before processing",
+          "To avoid using HTTP",
+          "To make every event succeed",
+          "To hide the sender"
+        ],
+        "correct_answer": "To check structure and values before processing",
+        "explanation": "Validation catches malformed or unexpected data."
+      },
+      {
+        "question": "What is idempotency useful for?",
+        "options": [
+          "Making repeated requests safe without repeating unintended side effects",
+          "Increasing the size of a payload",
+          "Removing API authentication",
+          "Changing a GET request into DELETE"
+        ],
+        "correct_answer": "Making repeated requests safe without repeating unintended side effects",
+        "explanation": "Idempotency helps protect against duplicate event delivery and retries."
+      },
+      {
+        "question": "What is the safest way to share an API test screenshot?",
+        "options": [
+          "Remove or redact tokens and personal data first",
+          "Include the full authorization header",
+          "Show all customer records",
+          "Publish the secret key in the caption"
+        ],
+        "correct_answer": "Remove or redact tokens and personal data first",
+        "explanation": "Screenshots can expose credentials and private data."
+      },
+      {
+        "question": "What should a client do after receiving HTTP 429?",
+        "options": [
+          "Respect the provider's rate limit guidance and retry later if appropriate",
+          "Retry immediately in a tight loop",
+          "Use a stranger's credentials",
+          "Treat the response as a success"
+        ],
+        "correct_answer": "Respect the provider's rate limit guidance and retry later if appropriate",
+        "explanation": "Rate limits should be respected."
+      },
+      {
+        "question": "Which tool is an open-source API client suitable for this course?",
+        "options": [
+          "Hoppscotch",
+          "A paid accounting platform",
+          "A video editor",
+          "A password manager only"
+        ],
+        "correct_answer": "Hoppscotch",
+        "explanation": "Hoppscotch is an open-source API development and testing tool."
+      },
+      {
+        "question": "What makes a small API project strong evidence of learning?",
+        "options": [
+          "Documented request, response validation, tests, security notes and handover",
+          "A tool screenshot only",
+          "A claim that it works",
+          "A public API key"
+        ],
+        "correct_answer": "Documented request, response validation, tests, security notes and handover",
+        "explanation": "A strong project is reproducible and safe."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Short formative checks are repeatable; module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each API request, JSON inspection, troubleshooting and webhook exercise using public or synthetic data.",
+    "final_project": "Complete the API Integration Mini-Project with a documented request, validated response, at least five test cases, safe error handling and a short handover.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision attempt is available after feedback. Exposed credentials, unauthorised testing or unsafe handling of data must be corrected before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied API integration mini-project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and submit the API Integration Mini-Project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "API contract and request design",
+        "weight": 20,
+        "description": "Uses documented endpoints, methods, parameters and expected response fields."
+      },
+      {
+        "criterion": "Response parsing and validation",
+        "weight": 20,
+        "description": "Reads the response structure and handles missing or unexpected values safely."
+      },
+      {
+        "criterion": "Testing and troubleshooting",
+        "weight": 20,
+        "description": "Includes at least five test cases and explains observed errors and corrections."
+      },
+      {
+        "criterion": "Webhook or workflow integration",
+        "weight": 20,
+        "description": "Demonstrates a safe event receiver or small workflow integration using synthetic data."
+      },
+      {
+        "criterion": "Credential safety and handover",
+        "weight": 20,
+        "description": "Protects credentials, minimises data and documents how another learner can reproduce the result."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "language": "English",
+      "use": "Open-source API client for composing and inspecting HTTP requests."
+    },
+    {
+      "title": "Bruno",
+      "url": "https://www.usebruno.com/",
+      "language": "English",
+      "use": "Open-source, Git-friendly API client alternative."
+    },
+    {
+      "title": "JSONPlaceholder",
+      "url": "https://jsonplaceholder.typicode.com/",
+      "language": "English",
+      "use": "Public fake REST API for safe read and test exercises."
+    },
+    {
+      "title": "HTTP Status Codes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+      "language": "English",
+      "use": "Reference for common HTTP response status codes."
+    },
+    {
+      "title": "What is a Webhook? Beginner's Guide",
+      "url": "https://www.youtube.com/watch?v=97rNQsvoyCA",
+      "language": "English",
+      "use": "English-language explanation of webhook events, payloads and practical use."
+    }
+  ]
+}
