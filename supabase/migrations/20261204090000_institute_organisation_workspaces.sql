@@ -38,7 +38,7 @@ create index if not exists organization_units_org_type_status_idx
 create table if not exists public.organization_unit_memberships (
   id uuid primary key default gen_random_uuid(),
   organization_id uuid not null references public.organizations(id) on delete cascade,
-  unit_id uuid not null references public.organization_units(id) on delete cascade,
+  unit_id uuid references public.organization_units(id) on delete cascade,
   user_id uuid not null references auth.users(id) on delete cascade,
   membership_role text not null check (
     membership_role in ('class_admin', 'team_lead', 'lecturer', 'student', 'employee')
@@ -63,7 +63,7 @@ create table if not exists public.organization_invites (
   unit_id uuid not null references public.organization_units(id) on delete cascade,
   token_hash text not null unique check (token_hash ~ '^[0-9a-f]{64}$'),
   invite_role text not null check (
-    invite_role in ('class_admin', 'team_lead', 'lecturer', 'student', 'employee')
+    invite_role in ('school_admin', 'corporate_admin', 'class_admin', 'team_lead', 'lecturer', 'student', 'employee')
   ),
   invited_email text check (invited_email is null or (char_length(invited_email) between 5 and 254)),
   max_uses integer not null default 1 check (max_uses between 1 and 500),
