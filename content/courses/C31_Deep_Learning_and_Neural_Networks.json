@@ -93,6 +93,13 @@
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C31_Neural_Networks_From_Scratch.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C31_Neural_Networks_From_Scratch.ipynb",
+            "objective": "Implement a tiny neural network with NumPy and compare training settings.",
+            "alternative": "Run locally with Python and NumPy; the exercise does not require a GPU.",
+            "requires_api_key": false
           }
         },
         {
@@ -1381,5 +1388,12 @@
       }
     ]
   },
-  "resources": []
+  "resources": [
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C31_Neural_Networks_From_Scratch.ipynb",
+      "language": "English",
+      "use": "Implement a tiny neural network with NumPy and compare training settings. Run locally with Python and NumPy; the exercise does not require a GPU."
+    }
+  ]
 }
