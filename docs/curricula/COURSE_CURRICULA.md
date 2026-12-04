@@ -204,7 +204,7 @@ Level calibration:
 **Assessment:** small integration exercise with mocked/sandbox data, request/response evidence and security checklist. Never require real payment or production credentials.
 
 ### C10 — AI Automation for Business
-**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 16–20 hours  
+**Level:** Beginner · **Current credential:** Badge · **Target effort:** 10–12 hours  
 **Learner outcome:** choose business tasks where AI adds measurable value and combine AI with deterministic automation.
 1. Business problem discovery and baseline measurement.
 2. Workflow mapping and AI suitability.
