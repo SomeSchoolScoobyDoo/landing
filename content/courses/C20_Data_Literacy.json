@@ -1030,6 +1030,17 @@
         ],
         "correct_answer": "The data shows an association; more evidence is needed to establish a cause",
         "explanation": "Careful communication distinguishes observation from causal claims."
+      },
+      {
+        "question": "What should a data story do when the sample is too small to support a broad conclusion?",
+        "options": [
+          "State the limitation and avoid generalising beyond the evidence",
+          "Claim the result applies to everyone",
+          "Hide the sample size",
+          "Replace the data with an estimate without saying so"
+        ],
+        "correct_answer": "State the limitation and avoid generalising beyond the evidence",
+        "explanation": "A data story should communicate the scope and limitations of the evidence."
       }
     ]
   },
