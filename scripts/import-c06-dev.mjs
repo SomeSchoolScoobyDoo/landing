@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
 
 const course = JSON.parse(await readFile("content/courses/C06_AI_Branding_and_Design.json", "utf8"));
@@ -41,6 +41,7 @@ const scenarioQuestions = [
 ];
 for (const [question, options, correct_answer, explanation] of scenarioQuestions) finalQuestions.push({question,options,correct_answer,explanation});
 course.final_assessment.questions = finalQuestions.slice(0,30);
+await writeFile("content/courses/C06_AI_Branding_and_Design.json", JSON.stringify(course, null, 2) + "\\n");
 await must(Promise.resolve({data:true,error:null}), "Validate course structure");
 if (course.modules.length !== 8 || course.modules.reduce((n,m)=>n+m.lessons.length,0) !== 24) throw new Error("Unexpected C06 module/lesson count.");
 for (const [mi, mod] of course.modules.entries()) for (const lesson of mod.lessons) {
