@@ -32,9 +32,10 @@ export default async function OrganizationUnitPage({
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) redirect("/login");
 
-  const { data, error } = await supabase.rpc("get_organization_unit_roster", {
-    p_unit_id: unitId,
-  });
+  const [{ data, error }, { data: workspaceData }] = await Promise.all([
+    supabase.rpc("get_organization_unit_roster", { p_unit_id: unitId }),
+    supabase.rpc("get_organization_workspace", { p_organization_id: organizationId }),
+  ]);
   if (error || !data?.unit || data.organization?.id !== organizationId) notFound();
   const roster = data as RosterData;
   const members = Array.isArray(roster.members) ? roster.members : [];
@@ -95,7 +96,7 @@ export default async function OrganizationUnitPage({
 
         <section className="workspace-section workspace-admin-tools">
           <div><p className="eyebrow">GROW THIS {unitLabel.toUpperCase()}</p><h2>Invite {memberLabel}.</h2><p>New members will join this exact {unitLabel}, not just the wider organisation. Links can be email-restricted, limited and revoked.</p></div>
-          <CreateInviteForm organizationId={organizationId} organizationType={roster.organization.organization_type} units={[{ id: roster.unit.id, name: roster.unit.name, unit_type: roster.unit.unit_type }]} />
+          <CreateInviteForm organizationId={organizationId} organizationType={roster.organization.organization_type} units={[{ id: roster.unit.id, name: roster.unit.name, unit_type: roster.unit.unit_type }]} allowUnitAdmin={workspaceData?.is_org_admin === true} />
         </section>
         <div className="workspace-footer-actions"><Link href={`/workspace/${organizationId}`}>← Back to workspace</Link><Link href="/dashboard">Learner dashboard</Link></div>
       </section>
