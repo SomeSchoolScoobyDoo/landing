@@ -102,6 +102,7 @@ export default async function OrganizationWorkspacePage({
           <div className="workspace-banner workspace-banner-warning">
             <strong>Verification is still required.</strong>
             <span>Your workspace is {workspace.organization.status} and verification is {workspace.organization.verification_status}. You can prepare classes and teams now. Invitation links will only be accepted after the workspace is verified and activated.</span>
+            {isAdmin && <Link href={`/workspace/${organizationId}/verification`}>Complete workspace verification →</Link>}
           </div>
         ) : null}
 
