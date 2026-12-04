@@ -60,7 +60,7 @@
             "passing_score_percentage": 70,
             "questions": [
               {
-                "question": "A team is working on \"Secrets and Environment Configuration\". Which action best supports the intended outcome?",
+                "question": "A team is working on \"DevOps, DevSecOps and Shared Ownership\". Which action best supports the intended outcome?",
                 "options": [
                   null,
                   null,
@@ -68,7 +68,7 @@
                   null
                 ],
                 "correct_answer": "",
-                "explanation": "The lesson teaches a controlled, evidence-based way to separate preview and production configuration and restrict access to secrets.."
+                "explanation": "The lesson teaches a controlled, evidence-based way to map the people, code, pipeline and deployment controls that protect one release.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
@@ -128,13 +128,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Threat Modelling a Small Application\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to list assets, users, external services and trust boundaries before selecting controls.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Map security responsibilities and control points across a delivery lifecycle.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
       }
     },
     {
@@ -186,7 +243,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Code Review and Static Analysis\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to use peer review and static checks to inspect input handling, permissions and error paths.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         },
         {
@@ -233,13 +313,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Dependencies and Secret Hygiene\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to track dependencies, review advisories and keep credentials in managed secret storage.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Reduce code, dependency and secret risks before changes enter a release.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
       }
     },
     {
@@ -291,7 +428,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Build a Secure CI Workflow\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to order tests, linting and security checks so failures are visible before release.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         },
         {
@@ -338,7 +498,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Branch Protection and Release Gates\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to require review and passing checks for sensitive branches and document emergency exceptions.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         }
       ],
@@ -346,7 +529,7 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Map security responsibilities and control points across a delivery lifecycle.\"?",
+            "question": "Which approach best achieves \"Add repeatable security and quality checks to a continuous integration workflow.\"?",
             "options": [
               null,
               null,
@@ -430,7 +613,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Container and Image Hygiene\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to use maintained base images, scan dependencies and avoid running services with unnecessary privileges.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         },
         {
@@ -477,13 +683,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Secrets and Environment Configuration\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to separate preview and production configuration and restrict access to secrets.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Deploy software with bounded permissions and predictable configuration.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
       }
     },
     {
@@ -535,7 +798,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Triage Vulnerability Findings\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to validate the finding, assess exposure and impact, assign an owner and track remediation.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         },
         {
@@ -589,13 +875,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Measure and Improve the Pipeline\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to track useful indicators and turn repeated failures into improvements to tests or controls.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Triage findings and use operational evidence to improve security over time.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
       }
     }
   ],
