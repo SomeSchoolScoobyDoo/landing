@@ -93,7 +93,7 @@ Level calibration:
 ## Category 1: AI Foundations
 
 ### C01 — Introduction to Artificial Intelligence
-**Level:** Beginner · **Current credential:** Badge · **Target effort:** 8–10 hours  
+**Level:** Beginner · **Current credential:** Badge · **Target effort:** 10–12 hours  
 **Learner outcome:** explain major AI approaches, choose a proportionate tool and evaluate a use case.
 1. AI, algorithms, data and computing systems.
 2. Traditional programming, machine learning and learning types.
