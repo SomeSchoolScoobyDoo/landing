@@ -62,23 +62,23 @@
               {
                 "question": "A team is working on \"Write Measurable Learning Outcomes\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Write observable learning outcomes using clear action verbs and a realistic success condition.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Write observable learning outcomes using clear action verbs and a realistic success condition.",
                 "explanation": "The lesson teaches a controlled way to write observable learning outcomes using clear action verbs and a realistic success condition.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -135,23 +135,23 @@
               {
                 "question": "A team is working on \"Build a Lesson Sequence and Activities\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check.",
                 "explanation": "The lesson teaches a controlled way to plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -160,41 +160,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Use learning outcomes to plan a coherent lesson with useful AI assistance.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -250,23 +216,23 @@
               {
                 "question": "A team is working on \"Create Multiple Explanations and Examples\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Generate varied examples and explanations, then check that they preserve the same core concept."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Generate varied examples and explanations, then check that they preserve the same core concept.",
                 "explanation": "The lesson teaches a controlled way to generate varied examples and explanations, then check that they preserve the same core concept.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -320,23 +286,23 @@
               {
                 "question": "A team is working on \"Accessible Formats and Learning Support\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Review readability, structure, captions, contrast and alternative ways to participate.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Review readability, structure, captions, contrast and alternative ways to participate.",
                 "explanation": "The lesson teaches a controlled way to review readability, structure, captions, contrast and alternative ways to participate.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -345,41 +311,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Adapt learning materials without lowering the intended learning outcome.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -435,23 +367,23 @@
               {
                 "question": "A team is working on \"Draft Questions and Assessment Tasks\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.",
                 "explanation": "The lesson teaches a controlled way to create varied questions aligned to outcomes and review each for clarity, fairness and answerability.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -505,23 +437,23 @@
               {
                 "question": "A team is working on \"Use Rubrics and Feedback Responsibly\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Use a rubric to describe performance and provide a clear next step without allowing AI to make unsupported judgements.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use a rubric to describe performance and provide a clear next step without allowing AI to make unsupported judgements.",
                 "explanation": "The lesson teaches a controlled way to use a rubric to describe performance and provide a clear next step without allowing ai to make unsupported judgements.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -532,36 +464,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Create fair assessments and feedback that align with the learning outcomes.\"?",
+            "question": "Which approach best achieves \"Use learning outcomes to plan a coherent lesson with useful AI assistance.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the outcome, follow the module workflow and verify it with evidence.",
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module workflow and verify it with evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "Which artifact provides the strongest evidence of success?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A screenshot without inputs or context.",
+              "A confident summary with no reproducible result.",
+              "A tool log that does not show whether the outcome is correct.",
+              "A working deliverable plus a short test record mapped to acceptance criteria."
             ],
-            "correct_answer": "",
+            "correct_answer": "A working deliverable plus a short test record mapped to acceptance criteria.",
             "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
           },
           {
             "question": "Which shortcut creates the greatest risk?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a realistic edge case.",
+              "Keeping a short decision log.",
+              "Treating an unverified tool or AI output as fact.",
+              "Recording assumptions before work begins."
             ],
-            "correct_answer": "",
+            "correct_answer": "Treating an unverified tool or AI output as fact.",
             "explanation": "Verification is essential when tools can produce plausible but incorrect results."
           }
         ]
@@ -620,23 +552,23 @@
               {
                 "question": "A team is working on \"Privacy, Consent and Age-Appropriate Use\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Avoid uploading identifiable learner data and use approved tools and age-appropriate settings.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Avoid uploading identifiable learner data and use approved tools and age-appropriate settings.",
                 "explanation": "The lesson teaches a controlled way to avoid uploading identifiable learner data and use approved tools and age-appropriate settings.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -697,23 +629,23 @@
               {
                 "question": "A team is working on \"Verify Content and Preserve Learner Agency\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Verify claims against trusted sources and design tasks that require learner reasoning and reflection.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Verify claims against trusted sources and design tasks that require learner reasoning and reflection.",
                 "explanation": "The lesson teaches a controlled way to verify claims against trusted sources and design tasks that require learner reasoning and reflection.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               }
             ]
@@ -722,41 +654,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Set clear rules for privacy, fairness, source checking and learner agency.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -766,89 +664,89 @@
       {
         "question": "A project must use learning outcomes to plan a coherent lesson with useful ai assistance.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Write observable learning outcomes using clear action verbs and a realistic success condition.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Write observable learning outcomes using clear action verbs and a realistic success condition.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must adapt learning materials without lowering the intended learning outcome.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Review readability, structure, captions, contrast and alternative ways to participate.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Review readability, structure, captions, contrast and alternative ways to participate.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must create fair assessments and feedback that align with the learning outcomes.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must set clear rules for privacy, fairness, source checking and learner agency.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Verify claims against trusted sources and design tasks that require learner reasoning and reflection.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Verify claims against trusted sources and design tasks that require learner reasoning and reflection.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must use learning outcomes to plan a coherent lesson with useful ai assistance.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Write observable learning outcomes using clear action verbs and a realistic success condition.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Write observable learning outcomes using clear action verbs and a realistic success condition.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must adapt learning materials without lowering the intended learning outcome.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Review readability, structure, captions, contrast and alternative ways to participate.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Review readability, structure, captions, contrast and alternative ways to participate.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must create fair assessments and feedback that align with the learning outcomes.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must set clear rules for privacy, fairness, source checking and learner agency.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Verify claims against trusted sources and design tasks that require learner reasoning and reflection.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Verify claims against trusted sources and design tasks that require learner reasoning and reflection.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       }
     ]
