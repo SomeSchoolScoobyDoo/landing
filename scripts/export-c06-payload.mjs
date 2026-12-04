@@ -3,7 +3,7 @@ const p="content/courses/C06_AI_Branding_and_Design.json";
 const c=JSON.parse(await readFile(p,"utf8"));
 for (const m of c.modules) for (const l of m.lessons) {
  const a=l.practical_exercise?.acceptance_criteria;
- if (!Array.isArray(a) || (a.length && a.every(x=>typeof x==="string" && x.length<=1))) {
+ if (!Array.isArray(a) || (a.length>5 && a.filter(x=>typeof x==="string" && x.length<=1).length/a.length>0.8)) {
   l.practical_exercise.acceptance_criteria=[
    "The deliverable meets the stated task and is appropriate for the intended audience.",
    "The learner explains design decisions against the brief and records review evidence.",
