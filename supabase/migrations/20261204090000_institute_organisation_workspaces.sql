@@ -28,7 +28,8 @@ create table if not exists public.organization_units (
   created_by uuid references auth.users(id) on delete set null,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
-  unique (organization_id, unit_type, name)
+  unique (organization_id, unit_type, name),
+  unique (organization_id, id)
 );
 
 create index if not exists organization_units_org_type_status_idx
@@ -72,7 +73,11 @@ create table if not exists public.organization_invites (
   created_by uuid not null references auth.users(id) on delete restrict,
   created_at timestamptz not null default now(),
   constraint organization_invite_expiry_check check (expires_at > created_at),
-  constraint organization_invite_uses_check check (use_count <= max_uses)
+  constraint organization_invite_uses_check check (use_count <= max_uses),
+  constraint organization_invite_org_unit_match
+    foreign key (organization_id, unit_id)
+    references public.organization_units(organization_id, id)
+    on delete cascade
 );
 
 create index if not exists organization_invites_org_created_idx
