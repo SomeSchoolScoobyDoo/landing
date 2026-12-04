@@ -44,7 +44,7 @@ export default async function WorkspaceIndexPage({
           <p>Manage your institute classes or organisation teams, invite people and follow learning progress in one place.</p>
         </div>
 
-        {params.error && <p className="workspace-banner workspace-banner-error" role="alert">We couldn't create that workspace. Check the details and try again.</p>}
+        {params.error && <p className="workspace-banner workspace-banner-error" role="alert">We couldn&apos;t create that workspace. Check the details and try again.</p>}
 
         <section className="workspace-section">
           <div className="workspace-section-heading">
