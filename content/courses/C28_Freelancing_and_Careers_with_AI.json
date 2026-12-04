@@ -1,0 +1,633 @@
+{
+  "course_id": "C28",
+  "title": "Freelancing and Careers with AI",
+  "category": "Category 8: Career and Specialised Tracks",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "16 hours",
+  "description": "A practical course for turning useful skills into clear services and sustainable work. Learners identify a market problem, package an offer, price and scope work, communicate with clients and use AI without compromising quality or confidentiality.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Skills, Market Problems and Positioning",
+      "module_goal": "Match a real skill to a clear buyer problem and a credible service offer.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Map Your Skills to Buyer Problems",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A sellable service connects a capability to a problem someone is willing to solve. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, describe the buyer, the costly problem, the desired result and the evidence that you can deliver it.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for map your skills to buyer problems.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Describe the buyer, the costly problem, the desired result and the evidence that you can deliver it.",
+            "Complete the exercise: List five skills and map each to a buyer problem, a measurable result and one proof point.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Niche",
+              "meaning": "A defined market or problem area."
+            },
+            {
+              "term": "Value proposition",
+              "meaning": "A clear statement of the result a service provides."
+            },
+            {
+              "term": "Buyer",
+              "meaning": "The person or organisation that decides to purchase a service."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a skill-to-problem map",
+            "deliverables": [
+              "A skill-to-problem map with three viable service ideas.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "List five skills and map each to a buyer problem, a measurable result and one proof point. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A skill-to-problem map with three viable service ideas.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Create Portfolio Evidence and Repeatable Systems\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to create a case study from fictional or permission-cleared work and document the process.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Choose a Niche and Write a Positioning Statement",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A clear niche helps buyers understand who the service is for and what outcome to expect. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, choose one buyer group and write a positioning statement that names the problem and result.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for choose a niche and write a positioning statement.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose one buyer group and write a positioning statement that names the problem and result.",
+            "Complete the exercise: Choose one service idea and write three versions of its positioning statement, then select the clearest.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Niche",
+              "meaning": "A defined market or problem area."
+            },
+            {
+              "term": "Value proposition",
+              "meaning": "A clear statement of the result a service provides."
+            },
+            {
+              "term": "Buyer",
+              "meaning": "The person or organisation that decides to purchase a service."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a positioning statement",
+            "deliverables": [
+              "A concise positioning statement and target buyer profile.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Choose one service idea and write three versions of its positioning statement, then select the clearest. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A concise positioning statement and target buyer profile.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Package and Price Services",
+      "module_goal": "Turn a service into a bounded offer with clear deliverables and pricing logic.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Design Service Packages",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A package makes a service easier to buy by defining outputs, timelines and boundaries. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, define a core package with deliverables, timeline, assumptions and exclusions.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for design service packages.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define a core package with deliverables, timeline, assumptions and exclusions.",
+            "Complete the exercise: Create a starter package for one service and specify what the buyer receives and what is out of scope.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Scope",
+              "meaning": "The work included and excluded from an agreement."
+            },
+            {
+              "term": "Deliverable",
+              "meaning": "A tangible output the client receives."
+            },
+            {
+              "term": "Revision boundary",
+              "meaning": "The agreed limit on changes after a draft or delivery."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a service package",
+            "deliverables": [
+              "A service package with a clear deliverables list.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a starter package for one service and specify what the buyer receives and what is out of scope. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A service package with a clear deliverables list.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Estimate Time, Risk and Price",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A sustainable price accounts for delivery time, revisions, tools, risk and business overhead. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, estimate effort by task, include a revision allowance and state the assumptions behind the price.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for estimate time, risk and price.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Estimate effort by task, include a revision allowance and state the assumptions behind the price.",
+            "Complete the exercise: Estimate a fictional project using task hours, costs, risk allowance and a clear payment schedule.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Scope",
+              "meaning": "The work included and excluded from an agreement."
+            },
+            {
+              "term": "Deliverable",
+              "meaning": "A tangible output the client receives."
+            },
+            {
+              "term": "Revision boundary",
+              "meaning": "The agreed limit on changes after a draft or delivery."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a pricing worksheet",
+            "deliverables": [
+              "A pricing worksheet with assumptions and boundaries.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Estimate a fictional project using task hours, costs, risk allowance and a clear payment schedule. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A pricing worksheet with assumptions and boundaries.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Win and Manage Client Work",
+      "module_goal": "Run a clear discovery and proposal process that protects both sides.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Client Discovery and Qualification",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "Discovery helps determine whether the problem, budget, timeline and decision-maker are aligned. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, ask focused questions about the goal, current process, success measure, constraints and decision process.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for client discovery and qualification.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Ask focused questions about the goal, current process, success measure, constraints and decision process.",
+            "Complete the exercise: Write ten discovery questions for a fictional client and identify red flags that require clarification.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Discovery",
+              "meaning": "A structured conversation to understand the client's goal and constraints."
+            },
+            {
+              "term": "Proposal",
+              "meaning": "A written offer describing work, price, timeline and terms."
+            },
+            {
+              "term": "Change request",
+              "meaning": "A documented request to alter agreed scope."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a discovery script",
+            "deliverables": [
+              "A discovery script and qualification checklist.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Write ten discovery questions for a fictional client and identify red flags that require clarification. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A discovery script and qualification checklist.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Write a Proposal and Manage Scope Changes",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A proposal prevents misunderstandings by recording outcomes, deliverables, exclusions and approval steps. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, write a proposal with scope, milestones, price, responsibilities, revision rules and change control.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for write a proposal and manage scope changes.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Write a proposal with scope, milestones, price, responsibilities, revision rules and change control.",
+            "Complete the exercise: Prepare a one-page proposal for a fictional project and add a sample change request.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Discovery",
+              "meaning": "A structured conversation to understand the client's goal and constraints."
+            },
+            {
+              "term": "Proposal",
+              "meaning": "A written offer describing work, price, timeline and terms."
+            },
+            {
+              "term": "Change request",
+              "meaning": "A documented request to alter agreed scope."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Draft a client proposal",
+            "deliverables": [
+              "A proposal and change request template.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Prepare a one-page proposal for a fictional project and add a sample change request. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A proposal and change request template.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Match a real skill to a clear buyer problem and a credible service offer.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Deliver with AI Responsibly",
+      "module_goal": "Use AI to improve delivery while protecting quality, privacy and client trust.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Build an AI-Assisted Delivery Workflow",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "AI can accelerate drafting and analysis, but the freelancer remains responsible for the final result. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, assign ai bounded tasks, verify outputs and keep a human review step before delivery.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build an ai-assisted delivery workflow.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Assign AI bounded tasks, verify outputs and keep a human review step before delivery.",
+            "Complete the exercise: Map a content or automation service from brief to handover and identify where AI may assist and where human review is required.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Quality assurance",
+              "meaning": "Checks that confirm a deliverable meets agreed requirements."
+            },
+            {
+              "term": "Confidentiality",
+              "meaning": "Protecting information that should not be shared."
+            },
+            {
+              "term": "Portfolio proof",
+              "meaning": "Evidence that demonstrates the quality and outcome of past work."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a delivery workflow",
+            "deliverables": [
+              "An AI-assisted workflow with quality gates.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Map a content or automation service from brief to handover and identify where AI may assist and where human review is required. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An AI-assisted workflow with quality gates.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Create Portfolio Evidence and Repeatable Systems",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A portfolio should show the problem, process, result and limitations without exposing client information. This matters because freelancing and careers with ai work has to be useful, reviewable and safe for the people who rely on it. In practice, create a case study from fictional or permission-cleared work and document the process.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for create portfolio evidence and repeatable systems.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Create a case study from fictional or permission-cleared work and document the process.",
+            "Complete the exercise: Write a short case study with context, deliverable, measurable outcome and lessons learned.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Quality assurance",
+              "meaning": "Checks that confirm a deliverable meets agreed requirements."
+            },
+            {
+              "term": "Confidentiality",
+              "meaning": "Protecting information that should not be shared."
+            },
+            {
+              "term": "Portfolio proof",
+              "meaning": "Evidence that demonstrates the quality and outcome of past work."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Freelance Service Starter Pack",
+            "deliverables": [
+              "Service offer, scope and exclusions, sample work, simple pricing assumptions, client onboarding checklist and delivery timeline."
+            ],
+            "instructions": "Choose one service, define a realistic client outcome, scope and delivery process, and prepare a sample portfolio item without buying leads or subscriptions.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Service offer, scope and exclusions, sample work, simple pricing assumptions, client onboarding checklist and delivery timeline.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must match a real skill to a clear buyer problem and a credible service offer.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must turn a service into a bounded offer with clear deliverables and pricing logic.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must run a clear discovery and proposal process that protects both sides.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must use ai to improve delivery while protecting quality, privacy and client trust.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must match a real skill to a clear buyer problem and a credible service offer.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must turn a service into a bounded offer with clear deliverables and pricing logic.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must run a clear discovery and proposal process that protects both sides.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must use ai to improve delivery while protecting quality, privacy and client trust.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Freelance Service Starter Pack. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
