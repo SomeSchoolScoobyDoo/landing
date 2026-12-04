@@ -1,5 +1,5 @@
 import { writeFile, mkdir } from "node:fs/promises";
-const base64 = "iVBORw0KGgoAAAANSUhEUgAAARkAAAFQCAYAAACLRwqzAAAAAXNSR0IArs4c
+const base64 = `iVBORw0KGgoAAAANSUhEUgAAARkAAAFQCAYAAACLRwqzAAAAAXNSR0IArs4c
 6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAEJLSURB
 VHhe7b17nFRXme/9e3Y1d+guCNGB0N0VopNgIDQhzBwhhAbHyQUVyNExhhia
 mWNMMjqQGTU3FTDmMuoZ6MRJ1DlnADXR+PoKRDHqfLSbS+L7Dok0gWgyMaG6
@@ -379,7 +379,7 @@ fvj1RNfRE/EDh9+obz+s3K2OQ68nTL3TCVL16BEpIxI11aNS9RPPS9aMGZWq
 HjOiq+6C85PxMaNS0y6ua6u7YHxSxESIIiIjCEJOqfjb1AqCkFtEZARByCki
 MoIg5BQRGUEQcoqIjCAIOUVERhCEnCIiIwhCThGREQQhp4jICIKQU0RkBEHI
 Kf8X/YfvKiVU6ncAAAAASUVORK5CYII=
-";
+`;
 await mkdir("public/assets", { recursive: true });
-await writeFile("public/assets/kaizora-logo.png", Buffer.from(base64, "base64"));
+await writeFile("public/assets/kaizora-logo.png", Buffer.from(base64.replace(/\s/g, ""), "base64"));
 console.log("Restored the original Kaizora PNG logo.");
