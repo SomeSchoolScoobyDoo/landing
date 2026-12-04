@@ -1,0 +1,794 @@
+{
+  "course_id": "C21",
+  "title": "Python Programming",
+  "category": "Category 5: Data and Programming",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "24 hours",
+  "description": "Build practical Python skills through short programs, data structures, functions, files, errors and APIs. Each module ends with a small task, and the final project combines the concepts into a useful command-line tool.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Python Setup and Core Data Types",
+      "module_goal": "Write small Python programs using clear variables and built-in data types.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Set Up Python and Run Your First Program",
+          "estimated_minutes": 132,
+          "youtube_url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+          "simple_explanation": "A reliable coding environment makes errors easier to reproduce and projects easier to maintain. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, create a project folder, run a python file and record the python version used.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from set up python and run your first program and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Create a project folder, run a Python file and record the Python version used.",
+            "Complete the exercise: Create a folder, a main.py file and a short program that prints a welcome message and the current task.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Variable",
+              "meaning": "A named reference to a value."
+            },
+            {
+              "term": "Type",
+              "meaning": "The kind of value a program is working with."
+            },
+            {
+              "term": "Collection",
+              "meaning": "A structure that holds multiple values."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a starter project",
+            "deliverables": [
+              "A runnable Python project with a short README.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Create a folder, a main.py file and a short program that prints a welcome message and the current task. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A runnable Python project with a short README.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Exceptions, JSON and HTTP Responses\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on external services and files can fail, so programs must validate responses and handle errors. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Exceptions, JSON and HTTP Responses\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Strings, Numbers, Booleans and Collections",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Python types determine which operations are valid and how values should be stored. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, choose strings, numbers, booleans, lists and dictionaries based on the information being represented.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from strings, numbers, booleans and collections and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Choose strings, numbers, booleans, lists and dictionaries based on the information being represented.",
+            "Complete the exercise: Represent three fictional service requests using dictionaries inside a list and print selected fields.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Variable",
+              "meaning": "A named reference to a value."
+            },
+            {
+              "term": "Type",
+              "meaning": "The kind of value a program is working with."
+            },
+            {
+              "term": "Collection",
+              "meaning": "A structure that holds multiple values."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Model a small record set",
+            "deliverables": [
+              "A small data model with correctly chosen types.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Represent three fictional service requests using dictionaries inside a list and print selected fields. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A small data model with correctly chosen types.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Control Flow and Functions",
+      "module_goal": "Make programs respond to conditions and reuse logic safely.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Conditions and Loops",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Control flow decides which work happens and how repeated records are processed. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, use clear conditions and loops to handle normal cases, empty inputs and boundary values.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from conditions and loops and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Use clear conditions and loops to handle normal cases, empty inputs and boundary values.",
+            "Complete the exercise: Loop through fictional requests and classify them by priority using explicit conditions.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Conditional",
+              "meaning": "A branch that runs when a condition is true."
+            },
+            {
+              "term": "Loop",
+              "meaning": "A structure that repeats work over a collection or condition."
+            },
+            {
+              "term": "Function",
+              "meaning": "A named block of code that accepts inputs and returns a result."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a request triage loop",
+            "deliverables": [
+              "A script that classifies records and handles unexpected values.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Loop through fictional requests and classify them by priority using explicit conditions. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A script that classifies records and handles unexpected values.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Functions, Parameters and Return Values",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Functions make programs easier to test because each function has a clear responsibility. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, write small functions with meaningful parameters, return values and one responsibility.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from functions, parameters and return values and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Write small functions with meaningful parameters, return values and one responsibility.",
+            "Complete the exercise: Turn repeated calculations from a script into two reusable functions and test them with different inputs.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Conditional",
+              "meaning": "A branch that runs when a condition is true."
+            },
+            {
+              "term": "Loop",
+              "meaning": "A structure that repeats work over a collection or condition."
+            },
+            {
+              "term": "Function",
+              "meaning": "A named block of code that accepts inputs and returns a result."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Refactor repeated logic",
+            "deliverables": [
+              "A small function library with example calls.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Turn repeated calculations from a script into two reusable functions and test them with different inputs. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A small function library with example calls.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Data Structures and Modules",
+      "module_goal": "Organise information and split code into understandable parts.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Lists, Dictionaries and Sets",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "The right collection makes lookup, grouping and duplicate handling simpler. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from lists, dictionaries and sets and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.",
+            "Complete the exercise: Group fictional records by category and count unique identifiers.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Dictionary",
+              "meaning": "A key-value collection for named fields."
+            },
+            {
+              "term": "Module",
+              "meaning": "A Python file that groups reusable code."
+            },
+            {
+              "term": "Comprehension",
+              "meaning": "A concise expression for building a collection from an iterable."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Summarise a record collection",
+            "deliverables": [
+              "A program that groups records and reports unique values.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Group fictional records by category and count unique identifiers. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A program that groups records and reports unique values.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Modules, Imports and Project Structure",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A small project structure separates program entry points from reusable logic. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, move reusable functions into a module and import them without creating circular dependencies.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from modules, imports and project structure and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Move reusable functions into a module and import them without creating circular dependencies.",
+            "Complete the exercise: Separate data loading, calculations and output formatting into three files.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Dictionary",
+              "meaning": "A key-value collection for named fields."
+            },
+            {
+              "term": "Module",
+              "meaning": "A Python file that groups reusable code."
+            },
+            {
+              "term": "Comprehension",
+              "meaning": "A concise expression for building a collection from an iterable."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Split a script into modules",
+            "deliverables": [
+              "A small multi-file Python project.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Separate data loading, calculations and output formatting into three files. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A small multi-file Python project.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Write small Python programs using clear variables and built-in data types.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Files, Errors and APIs",
+      "module_goal": "Work with external data while handling failures clearly.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Read and Write Files Safely",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "File handling needs predictable paths, encoding and error handling. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, use context managers to read and write files and handle missing or malformed input.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from read and write files safely and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Use context managers to read and write files and handle missing or malformed input.",
+            "Complete the exercise: Read a fictional CSV or text file and produce a short summary without changing the source file.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Exception",
+              "meaning": "An event that interrupts normal program execution."
+            },
+            {
+              "term": "JSON",
+              "meaning": "A text format for structured data exchange."
+            },
+            {
+              "term": "API",
+              "meaning": "An interface that lets software request or send information."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a file summary tool",
+            "deliverables": [
+              "A file-processing script with a clear error message for missing files.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Read a fictional CSV or text file and produce a short summary without changing the source file. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A file-processing script with a clear error message for missing files.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Write a function that validates a record.",
+              "Process a list of synthetic records.",
+              "Separate valid and invalid records.",
+              "Calculate a summary and export a JSON file.",
+              "Add tests for missing and malformed values."
+            ],
+            "title": "Python Data and Functions Lab",
+            "checks": [
+              {
+                "key": "valid_records",
+                "expected": 2
+              },
+              {
+                "key": "invalid_records",
+                "expected": 2
+              },
+              {
+                "key": "json_export_created",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Practise functions, validation, dictionaries and file output in a free notebook. The exercise uses fictional records only.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import json\nrecords=[{'id':1,'name':'Ada','score':82},{'id':2,'name':'Bola','score':91},{'id':3,'name':'Chidi','score':None},{'id':4,'name':'','score':70}]\ndef valid(row):\n    return bool(row.get('name')) and isinstance(row.get('score'),(int,float)) and 0<=row['score']<=100\naccepted=[r for r in records if valid(r)]\nrejected=[r for r in records if not valid(r)]\nsummary={'count':len(accepted),'average':sum(r['score'] for r in accepted)/len(accepted)}\nwith open('summary.json','w') as f: json.dump(summary,f,indent=2)\nevidence={'valid_records':len(accepted),'invalid_records':len(rejected),'json_export_created':True}\nprint(summary,evidence)\nassert evidence=={'valid_records':2,'invalid_records':2,'json_export_created':True}"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Exceptions, JSON and HTTP Responses",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "External services and files can fail, so programs must validate responses and handle errors. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, parse json, check response status and catch expected exceptions without hiding failures.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from exceptions, json and http responses and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Parse JSON, check response status and catch expected exceptions without hiding failures.",
+            "Complete the exercise: Use a saved sample API response to extract fields and handle a missing field or invalid JSON.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Exception",
+              "meaning": "An event that interrupts normal program execution."
+            },
+            {
+              "term": "JSON",
+              "meaning": "A text format for structured data exchange."
+            },
+            {
+              "term": "API",
+              "meaning": "An interface that lets software request or send information."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Process a JSON response",
+            "deliverables": [
+              "A robust JSON-processing function with tests.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Use a saved sample API response to extract fields and handle a missing field or invalid JSON. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A robust JSON-processing function with tests.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Build and Test a Python Tool",
+      "module_goal": "Combine Python fundamentals into a small, documented and testable application.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Plan a Small Command-Line Utility",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A useful program starts with a clear user task, input format and expected output. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, write a small specification with inputs, outputs, errors and test cases before coding.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from plan a small command-line utility and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Write a small specification with inputs, outputs, errors and test cases before coding.",
+            "Complete the exercise: Plan a tool that reads a file of tasks and reports counts by status.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Test case",
+              "meaning": "An input and expected result used to check behaviour."
+            },
+            {
+              "term": "Assertion",
+              "meaning": "A check that a condition is true."
+            },
+            {
+              "term": "CLI",
+              "meaning": "A command-line interface for interacting with a program."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a command-line tool",
+            "deliverables": [
+              "A short specification with input and output examples.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Plan a tool that reads a file of tasks and reports counts by status. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A short specification with input and output examples.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Implement, Test and Document the Utility",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A working program needs repeatable tests and instructions that another person can follow. This matters because python programming work has to be understandable, testable and useful outside the lesson. In practice, implement the tool, test normal and invalid inputs and document how to run it.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from implement, test and document the utility and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Implement the tool, test normal and invalid inputs and document how to run it.",
+            "Complete the exercise: Build the task-summary tool and test empty, malformed and normal files.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Test case",
+              "meaning": "An input and expected result used to check behaviour."
+            },
+            {
+              "term": "Assertion",
+              "meaning": "A check that a condition is true."
+            },
+            {
+              "term": "CLI",
+              "meaning": "A command-line interface for interacting with a program."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Useful Python Utility",
+            "deliverables": [
+              "Source code, sample input/output, automated tests, error handling and README."
+            ],
+            "instructions": "Write a small command-line or notebook utility that reads a file, validates records and produces a useful summary.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Source code, sample input/output, automated tests, error handling and README.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Load the supplied fictional transaction records.",
+              "Write a function that returns total amount, record count and unique identifiers.",
+              "Test the function with the supplied records.",
+              "Run the final verification cell to submit the evidence."
+            ],
+            "title": "Python Data Processing Notebook",
+            "checks": [
+              {
+                "key": "total",
+                "expected": 390
+              },
+              {
+                "key": "count",
+                "expected": 4
+              },
+              {
+                "key": "unique_ids",
+                "expected": 4
+              }
+            ],
+            "enabled": true,
+            "description": "Use a free Colab notebook to process a small fictional dataset, write a reusable function and verify the output. A local Python alternative is included in the lesson.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "transactions = [\n    {\"id\": \"T1\", \"amount\": 120},\n    {\"id\": \"T2\", \"amount\": 80},\n    {\"id\": \"T3\", \"amount\": 150},\n    {\"id\": \"T4\", \"amount\": 40},\n]\n# TODO: write a function named summarize(records).\n# It must return a dictionary with total, count and unique_ids.\ndef summarize(records):\n    total = sum(row[\"amount\"] for row in records)\n    count = len(records)\n    unique_ids = len({row[\"id\"] for row in records})\n    return {\"total\": total, \"count\": count, \"unique_ids\": unique_ids}\n\nresult = summarize(transactions)\nevidence = result\nprint(result)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A real project needs to write small python programs using clear variables and built-in data types.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to make programs respond to conditions and reuse logic safely.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to organise information and split code into understandable parts.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to work with external data while handling failures clearly.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to combine python fundamentals into a small, documented and testable application.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to write small python programs using clear variables and built-in data types.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to make programs respond to conditions and reuse logic safely.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to organise information and split code into understandable parts.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Useful Python Utility. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
