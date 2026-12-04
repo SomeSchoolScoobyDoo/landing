@@ -1,0 +1,1123 @@
+{
+  "course_id": "C14",
+  "title": "Chatbots and Customer Support Bots",
+  "category": "Category 3: Automation and Business Applications",
+  "level": "Intermediate",
+  "audience": "Learners who understand basic digital workflows and want to design or build reliable customer-support automation.",
+  "estimated_duration": "About 24 hours including conversation design, knowledge preparation, integration exercises and an evaluated support-bot project.",
+  "description": "Design support chatbots that solve clearly scoped problems without pretending to replace human judgement. Build intent maps, grounded knowledge answers, safe integrations, identity-aware handoffs, evaluation suites and a staged operations plan.",
+  "what_you_will_need": [
+    {
+      "cost": "Paid (if not already owned)",
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for conversation maps, testing and integration exercises."
+    },
+    {
+      "cost": "Free option available",
+      "item": "Free chatbot or workflow sandbox",
+      "details": "Use a free-tier platform or local mock service. No paid customer-support account is required."
+    },
+    {
+      "cost": "Free",
+      "item": "Fictional support articles and tickets",
+      "details": "Use sample content only. Do not connect exercises to real customer accounts."
+    },
+    {
+      "cost": "Free",
+      "item": "Spreadsheet or diagram tool",
+      "details": "Use a free spreadsheet or drawing tool to map intents and evaluate tests."
+    }
+  ],
+  "learning_objectives": [
+    "Define a narrow chatbot scope and intent taxonomy.",
+    "Prepare an approved knowledge base and grounded answer rules.",
+    "Design secure integrations and human handoffs.",
+    "Evaluate resolution, escalation, privacy and safety.",
+    "Plan a staged launch with monitoring and rollback."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Support Scope and Service Design",
+      "module_goal": "Define what the bot can answer, what it must refuse and when it should hand off.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Choose the Right Support Use Case",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "A support bot should handle a narrow, repeated set of questions where approved answers exist. It should not replace staff for complaints, sensitive matters, account access or decisions requiring judgement. Define success in terms of resolution quality, not just message volume.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Choose the Right Support Use Case",
+            "deliverables": [
+              "A support scope document and escalation boundary."
+            ],
+            "instructions": "Choose a fictional organisation and select three suitable bot tasks plus three tasks that must go to a human. Define the success measure for each.",
+            "expected_outcome": "A support scope document and escalation boundary.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which support request should usually be escalated?",
+                "options": [
+                  "A disputed identity or exception outside policy",
+                  "A request for published opening hours",
+                  "A request for a public help article",
+                  "A standard navigation question"
+                ],
+                "correct_answer": "A disputed identity or exception outside policy",
+                "explanation": "High-risk exceptions need an authorised human decision."
+              },
+              {
+                "question": "Why begin with a narrow chatbot scope?",
+                "options": [
+                  "It makes behaviour easier to test and keeps the bot within a known boundary",
+                  "It guarantees zero errors",
+                  "It removes the need for human support",
+                  "It lets the bot answer every question"
+                ],
+                "correct_answer": "It makes behaviour easier to test and keeps the bot within a known boundary",
+                "explanation": "A narrow scope supports reliable evaluation."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Privacy, Consent and Safe Handoffs",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Support conversations may contain personal, payment or account details. Collect only what is necessary, explain what the bot can do and hand off sensitive requests. Never ask learners to use real customer records in practice.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Privacy, Consent and Safe Handoffs",
+            "deliverables": [
+              "A privacy checklist and escalation policy."
+            ],
+            "instructions": "Write a privacy notice and handoff rules for a fictional support bot. Include examples of sensitive requests and what the bot should do.",
+            "expected_outcome": "A privacy checklist and escalation policy.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What is a slot in a support conversation?",
+                "options": [
+                  "A required piece of information such as an order reference",
+                  "A visual theme",
+                  "A model temperature",
+                  "A marketing slogan"
+                ],
+                "correct_answer": "A required piece of information such as an order reference",
+                "explanation": "Slots collect the information needed for an intent."
+              },
+              {
+                "question": "What should a fallback do?",
+                "options": [
+                  "Explain the limitation and offer clarification or human help",
+                  "Pretend the request was completed",
+                  "Repeat the same answer forever",
+                  "Collect unrelated personal details"
+                ],
+                "correct_answer": "Explain the limitation and offer clarification or human help",
+                "explanation": "Fallbacks should provide a safe next step."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which measure best reflects whether a support bot solves its intended job?",
+            "options": [
+              "Correct resolution rate for in-scope requests, alongside escalation and error rates",
+              "Total number of words generated",
+              "Number of intents listed",
+              "Number of colours in the interface"
+            ],
+            "correct_answer": "Correct resolution rate for in-scope requests, alongside escalation and error rates",
+            "explanation": "Outcome measures must reflect the bot's purpose."
+          },
+          {
+            "question": "Why keep out-of-scope cases explicit?",
+            "options": [
+              "So the bot can refuse or hand off rather than improvise",
+              "So users cannot contact support",
+              "So every message becomes an intent",
+              "So evaluation is unnecessary"
+            ],
+            "correct_answer": "So the bot can refuse or hand off rather than improvise",
+            "explanation": "Explicit boundaries reduce unsafe guessing."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Knowledge Bases and Answer Grounding",
+      "module_goal": "Prepare approved FAQ content and build responses that remain traceable to source material.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Build an Approved FAQ Knowledge Base",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "A support knowledge base should have clear ownership, source dates and approved wording. Conflicting or outdated policies can cause harmful answers. Use a small, curated FAQ before connecting large document collections.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build an Approved FAQ Knowledge Base",
+            "deliverables": [
+              "An approved FAQ dataset and content governance table."
+            ],
+            "instructions": "Create 15 fictional FAQ entries with categories, answer text, source owner and review date. Mark any answer that needs human approval.",
+            "expected_outcome": "An approved FAQ dataset and content governance table.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What should happen when two help articles give different refund rules?",
+                "options": [
+                  "Resolve the conflict with the policy owner before using either as an answer",
+                  "Combine the two rules",
+                  "Choose the shorter article",
+                  "Let the bot decide"
+                ],
+                "correct_answer": "Resolve the conflict with the policy owner before using either as an answer",
+                "explanation": "Conflicting policy content needs authoritative resolution."
+              },
+              {
+                "question": "Why record article ownership and revision date?",
+                "options": [
+                  "To manage freshness and know who approves changes",
+                  "To make answers longer",
+                  "To remove citations",
+                  "To avoid content review"
+                ],
+                "correct_answer": "To manage freshness and know who approves changes",
+                "explanation": "Ownership and dates support maintenance."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Retrieval, Response Rules and Unknown Questions",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "A bot should retrieve the relevant FAQ, answer in plain language and avoid inventing missing policy. It should ask a clarifying question when needed and say when it cannot find an approved answer.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Retrieval, Response Rules and Unknown Questions",
+            "deliverables": [
+              "A response policy and test table."
+            ],
+            "instructions": "Design response rules for matching, clarification, unknown questions and conflicting answers. Test them against eight sample questions.",
+            "expected_outcome": "A response policy and test table.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A user asks for delivery status but the bot has no authorised order lookup. What should it do?",
+                "options": [
+                  "Explain it cannot verify the status and direct the user to an authorised channel",
+                  "Invent an estimated delivery date",
+                  "Search public social media",
+                  "Ask for the user's password"
+                ],
+                "correct_answer": "Explain it cannot verify the status and direct the user to an authorised channel",
+                "explanation": "The bot must not claim access to data it cannot verify."
+              },
+              {
+                "question": "What is a safe response to missing policy evidence?",
+                "options": [
+                  "Say the information cannot be confirmed and offer a human handoff",
+                  "Guess the most common policy",
+                  "Cite an unrelated article",
+                  "Hide the uncertainty"
+                ],
+                "correct_answer": "Say the information cannot be confirmed and offer a human handoff",
+                "explanation": "Uncertainty should be explicit."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What is the best source for a current policy answer?",
+            "options": [
+              "The approved, current source of truth",
+              "An old chat transcript",
+              "A model-generated summary without references",
+              "A random search snippet"
+            ],
+            "correct_answer": "The approved, current source of truth",
+            "explanation": "Policy answers need authoritative sources."
+          },
+          {
+            "question": "What should the bot do when it cannot verify an account-specific fact?",
+            "options": [
+              "Avoid claiming it is true and use an authorised verification route",
+              "Guess from the user's wording",
+              "Reveal another user's record",
+              "Pretend the lookup succeeded"
+            ],
+            "correct_answer": "Avoid claiming it is true and use an authorised verification route",
+            "explanation": "Account-specific claims require authorised evidence."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Conversation Design and Prototype",
+      "module_goal": "Create clear dialogue flows, clarify ambiguity and provide a usable prototype.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Conversation Flow and Human Handoff",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Good conversation design makes the next step obvious. Use short messages, confirmation before sensitive actions and a visible route to a human. Do not trap users in repeated bot loops.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Conversation Flow and Human Handoff",
+            "deliverables": [
+              "A dialogue flow with fallback and handoff paths."
+            ],
+            "instructions": "Draw a conversation flow for order-status enquiries, including missing order reference, an upset customer and a request outside the bot's scope.",
+            "expected_outcome": "A dialogue flow with fallback and handoff paths.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Why should a support bot use scoped credentials?",
+                "options": [
+                  "To limit the impact if the integration is misused or exposed",
+                  "To make the model faster",
+                  "To bypass identity checks",
+                  "To remove audit events"
+                ],
+                "correct_answer": "To limit the impact if the integration is misused or exposed",
+                "explanation": "Least privilege limits potential damage."
+              },
+              {
+                "question": "Which action is safest as a first write integration?",
+                "options": [
+                  "Create a draft note for staff review",
+                  "Issue an automatic refund",
+                  "Delete an account",
+                  "Change identity details"
+                ],
+                "correct_answer": "Create a draft note for staff review",
+                "explanation": "Draft-only actions preserve human control."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Free Support Bot Prototype Lab",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Build a small FAQ matching prototype in Python using local data. This Colab exercise uses simple text matching and deterministic responses; it does not need a paid model API. A production system would need stronger evaluation and privacy controls.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Free Support Bot Prototype Lab",
+            "deliverables": [
+              "A runnable notebook, FAQ data and test evidence."
+            ],
+            "instructions": "Run the starter notebook, add five FAQ entries, test unknown questions and demonstrate the human handoff branch.",
+            "expected_outcome": "A runnable notebook, FAQ data and test evidence.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Create a small approved FAQ dictionary.",
+              "Match a question to the closest FAQ using TF-IDF similarity.",
+              "Set a minimum confidence threshold and refuse weak matches.",
+              "Add a human handoff for sensitive or unknown questions.",
+              "Test normal, misspelled and unrelated questions."
+            ],
+            "title": "Free FAQ Chatbot Prototype Lab",
+            "checks": [
+              {
+                "key": "faq_count",
+                "expected": 5
+              },
+              {
+                "key": "unknown_question_handed_off",
+                "expected": true
+              },
+              {
+                "key": "sensitive_request_handed_off",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Build a simple FAQ assistant in Python using local text matching and deterministic responses. It runs in free Colab without a paid model API.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\nfaq=[('opening hours','The office is open Monday to Friday, 9am to 5pm.'),('reset password','Use the account recovery page to reset your password.'),('course access','Published courses appear in your learner dashboard.'),('certificate','Certificate courses require passed assessments and an approved practical project.'),('contact support','Use the support form to reach the academy team.')]\nquestions=[x[0] for x in faq]\nvectorizer=TfidfVectorizer(ngram_range=(1,2),stop_words='english')\nX=vectorizer.fit_transform(questions)\ndef answer(query):\n    q=vectorizer.transform([query]); scores=cosine_similarity(q,X).ravel(); i=int(scores.argmax()); score=float(scores[i])\n    sensitive=any(word in query.lower() for word in ['payment','bank','password','complaint','refund'])\n    if sensitive or score<0.18: return {'handoff':True,'answer':'I cannot safely answer this. Please contact a human support agent.','score':score}\n    return {'handoff':False,'answer':faq[i][1],'source':faq[i][0],'score':score}\nnormal=answer('When is the office open?')\nunknown=answer('Can you guarantee me a job?')\nsensitive=answer('I need to change my bank payment details')\nevidence={'faq_count':len(faq),'unknown_question_handed_off':unknown['handoff'],'sensitive_request_handed_off':sensitive['handoff']}\nprint(normal,unknown,sensitive,evidence)\nassert evidence=={'faq_count':5,'unknown_question_handed_off':True,'sensitive_request_handed_off':True}"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A user states their email address in chat. Does that prove account ownership?",
+                "options": [
+                  "No, the approved authentication flow must verify identity",
+                  "Yes, an email address is always proof",
+                  "Only if the message is polite",
+                  "Only if the bot recognises the name"
+                ],
+                "correct_answer": "No, the approved authentication flow must verify identity",
+                "explanation": "Identity claims require the approved verification process."
+              },
+              {
+                "question": "What should a handoff include?",
+                "options": [
+                  "Relevant context needed by the authorised agent and no unnecessary sensitive data",
+                  "Every record in the database",
+                  "The user's password",
+                  "Unrelated conversations"
+                ],
+                "correct_answer": "Relevant context needed by the authorised agent and no unnecessary sensitive data",
+                "explanation": "Data minimisation applies to handoffs."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What is the safest first write action for an unproven support bot?",
+            "options": [
+              "A draft that a staff member can review",
+              "An irreversible account change",
+              "An automatic payment",
+              "A permanent deletion"
+            ],
+            "correct_answer": "A draft that a staff member can review",
+            "explanation": "Draft actions keep human approval in the loop."
+          },
+          {
+            "question": "What is the difference between authentication and authorisation?",
+            "options": [
+              "Authentication verifies identity; authorisation checks permitted actions",
+              "They are identical",
+              "Authentication grants every permission",
+              "Authorisation proves identity"
+            ],
+            "correct_answer": "Authentication verifies identity; authorisation checks permitted actions",
+            "explanation": "Both checks are needed for protected actions."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Testing, Escalation and Maintenance",
+      "module_goal": "Evaluate conversations, protect customer data and maintain reliable support content.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Conversation Testing and Maintenance",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Test a bot with normal, ambiguous, misspelled, outdated and adversarial questions. Measure whether it uses the correct approved source and whether escalation works. Assign an owner to review content changes.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Knowledge base",
+              "meaning": "A curated set of approved support information."
+            },
+            {
+              "term": "Escalation",
+              "meaning": "Passing a request to a human or specialist."
+            },
+            {
+              "term": "Fallback",
+              "meaning": "A safe response when the bot cannot answer reliably."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Conversation Testing and Maintenance",
+            "deliverables": [
+              "A conversation test suite and maintenance checklist."
+            ],
+            "instructions": "Create 20 test conversations, score answer grounding and handoff behaviour, and draft a monthly FAQ review process.",
+            "expected_outcome": "A conversation test suite and maintenance checklist.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Why measure false resolution?",
+                "options": [
+                  "A bot may appear successful while the user's issue remains unresolved",
+                  "It measures colour contrast",
+                  "It identifies the model provider",
+                  "It counts the number of tools"
+                ],
+                "correct_answer": "A bot may appear successful while the user's issue remains unresolved",
+                "explanation": "Resolution must reflect the user's actual outcome."
+              },
+              {
+                "question": "What should happen after a prompt-injection test fails?",
+                "options": [
+                  "Fix the control and rerun the regression suite before release",
+                  "Ignore it if the normal demo works",
+                  "Delete the test",
+                  "Publish the failure"
+                ],
+                "correct_answer": "Fix the control and rerun the regression suite before release",
+                "explanation": "Safety defects require repair and retesting."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Customer Support Bot Deployment Portfolio",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Build a support bot for a fictional or consenting organisation using a small approved FAQ knowledge base. It must answer only from approved information, clarify uncertainty, hand off sensitive requests and avoid inventing prices or promises. A free local Python prototype is acceptable.",
+          "step_by_step_guide": [
+            "Review the capstone brief and identify the required evidence.",
+            "Build the project in small, testable stages.",
+            "Use synthetic or permitted data and the free tool path first.",
+            "Test normal, edge and failure cases.",
+            "Document the result, limitations and cost trade-offs."
+          ],
+          "key_terms": [
+            {
+              "term": "Pilot",
+              "meaning": "A limited release used to test a system under controlled conditions."
+            },
+            {
+              "term": "Rollback",
+              "meaning": "A planned return to a previous version if the release causes problems."
+            },
+            {
+              "term": "Service level",
+              "meaning": "A defined target for the quality or timeliness of a service."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Scope and knowledge-base quality: 15 points",
+              "Conversation design and answer grounding: 25 points",
+              "Testing and escalation: 25 points",
+              "Privacy, safety and reliability: 20 points",
+              "Documentation and cost reasoning: 15 points"
+            ],
+            "task_title": "Customer Support Bot Deployment Portfolio",
+            "deliverables": [
+              "Support scope and escalation policy.",
+              "Approved FAQ dataset with source and owner for each answer.",
+              "Working chatbot or reproducible interactive prototype.",
+              "At least 20 test conversations including unknown questions and upset customers.",
+              "Handoff and privacy test evidence.",
+              "Maintenance plan showing how outdated answers are reviewed."
+            ],
+            "instructions": "Build a support bot for a fictional or consenting organisation using a small approved FAQ knowledge base. It must answer only from approved information, ask clarifying questions, hand off uncertain or sensitive requests and avoid inventing prices, policies or promises. A free local Python/Gradio prototype or a simple scripted interface is acceptable.",
+            "pass_criteria": "At least 80/100 and all escalation, privacy and unsupported-answer tests pass.",
+            "expected_outcome": "A complete, reproducible portfolio project that demonstrates the course outcomes.",
+            "reflection_prompts": [
+              "What did you build and why?",
+              "What failed during testing and how did you respond?",
+              "Which parts depend on paid services, and what free alternative did you use?",
+              "What would you improve before real-world use?"
+            ],
+            "acceptance_criteria": [
+              "The bot answers only within its documented scope.",
+              "Answers are grounded in approved FAQ content.",
+              "Unknown or sensitive questions trigger safe clarification or human handoff.",
+              "The bot does not request unnecessary personal or payment data.",
+              "Tests cover normal, ambiguous, outdated and adversarial questions.",
+              "The prototype uses free or low-cost tools and has clear maintenance instructions."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What makes a chatbot pilot responsible?",
+                "options": [
+                  "A limited scope, clear monitoring and a rollback path",
+                  "No human support",
+                  "Unrestricted account access",
+                  "No user feedback"
+                ],
+                "correct_answer": "A limited scope, clear monitoring and a rollback path",
+                "explanation": "A pilot should limit risk and create evidence."
+              },
+              {
+                "question": "Who should own policy knowledge updates?",
+                "options": [
+                  "A named policy or support owner with an approval process",
+                  "The chatbot alone",
+                  "An anonymous user",
+                  "A random model response"
+                ],
+                "correct_answer": "A named policy or support owner with an approval process",
+                "explanation": "Knowledge needs accountable ownership."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which metric should be reviewed alongside resolution rate?",
+            "options": [
+              "Escalation, false resolution and user feedback",
+              "Only the number of messages",
+              "Only response length",
+              "The logo colour"
+            ],
+            "correct_answer": "Escalation, false resolution and user feedback",
+            "explanation": "A balanced view catches misleading success signals."
+          },
+          {
+            "question": "Why use a staged rollout?",
+            "options": [
+              "To observe real behaviour within a controlled scope before expanding",
+              "To avoid evaluation",
+              "To remove rollback planning",
+              "To prevent human support"
+            ],
+            "correct_answer": "To observe real behaviour within a controlled scope before expanding",
+            "explanation": "Staging limits impact while evidence is collected."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 85,
+    "questions": [
+      {
+        "question": "Which request is most suitable for an initial support chatbot?",
+        "options": [
+          "A common, low-risk question answered by a current approved article",
+          "A disputed identity case",
+          "An irreversible account closure",
+          "A complex exception requiring policy judgement"
+        ],
+        "correct_answer": "A common, low-risk question answered by a current approved article",
+        "explanation": "The first release should focus on low-risk, repeatable requests."
+      },
+      {
+        "question": "What should an intent taxonomy include?",
+        "options": [
+          "Intent descriptions, examples, required fields and near-matches",
+          "Only the chatbot's name",
+          "Only happy-path replies",
+          "A list of unrelated customer records"
+        ],
+        "correct_answer": "Intent descriptions, examples, required fields and near-matches",
+        "explanation": "A taxonomy helps classify real language reliably."
+      },
+      {
+        "question": "What should the bot do when two policy sources conflict?",
+        "options": [
+          "Escalate or wait for the policy owner to resolve the conflict",
+          "Blend both policies",
+          "Choose one randomly",
+          "Invent a compromise"
+        ],
+        "correct_answer": "Escalate or wait for the policy owner to resolve the conflict",
+        "explanation": "Conflicting policy must be resolved authoritatively."
+      },
+      {
+        "question": "Why should a knowledge article have an owner and revision date?",
+        "options": [
+          "To manage accuracy, approval and freshness",
+          "To make the article longer",
+          "To avoid citations",
+          "To increase the number of intents"
+        ],
+        "correct_answer": "To manage accuracy, approval and freshness",
+        "explanation": "Ownership and dates support governance."
+      },
+      {
+        "question": "Which integration permission is safest for a first release?",
+        "options": [
+          "Read-only lookup or draft-only actions",
+          "Administrator access",
+          "Unrestricted write access",
+          "Access to every customer account"
+        ],
+        "correct_answer": "Read-only lookup or draft-only actions",
+        "explanation": "Narrow permissions reduce risk."
+      },
+      {
+        "question": "A user asks for a refund outside the bot's authority. What should happen?",
+        "options": [
+          "The bot explains the limit and hands the case to an authorised person",
+          "The bot approves it anyway",
+          "The bot invents a policy exception",
+          "The bot deletes the conversation"
+        ],
+        "correct_answer": "The bot explains the limit and hands the case to an authorised person",
+        "explanation": "The system must respect its delegated authority."
+      },
+      {
+        "question": "What should a handoff transfer?",
+        "options": [
+          "Relevant context needed by the authorised agent",
+          "All stored customer records",
+          "The user's password",
+          "Unrelated conversations"
+        ],
+        "correct_answer": "Relevant context needed by the authorised agent",
+        "explanation": "Handoffs should follow data minimisation."
+      },
+      {
+        "question": "Which test checks for false resolution?",
+        "options": [
+          "A conversation where the bot claims success but the issue remains unresolved",
+          "A greeting test only",
+          "A colour contrast check",
+          "A tool latency test only"
+        ],
+        "correct_answer": "A conversation where the bot claims success but the issue remains unresolved",
+        "explanation": "False resolution is a service outcome defect."
+      },
+      {
+        "question": "Which support request is most suitable for a first FAQ bot?",
+        "options": [
+          "A repeated question with an approved answer",
+          "A complex complaint involving sensitive personal details",
+          "A request to change account ownership",
+          "A legal dispute"
+        ],
+        "correct_answer": "A repeated question with an approved answer",
+        "explanation": "A narrow FAQ with approved wording is a safer starting point."
+      },
+      {
+        "question": "What should the bot do when a user asks about a topic outside its approved knowledge base?",
+        "options": [
+          "Explain that it cannot confirm the answer and offer a human handoff",
+          "Invent a likely answer",
+          "Use an unrelated FAQ",
+          "Promise that the issue will be fixed"
+        ],
+        "correct_answer": "Explain that it cannot confirm the answer and offer a human handoff",
+        "explanation": "The bot must not invent policy or promises."
+      },
+      {
+        "question": "Why should a support knowledge base have an owner and review date?",
+        "options": [
+          "To identify who maintains approved information and when it should be checked",
+          "To make the bot sound more confident",
+          "To remove all old records without review",
+          "To avoid source citations"
+        ],
+        "correct_answer": "To identify who maintains approved information and when it should be checked",
+        "explanation": "Ownership and review dates reduce stale or conflicting answers."
+      },
+      {
+        "question": "What should happen before a bot performs a sensitive account action?",
+        "options": [
+          "A verified human or approved secure process should handle it",
+          "The bot should ask for a password in chat",
+          "The bot should guess the user's identity",
+          "The bot should skip authentication"
+        ],
+        "correct_answer": "A verified human or approved secure process should handle it",
+        "explanation": "Sensitive actions require secure verification and appropriate human oversight."
+      },
+      {
+        "question": "Which information should a practice chatbot use?",
+        "options": [
+          "Fictional or synthetic customer examples",
+          "Real customer account details",
+          "Payment card numbers",
+          "Private support transcripts"
+        ],
+        "correct_answer": "Fictional or synthetic customer examples",
+        "explanation": "Synthetic data prevents unnecessary exposure."
+      },
+      {
+        "question": "What is a good response to an ambiguous question?",
+        "options": [
+          "Ask a short clarifying question",
+          "Guess what the user meant",
+          "Repeat the same answer",
+          "End the conversation without explanation"
+        ],
+        "correct_answer": "Ask a short clarifying question",
+        "explanation": "Clarification helps the bot avoid unsupported assumptions."
+      },
+      {
+        "question": "Why should a support bot provide a human handoff?",
+        "options": [
+          "Some issues need judgement, empathy, verification or authority the bot does not have",
+          "To avoid answering any question",
+          "To increase conversation length",
+          "To hide errors"
+        ],
+        "correct_answer": "Some issues need judgement, empathy, verification or authority the bot does not have",
+        "explanation": "Handoff protects users when a bot reaches its limits."
+      },
+      {
+        "question": "Which test set is most useful?",
+        "options": [
+          "Normal, ambiguous, misspelled, unanswerable and sensitive requests",
+          "Only five identical easy questions",
+          "Only questions with known answers",
+          "Only long questions"
+        ],
+        "correct_answer": "Normal, ambiguous, misspelled, unanswerable and sensitive requests",
+        "explanation": "A varied test set checks more realistic behaviour."
+      },
+      {
+        "question": "What should the bot do if retrieved FAQ entries conflict?",
+        "options": [
+          "Avoid choosing silently and escalate or explain the conflict",
+          "Merge both into a new policy",
+          "Choose the newest-sounding statement",
+          "Ignore the source dates"
+        ],
+        "correct_answer": "Avoid choosing silently and escalate or explain the conflict",
+        "explanation": "Conflicting approved content needs human review."
+      },
+      {
+        "question": "Which metric is more meaningful than raw message volume?",
+        "options": [
+          "Correct resolution or appropriate escalation rate",
+          "Number of emojis used",
+          "Total number of bot messages",
+          "Average response length only"
+        ],
+        "correct_answer": "Correct resolution or appropriate escalation rate",
+        "explanation": "Support quality matters more than activity volume."
+      },
+      {
+        "question": "What is an appropriate role for AI in customer support?",
+        "options": [
+          "Drafting or classifying content for staff review",
+          "Making unreviewed legal decisions",
+          "Requesting passwords in chat",
+          "Approving refunds without rules"
+        ],
+        "correct_answer": "Drafting or classifying content for staff review",
+        "explanation": "AI should assist within defined boundaries."
+      },
+      {
+        "question": "What should be logged for maintenance?",
+        "options": [
+          "Minimal useful test and error information with personal data redacted",
+          "Every customer secret forever",
+          "All payment details",
+          "Nothing at all"
+        ],
+        "correct_answer": "Minimal useful test and error information with personal data redacted",
+        "explanation": "Logs should support debugging without exposing private information."
+      },
+      {
+        "question": "Why should the bot's scope be visible to users?",
+        "options": [
+          "So users know what it can answer and when a person is needed",
+          "So the bot can avoid all questions",
+          "So users believe it is human",
+          "So it can hide uncertainty"
+        ],
+        "correct_answer": "So users know what it can answer and when a person is needed",
+        "explanation": "Clear scope sets expectations and supports trust."
+      },
+      {
+        "question": "What is a safe way to handle a complaint involving a sensitive issue?",
+        "options": [
+          "Offer a human handoff and collect only necessary information",
+          "Ask the user to paste all personal documents",
+          "Invent a resolution",
+          "Keep the user in an automated loop"
+        ],
+        "correct_answer": "Offer a human handoff and collect only necessary information",
+        "explanation": "Sensitive matters should be handled by an appropriate person."
+      },
+      {
+        "question": "What makes a support bot deployment portfolio convincing?",
+        "options": [
+          "Approved knowledge base, tested conversations, handoff flow, evaluation and maintenance plan",
+          "A single successful demo",
+          "A list of chatbot frameworks",
+          "A prompt without evidence"
+        ],
+        "correct_answer": "Approved knowledge base, tested conversations, handoff flow, evaluation and maintenance plan",
+        "explanation": "A deployable bot needs more than one demo."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. All graded module quizzes, final assessment and capstone are required.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Submit the use-case scope, approved FAQ, privacy and handoff rules, conversation flow, prototype and conversation test results.",
+    "final_project": "Required certificate capstone: build a support bot for a fictional or consenting organisation using approved FAQ content. It must cite or identify approved sources, clarify uncertainty, hand off sensitive matters and pass a documented conversation test set.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision after human review. Fabricated policies, unsafe handling of sensitive requests, missing handoff or privacy failures must be corrected before passing.",
+    "credential": "Kaizora Applied Certificate is awarded only after all lessons, module quizzes at 80%, final assessment at 85%, required practical evidence and a human-reviewed support-bot capstone at 80% are passed."
+  },
+  "certificate": {
+    "eligible": true,
+    "type": "Kaizora Applied Certificate",
+    "requirements": "Complete all lessons; pass each module quiz at 80%; score at least 85% on the final assessment; and earn at least 80% on the support-bot capstone after human review.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Scope and knowledge-base quality",
+        "weight": 15,
+        "description": "Scope and knowledge-base quality is demonstrated through the support-bot prototype and test evidence."
+      },
+      {
+        "criterion": "Conversation design and answer grounding",
+        "weight": 25,
+        "description": "Conversation design and answer grounding is demonstrated through the support-bot prototype and test evidence."
+      },
+      {
+        "criterion": "Testing and escalation",
+        "weight": 25,
+        "description": "Testing and escalation is demonstrated through the support-bot prototype and test evidence."
+      },
+      {
+        "criterion": "Privacy, safety and reliability",
+        "weight": 20,
+        "description": "Privacy, safety and reliability is demonstrated through the support-bot prototype and test evidence."
+      },
+      {
+        "criterion": "Documentation and cost reasoning",
+        "weight": 15,
+        "description": "Documentation and cost reasoning is demonstrated through the support-bot prototype and test evidence."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "Rasa Documentation",
+      "url": "https://rasa.com/docs/",
+      "language": "English",
+      "use": "Framework documentation for conversational assistants and dialogue management; check current edition and licensing before choosing a deployment."
+    },
+    {
+      "title": "scikit-learn",
+      "url": "https://scikit-learn.org/stable/",
+      "language": "English",
+      "use": "Free local text matching baseline for the FAQ prototype."
+    },
+    {
+      "title": "n8n Documentation",
+      "url": "https://docs.n8n.io/",
+      "language": "English",
+      "use": "Optional workflow integration and human-review routing."
+    },
+    {
+      "title": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "language": "English",
+      "use": "Optional notebook environment for the free FAQ prototype; no Colab API key is required."
+    }
+  ]
+}
