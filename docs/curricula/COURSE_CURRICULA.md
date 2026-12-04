@@ -225,7 +225,7 @@ Level calibration:
 **Assessment:** scenario-based management pack using fictional data; no advanced mathematics required.
 
 ### C12 — Building AI Agents
-**Level:** Advanced · **Current credential:** Certificate · **Target effort:** 30–36 hours  
+**Level:** Advanced · **Current credential:** Certificate · **Target effort:** 42 hours  
 **Learner outcome:** engineer bounded agents with tools, state, evaluation and controls.
 1. Agent architectures, loops, tools and task boundaries.
 2. Tool schemas, validation and permission design.
