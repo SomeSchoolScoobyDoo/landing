@@ -434,7 +434,6 @@
           "lesson_number": "4.1",
           "lesson_title": "Explore ArtCraft: Photo, Vector, Layout and Office Work",
           "estimated_minutes": 45,
-          "youtube_url": "https://getartcraft.com/",
           "simple_explanation": "ArtCraft's Crafting Apps include specialised tools for image editing, vector illustration, documents, spreadsheets, presentations and page layout. Examples include PhotoCraft, VectorCraft, WordCraft, GridCraft, DeckCraft and DesignCraft. These tools can reduce software licence costs, but individual apps may be early-stage and feature coverage can change. Keep original files, test exports and use commercial or established alternatives when reliability or compatibility matters.",
           "step_by_step_guide": [
             "Review the ArtCraft app list and identify which app matches each task.",
@@ -1163,13 +1162,6 @@
       "url": "https://www.gimp.org/",
       "language": "Multiple",
       "use": "Established free and open-source raster image editor alternative."
-    },
-    {
-      "title": "Tech in Yoruba",
-      "url": "https://techinyoruba.com/",
-      "language": "Yoruba",
-      "subtitles": "English subtitles on many lessons",
-      "use": "Optional language-support library for AI and digital technology concepts."
     }
   ]
 }
