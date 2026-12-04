@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { createHash } from "node:crypto";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { Brand } from "@/components/brand";
 import { createClient } from "@/lib/supabase/server";
 import { acceptOrganizationInviteAction } from "@/app/workspace/actions";
@@ -29,7 +29,7 @@ export default async function JoinWorkspacePage({
 }) {
   const { token } = await params;
   const query = await searchParams;
-  if (!TOKEN_PATTERN.test(token)) notFoundRedirect();
+  if (!TOKEN_PATTERN.test(token)) notFound();
 
   const tokenHash = createHash("sha256").update(token, "utf8").digest("hex");
   const supabase = await createClient();
@@ -37,7 +37,7 @@ export default async function JoinWorkspacePage({
     supabase.rpc("preview_organization_invite", { p_token_hash: tokenHash }),
     supabase.auth.getUser(),
   ]);
-  if (error || !invite) notFoundRedirect();
+  if (error || !invite) notFound();
 
   const details = invite as InvitePreview;
   const user = auth.user;
@@ -95,8 +95,4 @@ export default async function JoinWorkspacePage({
       </section>
     </main>
   );
-}
-
-function notFoundRedirect(): never {
-  redirect("/join/invalid");
 }
