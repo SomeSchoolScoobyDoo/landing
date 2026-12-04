@@ -129,7 +129,7 @@ Level calibration:
 **Assessment:** evidence-backed dossier, reproducible workflow, source audit and final exam. Optional Colab notebook only for structured text/data analysis, not required for general research tasks.
 
 ### C04 — Responsible AI and AI Safety
-**Level:** Beginner · **Current credential:** Badge · **Target effort:** 8–10 hours  
+**Level:** Beginner · **Current credential:** Badge · **Target effort:** 14–16 hours  
 **Learner outcome:** identify common AI risks and apply practical safeguards.
 1. Responsible AI principles and system limitations.
 2. Hallucinations, uncertainty and verification.
