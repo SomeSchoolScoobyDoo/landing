@@ -95,6 +95,36 @@ export function CreateInviteForm({
   );
 }
 
+export function CreateGeneralAdminInviteForm({
+  organizationId,
+  organizationType,
+}: {
+  organizationId: string;
+  organizationType: "school" | "corporation";
+}) {
+  const [state, action, pending] = useActionState(createOrganizationInviteAction, initialState);
+  const role = organizationType === "school" ? "school_admin" : "corporate_admin";
+  return (
+    <form action={action} className="workspace-form">
+      <input type="hidden" name="organizationId" value={organizationId} />
+      <input type="hidden" name="unitId" value="" />
+      <input type="hidden" name="inviteRole" value={role} />
+      <label>Administrator email (optional)<input name="invitedEmail" type="email" maxLength={254} placeholder="colleague@example.com" /></label>
+      <label>Link expires<select name="expiryDays" defaultValue="7"><option value="1">1 day</option><option value="7">7 days</option><option value="14">14 days</option><option value="30">30 days</option></select></label>
+      <button type="submit" disabled={pending}>{pending ? "Creating link…" : "Invite another general administrator"}</button>
+      <p className="workspace-help">This is a one-use invitation. The recipient receives the same general administrator permissions as you.</p>
+      <ActionFeedback state={state} />
+      {state.inviteUrl && (
+        <div className="workspace-created-link">
+          <label htmlFor="new-admin-invite-link">General administrator invitation</label>
+          <input id="new-admin-invite-link" value={state.inviteUrl} readOnly onFocus={(event) => event.currentTarget.select()} />
+          <button type="button" onClick={() => navigator.clipboard?.writeText(state.inviteUrl ?? "")}>Copy link</button>
+        </div>
+      )}
+    </form>
+  );
+}
+
 export function InviteList({
   organizationId,
   invites,
