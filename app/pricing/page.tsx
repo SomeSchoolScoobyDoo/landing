@@ -46,7 +46,7 @@ const plans = [
     price: "Let's talk",
     period: "tailored agreement",
     description: "For large institutions and organisations with specific needs.",
-    limit: "500+ members",
+    limit: "More than 500 members",
     features: ["Custom member and group limits", "Custom administrator structure", "Dedicated onboarding", "Integration and reporting requirements", "Procurement and invoicing support", "Service and support arrangements"],
     action: "Discuss a custom plan",
     href: "mailto:kaizoraacademy@gmail.com?subject=Kaizora%20Custom%20workspace%20plan",
@@ -90,7 +90,7 @@ export default function PricingPage() {
           <article><strong>Upgrade when you need it</strong><p>Start on Free. Move to Basic or Premium when you need more groups, member capacity or administrator seats.</p></article>
           <article><strong>Certificates stay separate</strong><p>Course access and learning progress are separate from any paid certificate or assessment verification fee.</p></article>
         </div>
-        <p className={styles.disclaimer}>Launch pricing proposal for the Nigerian market. Online checkout and automated subscription billing are not connected yet; paid plans are activated after confirmation with Kaizora.</p>
+        <p className={styles.disclaimer}>Member limits include learners, staff and administrator accounts. These are launch pricing proposals for the Nigerian market. Online checkout and automated subscription billing are not connected yet; paid plans are activated after confirmation with Kaizora.</p>
       </section>
 
       <section className={styles.bottomCta}>
