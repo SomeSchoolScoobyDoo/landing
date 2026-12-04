@@ -182,7 +182,7 @@ Level calibration:
 ## Category 3: Automation and Business Applications
 
 ### C08 — Workflow and Business Process Automation
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 22–26 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 25–28 hours  
 **Learner outcome:** map, build, test and document a reliable workflow.
 1. Process discovery, bottlenecks and automation suitability.
 2. Workflow design: triggers, inputs, outputs, conditions and exceptions.
