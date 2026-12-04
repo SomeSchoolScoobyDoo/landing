@@ -619,7 +619,7 @@
           "lesson_number": "3.3",
           "lesson_title": "Protecting Your Privacy and Your Accounts",
           "estimated_minutes": 30,
-          "youtube_url": "https://www.youtube.com/watch?v=yt9pNziBbm0",
+          "youtube_url": "https://www.youtube.com/watch?v=dfAZbuAQxi8",
           "simple_explanation": "When you type something into an AI assistant, you are sending it to a company's computers. Many companies may keep chats for a period and some may use them to improve their tools unless you change the settings. So the golden rule is simple: if you would not shout it in a public place, do not type it into an AI. You can also tighten your settings and keep your accounts safe with strong passwords and two-step verification.",
           "step_by_step_guide": [
             "Step 1: Click the video link. It is a long tutorial. Watch the part that talks about privacy and settings. You can pause and return later.",
@@ -853,5 +853,13 @@
     "type": "Badge of Completion",
     "requirements": "Complete all lessons, pass the module knowledge checks and pass the final readiness assessment. Practical setup exercises are checked against the expected outcome; no professional certificate is issued for this setup course.",
     "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
-  }
+  },
+  "resources": [
+    {
+      "title": "ChatGPT Privacy: What Not to Share and When to Double-Check",
+      "url": "https://www.youtube.com/watch?v=dfAZbuAQxi8",
+      "language": "English",
+      "use": "Official English-language guidance on minimising personal information shared with AI and checking AI outputs."
+    }
+  ]
 }
