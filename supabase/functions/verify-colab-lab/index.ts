@@ -1,6 +1,11 @@
 // This file runs in the Supabase Edge Functions Deno runtime, not in Next.js.
-// @ts-nocheck
+// @ts-expect-error -- Deno resolves npm: imports when deploying the edge function.
 import { createClient } from "npm:@supabase/supabase-js@2";
+
+declare const Deno: {
+  env: { get(name: string): string | undefined };
+  serve(handler: (request: Request) => Promise<Response>): void;
+};
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
