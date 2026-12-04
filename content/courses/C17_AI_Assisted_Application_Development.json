@@ -1,0 +1,738 @@
+{
+  "course_id": "C17",
+  "title": "AI-Assisted Application Development",
+  "category": "Category 4: Software and Development",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "24 hours",
+  "description": "A practical course in building software with AI assistance without surrendering engineering judgement. Learners turn a problem into requirements, plan a small architecture, work in controlled increments, test changes and prepare a safe handover.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Problem Framing and Requirements",
+      "module_goal": "Turn a user problem into a small, testable application brief.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "From Problem Statement to User Story",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A software request becomes useful when it describes a real user, a task and a measurable outcome. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, write user stories that name the user, the task, the value and the observable result.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from from problem statement to user story and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Write user stories that name the user, the task, the value and the observable result.",
+            "Complete the exercise: Choose a fictional service and write three user stories with one acceptance criterion each.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "User story",
+              "meaning": "A concise description of a user goal and why it matters."
+            },
+            {
+              "term": "Acceptance criteria",
+              "meaning": "Observable conditions that show a requirement has been met."
+            },
+            {
+              "term": "Scope",
+              "meaning": "The work included in a release and the work deliberately excluded."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a three-story brief",
+            "deliverables": [
+              "A one-page brief with three testable user stories.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Choose a fictional service and write three user stories with one acceptance criterion each. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A one-page brief with three testable user stories.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Debug with Evidence Instead of Guessing\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on reliable debugging starts with reproduction, isolation and a clear record of what changed. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Debug with Evidence Instead of Guessing\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Scope, Edge Cases and Acceptance Criteria",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A feature is not ready to build until its normal path, failure path and boundaries are clear. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, list normal cases, edge cases, non-goals and acceptance checks before implementation.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from scope, edge cases and acceptance criteria and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: List normal cases, edge cases, non-goals and acceptance checks before implementation.",
+            "Complete the exercise: For one feature, document at least four normal cases, three edge cases and two explicit non-goals.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "User story",
+              "meaning": "A concise description of a user goal and why it matters."
+            },
+            {
+              "term": "Acceptance criteria",
+              "meaning": "Observable conditions that show a requirement has been met."
+            },
+            {
+              "term": "Scope",
+              "meaning": "The work included in a release and the work deliberately excluded."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an acceptance checklist",
+            "deliverables": [
+              "A feature checklist that another developer can test.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "For one feature, document at least four normal cases, three edge cases and two explicit non-goals. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A feature checklist that another developer can test.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Architecture and Technical Planning",
+      "module_goal": "Choose a simple architecture and define how its parts communicate.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Choose a Small, Maintainable Architecture",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Architecture is a set of decisions about components, data, dependencies and boundaries. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, sketch the smallest architecture that satisfies the brief and explain each component's responsibility.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from choose a small, maintainable architecture and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Sketch the smallest architecture that satisfies the brief and explain each component's responsibility.",
+            "Complete the exercise: Create a component diagram for the fictional service and label data ownership and external dependencies.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Component",
+              "meaning": "A bounded part of an application with a clear responsibility."
+            },
+            {
+              "term": "API contract",
+              "meaning": "The agreed request and response shape between software components."
+            },
+            {
+              "term": "Data flow",
+              "meaning": "The path information takes through an application."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Draw an application map",
+            "deliverables": [
+              "A simple architecture map with a short decision note.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Create a component diagram for the fictional service and label data ownership and external dependencies. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A simple architecture map with a short decision note.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Define Data Models and API Contracts",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Clear data shapes prevent front-end and back-end code from making incompatible assumptions. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, define request fields, response fields, validation rules and error states before connecting components.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from define data models and api contracts and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Define request fields, response fields, validation rules and error states before connecting components.",
+            "Complete the exercise: Specify one create and one read endpoint with example requests, success responses and error responses.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Component",
+              "meaning": "A bounded part of an application with a clear responsibility."
+            },
+            {
+              "term": "API contract",
+              "meaning": "The agreed request and response shape between software components."
+            },
+            {
+              "term": "Data flow",
+              "meaning": "The path information takes through an application."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write an API contract",
+            "deliverables": [
+              "An API contract with examples and validation rules.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Specify one create and one read endpoint with example requests, success responses and error responses. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "An API contract with examples and validation rules.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "AI-Assisted Implementation",
+      "module_goal": "Use AI to produce small, reviewable code changes that match the requirements.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Give Coding Tools Useful Context",
+          "estimated_minutes": 132,
+          "youtube_url": "https://www.youtube.com/watch?v=jOGtu3Y2yBQ",
+          "simple_explanation": "AI coding tools work better when they receive the relevant files, constraints, examples and expected behaviour. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, write prompts that include the task, relevant context, constraints, expected output and verification steps.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from give coding tools useful context and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Write prompts that include the task, relevant context, constraints, expected output and verification steps.",
+            "Complete the exercise: Write a prompt for one small feature and identify which files and tests the tool should inspect.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Context window",
+              "meaning": "The instructions and project information available to a model for one task."
+            },
+            {
+              "term": "Diff",
+              "meaning": "A view of the exact changes made to files."
+            },
+            {
+              "term": "Refactor",
+              "meaning": "Restructure code while preserving its intended behaviour."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a coding task prompt",
+            "deliverables": [
+              "A reusable coding prompt with scope and verification instructions.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Write a prompt for one small feature and identify which files and tests the tool should inspect. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A reusable coding prompt with scope and verification instructions.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Review Generated Code Before Accepting It",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Generated code can compile and still be incorrect, insecure or inconsistent with the project. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, review each diff for logic, permissions, data handling, dependencies and unintended file changes.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from review generated code before accepting it and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Review each diff for logic, permissions, data handling, dependencies and unintended file changes.",
+            "Complete the exercise: Review a sample AI-generated change and annotate at least five risks or improvements.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Context window",
+              "meaning": "The instructions and project information available to a model for one task."
+            },
+            {
+              "term": "Diff",
+              "meaning": "A view of the exact changes made to files."
+            },
+            {
+              "term": "Refactor",
+              "meaning": "Restructure code while preserving its intended behaviour."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Perform a code review",
+            "deliverables": [
+              "A review checklist and annotated change summary.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Review a sample AI-generated change and annotate at least five risks or improvements. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A review checklist and annotated change summary.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Turn a user problem into a small, testable application brief.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Testing and Debugging",
+      "module_goal": "Prove that the application behaves correctly in normal and failure conditions.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Build a Practical Test Plan",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Testing should trace directly to user requirements and include failure conditions. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, map each acceptance criterion to a test case with inputs, expected results and a clear pass condition.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from build a practical test plan and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Map each acceptance criterion to a test case with inputs, expected results and a clear pass condition.",
+            "Complete the exercise: Write tests for the feature brief, including invalid input, empty states and permission boundaries.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Unit test",
+              "meaning": "A test of a small function or component in isolation."
+            },
+            {
+              "term": "Integration test",
+              "meaning": "A test that checks connected parts work together."
+            },
+            {
+              "term": "Regression",
+              "meaning": "A defect introduced into behaviour that previously worked."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a test matrix",
+            "deliverables": [
+              "A test matrix linked to acceptance criteria.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Write tests for the feature brief, including invalid input, empty states and permission boundaries. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A test matrix linked to acceptance criteria.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Debug with Evidence Instead of Guessing",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Reliable debugging starts with reproduction, isolation and a clear record of what changed. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, reproduce the issue, inspect logs and state, isolate the cause, then add a regression test.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from debug with evidence instead of guessing and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Reproduce the issue, inspect logs and state, isolate the cause, then add a regression test.",
+            "Complete the exercise: Use a fictional bug report to document reproduction steps, likely cause, fix and regression test.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Unit test",
+              "meaning": "A test of a small function or component in isolation."
+            },
+            {
+              "term": "Integration test",
+              "meaning": "A test that checks connected parts work together."
+            },
+            {
+              "term": "Regression",
+              "meaning": "A defect introduced into behaviour that previously worked."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a debugging report",
+            "deliverables": [
+              "A reproducible bug report and regression test.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Use a fictional bug report to document reproduction steps, likely cause, fix and regression test. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A reproducible bug report and regression test.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Secure Release and Handover",
+      "module_goal": "Prepare an application for review with safe configuration and useful documentation.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Check Security and Configuration",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Applications must protect credentials, user data and privileged actions before deployment. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, keep secrets outside source code and verify authentication, authorization, input validation and error handling.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from check security and configuration and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Keep secrets outside source code and verify authentication, authorization, input validation and error handling.",
+            "Complete the exercise: Review a sample configuration and identify exposed secrets, excessive permissions and missing validation.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Environment variable",
+              "meaning": "A configuration value supplied outside source code."
+            },
+            {
+              "term": "Authentication",
+              "meaning": "A process for verifying a user's identity."
+            },
+            {
+              "term": "Release note",
+              "meaning": "A short record of changes, fixes and known limitations."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Run a pre-release security checklist",
+            "deliverables": [
+              "A pre-release checklist with remediation notes.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Review a sample configuration and identify exposed secrets, excessive permissions and missing validation. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A pre-release checklist with remediation notes.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Deploy, Document and Hand Over",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A release is complete only when another person can run, test and maintain it. This matters because ai-assisted application development work has to be understandable, testable and useful outside the lesson. In practice, document setup, environment variables, deployment steps, known limitations and rollback instructions.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from deploy, document and hand over and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Document setup, environment variables, deployment steps, known limitations and rollback instructions.",
+            "Complete the exercise: Create a concise README and release note for the application you planned.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Environment variable",
+              "meaning": "A configuration value supplied outside source code."
+            },
+            {
+              "term": "Authentication",
+              "meaning": "A process for verifying a user's identity."
+            },
+            {
+              "term": "Release note",
+              "meaning": "A short record of changes, fixes and known limitations."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "AI-Assisted Feature Delivery",
+            "deliverables": [
+              "User story, acceptance criteria, code diff, test results, review notes and a short demo."
+            ],
+            "instructions": "Plan and implement one small feature with an AI coding assistant or manual coding. Review every change and test expected and edge behaviour.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "User story, acceptance criteria, code diff, test results, review notes and a short demo.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A real project needs to turn a user problem into a small, testable application brief.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to choose a simple architecture and define how its parts communicate.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to use ai to produce small, reviewable code changes that match the requirements.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to prove that the application behaves correctly in normal and failure conditions.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to prepare an application for review with safe configuration and useful documentation.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to turn a user problem into a small, testable application brief.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to choose a simple architecture and define how its parts communicate.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to use ai to produce small, reviewable code changes that match the requirements.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: AI-Assisted Feature Delivery. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
