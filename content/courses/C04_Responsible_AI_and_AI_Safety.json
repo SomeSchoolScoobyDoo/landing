@@ -1588,19 +1588,6 @@
   },
   "resources": [
     {
-      "title": "AI Literacy in Yoruba",
-      "url": "https://techinyoruba.com/",
-      "language": "Yoruba",
-      "subtitles": "English subtitles",
-      "use": "Optional language support for everyday AI risks and literacy."
-    },
-    {
-      "title": "Microsoft AI for Beginners: AI Ethics",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "language": "Multiple languages including Nigerian Pidgin",
-      "use": "Optional extension on AI ethics and responsible use."
-    },
-    {
       "title": "AI Fairness 360",
       "url": "https://aif360.res.ibm.com/",
       "language": "English",
