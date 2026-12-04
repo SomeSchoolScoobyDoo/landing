@@ -63,23 +63,23 @@
               {
                 "question": "A team is working on \"Speech-to-Text and Text-to-Speech\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Map the audio input, recognition, application response and speech output stages.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Map the audio input, recognition, application response and speech output stages.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to map the audio input, recognition, application response and speech output stages.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -134,23 +134,23 @@
               {
                 "question": "A team is working on \"Latency, Noise and Recognition Quality\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Measure or estimate latency and identify how noise, interruptions and transcription errors affect usability."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Measure or estimate latency and identify how noise, interruptions and transcription errors affect usability.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to measure or estimate latency and identify how noise, interruptions and transcription errors affect usability.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -159,41 +159,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Explain how speech input and output become a usable interface.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -250,23 +216,23 @@
               {
                 "question": "A team is working on \"Design Natural Conversation Turns\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Design concise prompts, interruption handling and explicit confirmation for important actions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Design concise prompts, interruption handling and explicit confirmation for important actions.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to design concise prompts, interruption handling and explicit confirmation for important actions.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -321,23 +287,23 @@
               {
                 "question": "A team is working on \"Accessibility and User Control\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Provide visible alternatives, repeat controls, clear status and user-controlled interruption.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Provide visible alternatives, repeat controls, clear status and user-controlled interruption.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to provide visible alternatives, repeat controls, clear status and user-controlled interruption.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -346,41 +312,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Design spoken interactions that are clear, accessible and easy to recover.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -437,23 +369,23 @@
               {
                 "question": "A team is working on \"Build a Voice Agent Pipeline\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Define the components, data flow and failure handling for a voice agent.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define the components, data flow and failure handling for a voice agent.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to define the components, data flow and failure handling for a voice agent.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -508,23 +440,23 @@
               {
                 "question": "A team is working on \"Connect Tools with Permission Boundaries\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Define tool schemas, validate parameters and require confirmation for consequential actions.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define tool schemas, validate parameters and require confirmation for consequential actions.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to define tool schemas, validate parameters and require confirmation for consequential actions.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -535,36 +467,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Connect speech, model reasoning and tools with clear boundaries.\"?",
+            "question": "Which approach best achieves \"Explain how speech input and output become a usable interface.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the outcome, follow the module's control steps and verify the evidence.",
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module's control steps and verify the evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "What is the strongest evidence that the work is ready?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A polished result without test evidence.",
+              "An AI-generated summary with no source.",
+              "A successful first run only.",
+              "A reviewable deliverable with documented checks and limitations."
             ],
-            "correct_answer": "",
+            "correct_answer": "A reviewable deliverable with documented checks and limitations.",
             "explanation": "Evidence must show that the work meets the stated goal."
           },
           {
             "question": "Which shortcut should be avoided?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a normal and an edge case.",
+              "Keeping access limited to what is needed.",
+              "Relying on unverified outputs or assumptions.",
+              "Documenting the decision."
             ],
-            "correct_answer": "",
+            "correct_answer": "Relying on unverified outputs or assumptions.",
             "explanation": "Unverified assumptions create avoidable risk."
           }
         ]
@@ -657,23 +589,23 @@
               {
                 "question": "A team is working on \"Privacy, Consent and Data Retention\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Explain recording, retention, deletion and escalation rules before collecting voice data.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Explain recording, retention, deletion and escalation rules before collecting voice data.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to explain recording, retention, deletion and escalation rules before collecting voice data.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -735,23 +667,23 @@
               {
                 "question": "A team is working on \"Evaluate Voice Agent Performance\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Create a test set and score recognition, response quality, interruption handling and escalation.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Create a test set and score recognition, response quality, interruption handling and escalation.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to create a test set and score recognition, response quality, interruption handling and escalation.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -760,41 +692,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Evaluate voice quality and protect user data in deployed systems.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -804,89 +702,89 @@
       {
         "question": "A project must explain how speech input and output become a usable interface.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Map the audio input, recognition, application response and speech output stages.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Map the audio input, recognition, application response and speech output stages.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must design spoken interactions that are clear, accessible and easy to recover.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Provide visible alternatives, repeat controls, clear status and user-controlled interruption.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Provide visible alternatives, repeat controls, clear status and user-controlled interruption.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must connect speech, model reasoning and tools with clear boundaries.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Define the components, data flow and failure handling for a voice agent.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define the components, data flow and failure handling for a voice agent.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must evaluate voice quality and protect user data in deployed systems.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Create a test set and score recognition, response quality, interruption handling and escalation.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Create a test set and score recognition, response quality, interruption handling and escalation.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explain how speech input and output become a usable interface.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Map the audio input, recognition, application response and speech output stages.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Map the audio input, recognition, application response and speech output stages.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must design spoken interactions that are clear, accessible and easy to recover.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Provide visible alternatives, repeat controls, clear status and user-controlled interruption.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Provide visible alternatives, repeat controls, clear status and user-controlled interruption.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must connect speech, model reasoning and tools with clear boundaries.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Define the components, data flow and failure handling for a voice agent.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define the components, data flow and failure handling for a voice agent.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must evaluate voice quality and protect user data in deployed systems.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Create a test set and score recognition, response quality, interruption handling and escalation.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Create a test set and score recognition, response quality, interruption handling and escalation.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       }
     ]
