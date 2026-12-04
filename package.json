@@ -14,7 +14,6 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate:course-content": "node scripts/validate-course-json.mjs"
-    ,"print-migrations": "node scripts/print-migrations.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
