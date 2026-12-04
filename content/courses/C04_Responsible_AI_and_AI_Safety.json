@@ -1,10 +1,10 @@
 {
-  "course_id": "4",
+  "course_id": "C04",
   "title": "Responsible AI and AI Safety",
   "category": "Category 1: AI Foundations",
   "level": "Beginner",
   "audience": "Beginner. Made for anyone who uses or will use AI tools at school, work, business or home. No technical background is needed.",
-  "estimated_duration": "Approximately 22 to 28 hours including case analysis, risk reviews, governance exercises and the final responsible-AI assessment. Plan for 4 to 5 weeks.",
+  "estimated_duration": "Approximately 14 to 16 hours including 15 guided lessons, scenario exercises, module quizzes and a short applied responsible-AI review. Learners can complete it over 2 to 3 weeks.",
   "description": "A practical course in responsible AI and AI safety. Learners assess fairness, privacy, transparency, reliability, misuse and governance risks, then produce a documented risk assessment and remediation plan.",
   "what_you_will_need": [
     {
@@ -1571,20 +1571,20 @@
   },
   "completion_requirements": {
     "complete_all_lessons": true,
-    "lesson_knowledge_checks": "Formative and repeatable; not a substitute for graded assessment.",
-    "module_quiz_passing_score_percentage": 80,
-    "final_assessment_passing_score_percentage": 85,
-    "practical_exercises": "Required. Learners submit the defined evidence for all core practical exercises, not just lesson completion ticks.",
-    "final_project": "Required: submit the course portfolio using the project rubric.",
-    "project_passing_score_percentage": 80,
-    "revision_policy": "One structured revision attempt is available after feedback. Critical accuracy, privacy, safety or integrity issues must be corrected before passing.",
-    "credential": "Certificate eligibility depends on passing every module quiz, the final assessment and the weighted project rubric. Watching lessons alone does not qualify."
+    "lesson_knowledge_checks": "Formative and repeatable; designed to reinforce understanding rather than create unnecessary barriers.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete the guided scenario exercises and submit the short applied responsible-AI review.",
+    "final_project": "Complete a concise Responsible AI Review for one fictional or public AI use case. Identify affected people, risks, evidence needed and practical safeguards. A software build is not required.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision attempt is available after feedback. Any serious privacy, fairness, safety or factual issue must be corrected before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, the final knowledge assessment and the guided responsible-AI review are completed. This course is not currently enabled for the Kaizora Applied Certificate."
   },
   "certificate": {
-    "eligible": true,
-    "type": "Certificate of completion",
-    "requirements": "Complete every lesson; pass every module quiz at 80%; score at least 85% on the final assessment; submit all required practical evidence; and score at least 80% on the course project rubric. Lesson viewing alone does not qualify.",
-    "verification": "Each certificate carries a unique ID that can be independently verified."
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the guided Responsible AI Review with at least 75% on its simple rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
   },
   "resources": [
     {
@@ -1602,7 +1602,7 @@
   ],
   "video_language_policy": "Core teaching remains available in English. Non-English videos are optional language-support resources and must not replace written explanations, practical instructions or assessment criteria. Include Nigerian language resources where a relevant, verifiable lesson exists.",
   "project_rubric": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 75,
     "criteria": [
       {
         "criterion": "Risk identification and context",
@@ -1639,6 +1639,8 @@
         "weight": 10,
         "description": "Produces a practical action plan with owners, priorities and measurable checks."
       }
-    ]
+    ],
+    "title": "Guided Responsible AI Review",
+    "description": "A short applied exercise for a beginner course, not a professional certification capstone."
   }
 }
