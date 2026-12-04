@@ -5,6 +5,7 @@ import { markLessonCompleteAction } from "@/app/learn/actions";
 import { getLessonForLearner } from "@/lib/courses/lessons";
 import { AssessmentQuiz } from "./assessment-quiz";
 import { LearnerNavigation } from "@/components/learner-navigation";
+import { ColabLabLauncher } from "@/components/colab-lab-launcher";
 
 type Props = { params: Promise<{ courseSlug: string; lessonNumber: string }> };
 
@@ -17,6 +18,14 @@ export default async function LessonPage({ params }: Props) {
 
   const lesson = result.lesson;
   const content = lesson.content ?? {};
+  const colabLab = content.colab_lab as {
+    enabled?: boolean;
+    title?: string;
+    description?: string;
+    tasks?: string[];
+    starter_code?: string;
+    submit_code?: string;
+  } | undefined;
 
   return (
     <main className="lesson-page">
@@ -33,6 +42,7 @@ export default async function LessonPage({ params }: Props) {
         {lesson.youtube_url && <section><h2>Video lesson</h2><p><a href={lesson.youtube_url} target="_blank" rel="noreferrer">Watch this lesson on YouTube ↗</a></p></section>}
         {Array.isArray(content.step_by_step_guide) && content.step_by_step_guide.length > 0 && <section><h2>Step-by-step guide</h2><ol>{content.step_by_step_guide.map((step, index) => <li key={index}>{step}</li>)}</ol></section>}
         {Array.isArray(content.key_terms) && content.key_terms.length > 0 && <section><h2>Key terms</h2><dl>{content.key_terms.map((item, index) => <div key={index}><dt>{item.term}</dt><dd>{item.meaning}</dd></div>)}</dl></section>}
+        {colabLab?.enabled === true && <ColabLabLauncher lessonId={lesson.id} lab={colabLab} />}
         {content.practical_exercise && <section><h2>{content.practical_exercise.task_title || "Practical exercise"}</h2><p>{content.practical_exercise.instructions}</p>{content.practical_exercise.expected_outcome && <p><strong>Expected outcome:</strong> {content.practical_exercise.expected_outcome}</p>}</section>}
         {result.resources.length > 0 && (
           <section>
