@@ -156,7 +156,7 @@ Level calibration:
 **Assessment:** campaign rubric at 80%, final exam at 85%, rights and factual checks. Use open/free design and analytics first; paid ad platforms are discussed but not required.
 
 ### C06 — AI Branding and Design
-**Level:** Intermediate · **Current credential:** Badge (database setting) · **Target effort:** 14–18 hours  
+**Level:** Intermediate · **Current credential:** Badge (database setting) · **Target effort:** 20–24 hours  
 **Learner outcome:** create a coherent brand identity using strategy, human design judgement and AI assistance.
 1. Brand foundations: audience, positioning, promise and personality.
 2. Research, moodboards, references and visual direction.
@@ -167,7 +167,7 @@ Level calibration:
 **Assessment:** small brand identity pack and rationale. Include free/open-source design tools and ArtCraft where relevant; Concat is for editing workflows where useful. Current JSON says certificate, but database says badge: align the JSON to badge until credential settings are deliberately changed.
 
 ### C07 — AI-Powered Content Creation and Video Production
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 20–24 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–36 hours  
 **Learner outcome:** deliver a complete, rights-aware content package from brief to export.
 1. Audience, content goals, format, script and shot planning.
 2. Recording fundamentals: framing, lighting, sound and smartphone capture.
