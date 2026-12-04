@@ -82,6 +82,13 @@
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C22_Reproducible_Data_Analysis.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C22_Reproducible_Data_Analysis.ipynb",
+            "objective": "Clean a small dataset, calculate metrics, visualise findings and explain limitations.",
+            "alternative": "Use LibreOffice Calc for cleaning and charting, then submit the same data-quality and findings notes.",
+            "requires_api_key": false
           }
         },
         {
@@ -1006,5 +1013,12 @@
       }
     ]
   },
-  "resources": []
+  "resources": [
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C22_Reproducible_Data_Analysis.ipynb",
+      "language": "English",
+      "use": "Clean a small dataset, calculate metrics, visualise findings and explain limitations. Use LibreOffice Calc for cleaning and charting, then submit the same data-quality and findings notes."
+    }
+  ]
 }
