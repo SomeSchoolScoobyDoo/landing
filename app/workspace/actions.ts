@@ -162,6 +162,34 @@ export async function assignCourseToUnitAction(
   return { message: "Course assigned. Current members have been enrolled, and new members will be enrolled when they join." };
 }
 
+export async function submitOrganizationVerificationAction(formData: FormData) {
+  const organizationId = String(formData.get("organizationId") ?? "");
+  const contactName = String(formData.get("contactName") ?? "").trim();
+  const position = String(formData.get("position") ?? "").trim();
+  const address = String(formData.get("operatingAddress") ?? "").trim();
+  const reason = String(formData.get("reason") ?? "").trim();
+  if (!UUID_PATTERN.test(organizationId)) redirect("/workspace");
+  if (contactName.length < 2 || contactName.length > 120
+    || position.length < 2 || position.length > 120
+    || address.length < 5 || address.length > 500
+    || reason.length < 10 || reason.length > 2000) {
+    redirect(`/workspace/${organizationId}/verification?error=details`);
+  }
+  const { supabase } = await requireUser();
+  const { error } = await supabase.rpc("submit_organization_verification_request", {
+    p_organization_id: organizationId,
+    p_contact_name: contactName,
+    p_applicant_position: position,
+    p_operating_address: address,
+    p_reason: reason,
+    p_requested_call_at: null,
+  });
+  if (error) redirect(`/workspace/${organizationId}/verification?error=submit`);
+  revalidatePath(`/workspace/${organizationId}`);
+  revalidatePath(`/workspace/${organizationId}/verification`);
+  redirect(`/workspace/${organizationId}/verification?submitted=1`);
+}
+
 export async function acceptOrganizationInviteAction(formData: FormData) {
   const token = String(formData.get("token") ?? "");
   if (!TOKEN_PATTERN.test(token)) redirect("/join/invalid");
