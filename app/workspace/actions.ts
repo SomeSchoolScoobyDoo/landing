@@ -202,9 +202,10 @@ export async function acceptOrganizationInviteAction(formData: FormData) {
   }
   revalidatePath("/dashboard");
   revalidatePath("/workspace");
-  if (data.unit_id) {
+  if (data.unit_id && ["class_admin", "team_lead"].includes(String(data.membership_role ?? ""))) {
     redirect(`/workspace/${data.organization_id}/units/${data.unit_id}?joined=1`);
   }
+  if (data.unit_id) redirect("/dashboard?workspace=joined");
   redirect(`/workspace/${data.organization_id}?joined=1`);
 }
 
