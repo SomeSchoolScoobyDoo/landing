@@ -1,0 +1,636 @@
+{
+  "course_id": "C29",
+  "title": "AI for Teachers and Trainers",
+  "category": "Category 8: Career and Specialised Tracks",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "16 hours",
+  "description": "A practical course for educators and trainers who want to use AI to support planning, differentiated materials, assessment and feedback. It emphasises teacher judgement, learner privacy, accessibility, age-appropriate use and verification of AI-generated content.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Lesson Design with AI Support",
+      "module_goal": "Use learning outcomes to plan a coherent lesson with useful AI assistance.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Write Measurable Learning Outcomes",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A lesson plan should start with what learners will demonstrate, not with a tool or activity. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, write observable learning outcomes using clear action verbs and a realistic success condition.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for write measurable learning outcomes.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Write observable learning outcomes using clear action verbs and a realistic success condition.",
+            "Complete the exercise: Turn five vague objectives into measurable outcomes for a fictional lesson.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Learning outcome",
+              "meaning": "A clear statement of what learners should know or do."
+            },
+            {
+              "term": "Scaffolding",
+              "meaning": "Support that helps learners complete a task they cannot yet do alone."
+            },
+            {
+              "term": "Formative check",
+              "meaning": "A short check used to guide teaching while learning is happening."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Rewrite learning outcomes",
+            "deliverables": [
+              "A set of measurable learning outcomes.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Turn five vague objectives into measurable outcomes for a fictional lesson. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A set of measurable learning outcomes.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Verify Content and Preserve Learner Agency\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to verify claims against trusted sources and design tasks that require learner reasoning and reflection.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Build a Lesson Sequence and Activities",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "A useful lesson sequence connects explanation, guided practice, independent work and feedback. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build a lesson sequence and activities.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check.",
+            "Complete the exercise: Create a 45-minute lesson plan with timings, teacher actions, learner actions and a formative check.",
+            "Check the result against the stated criteria and record limitations.",
+            "Draft the lesson handout in LibreOffice Writer and create the teaching slides in LibreOffice Impress.",
+            "Optionally explore ArtCraft WordCraft and DeckCraft, but keep a reliable exported copy because these tools are still in development.",
+            "Check the slides for readability, contrast, source attribution and accessibility before sharing."
+          ],
+          "key_terms": [
+            {
+              "term": "Learning outcome",
+              "meaning": "A clear statement of what learners should know or do."
+            },
+            {
+              "term": "Scaffolding",
+              "meaning": "Support that helps learners complete a task they cannot yet do alone."
+            },
+            {
+              "term": "Formative check",
+              "meaning": "A short check used to guide teaching while learning is happening."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a lesson plan",
+            "deliverables": [
+              "A structured lesson plan with timings.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a 45-minute lesson plan with timings, teacher actions, learner actions and a formative check. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A structured lesson plan with timings.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Differentiate Learning Materials",
+      "module_goal": "Adapt learning materials without lowering the intended learning outcome.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Create Multiple Explanations and Examples",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "Different learners may need different examples while working toward the same learning outcome. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, generate varied examples and explanations, then check that they preserve the same core concept.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for create multiple explanations and examples.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Generate varied examples and explanations, then check that they preserve the same core concept.",
+            "Complete the exercise: Create a plain-language explanation, a worked example and an extension task for one concept.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Differentiation",
+              "meaning": "Adjusting support or format to meet learner needs."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Making learning materials usable by people with varied abilities."
+            },
+            {
+              "term": "Reading level",
+              "meaning": "The complexity of language used in a learning resource."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a differentiated explanation set",
+            "deliverables": [
+              "A three-level learning resource set.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a plain-language explanation, a worked example and an extension task for one concept. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A three-level learning resource set.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Accessible Formats and Learning Support",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "AI can help draft alternate formats, but accessibility needs deliberate checks. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, review readability, structure, captions, contrast and alternative ways to participate.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for accessible formats and learning support.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Review readability, structure, captions, contrast and alternative ways to participate.",
+            "Complete the exercise: Review a fictional worksheet and identify improvements for readability and accessibility.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Differentiation",
+              "meaning": "Adjusting support or format to meet learner needs."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Making learning materials usable by people with varied abilities."
+            },
+            {
+              "term": "Reading level",
+              "meaning": "The complexity of language used in a learning resource."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Audit a learning resource",
+            "deliverables": [
+              "An accessibility review and revised resource.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Review a fictional worksheet and identify improvements for readability and accessibility. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An accessibility review and revised resource.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Assessment and Feedback",
+      "module_goal": "Create fair assessments and feedback that align with the learning outcomes.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Draft Questions and Assessment Tasks",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "Assessment questions should measure the intended skill and avoid ambiguity or irrelevant difficulty. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, create varied questions aligned to outcomes and review each for clarity, fairness and answerability.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for draft questions and assessment tasks.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Create varied questions aligned to outcomes and review each for clarity, fairness and answerability.",
+            "Complete the exercise: Draft five questions at different cognitive levels for one learning outcome and review the distractors.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Rubric",
+              "meaning": "A scoring guide that describes quality at different levels."
+            },
+            {
+              "term": "Validity",
+              "meaning": "Whether an assessment measures the intended learning."
+            },
+            {
+              "term": "Feedback",
+              "meaning": "Information that helps a learner understand their current performance and next step."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build an assessment set",
+            "deliverables": [
+              "A small assessment set with answer explanations.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Draft five questions at different cognitive levels for one learning outcome and review the distractors. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A small assessment set with answer explanations.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Use Rubrics and Feedback Responsibly",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "Feedback is most useful when it is specific, evidence-based and connected to a next action. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, use a rubric to describe performance and provide a clear next step without allowing ai to make unsupported judgements.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for use rubrics and feedback responsibly.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Use a rubric to describe performance and provide a clear next step without allowing AI to make unsupported judgements.",
+            "Complete the exercise: Write a four-level rubric and draft feedback for two fictional learner submissions.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Rubric",
+              "meaning": "A scoring guide that describes quality at different levels."
+            },
+            {
+              "term": "Validity",
+              "meaning": "Whether an assessment measures the intended learning."
+            },
+            {
+              "term": "Feedback",
+              "meaning": "Information that helps a learner understand their current performance and next step."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a feedback rubric",
+            "deliverables": [
+              "A rubric and sample feedback notes.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Write a four-level rubric and draft feedback for two fictional learner submissions. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A rubric and sample feedback notes.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Use learning outcomes to plan a coherent lesson with useful AI assistance.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Responsible Classroom Use",
+      "module_goal": "Set clear rules for privacy, fairness, source checking and learner agency.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Privacy, Consent and Age-Appropriate Use",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "Educational AI use must respect learner privacy, consent and the rules of the institution. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, avoid uploading identifiable learner data and use approved tools and age-appropriate settings.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for privacy, consent and age-appropriate use.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Avoid uploading identifiable learner data and use approved tools and age-appropriate settings.",
+            "Complete the exercise: Draft a one-page policy covering approved tools, data boundaries, disclosure and teacher review.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Data minimisation",
+              "meaning": "Using only the learner information needed for a defined purpose."
+            },
+            {
+              "term": "Bias",
+              "meaning": "A systematic pattern that can produce unfair outcomes."
+            },
+            {
+              "term": "Disclosure",
+              "meaning": "Explaining when and how AI contributed to learning material or work."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a classroom AI policy",
+            "deliverables": [
+              "A classroom AI use policy.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Draft a one-page policy covering approved tools, data boundaries, disclosure and teacher review. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A classroom AI use policy.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Verify Content and Preserve Learner Agency",
+          "estimated_minutes": 105,
+          "youtube_url": "",
+          "simple_explanation": "AI-generated educational content can be inaccurate, biased or too easy for learners to copy without understanding. This matters because ai for teachers and trainers work has to be useful, reviewable and safe for the people who rely on it. In practice, verify claims against trusted sources and design tasks that require learner reasoning and reflection.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for verify content and preserve learner agency.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Verify claims against trusted sources and design tasks that require learner reasoning and reflection.",
+            "Complete the exercise: Audit a fictional AI-generated lesson for factual errors, bias and opportunities for active learning.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Data minimisation",
+              "meaning": "Using only the learner information needed for a defined purpose."
+            },
+            {
+              "term": "Bias",
+              "meaning": "A systematic pattern that can produce unfair outcomes."
+            },
+            {
+              "term": "Disclosure",
+              "meaning": "Explaining when and how AI contributed to learning material or work."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Accessible Lesson Resource Pack",
+            "deliverables": [
+              "Lesson plan, worksheet, assessment rubric, accessible format and teacher verification checklist."
+            ],
+            "instructions": "Create a short lesson plan and learner resource using free tools and fictional learner details. Check accuracy, accessibility and age appropriateness.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Lesson plan, worksheet, assessment rubric, accessible format and teacher verification checklist.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must use learning outcomes to plan a coherent lesson with useful ai assistance.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must adapt learning materials without lowering the intended learning outcome.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must create fair assessments and feedback that align with the learning outcomes.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must set clear rules for privacy, fairness, source checking and learner agency.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must use learning outcomes to plan a coherent lesson with useful ai assistance.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must adapt learning materials without lowering the intended learning outcome.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must create fair assessments and feedback that align with the learning outcomes.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must set clear rules for privacy, fairness, source checking and learner agency.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Accessible Lesson Resource Pack. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
