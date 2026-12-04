@@ -351,7 +351,6 @@
           "lesson_number": "3.2",
           "lesson_title": "Concat, ArtCraft FilmCraft and the Professional Alternatives",
           "estimated_minutes": 45,
-          "youtube_url": "https://github.com/jub0t/concat",
           "simple_explanation": "Concat is a free, open-source, local-first video editor with a multi-track timeline, captions, voice tools, effects and export options. It is in beta, so learners should test it on copies and keep a fallback. ArtCraft's FilmCraft and SoundCraft are other developing tools in the creative suite; check current platform support and maturity. Common alternatives include CapCut, DaVinci Resolve and Adobe Premiere Pro. The right choice depends on hardware, reliability, workflow and licensing, not hype.",
           "step_by_step_guide": [
             "Review Concat's official repository and current system requirements.",
@@ -1165,18 +1164,6 @@
       "url": "https://www.adobe.com/products/premiere.html",
       "language": "Multiple",
       "use": "Common subscription-based professional editing workflow."
-    },
-    {
-      "title": "Hausa video content creation course",
-      "url": "https://creademy.ongraphy.com/s/store",
-      "language": "Hausa",
-      "use": "Optional Hausa-language video creation learning resource; check the course listing and access conditions."
-    },
-    {
-      "title": "Yoruba digital marketing introduction",
-      "url": "https://www.youtube.com/watch?v=Ll58bv64GxI",
-      "language": "Yoruba",
-      "use": "Optional language support for content strategy and digital promotion."
     }
   ]
 }
