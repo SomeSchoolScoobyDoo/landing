@@ -1395,7 +1395,7 @@
           "lesson_number": "6.1",
           "lesson_title": "Understand APIs and Requests",
           "estimated_minutes": 60,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
           "simple_explanation": "An API is a documented way for one application to request information or ask another application to perform an action. An HTTP request usually includes a method, a destination and sometimes headers or a body. A response includes a status code and, often, data. Always use official documentation and a test environment when learning an API.",
           "step_by_step_guide": [
             "Step 1: Choose a public demo API that is intended for learning and read its documentation.",
@@ -1447,7 +1447,7 @@
           "lesson_number": "6.2",
           "lesson_title": "Receive Events with Webhooks",
           "estimated_minutes": 60,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=o6F36xsiuBk",
           "simple_explanation": "A webhook is an address that can receive an event from another application. Instead of repeatedly asking whether something changed, a service can send a request when an event occurs. Webhook URLs should be treated as sensitive. Use test payloads, verify incoming requests where supported and avoid exposing private data in logs.",
           "step_by_step_guide": [
             "Step 1: Create a webhook trigger in a practice workflow and copy its test URL.",
@@ -1651,7 +1651,7 @@
           "lesson_number": "7.1",
           "lesson_title": "Handle Errors and Failed Steps",
           "estimated_minutes": 60,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=OdgrYJS7TEA",
           "simple_explanation": "A reliable workflow expects that services may be unavailable, data may be incomplete and requests may fail. An error handler should record enough information for an authorised person to investigate without exposing secrets or unnecessary personal details. Decide which errors can be retried and which need human attention.",
           "step_by_step_guide": [
             "Step 1: Create a practice workflow with one step that can be made to fail safely.",
@@ -2686,6 +2686,24 @@
       "url": "https://colab.research.google.com/",
       "language": "English",
       "use": "Optional notebook for the data-validation lab. No Colab API key is required."
+    },
+    {
+      "title": "Master API's in n8n | HTTP, Webhooks, Workflows",
+      "url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
+      "language": "English",
+      "use": "English-language walkthrough of HTTP requests, APIs and webhooks in n8n."
+    },
+    {
+      "title": "n8n Webhooks 101 | Secure Them the Right Way",
+      "url": "https://www.youtube.com/watch?v=o6F36xsiuBk",
+      "language": "English",
+      "use": "English-language guide to receiving and securing webhook requests."
+    },
+    {
+      "title": "How to Add Error Handling to Any n8n Workflow",
+      "url": "https://www.youtube.com/watch?v=OdgrYJS7TEA",
+      "language": "English",
+      "use": "English-language demonstration of retries, fallback paths and workflow error alerts."
     }
   ]
 }
