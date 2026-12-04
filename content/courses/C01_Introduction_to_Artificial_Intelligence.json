@@ -1,10 +1,10 @@
 {
-  "course_id": "1",
+  "course_id": "C01",
   "title": "Introduction to Artificial Intelligence",
   "category": "Category 1: AI Foundations",
   "level": "Beginner",
   "audience": "Beginners, students, professionals and curious learners who want a practical understanding of AI before choosing a specialist path.",
-  "estimated_duration": "Approximately 16 to 20 hours including guided exercises, independent project work and assessment. Most learners can complete it over 3 to 4 weeks.",
+  "estimated_duration": "Approximately 10 to 12 hours including lessons, short exercises, quizzes and the guided applied audit. Learners can complete it over 2 to 3 weeks in short sessions.",
   "description": "A practical foundation in artificial intelligence. Learn what AI is, how machine learning and generative systems work, where AI is useful, how to compare open-source and commercial tools, and how to identify risks. Finish with an evidence-based AI use-case audit. No coding or paid subscription is required.",
   "what_you_will_need": [
     "A phone or computer with internet access",
@@ -1205,17 +1205,17 @@
     "lesson_knowledge_checks": "Ungraded formative checks; repeatable and designed to reinforce learning.",
     "module_quiz_passing_score_percentage": 75,
     "final_assessment_passing_score_percentage": 80,
-    "practical_exercises": "Required. Submit the practical evidence for Modules 1 through 5.",
-    "final_project": "Required. Submit the Applied AI Use-Case Audit and Recommendation against the project rubric.",
+    "practical_exercises": "Complete the guided practical exercises in Modules 1 through 5. Submit a short evidence note for the applied audit.",
+    "final_project": "Complete the guided AI Use-Case Audit as a small applied exercise. A working AI build is not required; a justified non-AI recommendation is acceptable.",
     "project_passing_score_percentage": 75,
-    "revision_policy": "One revision attempt is allowed after feedback. Critical factual, privacy or safety issues must be corrected before passing.",
-    "credential": "Certificate of completion is awarded only after all lessons, module quizzes, required exercises, final exam and project rubric are passed."
+    "revision_policy": "One revision attempt is allowed after feedback. Factual, privacy, fairness or safety issues must be corrected before the applied exercise is marked complete.",
+    "credential": "Badge of Completion is awarded after all lessons, module knowledge checks, the final assessment and the guided applied audit are completed. This course is not currently enabled for the Kaizora Applied Certificate."
   },
   "certificate": {
-    "eligible": true,
-    "type": "Certificate of completion",
-    "requirements": "Complete all lessons; score at least 75% on every module quiz; score at least 80% on the final assessment; submit required practical exercises; and earn at least 75% on the applied project rubric. Lesson viewing alone does not qualify.",
-    "verification": "Each certificate carries a unique ID that can be independently verified."
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; achieve at least 75% on module quizzes; score at least 80% on the final knowledge assessment; and complete the guided AI Use-Case Audit with at least 75% on its simple rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
   },
   "project_rubric": {
     "passing_score_percentage": 75,
@@ -1250,7 +1250,9 @@
         "weight": 15,
         "description": "Clear documentation, justified recommendation and explanation of one revision."
       }
-    ]
+    ],
+    "title": "Guided AI Use-Case Audit",
+    "description": "A short applied exercise demonstrating sound beginner judgement. It is not a professional certification capstone."
   },
   "resources": [
     {
