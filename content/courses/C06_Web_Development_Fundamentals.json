@@ -1,0 +1,752 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop or desktop computer",
+      "details": "Strongly recommended for editing files, using browser developer tools and testing layouts. A phone is suitable for reading but not every practical task.",
+      "cost": "Paid (you may already own one)"
+    },
+    {
+      "item": "Reliable internet connection",
+      "details": "Needed for documentation, optional videos and publishing. Written lessons remain the primary learning resource.",
+      "cost": "Paid (Wi-Fi or mobile data)"
+    },
+    {
+      "item": "Modern web browser",
+      "details": "Use a current version of Chrome, Firefox or Edge.",
+      "cost": "Free"
+    },
+    {
+      "item": "Code editor",
+      "details": "Use VS Code or another editor with syntax highlighting and project-folder support.",
+      "cost": "Free"
+    },
+    {
+      "item": "Learning notes",
+      "details": "Keep decisions and test results together. Never store passwords or API keys in your notes.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C06",
+  "title": "Web Development Fundamentals",
+  "category": "Software and Development",
+  "level": "Intermediate",
+  "audience": "Learners who can use a computer and browser confidently and want to understand how modern websites are structured, styled, made interactive, tested and published. Basic familiarity with files and folders is expected.",
+  "estimated_duration": "About 16 hours across four modules, including a small portfolio project.",
+  "description": "Build a reliable foundation in the web platform. Learn how browsers interpret HTML, CSS and JavaScript, how to create accessible responsive pages, how to debug common problems and how to publish a small website. The course emphasises semantic structure, maintainable code, progressive enhancement and evidence-based testing.",
+  "learning_objectives": [
+    "Explain the roles of browsers, servers, URLs, HTML, CSS and JavaScript.",
+    "Structure pages with semantic HTML and accessible forms.",
+    "Create responsive layouts with modern CSS fundamentals.",
+    "Use JavaScript and the DOM to add purposeful interaction.",
+    "Debug browser issues and test usability, accessibility and responsiveness.",
+    "Publish a small website and document its design decisions."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Understand the Web Platform",
+      "module_goal": "Explain how browsers request, interpret and display web resources.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "How the web works",
+          "estimated_minutes": 50,
+          "simple_explanation": "A browser requests resources from a server and interprets the response. HTML describes document structure, CSS controls presentation, and JavaScript adds behaviour. Understanding the request and rendering process helps distinguish a network problem from a markup, styling or script problem.",
+          "step_by_step_guide": [
+            "Step 1: Trace what happens after entering a URL",
+            "Step 2: Identify the browser, DNS lookup, HTTP request, server response and rendering stages",
+            "Step 3: Open Developer Tools and inspect the Network and Console panels."
+          ],
+          "key_terms": [
+            {
+              "term": "HTTP request",
+              "meaning": "A message sent by a client to request a resource."
+            },
+            {
+              "term": "Response status",
+              "meaning": "A code describing the result of a request."
+            },
+            {
+              "term": "Developer Tools",
+              "meaning": "Browser utilities for inspecting markup, styles, requests and errors."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a request-flow diagram with at least five stages and explain what a 404 response means.",
+            "instructions": "Trace what happens after entering a URL. Identify the browser, DNS lookup, HTTP request, server response and rendering stages. Open Developer Tools and inspect the Network and Console panels.",
+            "expected_outcome": "A reviewable create a request-flow diagram with at least five stages and explain what a 404 response means. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does a browser send to request a web resource?",
+              "options": [
+                "An HTTP request",
+                "A CSS declaration",
+                "A database table",
+                "A keyboard event"
+              ],
+              "correct_answer": "An HTTP request",
+              "explanation": "The browser sends a request to a server for a resource."
+            },
+            {
+              "question": "Which Developer Tools panel shows failed network requests?",
+              "options": [
+                "Network panel",
+                "Elements panel",
+                "Stylesheet editor",
+                "Bookmarks panel"
+              ],
+              "correct_answer": "Network panel",
+              "explanation": "The Network panel shows requests, responses and failures."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Semantic HTML and page structure",
+          "estimated_minutes": 50,
+          "simple_explanation": "HTML gives content meaning and structure. Semantic elements such as header, nav, main, article, section and footer help browsers, assistive technology and developers understand a page. Headings should describe the content hierarchy rather than being selected only for their visual size.",
+          "step_by_step_guide": [
+            "Step 1: Create an HTML document with a descriptive title, one main heading, two sections, navigation and a footer",
+            "Step 2: Use headings in a logical order and inspect the element tree in your browser."
+          ],
+          "key_terms": [
+            {
+              "term": "Semantic HTML",
+              "meaning": "Markup that communicates the role of content."
+            },
+            {
+              "term": "Element",
+              "meaning": "A structural unit in an HTML document."
+            },
+            {
+              "term": "Landmark",
+              "meaning": "A major page region that supports navigation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a semantic profile page for a fictional learner. Include navigation, main content, meaningful headings and contact details.",
+            "instructions": "Create an HTML document with a descriptive title, one main heading, two sections, navigation and a footer. Use headings in a logical order and inspect the element tree in your browser.",
+            "expected_outcome": "A reviewable build a semantic profile page for a fictional learner. include navigation, main content, meaningful headings and contact details. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which element should contain the primary page content?",
+              "options": [
+                "main",
+                "footer",
+                "aside",
+                "small"
+              ],
+              "correct_answer": "main",
+              "explanation": "The main element identifies the primary content of the page."
+            },
+            {
+              "question": "Why should heading levels follow a logical hierarchy?",
+              "options": [
+                "To communicate document structure",
+                "To make every heading the same size",
+                "To replace CSS",
+                "To reduce the number of HTML elements"
+              ],
+              "correct_answer": "To communicate document structure",
+              "explanation": "A logical heading hierarchy helps readers and assistive technology understand the page."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which idea is central to understand the web platform?",
+            "options": [
+              "Use the appropriate web platform feature for the task",
+              "Add complexity before understanding the problem",
+              "Avoid testing on different devices",
+              "Rely on visual appearance alone"
+            ],
+            "correct_answer": "Use the appropriate web platform feature for the task",
+            "explanation": "Explain how browsers request, interpret and display web resources."
+          },
+          {
+            "question": "A page has repeated style rules that are difficult to maintain. What is the best improvement?",
+            "options": [
+              "Group related CSS rules into clear, reusable sections",
+              "Copy the same rule into every element",
+              "Remove all class names",
+              "Add inline styles to every paragraph"
+            ],
+            "correct_answer": "Group related CSS rules into clear, reusable sections",
+            "explanation": "Organised, reusable CSS makes responsive changes easier to review and maintain."
+          },
+          {
+            "question": "Which evidence best demonstrates that a responsive page works?",
+            "options": [
+              "Screenshots and test notes from narrow and wide viewports",
+              "A note saying it looked fine once",
+              "A password to the hosting account",
+              "A screenshot of the code editor only"
+            ],
+            "correct_answer": "Screenshots and test notes from narrow and wide viewports",
+            "explanation": "Evidence from more than one viewport shows whether the layout adapts to different screen sizes."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Style for Real Devices",
+      "module_goal": "Create readable, responsive layouts using CSS fundamentals.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "CSS cascade and box model",
+          "estimated_minutes": 50,
+          "simple_explanation": "CSS controls presentation. The cascade resolves competing declarations, while the box model describes content, padding, border and margin. Understanding these fundamentals is more useful than copying isolated styling tricks because it lets you predict how a page will behave.",
+          "step_by_step_guide": [
+            "Step 1: Connect a stylesheet to your HTML file",
+            "Step 2: Style text, links and a card",
+            "Step 3: Change padding and margin separately, then inspect computed styles in Developer Tools."
+          ],
+          "key_terms": [
+            {
+              "term": "Cascade",
+              "meaning": "Rules used to resolve competing CSS declarations."
+            },
+            {
+              "term": "Specificity",
+              "meaning": "A ranking used when selectors compete."
+            },
+            {
+              "term": "Box model",
+              "meaning": "The content, padding, border and margin around an element."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Style a two-card page with consistent spacing. Explain one cascade conflict you resolved.",
+            "instructions": "Connect a stylesheet to your HTML file. Style text, links and a card. Change padding and margin separately, then inspect computed styles in Developer Tools.",
+            "expected_outcome": "A reviewable style a two-card page with consistent spacing. explain one cascade conflict you resolved. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does padding change?",
+              "options": [
+                "Space between content and border",
+                "The text content",
+                "The URL path",
+                "The JavaScript event"
+              ],
+              "correct_answer": "Space between content and border",
+              "explanation": "Padding adds internal space between content and the border."
+            },
+            {
+              "question": "What can determine which rule wins when declarations compete?",
+              "options": [
+                "Specificity and source order",
+                "Image file size",
+                "The user's keyboard",
+                "The HTML title"
+              ],
+              "correct_answer": "Specificity and source order",
+              "explanation": "Specificity and source order help resolve competing declarations."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Responsive layout with Flexbox and Grid",
+          "estimated_minutes": 50,
+          "simple_explanation": "Responsive design adapts content to available space. Flexbox is useful for one-dimensional arrangements, while Grid handles two-dimensional layouts. A robust layout lets text wrap, avoids fixed widths that cause overflow and keeps controls usable on narrow screens.",
+          "step_by_step_guide": [
+            "Step 1: Build a navigation row with Flexbox and a card layout with Grid",
+            "Step 2: Add a media query for a narrow viewport and test at phone and desktop widths."
+          ],
+          "key_terms": [
+            {
+              "term": "Flexbox",
+              "meaning": "A one-dimensional CSS layout system."
+            },
+            {
+              "term": "Grid",
+              "meaning": "A two-dimensional CSS layout system."
+            },
+            {
+              "term": "Media query",
+              "meaning": "A conditional rule that applies styles based on viewport or device characteristics."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a resource directory with four cards. Test it at 360px and 1280px without horizontal page scrolling.",
+            "instructions": "Build a navigation row with Flexbox and a card layout with Grid. Add a media query for a narrow viewport and test at phone and desktop widths.",
+            "expected_outcome": "A reviewable create a resource directory with four cards. test it at 360px and 1280px without horizontal page scrolling. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which CSS system is designed for two-dimensional layouts?",
+              "options": [
+                "CSS Grid",
+                "HTTP",
+                "SQL",
+                "JSON"
+              ],
+              "correct_answer": "CSS Grid",
+              "explanation": "Grid supports rows and columns in a two-dimensional layout."
+            },
+            {
+              "question": "What is important to check at a narrow viewport?",
+              "options": [
+                "Overflow and control usability",
+                "Only the logo colour",
+                "The browser history",
+                "The domain registrar"
+              ],
+              "correct_answer": "Overflow and control usability",
+              "explanation": "Narrow screens should not force horizontal scrolling or unusable controls."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which idea is central to style for real devices?",
+            "options": [
+              "Use the appropriate web platform feature for the task",
+              "Add complexity before understanding the problem",
+              "Avoid testing on different devices",
+              "Rely on visual appearance alone"
+            ],
+            "correct_answer": "Use the appropriate web platform feature for the task",
+            "explanation": "Create readable, responsive layouts using CSS fundamentals."
+          },
+          {
+            "question": "A JavaScript interaction works only after a user clicks the wrong part of a page. What should you inspect first?",
+            "options": [
+              "The selected DOM element, event listener and event target",
+              "The website's logo file size",
+              "The hosting provider's billing plan",
+              "The CSS colour palette only"
+            ],
+            "correct_answer": "The selected DOM element, event listener and event target",
+            "explanation": "Debugging the event target and listener helps identify why the interaction fires from the wrong element."
+          },
+          {
+            "question": "What should a learner provide to show that an interactive feature behaves correctly?",
+            "options": [
+              "The working page, a short test sequence and observed results",
+              "Only the name of the JavaScript file",
+              "A claim that no errors exist",
+              "An unrelated screenshot"
+            ],
+            "correct_answer": "The working page, a short test sequence and observed results",
+            "explanation": "A reproducible test sequence and observed results provide useful evidence of behaviour."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Add Useful Interaction",
+      "module_goal": "Use JavaScript and the DOM to create purposeful interactions.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "JavaScript values and functions",
+          "estimated_minutes": 50,
+          "simple_explanation": "JavaScript adds behaviour to web pages. Values represent information, functions group reusable actions and events report things such as clicks or form submissions. Good interaction begins with a user need and a predictable response.",
+          "step_by_step_guide": [
+            "Step 1: Create a script that stores a learner name, formats a welcome message with a function and responds to a button click",
+            "Step 2: Use const for values that should not be reassigned and let when reassignment is needed."
+          ],
+          "key_terms": [
+            {
+              "term": "Variable",
+              "meaning": "A named place to hold a value."
+            },
+            {
+              "term": "Function",
+              "meaning": "Reusable code that performs a task."
+            },
+            {
+              "term": "Event listener",
+              "meaning": "Code that waits for an event and responds."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Add a button that switches between two useful display states. Explain which event triggers the change.",
+            "instructions": "Create a script that stores a learner name, formats a welcome message with a function and responds to a button click. Use const for values that should not be reassigned and let when reassignment is needed.",
+            "expected_outcome": "A reviewable add a button that switches between two useful display states. explain which event triggers the change. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the purpose of a function?",
+              "options": [
+                "To group reusable behaviour",
+                "To store an image file",
+                "To style a heading",
+                "To create a DNS record"
+              ],
+              "correct_answer": "To group reusable behaviour",
+              "explanation": "Functions group code so it can be reused and tested."
+            },
+            {
+              "question": "Which event commonly fires when a form is submitted?",
+              "options": [
+                "submit",
+                "hover",
+                "resize",
+                "load"
+              ],
+              "correct_answer": "submit",
+              "explanation": "The submit event represents a form submission."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "DOM updates and form validation",
+          "estimated_minutes": 50,
+          "simple_explanation": "The Document Object Model represents a page as objects that JavaScript can inspect and update. Form validation improves data quality, but errors should explain what needs fixing and preserve the user's entries. Important rules must also be checked on the server because browser checks can be bypassed.",
+          "step_by_step_guide": [
+            "Step 1: Select an element by a stable ID, update its text content and listen for form submission",
+            "Step 2: Prevent submission when a required field is missing and display a clear message beside the field."
+          ],
+          "key_terms": [
+            {
+              "term": "DOM",
+              "meaning": "The browser object representation of a document."
+            },
+            {
+              "term": "textContent",
+              "meaning": "A property for setting an element's text safely."
+            },
+            {
+              "term": "Client-side validation",
+              "meaning": "Checks performed in the browser before data is sent."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a contact form mock-up with required-field checks, preserved values and clear error messages.",
+            "instructions": "Select an element by a stable ID, update its text content and listen for form submission. Prevent submission when a required field is missing and display a clear message beside the field.",
+            "expected_outcome": "A reviewable build a contact form mock-up with required-field checks, preserved values and clear error messages. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why is textContent safer than inserting untrusted text as HTML?",
+              "options": [
+                "It treats the value as text",
+                "It automatically grants admin access",
+                "It encrypts every database",
+                "It changes CSS specificity"
+              ],
+              "correct_answer": "It treats the value as text",
+              "explanation": "textContent inserts text rather than parsing it as markup."
+            },
+            {
+              "question": "Why must important validation also happen on the server?",
+              "options": [
+                "Browser checks can be bypassed",
+                "Server checks slow every page",
+                "HTML forms cannot contain rules",
+                "CSS controls authentication"
+              ],
+              "correct_answer": "Browser checks can be bypassed",
+              "explanation": "Requests can bypass the browser interface, so the server must enforce important rules."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which idea is central to add useful interaction?",
+            "options": [
+              "Use the appropriate web platform feature for the task",
+              "Add complexity before understanding the problem",
+              "Avoid testing on different devices",
+              "Rely on visual appearance alone"
+            ],
+            "correct_answer": "Use the appropriate web platform feature for the task",
+            "explanation": "Use JavaScript and the DOM to create purposeful interactions."
+          },
+          {
+            "question": "A published page loads but its contact form fails on mobile. Which response is most responsible?",
+            "options": [
+              "Reproduce the issue on a narrow viewport, inspect validation and fix the cause",
+              "Hide the form on mobile without explanation",
+              "Assume visitors will use desktop computers",
+              "Delete the form's labels"
+            ],
+            "correct_answer": "Reproduce the issue on a narrow viewport, inspect validation and fix the cause",
+            "explanation": "A release should be tested on the devices and input methods learners are likely to use."
+          },
+          {
+            "question": "Which handover makes a small website project easiest to maintain?",
+            "options": [
+              "A live URL, source files, setup notes and known limitations",
+              "Only a screenshot of the homepage",
+              "A private password in a public README",
+              "A link with no explanation"
+            ],
+            "correct_answer": "A live URL, source files, setup notes and known limitations",
+            "explanation": "A useful handover lets another person inspect, run and maintain the project safely."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Test, Improve and Publish",
+      "module_goal": "Test accessibility, responsiveness and reliability, then publish a small site.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Debugging with browser tools",
+          "estimated_minutes": 50,
+          "simple_explanation": "Debugging means narrowing down a cause using evidence. Reproduce the issue, read the exact error, inspect the relevant request or element, change one thing at a time and retest. Random edits make it difficult to know which change helped.",
+          "step_by_step_guide": [
+            "Step 1: Use a practice page with a missing image path and a JavaScript error",
+            "Step 2: Inspect the Console and Network panels",
+            "Step 3: Fix one issue at a time and record the evidence."
+          ],
+          "key_terms": [
+            {
+              "term": "Console",
+              "meaning": "A Developer Tools panel for JavaScript messages and errors."
+            },
+            {
+              "term": "Breakpoint",
+              "meaning": "A pause point used to inspect code."
+            },
+            {
+              "term": "Reproduction steps",
+              "meaning": "Actions that reliably trigger a problem."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a debugging report with symptom, reproduction steps, cause, fix and retest result.",
+            "instructions": "Use a practice page with a missing image path and a JavaScript error. Inspect the Console and Network panels. Fix one issue at a time and record the evidence.",
+            "expected_outcome": "A reviewable write a debugging report with symptom, reproduction steps, cause, fix and retest result. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should happen before changing code to fix a bug?",
+              "options": [
+                "Reproduce the issue and inspect evidence",
+                "Rewrite every file",
+                "Delete the error message",
+                "Change random CSS values"
+              ],
+              "correct_answer": "Reproduce the issue and inspect evidence",
+              "explanation": "A reproducible symptom and evidence help narrow down the cause."
+            },
+            {
+              "question": "What does a breakpoint help a developer do?",
+              "options": [
+                "Pause execution and inspect state",
+                "Publish the application",
+                "Change the domain name",
+                "Compress images"
+              ],
+              "correct_answer": "Pause execution and inspect state",
+              "explanation": "A breakpoint pauses code so its state can be inspected."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Accessibility, performance and deployment",
+          "estimated_minutes": 50,
+          "simple_explanation": "A finished page should work for keyboard users, screen-reader users, different devices and slower connections. Accessibility includes semantic structure, visible focus, labels and useful alternative text. Performance improves when assets are sensibly sized and unnecessary work is avoided. Deployment publishes the site to a target environment.",
+          "step_by_step_guide": [
+            "Step 1: Use the page with only a keyboard",
+            "Step 2: Check labels, heading order, focus visibility and image alternative text",
+            "Step 3: Optimise oversized images, publish the site and test the public URL."
+          ],
+          "key_terms": [
+            {
+              "term": "Alternative text",
+              "meaning": "A text description that communicates the purpose of an informative image."
+            },
+            {
+              "term": "Keyboard access",
+              "meaning": "The ability to use interface controls without a mouse."
+            },
+            {
+              "term": "Deployment",
+              "meaning": "Making an application available in a target environment."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Capstone: publish an accessible three-page portfolio with a project page, contact form mock-up, test checklist and README. Do not publish private contact details.",
+            "instructions": "Use the page with only a keyboard. Check labels, heading order, focus visibility and image alternative text. Optimise oversized images, publish the site and test the public URL.",
+            "expected_outcome": "A reviewable capstone: publish an accessible three-page portfolio with a project page, contact form mock-up, test checklist and readme. do not publish private contact details. with evidence of completion.",
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which attribute provides alternative text for an informative image?",
+              "options": [
+                "alt",
+                "src",
+                "href",
+                "class"
+              ],
+              "correct_answer": "alt",
+              "explanation": "The alt attribute provides a text alternative for an image."
+            },
+            {
+              "question": "Why test the deployed site at its public URL?",
+              "options": [
+                "The production environment can differ from local development",
+                "The URL controls CSS specificity",
+                "Deployment removes all bugs",
+                "Local testing is never useful"
+              ],
+              "correct_answer": "The production environment can differ from local development",
+              "explanation": "Production configuration and routing can differ from the local environment."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which idea is central to test, improve and publish?",
+            "options": [
+              "Use the appropriate web platform feature for the task",
+              "Add complexity before understanding the problem",
+              "Avoid testing on different devices",
+              "Rely on visual appearance alone"
+            ],
+            "correct_answer": "Use the appropriate web platform feature for the task",
+            "explanation": "Test accessibility, responsiveness and reliability, then publish a small site."
+          },
+          {
+            "question": "A published page loads but its contact form fails on mobile. Which response is most responsible?",
+            "options": [
+              "Reproduce the issue on a narrow viewport, inspect validation and fix the cause",
+              "Hide the form on mobile without explanation",
+              "Assume visitors will use desktop computers",
+              "Delete the form's labels"
+            ],
+            "correct_answer": "Reproduce the issue on a narrow viewport, inspect validation and fix the cause",
+            "explanation": "A release should be tested on the devices and input methods learners are likely to use."
+          },
+          {
+            "question": "Which handover makes a small website project easiest to maintain?",
+            "options": [
+              "A live URL, source files, setup notes and known limitations",
+              "Only a screenshot of the homepage",
+              "A private password in a public README",
+              "A link with no explanation"
+            ],
+            "correct_answer": "A live URL, source files, setup notes and known limitations",
+            "explanation": "A useful handover lets another person inspect, run and maintain the project safely."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Web Development Fundamentals Final Assessment",
+    "instructions": "Answer each question using the concepts and practical decisions from the course. A passing result requires at least 70%.",
+    "questions": [
+      {
+        "question": "Which technology defines the structure and meaning of a web document?",
+        "options": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "DNS"
+        ],
+        "correct_answer": "HTML",
+        "explanation": "HTML describes document structure and meaning."
+      },
+      {
+        "question": "What is the primary purpose of CSS?",
+        "options": [
+          "Control presentation and layout",
+          "Send HTTP requests",
+          "Store relational data",
+          "Authenticate users"
+        ],
+        "correct_answer": "Control presentation and layout",
+        "explanation": "CSS controls presentation and layout."
+      },
+      {
+        "question": "Which layout tool is designed for two-dimensional rows and columns?",
+        "options": [
+          "CSS Grid",
+          "Flexbox only",
+          "JSON",
+          "HTTP"
+        ],
+        "correct_answer": "CSS Grid",
+        "explanation": "Grid is a two-dimensional layout system."
+      },
+      {
+        "question": "Why should a page use semantic landmarks?",
+        "options": [
+          "They help people and assistive technology understand page regions",
+          "They guarantee high search rankings",
+          "They replace all CSS",
+          "They make every page load offline"
+        ],
+        "correct_answer": "They help people and assistive technology understand page regions",
+        "explanation": "Landmarks communicate meaningful page regions."
+      },
+      {
+        "question": "Why is server-side validation still required?",
+        "options": [
+          "Browser checks can be bypassed",
+          "CSS cannot style errors",
+          "Forms cannot send data",
+          "Browsers never validate anything"
+        ],
+        "correct_answer": "Browser checks can be bypassed",
+        "explanation": "The server must enforce important rules for every request."
+      },
+      {
+        "question": "What is the best first debugging step?",
+        "options": [
+          "Reproduce the issue and gather evidence",
+          "Rewrite the application",
+          "Delete all logs",
+          "Change several unrelated files"
+        ],
+        "correct_answer": "Reproduce the issue and gather evidence",
+        "explanation": "Reproduction and evidence help narrow down the cause."
+      },
+      {
+        "question": "What should responsive design prevent?",
+        "options": [
+          "Unusable controls and horizontal overflow",
+          "Text wrapping",
+          "Flexible layouts",
+          "Media queries"
+        ],
+        "correct_answer": "Unusable controls and horizontal overflow",
+        "explanation": "Responsive pages should remain usable at narrow widths."
+      },
+      {
+        "question": "What should be checked after deployment?",
+        "options": [
+          "The public URL, routes, assets and key interactions",
+          "Only the local file",
+          "Only the logo",
+          "Only the package name"
+        ],
+        "correct_answer": "The public URL, routes, assets and key interactions",
+        "explanation": "The deployed environment can differ from local development."
+      }
+    ]
+  }
+}

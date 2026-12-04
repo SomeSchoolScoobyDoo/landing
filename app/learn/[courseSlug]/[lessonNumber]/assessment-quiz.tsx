@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useFormStatus } from "react-dom";
 import { submitAssessmentAction } from "@/app/learn/actions";
 
 type Option = { key: string; text: string };
@@ -23,6 +24,15 @@ type Props = {
   questions: Question[];
 };
 
+function QuizSubmitButton({ complete }: { complete: boolean }) {
+  const { pending } = useFormStatus();
+  return (
+    <button className="button button-primary" type="submit" disabled={!complete || pending}>
+      {pending ? "Submitting…" : <>Submit quiz <span>→</span></>}
+    </button>
+  );
+}
+
 export function AssessmentQuiz(props: Props) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const answerPayload = useMemo(
@@ -37,7 +47,7 @@ export function AssessmentQuiz(props: Props) {
   const remaining = Math.max(0, props.maxAttempts - props.attemptsUsed);
   const complete = props.questions.length > 0 &&
     props.questions.every((question) => Boolean(answers[question.id]));
-  const exhausted = remaining === 0;
+  const exhausted = remaining === 0 && !props.latestAttempt?.passed;
 
   return (
     <section className="assessment-card" aria-labelledby="assessment-title">
@@ -46,7 +56,7 @@ export function AssessmentQuiz(props: Props) {
         <h2 id="assessment-title">{props.title}</h2>
         <p>{props.instructions || "Choose one answer for each question."}</p>
         <p className="assessment-meta">
-          Pass mark: {props.passingScore}% · Attempts remaining: {remaining}
+          {props.latestAttempt?.passed ? `Passed · ${Number(props.latestAttempt.score_percentage).toFixed(0)}%` : `Pass mark: ${props.passingScore}% · Attempts remaining: ${remaining}`}
         </p>
       </div>
 
@@ -90,9 +100,7 @@ export function AssessmentQuiz(props: Props) {
               </div>
             </fieldset>
           ))}
-          <button className="button button-primary" type="submit" disabled={!complete}>
-            Submit quiz <span>→</span>
-          </button>
+          <QuizSubmitButton complete={complete} />
           {!complete && <p className="assessment-hint">Answer every question to submit.</p>}
         </form>
       )}

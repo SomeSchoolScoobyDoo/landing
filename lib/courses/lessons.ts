@@ -6,10 +6,30 @@ const RESOURCE_BUCKET = "kaizora-learning-resources";
 const SIGNED_URL_SECONDS = 300;
 
 export type LessonContent = {
+  what_you_will_need?: string[];
   simple_explanation?: string;
   step_by_step_guide?: string[];
   key_terms?: { term: string; meaning: string }[];
-  practical_exercise?: { task_title?: string; instructions?: string; expected_outcome?: string };
+  practical_exercise?: {
+    task_title?: string;
+    instructions?: string;
+    expected_outcome?: string;
+    verification_required?: boolean;
+    estimated_minutes?: number;
+    deliverables?: string[];
+    acceptance_criteria?: string[];
+    stretch_task?: string;
+    reflection_prompts?: string[];
+  };
+  colab_lab?: {
+    enabled?: boolean;
+    title?: string;
+    description?: string;
+    tasks?: string[];
+    starter_code?: string;
+    submit_code?: string;
+    checks?: Array<{ key: string; expected: unknown }>;
+  };
 };
 
 type LessonNavigationItem = {
@@ -27,7 +47,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -42,7 +62,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -53,15 +73,16 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
-  const [progressResult, resourcesResult, modulesResult] = await Promise.all([
+  const [progressResult, resourcesResult, modulesResult, practicalSubmissionResult] = await Promise.all([
     supabase
       .from("lesson_progress")
       .select("completed_at")
       .eq("lesson_id", lesson.id)
+      .eq("user_id", auth.user.id)
       .maybeSingle(),
     supabase
       .from("lesson_resources")
@@ -75,6 +96,14 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .eq("status", "published")
       .order("display_order", { ascending: true })
       .order("module_number", { ascending: true }),
+    supabase
+      .from("course_practical_submissions")
+      .select("id, status, reviewer_feedback, submitted_at, artifact_filename")
+      .eq("user_id", auth.user.id)
+      .eq("lesson_id", lesson.id)
+      .order("submitted_at", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
   ]);
 
   const { data: assessmentData } = await supabase
@@ -99,6 +128,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
         .from("assessment_attempts")
         .select("attempt_number, score_percentage, passed, submitted_at")
         .eq("assessment_id", assessment.id)
+        .eq("user_id", auth.user.id)
         .order("attempt_number", { ascending: false })
     : { data: [] };
 
@@ -144,6 +174,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       course_modules: { id: string; module_number: number; title: string; courses: { id: string; slug: string; title: string } };
     },
     completed: Boolean(progressResult.data?.completed_at),
+    practicalSubmission: practicalSubmissionResult.data ?? null,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),

@@ -1,0 +1,781 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop, tablet or phone",
+      "details": "A laptop is useful for mapping and scorecards, but most lessons can be studied on a phone.",
+      "cost": "Paid (if not already owned)"
+    },
+    {
+      "item": "Spreadsheet tool",
+      "details": "Use Google Sheets, LibreOffice Calc or another free spreadsheet tool.",
+      "cost": "Free option available"
+    },
+    {
+      "item": "Diagram or document tool",
+      "details": "Use a free tool to map processes and write proposals.",
+      "cost": "Free"
+    },
+    {
+      "item": "Fictional business scenario",
+      "details": "Use fictional examples. Do not upload confidential business or employee records.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C18",
+  "title": "AI for Business Management",
+  "slug": "ai-for-business-management",
+  "category": "Automation and Business Applications",
+  "category_slug": "automation-and-business-applications",
+  "level": "Intermediate",
+  "access_type": "free",
+  "estimated_duration": "About 22 hours including process mapping, scorecards, risk analysis and a management improvement proposal.",
+  "description": "Use AI as a support tool for clearer business planning, process improvement and evidence-based management. Learn to map operations, prioritise work, define KPIs, interpret performance, manage risk and prepare decision-ready proposals while keeping accountability with people.",
+  "audience": "Small business owners, team leads and professionals who want practical management systems without needing advanced mathematics.",
+  "learning_objectives": [
+    "Translate business goals into measurable management questions.",
+    "Map processes and identify bottlenecks.",
+    "Assign responsibilities and plan change.",
+    "Select and interpret useful KPIs.",
+    "Manage operational risk and prepare evidence-based proposals."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Understand the Business and Its Decisions",
+      "module_goal": "Translate business goals into operational questions and evidence needs.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Map the Business Model and Stakeholders",
+          "estimated_minutes": 90,
+          "simple_explanation": "Business decisions depend on how an organisation creates value, serves customers and uses resources. A business model map helps identify who is affected by a decision and which information is missing.",
+          "step_by_step_guide": [
+            "Describe the organisation's offer and customer group.",
+            "Map the activities that deliver the offer.",
+            "Identify internal and external stakeholders.",
+            "Record who owns each decision.",
+            "List assumptions that need evidence."
+          ],
+          "key_terms": [
+            {
+              "term": "Stakeholder",
+              "meaning": "A person or group affected by or able to influence a decision."
+            },
+            {
+              "term": "Business model",
+              "meaning": "A description of how an organisation creates, delivers and captures value."
+            },
+            {
+              "term": "Assumption",
+              "meaning": "A belief that has not yet been verified."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a business model snapshot",
+            "instructions": "Use a fictional service business. Map its offer, customers, key activities, partners, resources, costs and stakeholders. Identify two decisions management must make.",
+            "expected_outcome": "A business model snapshot and stakeholder map.",
+            "deliverables": [
+              "A business model snapshot and stakeholder map."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why map stakeholders before changing a business process?",
+              "options": [
+                "Different groups may be affected and hold different information",
+                "It guarantees everyone agrees",
+                "It removes accountability",
+                "It replaces customer research"
+              ],
+              "correct_answer": "Different groups may be affected and hold different information",
+              "explanation": "Stakeholder mapping helps identify impact and information needs."
+            },
+            {
+              "question": "What is a useful management question?",
+              "options": [
+                "A specific decision with an owner, evidence and time frame",
+                "A vague request to improve everything",
+                "A slogan",
+                "A guess about competitor behaviour"
+              ],
+              "correct_answer": "A specific decision with an owner, evidence and time frame",
+              "explanation": "Useful decisions are scoped and evidence-based."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Set Objectives and Priorities",
+          "estimated_minutes": 90,
+          "simple_explanation": "An objective should describe a result rather than a vague activity. Priorities can be compared using value, effort, urgency, risk and dependencies. AI may help organise options, but leaders remain responsible for trade-offs.",
+          "step_by_step_guide": [
+            "Rewrite broad goals as measurable outcomes.",
+            "Choose a time period and baseline.",
+            "Compare opportunities by impact, effort and risk.",
+            "Identify dependencies and constraints.",
+            "Record why lower-priority work is deferred."
+          ],
+          "key_terms": [
+            {
+              "term": "Baseline",
+              "meaning": "The starting measurement used for comparison."
+            },
+            {
+              "term": "Trade-off",
+              "meaning": "A choice that gains one benefit while accepting a cost or limitation."
+            },
+            {
+              "term": "Dependency",
+              "meaning": "A condition or task that must be completed before another can proceed."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a prioritisation matrix",
+            "instructions": "Compare five fictional improvement ideas. Score each using impact, effort, urgency and risk, then explain the selected priority and trade-offs.",
+            "expected_outcome": "A ranked decision matrix with a short rationale.",
+            "deliverables": [
+              "A ranked decision matrix with a short rationale."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which objective is easiest to evaluate?",
+              "options": [
+                "Reduce average response time from 24 hours to 12 hours within one quarter",
+                "Improve service a lot",
+                "Become more innovative",
+                "Make everyone happier"
+              ],
+              "correct_answer": "Reduce average response time from 24 hours to 12 hours within one quarter",
+              "explanation": "A measurable objective includes a metric and time frame."
+            },
+            {
+              "question": "Why include risk in a prioritisation matrix?",
+              "options": [
+                "A high-value idea may still be unsuitable if its risks are unacceptable",
+                "Risk is always zero",
+                "It makes effort irrelevant",
+                "It guarantees success"
+              ],
+              "correct_answer": "A high-value idea may still be unsuitable if its risks are unacceptable",
+              "explanation": "Priorities must account for downside as well as benefit."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What makes a management objective measurable?",
+            "options": [
+              "A defined result, metric and time frame",
+              "A motivational phrase",
+              "A list of activities",
+              "A promise without a baseline"
+            ],
+            "correct_answer": "A defined result, metric and time frame",
+            "explanation": "A measurable objective can be evaluated."
+          },
+          {
+            "question": "What should happen when evidence contradicts a preferred plan?",
+            "options": [
+              "Reassess the plan and document the decision",
+              "Ignore the evidence",
+              "Change the metric after the result",
+              "Hide the source"
+            ],
+            "correct_answer": "Reassess the plan and document the decision",
+            "explanation": "Management decisions should respond to evidence."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Plan Work and Improve Operations",
+      "module_goal": "Design clear processes, allocate responsibilities and improve recurring work.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Map Processes and Find Bottlenecks",
+          "estimated_minutes": 90,
+          "simple_explanation": "A process map shows how work moves between people and systems. Bottlenecks, rework and unclear handoffs create delays. Improvement should target the cause rather than adding activity around the symptom.",
+          "step_by_step_guide": [
+            "Choose a recurring process.",
+            "Map its steps, decisions, inputs and outputs.",
+            "Record waiting time, rework and handoffs.",
+            "Identify the constraint that limits throughput.",
+            "Propose a small testable improvement."
+          ],
+          "key_terms": [
+            {
+              "term": "Process map",
+              "meaning": "A visual representation of steps, decisions and handoffs."
+            },
+            {
+              "term": "Bottleneck",
+              "meaning": "A constraint that limits process throughput."
+            },
+            {
+              "term": "Rework",
+              "meaning": "Work repeated because an earlier step was incomplete or incorrect."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a service delivery process",
+            "instructions": "Map a fictional order-to-delivery process. Identify one bottleneck, one rework loop and one risk introduced by a proposed shortcut.",
+            "expected_outcome": "A process map and prioritised improvement proposal.",
+            "deliverables": [
+              "A process map and prioritised improvement proposal."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is a bottleneck?",
+              "options": [
+                "A constraint that limits the flow or output of a process",
+                "The fastest process step",
+                "A decorative dashboard",
+                "A stakeholder title"
+              ],
+              "correct_answer": "A constraint that limits the flow or output of a process",
+              "explanation": "Bottlenecks restrict overall throughput."
+            },
+            {
+              "question": "Why measure a process before changing it?",
+              "options": [
+                "To establish a baseline and check whether the change helped",
+                "To guarantee the first idea works",
+                "To avoid speaking to staff",
+                "To remove documentation"
+              ],
+              "correct_answer": "To establish a baseline and check whether the change helped",
+              "explanation": "A baseline supports meaningful comparison."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Allocate Responsibilities and Manage Change",
+          "estimated_minutes": 90,
+          "simple_explanation": "Operational improvements fail when responsibilities are unclear or affected people are not prepared. A responsibility map clarifies who performs, approves, advises and receives updates. Change plans should include training, communication and feedback.",
+          "step_by_step_guide": [
+            "List tasks and decision points.",
+            "Assign one accountable owner for each important outcome.",
+            "Identify people to consult or inform.",
+            "Plan communication and training.",
+            "Set a feedback route and review date."
+          ],
+          "key_terms": [
+            {
+              "term": "Accountability",
+              "meaning": "Clear responsibility for ensuring an outcome is achieved."
+            },
+            {
+              "term": "Change management",
+              "meaning": "Planning and support needed to move people and processes to a new way of working."
+            },
+            {
+              "term": "Escalation path",
+              "meaning": "A defined route for raising an issue to someone with authority to act."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a responsibility and change plan",
+            "instructions": "For a fictional process change, create a responsibility matrix and a two-week communication plan. Include training, escalation and feedback ownership.",
+            "expected_outcome": "A responsibility map and change plan.",
+            "deliverables": [
+              "A responsibility map and change plan."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the main benefit of naming one accountable owner?",
+              "options": [
+                "It makes responsibility for the outcome clear",
+                "It removes collaboration",
+                "It guarantees no disagreement",
+                "It avoids tracking progress"
+              ],
+              "correct_answer": "It makes responsibility for the outcome clear",
+              "explanation": "Clear accountability reduces gaps between teams."
+            },
+            {
+              "question": "Why include a feedback route in a change plan?",
+              "options": [
+                "To detect problems that appear after the change is used",
+                "To stop users reporting defects",
+                "To make the announcement longer",
+                "To avoid training"
+              ],
+              "correct_answer": "To detect problems that appear after the change is used",
+              "explanation": "Feedback supports safe adjustment."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Which improvement is most likely to fix a bottleneck?",
+            "options": [
+              "Address the constrained step and measure the effect",
+              "Add more work to the fastest step",
+              "Remove the process map",
+              "Change every step at once"
+            ],
+            "correct_answer": "Address the constrained step and measure the effect",
+            "explanation": "Improvements should target the limiting constraint."
+          },
+          {
+            "question": "What should a responsibility matrix clarify?",
+            "options": [
+              "Who owns, performs, advises and receives updates",
+              "Only job titles",
+              "Only the project budget",
+              "The organisation's logo"
+            ],
+            "correct_answer": "Who owns, performs, advises and receives updates",
+            "explanation": "Responsibility clarity prevents missed work."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Use Data for Management Decisions",
+      "module_goal": "Choose useful measures, interpret performance and communicate uncertainty.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Choose KPIs and Build a Useful Scorecard",
+          "estimated_minutes": 90,
+          "simple_explanation": "A KPI should connect to an objective and support a decision. Too many measures create noise, while poorly defined measures encourage misleading comparisons. A scorecard needs definitions, sources, owners and review frequency.",
+          "step_by_step_guide": [
+            "Start with the objective and decision.",
+            "Choose a small set of leading and lagging measures.",
+            "Define calculation, unit, source and owner for each KPI.",
+            "Set a baseline and reasonable target.",
+            "Check for unintended incentives."
+          ],
+          "key_terms": [
+            {
+              "term": "KPI",
+              "meaning": "A key performance indicator used to monitor progress toward an objective."
+            },
+            {
+              "term": "Leading indicator",
+              "meaning": "A measure that may signal future performance."
+            },
+            {
+              "term": "Lagging indicator",
+              "meaning": "A measure that records an outcome after it has occurred."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a management scorecard",
+            "instructions": "Create a scorecard for a fictional service team with five KPIs. Include definitions, sources, owners, targets and what action each measure may trigger.",
+            "expected_outcome": "A KPI scorecard with clear definitions and decision links.",
+            "deliverables": [
+              "A KPI scorecard with clear definitions and decision links."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes a KPI useful?",
+              "options": [
+                "It measures progress toward an objective and informs a decision",
+                "It is easy to decorate",
+                "It is always a large number",
+                "It changes every week"
+              ],
+              "correct_answer": "It measures progress toward an objective and informs a decision",
+              "explanation": "KPIs should guide action, not just fill a dashboard."
+            },
+            {
+              "question": "Why define how a KPI is calculated?",
+              "options": [
+                "To make comparisons consistent and prevent different meanings",
+                "To make the chart colourful",
+                "To avoid source checks",
+                "To increase the number of metrics"
+              ],
+              "correct_answer": "To make comparisons consistent and prevent different meanings",
+              "explanation": "Consistent definitions support reliable comparisons."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Interpret Results and Communicate Limits",
+          "estimated_minutes": 90,
+          "simple_explanation": "A management report should distinguish observation from interpretation. A metric change may have several causes, and comparisons can mislead if time periods, group sizes or data quality differ.",
+          "step_by_step_guide": [
+            "Check the time period and population.",
+            "Compare results with a baseline and relevant context.",
+            "Separate measured facts from possible explanations.",
+            "Identify missing data and uncertainty.",
+            "Recommend a next step that can be tested."
+          ],
+          "key_terms": [
+            {
+              "term": "Scorecard",
+              "meaning": "A structured view of selected performance measures."
+            },
+            {
+              "term": "Cohort",
+              "meaning": "A defined group used for comparison."
+            },
+            {
+              "term": "Causation",
+              "meaning": "A relationship where one factor produces a change in another."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a performance review",
+            "instructions": "Use a fictional monthly scorecard. Explain one improvement, one decline and two possible explanations. State what additional evidence is needed before changing policy.",
+            "expected_outcome": "A short performance report with limitations and next steps.",
+            "deliverables": [
+              "A short performance report with limitations and next steps."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A KPI improves after a new policy. What can you conclude?",
+              "options": [
+                "The metric changed, but more evidence is needed to establish why",
+                "The policy definitely caused the change",
+                "The result proves every team improved",
+                "No further checks are needed"
+              ],
+              "correct_answer": "The metric changed, but more evidence is needed to establish why",
+              "explanation": "A before-and-after change does not automatically prove causation."
+            },
+            {
+              "question": "Why include limitations in a management report?",
+              "options": [
+                "To show how confidently results can be interpreted",
+                "To make the report sound uncertain about everything",
+                "To avoid recommending action",
+                "To remove the source"
+              ],
+              "correct_answer": "To show how confidently results can be interpreted",
+              "explanation": "Limitations help readers judge the evidence."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Why should a scorecard use a small number of relevant KPIs?",
+            "options": [
+              "To keep attention on measures that support real decisions",
+              "To hide poor performance",
+              "To shorten the report at any cost",
+              "To avoid defining measures"
+            ],
+            "correct_answer": "To keep attention on measures that support real decisions",
+            "explanation": "A focused scorecard reduces noise."
+          },
+          {
+            "question": "What does a before-and-after comparison not prove by itself?",
+            "options": [
+              "That the change caused the observed result",
+              "That the metric changed",
+              "That the time period can be compared",
+              "That further analysis may be useful"
+            ],
+            "correct_answer": "That the change caused the observed result",
+            "explanation": "Other factors may explain the change."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Governance, Risk and Improvement",
+      "module_goal": "Make management decisions responsibly and sustain improvements over time.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Manage Operational Risk and Controls",
+          "estimated_minutes": 90,
+          "simple_explanation": "A management plan should identify risks before they become incidents. Controls can prevent, detect or reduce the impact of a problem. AI-generated recommendations need review for fairness, privacy, accuracy and consequences.",
+          "step_by_step_guide": [
+            "List operational, financial, people and data risks.",
+            "Rate likelihood and impact using a consistent scale.",
+            "Choose preventive and detective controls.",
+            "Assign a control owner and review frequency.",
+            "Define what triggers escalation."
+          ],
+          "key_terms": [
+            {
+              "term": "Risk register",
+              "meaning": "A record of risks, impact, controls, owners and review status."
+            },
+            {
+              "term": "Preventive control",
+              "meaning": "A control intended to stop a problem before it occurs."
+            },
+            {
+              "term": "Detective control",
+              "meaning": "A control intended to identify a problem when or after it occurs."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an operational risk register",
+            "instructions": "Build a risk register for a fictional service change. Include risk, cause, impact, likelihood, control, owner and escalation trigger.",
+            "expected_outcome": "A risk register with accountable controls.",
+            "deliverables": [
+              "A risk register with accountable controls."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is a detective control?",
+              "options": [
+                "A control that identifies a problem after or while it occurs",
+                "A control that prevents every possible issue",
+                "A marketing objective",
+                "A performance slogan"
+              ],
+              "correct_answer": "A control that identifies a problem after or while it occurs",
+              "explanation": "Detective controls help reveal problems."
+            },
+            {
+              "question": "Why review AI-generated management recommendations?",
+              "options": [
+                "They may contain unsupported assumptions or create unfair outcomes",
+                "They are always neutral",
+                "They replace accountability",
+                "They cannot affect decisions"
+              ],
+              "correct_answer": "They may contain unsupported assumptions or create unfair outcomes",
+              "explanation": "Human review remains necessary for consequential decisions."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Build a Management Improvement Proposal",
+          "estimated_minutes": 90,
+          "simple_explanation": "A useful proposal combines a clear problem, evidence, options, trade-offs, implementation plan and review measures. It should make uncertainty visible and avoid promising outcomes that have not been tested.",
+          "step_by_step_guide": [
+            "State the problem and who is affected.",
+            "Summarise evidence and data limitations.",
+            "Compare at least two options and their trade-offs.",
+            "Recommend a controlled implementation plan.",
+            "Define success measures, risks and review date."
+          ],
+          "key_terms": [
+            {
+              "term": "Business case",
+              "meaning": "A structured argument for a proposed investment or change."
+            },
+            {
+              "term": "Pilot",
+              "meaning": "A limited test of a change before broader implementation."
+            },
+            {
+              "term": "Trade-off",
+              "meaning": "A choice that gains one benefit while accepting a cost or limitation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a management improvement proposal",
+            "instructions": "Propose an improvement for a fictional service operation. Include evidence, alternatives, budget assumptions, stakeholder impact, controls, a pilot and success measures.",
+            "expected_outcome": "A decision-ready proposal and review plan.",
+            "deliverables": [
+              "A decision-ready proposal and review plan."
+            ],
+            "acceptance_criteria": [
+              "The work is based on explicit assumptions and can be reviewed.",
+              "The learner explains limitations and the decision the evidence supports."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes a management proposal decision-ready?",
+              "options": [
+                "Evidence, options, trade-offs, implementation and review measures",
+                "A confident headline",
+                "A single preferred idea",
+                "A long list of activities without owners"
+              ],
+              "correct_answer": "Evidence, options, trade-offs, implementation and review measures",
+              "explanation": "Decision-makers need evidence and a realistic delivery plan."
+            },
+            {
+              "question": "Why pilot a significant process change?",
+              "options": [
+                "To test assumptions and observe impact before wider rollout",
+                "To avoid setting measures",
+                "To remove accountability",
+                "To guarantee success"
+              ],
+              "correct_answer": "To test assumptions and observe impact before wider rollout",
+              "explanation": "A pilot reduces uncertainty before scaling."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What should a risk register include?",
+            "options": [
+              "Risk, impact, likelihood, controls, owner and escalation trigger",
+              "Only the risk name",
+              "Only a budget total",
+              "Only the project timeline"
+            ],
+            "correct_answer": "Risk, impact, likelihood, controls, owner and escalation trigger",
+            "explanation": "A risk register should support action and accountability."
+          },
+          {
+            "question": "Which proposal is strongest?",
+            "options": [
+              "One that makes assumptions, evidence gaps and trade-offs explicit",
+              "One that promises guaranteed success",
+              "One that ignores stakeholders",
+              "One that avoids a pilot"
+            ],
+            "correct_answer": "One that makes assumptions, evidence gaps and trade-offs explicit",
+            "explanation": "Responsible proposals show uncertainty and consequences."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "C18 Business Management Assessment",
+    "instructions": "Complete the questions and submit a decision-ready improvement proposal based on a fictional organisation.",
+    "questions": [
+      {
+        "question": "Which is the best starting point for a management decision?",
+        "options": [
+          "A defined outcome, decision owner and evidence need",
+          "A preferred tool",
+          "A slogan",
+          "A guess about competitors"
+        ],
+        "correct_answer": "A defined outcome, decision owner and evidence need",
+        "explanation": "Management decisions need a clear purpose and evidence."
+      },
+      {
+        "question": "Why map stakeholders?",
+        "options": [
+          "To understand who is affected and who holds relevant information",
+          "To avoid assigning ownership",
+          "To guarantee agreement",
+          "To remove consultation"
+        ],
+        "correct_answer": "To understand who is affected and who holds relevant information",
+        "explanation": "Stakeholders shape implementation and impact."
+      },
+      {
+        "question": "What is a bottleneck?",
+        "options": [
+          "A constraint that limits process throughput",
+          "The fastest step",
+          "A team title",
+          "A budget forecast"
+        ],
+        "correct_answer": "A constraint that limits process throughput",
+        "explanation": "Bottlenecks constrain overall output."
+      },
+      {
+        "question": "What should a responsibility map clarify?",
+        "options": [
+          "Who owns, performs, advises and receives updates",
+          "Only job titles",
+          "Only salaries",
+          "Only the organisation chart"
+        ],
+        "correct_answer": "Who owns, performs, advises and receives updates",
+        "explanation": "Clear responsibilities reduce gaps."
+      },
+      {
+        "question": "Why define KPI calculations?",
+        "options": [
+          "To make comparisons consistent",
+          "To make charts colourful",
+          "To hide missing data",
+          "To increase metrics"
+        ],
+        "correct_answer": "To make comparisons consistent",
+        "explanation": "Consistent definitions support reliable decisions."
+      },
+      {
+        "question": "A metric improves after a policy change. What can you conclude?",
+        "options": [
+          "The metric changed, but causation needs further evidence",
+          "The policy definitely caused it",
+          "Every team improved",
+          "No further review is needed"
+        ],
+        "correct_answer": "The metric changed, but causation needs further evidence",
+        "explanation": "A before-and-after comparison alone does not prove cause."
+      },
+      {
+        "question": "What is a detective control?",
+        "options": [
+          "A control that identifies a problem when or after it occurs",
+          "A control that prevents every issue",
+          "A marketing goal",
+          "A stakeholder map"
+        ],
+        "correct_answer": "A control that identifies a problem when or after it occurs",
+        "explanation": "Detective controls reveal issues."
+      },
+      {
+        "question": "What should a management proposal include?",
+        "options": [
+          "Evidence, options, trade-offs, owners and review measures",
+          "Only a preferred solution",
+          "Only a confident prediction",
+          "A list of tools"
+        ],
+        "correct_answer": "Evidence, options, trade-offs, owners and review measures",
+        "explanation": "A proposal should support a real decision."
+      }
+    ]
+  }
+}

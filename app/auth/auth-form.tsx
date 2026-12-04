@@ -6,7 +6,8 @@ type State = { error?: string; message?: string };
 type Action = (state: State, data: FormData) => Promise<State>;
 export function AuthForm({ action, children, submitLabel }: { action: Action; children: ReactNode; submitLabel: string }) {
   const [state, formAction, pending] = useActionState(action, {});
-  return <form action={formAction} className="auth-form">{children}{state.error && <p className="form-alert form-error" role="alert">{state.error}</p>}{state.message && <p className="form-alert form-success" role="status">{state.message}</p>}<button className="auth-submit" type="submit" disabled={pending}>{pending ? "Please wait…" : submitLabel}</button></form>;
+  const pendingLabel = submitLabel === "Sign in" ? "Signing in…" : submitLabel === "Create account" ? "Creating your account…" : submitLabel === "Update password" ? "Updating password…" : submitLabel === "Send reset link" ? "Sending reset link…" : "Processing your request…";
+  return <form action={formAction} className="auth-form">{children}{state.error && <p className="form-alert form-error" role="alert">{state.error}</p>}{state.message && <p className="form-alert form-success" role="status">{state.message}</p>}<button className="auth-submit" type="submit" disabled={pending}>{pending ? pendingLabel : submitLabel}</button></form>;
 }
 export function Field({ label, name, type = "text", autoComplete }: { label: string; name: string; type?: string; autoComplete?: string }) {
   return <label className="auth-field"><span>{label}</span><input name={name} type={type} autoComplete={autoComplete} required maxLength={type === "email" ? 254 : 128} /></label>;

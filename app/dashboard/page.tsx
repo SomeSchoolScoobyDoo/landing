@@ -1,3 +1,4 @@
+import { ActionSubmitButton } from "@/components/action-submit-button";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
@@ -60,7 +61,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const [profileResult, enrollmentResult] = await Promise.all([
+  const { data: isAcademyAdmin } = await supabase.rpc("is_academy_admin");
+
+  const [profileResult, enrollmentResult, badgeResult, certificateResult] = await Promise.all([
     supabase.from("profiles").select("full_name").eq("id", user.id).maybeSingle(),
     supabase
       .from("course_enrollments")
@@ -68,9 +71,11 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       .eq("user_id", user.id)
       .eq("status", "active")
       .order("enrolled_at", { ascending: false }),
+    supabase.from("course_badges").select("id", { count: "exact", head: true }).eq("user_id", user.id),
+    supabase.from("course_certificates").select("id", { count: "exact", head: true }).eq("user_id", user.id).eq("status", "issued"),
   ]);
 
-  if (enrollmentResult.error) {
+  if (enrollmentResult.error || badgeResult.error || certificateResult.error) {
     throw new Error("Your learning dashboard is temporarily unavailable. Please refresh.");
   }
 
@@ -159,8 +164,14 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     <main className="dashboard-page">
       <header className="site-header">
         <Brand />
-        <nav aria-label="Learner navigation"><Link href="/courses">Explore courses</Link></nav>
-        <form action={signOutAction}><button className="signout-button" type="submit">Sign out</button></form>
+        <nav aria-label="Learner navigation">
+          <Link href="/courses">Explore courses</Link>
+          <Link href="/badges">Certificates & badges</Link>
+          <Link href="/settings">Settings</Link>
+          <Link href="/certificates">My certificates</Link>
+          {isAcademyAdmin === true && <Link href="/admin/certificates">Certificate admin</Link>}
+        </nav>
+        <form action={signOutAction}><ActionSubmitButton className="signout-button" pendingLabel="Signing out…">Sign out</ActionSubmitButton></form>
       </header>
 
       <section className="learner-dashboard">
@@ -175,14 +186,41 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           <article className="learner-stat"><span>Lessons completed</span><strong>{totalCompleted}<small className="stat-total"> / {totalLessons}</small></strong><small>Across your enrolled courses</small></article>
           <article className="learner-stat"><span>Overall progress</span><strong>{overallProgress}%</strong><div className="progress-track"><span style={{ width: `${overallProgress}%` }} /></div></article>
           <article className="learner-stat"><span>Recent results</span><strong>{attempts.length}</strong><small>Recent quiz and final results</small></article>
+          <article className="learner-stat"><span>Badges earned</span><strong>{badgeResult.count ?? 0}</strong><small>Course completion recognition</small></article>
+          <article className="learner-stat"><span>Certificates issued</span><strong>{certificateResult.count ?? 0}</strong><small>Verified course credentials</small></article>
         </div>
+
+        <section className="dashboard-section" aria-label="Your credentials">
+          <div className="dashboard-section-heading"><div><p className="eyebrow">YOUR ACHIEVEMENTS</p><h2>Badges and certificates</h2></div></div>
+          <div className="dashboard-feedback-links">
+            <Link className="button button-secondary" href="/badges">View earned badges <span>→</span></Link>
+            <Link className="button button-secondary" href="/certificates">View certificates <span>→</span></Link>
+          </div>
+        </section>
 
         <section className="dashboard-section">
           <div className="dashboard-section-heading"><div><p className="eyebrow">KEEP MOVING</p><h2>My courses</h2></div><span>{courses.length} enrolled</span></div>
           {courses.length === 0 ? (
             <div className="dashboard-empty"><span className="dashboard-placeholder-mark">K</span><h3>Your learning journey starts here.</h3><p>Enrol in a published course and it will appear here with your progress, lessons and next step.</p><Link className="button button-primary" href="/courses">Browse courses <span>→</span></Link></div>
           ) : (
+            <>
             <LearnerCourseList courses={courses} withdrawAction={withdrawFromCourseAction} />
+            {courses.some((course) => course.total > 0 && course.percentage === 100) && (
+              <section className="dashboard-section" aria-labelledby="course-feedback-heading">
+                <div className="dashboard-section-heading">
+                  <div><p className="eyebrow">HELP US IMPROVE</p><h2 id="course-feedback-heading">Share your course feedback</h2></div>
+                </div>
+                <p className="dashboard-muted">Finished a course? Tell us what worked, what got in your way, and what we should improve.</p>
+                <div className="dashboard-feedback-links">
+                  {courses.filter((course) => course.total > 0 && course.percentage === 100).map((course) => (
+                    <Link className="button button-primary" href={`/feedback/${course.courses.slug}`} key={course.courses.id}>
+                      Give feedback · {course.courses.title} <span>→</span>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
+            </>
           )}
         </section>
 

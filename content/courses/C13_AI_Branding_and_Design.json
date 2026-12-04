@@ -1,0 +1,545 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Phone or computer with a modern browser",
+      "details": "A larger screen helps compare layouts, but written lessons can be studied on a phone.",
+      "cost": "Free if already owned"
+    },
+    {
+      "item": "Free design workspace",
+      "details": "Use Canva Free, Penpot or another tool with a free tier.",
+      "cost": "Free option available"
+    },
+    {
+      "item": "Fictional brand brief",
+      "details": "Use a made-up organisation or a project you have permission to design for.",
+      "cost": "Free"
+    },
+    {
+      "item": "Folder for design exports",
+      "details": "Keep drafts, final assets and source notes organised.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C13",
+  "title": "AI Branding and Design",
+  "slug": "ai-branding-and-design",
+  "category": "AI Content and Creativity",
+  "category_slug": "ai-content-and-creativity",
+  "level": "Entry",
+  "access_type": "free",
+  "estimated_duration": "About 9 hours including guided design exercises and a small brand identity project.",
+  "description": "Learn to shape a clear visual identity and use AI design tools as assistants rather than substitutes for judgement. Build a practical brand brief, explore visual directions, create reusable assets and review them for consistency, accessibility and responsible use.",
+  "audience": "Beginners, creators and small teams who want to develop consistent visual communication without assuming that an AI-generated image is automatically good design.",
+  "learning_objectives": [
+    "Translate brand purpose and audience into a concise design brief.",
+    "Use AI to explore directions while checking accuracy, rights and suitability.",
+    "Choose colour, typography, imagery and layout with a reason.",
+    "Create a small, consistent set of brand assets.",
+    "Review designs for accessibility, legibility and cultural context."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Brand Strategy Before Visuals",
+      "module_goal": "Define what the brand needs to communicate before selecting visual elements.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "What a Brand Identity Actually Does",
+          "estimated_minutes": 50,
+          "simple_explanation": "A brand identity is the connected set of visual and verbal choices that helps people recognise an organisation and understand what it stands for. A logo is only one asset. Strong identity work begins with purpose, audience, promise and context. AI can organise ideas, but people must decide what the brand should mean.",
+          "step_by_step_guide": [
+            "Write the brand purpose in one sentence.",
+            "Describe the audience and the problem the brand helps solve.",
+            "List three values that should be visible in the experience.",
+            "Separate verified facts from assumptions.",
+            "Write a short positioning statement."
+          ],
+          "key_terms": [
+            {
+              "term": "Brand identity",
+              "meaning": "A connected system of visual and verbal choices used to express a brand."
+            },
+            {
+              "term": "Positioning",
+              "meaning": "The place a brand aims to occupy in the audience's mind compared with alternatives."
+            },
+            {
+              "term": "Audience",
+              "meaning": "The people a product or organisation is trying to reach."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a one-page brand brief",
+            "instructions": "Create a fictional organisation. State its purpose, audience, offer, three values, tone and one thing it should never communicate. Use AI to suggest missing questions, then verify the brief yourself.",
+            "expected_outcome": "A concise brand brief with a clear audience, purpose, offer and boundaries.",
+            "deliverables": [
+              "A concise brand brief with a clear audience, purpose, offer and boundaries."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should guide visual decisions first?",
+              "options": [
+                "The brand purpose and audience",
+                "A popular colour trend",
+                "The designer's favourite font",
+                "A random AI suggestion"
+              ],
+              "correct_answer": "The brand purpose and audience",
+              "explanation": "Purpose and audience explain what the design must communicate."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Research the Audience and Context",
+          "estimated_minutes": 50,
+          "simple_explanation": "Visual choices are interpreted through context. A colour, symbol or phrase may carry different meanings across audiences. Research should use evidence rather than stereotypes. AI-generated audience summaries are hypotheses until checked against real information.",
+          "step_by_step_guide": [
+            "Identify where the audience encounters the brand.",
+            "Review three relevant competitors or alternatives.",
+            "Record visual patterns common in the category.",
+            "Identify one opportunity to be recognisable without copying.",
+            "List assumptions that need validation."
+          ],
+          "key_terms": [
+            {
+              "term": "Visual convention",
+              "meaning": "A design pattern audiences in a category have learned to recognise."
+            },
+            {
+              "term": "Differentiation",
+              "meaning": "A meaningful way a brand is distinct from alternatives."
+            },
+            {
+              "term": "Assumption",
+              "meaning": "An idea treated as true before enough evidence has been collected."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an audience and competitor snapshot",
+            "instructions": "Compare three fictional or public brands using the same criteria: audience, promise, visual style, strengths and gaps. Do not copy logos or protected artwork.",
+            "expected_outcome": "A comparison table and three evidence-based design opportunities.",
+            "deliverables": [
+              "A comparison table and three evidence-based design opportunities."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why compare several alternatives before designing?",
+              "options": [
+                "To understand category conventions and find a credible distinction",
+                "To copy the most popular logo",
+                "To avoid speaking to users",
+                "To make every brand look similar"
+              ],
+              "correct_answer": "To understand category conventions and find a credible distinction",
+              "explanation": "Comparison reveals conventions and opportunities without requiring imitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_title": "Visual Systems and AI Exploration",
+      "module_goal": "Turn the brief into a coherent visual direction and use generative tools with clear constraints.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Colour, Contrast and Meaning",
+          "estimated_minutes": 50,
+          "simple_explanation": "A useful palette supports recognition and readability. Colour associations are not universal rules, and attractive combinations can still fail when text contrast is poor. Select colours for a purpose, then test them in actual layouts.",
+          "step_by_step_guide": [
+            "Choose a primary colour based on the brief.",
+            "Choose supporting and neutral colours.",
+            "Assign each colour a role such as background, accent or text.",
+            "Test text and control contrast at small sizes.",
+            "Check the palette in grayscale and on mobile."
+          ],
+          "key_terms": [
+            {
+              "term": "Contrast ratio",
+              "meaning": "A numerical comparison of the luminance of two colours used to estimate readability."
+            },
+            {
+              "term": "Palette role",
+              "meaning": "The intended function a colour performs in a design system."
+            },
+            {
+              "term": "Accent colour",
+              "meaning": "A colour used sparingly to draw attention to selected elements."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a functional colour palette",
+            "instructions": "Create five colour swatches with names and roles. Test normal text and small labels against their backgrounds. Replace any pairing that is difficult to read.",
+            "expected_outcome": "A documented palette with tested text and background combinations.",
+            "deliverables": [
+              "A documented palette with tested text and background combinations."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the strongest reason to test colour contrast?",
+              "options": [
+                "To check whether important text remains readable",
+                "To make the palette contain more colours",
+                "To follow a trend",
+                "To make every element bright"
+              ],
+              "correct_answer": "To check whether important text remains readable",
+              "explanation": "Contrast is a readability requirement, not merely decoration."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Typography, Layout and Visual Hierarchy",
+          "estimated_minutes": 50,
+          "simple_explanation": "Typography and layout guide attention. A design system needs a small number of type roles, consistent spacing and clear hierarchy. AI can suggest combinations, but final choices must be tested with real content at realistic sizes.",
+          "step_by_step_guide": [
+            "Choose a readable body typeface and a display typeface if needed.",
+            "Define heading, body, caption and button styles.",
+            "Set a spacing scale and alignment rules.",
+            "Create a simple layout with one clear focal point.",
+            "Test long labels and narrow screens."
+          ],
+          "key_terms": [
+            {
+              "term": "Visual hierarchy",
+              "meaning": "The order in which design elements attract attention."
+            },
+            {
+              "term": "Typeface",
+              "meaning": "A family of letterforms with a consistent design."
+            },
+            {
+              "term": "Spacing scale",
+              "meaning": "A repeatable set of spacing values used to create consistent layouts."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a one-page style tile",
+            "instructions": "Build a style tile showing heading, body text, button, colour palette, spacing and one image treatment. Include a mobile-width version.",
+            "expected_outcome": "A reusable style tile that communicates the system clearly.",
+            "deliverables": [
+              "A reusable style tile that communicates the system clearly."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does visual hierarchy help a viewer do?",
+              "options": [
+                "Understand what to notice first and what to do next",
+                "Identify the file format",
+                "Predict the designer's age",
+                "Count every colour equally"
+              ],
+              "correct_answer": "Understand what to notice first and what to do next",
+              "explanation": "Hierarchy guides attention and makes the intended action easier to find."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_title": "AI-Assisted Asset Creation",
+      "module_goal": "Generate and refine brand assets while protecting originality, accuracy and rights.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Writing Design Prompts with Constraints",
+          "estimated_minutes": 50,
+          "simple_explanation": "A good design prompt describes the job, audience, format, visual direction and restrictions. Vague prompts produce generic outputs. A repeatable brief makes it easier to compare results and explain why one direction is better.",
+          "step_by_step_guide": [
+            "State the asset's purpose and audience.",
+            "Specify dimensions, placement and intended use.",
+            "Describe style using concrete visual attributes.",
+            "List exclusions such as copied logos or invented claims.",
+            "Generate variations and compare them against the brief."
+          ],
+          "key_terms": [
+            {
+              "term": "Prompt constraint",
+              "meaning": "A boundary that narrows the output toward a suitable result."
+            },
+            {
+              "term": "Reference image",
+              "meaning": "An image used to communicate a visual direction, subject to rights and permission."
+            },
+            {
+              "term": "Iteration",
+              "meaning": "A deliberate cycle of testing and improving an output."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Produce three controlled design directions",
+            "instructions": "Create three prompt variations for the same fictional brand asset. Change one variable at a time and compare the results against the brief.",
+            "expected_outcome": "Three labelled concepts and a short selection rationale.",
+            "deliverables": [
+              "Three labelled concepts and a short selection rationale."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a prompt include exclusions?",
+              "options": [
+                "To prevent predictable unwanted outputs",
+                "To guarantee perfect results",
+                "To avoid reviewing the output",
+                "To make the prompt longer"
+              ],
+              "correct_answer": "To prevent predictable unwanted outputs",
+              "explanation": "Constraints help narrow results and make evaluation more consistent."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Create a Consistent Asset Set",
+          "estimated_minutes": 50,
+          "simple_explanation": "A logo, social tile and presentation cover should look like parts of one identity. Consistency comes from shared type, colour, spacing and image rules, not from repeating the same graphic everywhere.",
+          "step_by_step_guide": [
+            "Choose one approved visual direction.",
+            "Create an original logo or wordmark concept.",
+            "Apply the system to a social tile and document cover.",
+            "Check each asset at its intended size.",
+            "Export files with clear names and retain editable sources."
+          ],
+          "key_terms": [
+            {
+              "term": "Wordmark",
+              "meaning": "A logo made primarily from the brand name in a distinctive typographic treatment."
+            },
+            {
+              "term": "Asset family",
+              "meaning": "Related visual materials that share a design system."
+            },
+            {
+              "term": "Source file",
+              "meaning": "An editable project file used to maintain or revise a design."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a three-asset mini identity",
+            "instructions": "Deliver a logo or wordmark, a social announcement tile and a presentation cover. Use the same palette and typography roles across all three.",
+            "expected_outcome": "Three editable assets and exported previews.",
+            "deliverables": [
+              "Three editable assets and exported previews."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes a set of brand assets feel consistent?",
+              "options": [
+                "Shared rules for colour, type, spacing and imagery",
+                "Using one image repeatedly",
+                "Making every asset the same size",
+                "Adding more decorative effects"
+              ],
+              "correct_answer": "Shared rules for colour, type, spacing and imagery",
+              "explanation": "A shared design system creates consistency while allowing different formats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_title": "Quality Review and Brand Handover",
+      "module_goal": "Evaluate design quality, document decisions and hand over assets responsibly.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Accessibility, Cultural Review and Rights",
+          "estimated_minutes": 50,
+          "simple_explanation": "Design quality includes legibility, representation, context and permission. AI-generated content can reproduce stereotypes, imitate recognisable styles or include inaccurate details. Human review must check these risks before use.",
+          "step_by_step_guide": [
+            "Check text contrast and readable sizes.",
+            "Review symbols, people and cultural references in context.",
+            "Check image and font licences and tool terms.",
+            "Remove misleading claims and inaccurate visual details.",
+            "Record unresolved risks and obtain approval where required."
+          ],
+          "key_terms": [
+            {
+              "term": "Accessibility",
+              "meaning": "Designing so people with different abilities can perceive and use content."
+            },
+            {
+              "term": "Licence",
+              "meaning": "Terms describing how an asset may legally be used."
+            },
+            {
+              "term": "Representation",
+              "meaning": "How people, identities and communities are depicted."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Run a responsible-design review",
+            "instructions": "Review your three assets for contrast, legibility, stereotypes, rights, accuracy and audience fit. Record a correction for each issue found.",
+            "expected_outcome": "A review log with evidence of corrections.",
+            "deliverables": [
+              "A review log with evidence of corrections."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should happen before an AI-generated brand asset is published?",
+              "options": [
+                "A human review of accuracy, rights, context and accessibility",
+                "Assume the tool has cleared every risk",
+                "Remove all source notes",
+                "Publish the first output"
+              ],
+              "correct_answer": "A human review of accuracy, rights, context and accessibility",
+              "explanation": "Human review catches problems an image generator cannot reliably judge."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Present and Handover the Brand Kit",
+          "estimated_minutes": 50,
+          "simple_explanation": "A useful handover explains how to use assets, where source files live and which decisions are approved. It should also state what the design does not cover so future users do not stretch the identity beyond its purpose.",
+          "step_by_step_guide": [
+            "Organise source and export files.",
+            "Create a one-page usage guide.",
+            "Show approved colours, typography and spacing.",
+            "Include examples of correct and incorrect use.",
+            "List file formats, known limitations and the next review date."
+          ],
+          "key_terms": [
+            {
+              "term": "Brand guideline",
+              "meaning": "A document describing how to apply a brand identity consistently."
+            },
+            {
+              "term": "Handover",
+              "meaning": "The organised transfer of files, instructions and decisions to the next owner."
+            },
+            {
+              "term": "Usage rule",
+              "meaning": "An instruction that helps people apply an asset correctly."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Deliver a mini brand kit",
+            "instructions": "Package the brief, style tile, three assets, usage guide, source files and review log. Explain how a future designer should update the kit without breaking consistency.",
+            "expected_outcome": "A complete, organised mini brand kit ready for review.",
+            "deliverables": [
+              "A complete, organised mini brand kit ready for review."
+            ],
+            "acceptance_criteria": [
+              "The result follows the brief and is understandable to another person.",
+              "The learner explains the choices made and checks the result."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What belongs in a useful brand handover?",
+              "options": [
+                "Editable files, usage rules, exports and known limitations",
+                "Only a screenshot",
+                "A private password in a public guide",
+                "An unrelated font list"
+              ],
+              "correct_answer": "Editable files, usage rules, exports and known limitations",
+              "explanation": "A handover lets another person use and maintain the identity safely."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final_assessment": {
+    "title": "C13 Brand Identity Review",
+    "instructions": "Answer the questions using the design principles from the course. Then submit your mini brand kit for instructor feedback.",
+    "questions": [
+      {
+        "question": "Which statement is the best starting point for a design brief?",
+        "options": [
+          "The audience, purpose and promise the brand needs to communicate",
+          "The most fashionable colour",
+          "A copied competitor logo",
+          "The first AI image"
+        ],
+        "correct_answer": "The audience, purpose and promise the brand needs to communicate",
+        "explanation": "A brief explains the communication problem before visual execution."
+      },
+      {
+        "question": "A palette looks attractive but small text is difficult to read. What should change first?",
+        "options": [
+          "Improve foreground and background contrast",
+          "Add more accent colours",
+          "Use a smaller font",
+          "Remove labels"
+        ],
+        "correct_answer": "Improve foreground and background contrast",
+        "explanation": "The palette must support readable content."
+      },
+      {
+        "question": "Which is the best use of competitor research?",
+        "options": [
+          "Identify category patterns and gaps without copying protected work",
+          "Recreate the leading logo",
+          "Assume every competitor has the same audience",
+          "Skip audience research"
+        ],
+        "correct_answer": "Identify category patterns and gaps without copying protected work",
+        "explanation": "Research should inform differentiation rather than imitation."
+      },
+      {
+        "question": "An AI image includes an inaccurate cultural symbol. What is the responsible response?",
+        "options": [
+          "Remove or correct it and review the image in context",
+          "Publish because it looks polished",
+          "Assume the model understands every culture",
+          "Hide the source file"
+        ],
+        "correct_answer": "Remove or correct it and review the image in context",
+        "explanation": "Human review must check context and representation."
+      }
+    ]
+  }
+}
