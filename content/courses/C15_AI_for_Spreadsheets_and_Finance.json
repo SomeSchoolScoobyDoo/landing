@@ -107,6 +107,13 @@
                 "explanation": "Consistent structure supports reliable formulas and filtering."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C15_Synthetic_Cash_Flow_Analysis.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C15_Synthetic_Cash_Flow_Analysis.ipynb",
+            "objective": "Build and validate a synthetic cash-flow workbook, reconcile totals and compare scenarios.",
+            "alternative": "Complete the same steps in LibreOffice Calc using the supplied fictional transaction table.",
+            "requires_api_key": false
           }
         },
         {
@@ -1052,6 +1059,12 @@
       "url": "https://pandas.pydata.org/docs/",
       "language": "English",
       "use": "Open-source data analysis alternative for larger tables."
+    },
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C15_Synthetic_Cash_Flow_Analysis.ipynb",
+      "language": "English",
+      "use": "Build and validate a synthetic cash-flow workbook, reconcile totals and compare scenarios. Complete the same steps in LibreOffice Calc using the supplied fictional transaction table."
     }
   ]
 }
