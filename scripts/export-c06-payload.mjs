@@ -22,4 +22,9 @@ const scenarios=[
 ];
 c.final_assessment.questions=[...firstQuestions,...scenarios.map(([question,options,correct_answer,explanation])=>({question,options,correct_answer,explanation}))].slice(0,30);
 await writeFile(p,JSON.stringify(c,null,2));
-console.log(JSON.stringify(c));
+const part=process.argv[2] ?? "meta";
+if (part === "meta") console.log(JSON.stringify({course_id:c.course_id,title:c.title,slug:c.slug,category:c.category,category_slug:c.category_slug,level:c.level,access_type:c.access_type,description:c.description,audience:c.audience,estimated_duration:c.estimated_duration,what_you_will_need:c.what_you_will_need,learning_objectives:c.learning_objectives}));
+else if (part === "modules-a") console.log(JSON.stringify(c.modules.slice(0,4)));
+else if (part === "modules-b") console.log(JSON.stringify(c.modules.slice(4,8)));
+else if (part === "final") console.log(JSON.stringify(c.final_assessment));
+else throw new Error("Unknown export segment: "+part);
