@@ -93,6 +93,13 @@
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C32_LLM_Application_Evaluation_Lab.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C32_LLM_Application_Evaluation_Lab.ipynb",
+            "objective": "Build a mock LLM application boundary, structured-output checks and an evaluation harness.",
+            "alternative": "Complete the evaluation tables and schema tests locally using standard Python; no model API is required.",
+            "requires_api_key": false
           }
         },
         {
@@ -1385,5 +1392,12 @@
       }
     ]
   },
-  "resources": []
+  "resources": [
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C32_LLM_Application_Evaluation_Lab.ipynb",
+      "language": "English",
+      "use": "Build a mock LLM application boundary, structured-output checks and an evaluation harness. Complete the evaluation tables and schema tests locally using standard Python; no model API is required."
+    }
+  ]
 }
