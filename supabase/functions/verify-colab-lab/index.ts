@@ -1,3 +1,5 @@
+// This file runs in the Supabase Edge Functions Deno runtime, not in Next.js.
+// @ts-nocheck
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const corsHeaders = {

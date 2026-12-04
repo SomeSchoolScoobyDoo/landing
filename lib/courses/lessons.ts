@@ -10,6 +10,15 @@ export type LessonContent = {
   step_by_step_guide?: string[];
   key_terms?: { term: string; meaning: string }[];
   practical_exercise?: { task_title?: string; instructions?: string; expected_outcome?: string };
+  colab_lab?: {
+    enabled?: boolean;
+    title?: string;
+    description?: string;
+    tasks?: string[];
+    starter_code?: string;
+    submit_code?: string;
+    checks?: { key: string; expected: string | number | boolean }[];
+  };
 };
 
 type LessonNavigationItem = {
