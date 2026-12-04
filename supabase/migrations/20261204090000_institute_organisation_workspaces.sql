@@ -278,28 +278,37 @@ begin
 
   select * into v_org from public.organizations
   where id = p_organization_id and status in ('pending', 'active');
-  select * into v_unit from public.organization_units
-  where id = p_unit_id and organization_id = p_organization_id and status = 'active';
-  if v_org.id is null or v_unit.id is null then
-    raise exception 'Workspace or unit was not found' using errcode = 'P0002';
-  end if;
-
+  if v_org.id is null then raise exception 'Workspace was not found' using errcode = 'P0002'; end if;
   v_org_admin := public.can_manage_organization(p_organization_id);
-  if not v_org_admin and not public.can_manage_organization_unit(p_unit_id) then
-    raise exception 'You cannot create invitations for this unit' using errcode = '42501';
-  end if;
-
-  if v_org.organization_type = 'school' then
-    if v_unit.unit_type <> 'class' or p_invite_role not in ('student', 'lecturer', 'class_admin') then
-      raise exception 'Choose a valid role for this institute class' using errcode = '22023';
+  if p_invite_role in ('school_admin', 'corporate_admin') then
+    if not v_org_admin or p_unit_id is not null then
+      raise exception 'Only a general administrator can invite another general administrator' using errcode = '42501';
+    end if;
+    if (v_org.organization_type = 'school' and p_invite_role <> 'school_admin')
+      or (v_org.organization_type = 'corporation' and p_invite_role <> 'corporate_admin') then
+      raise exception 'Choose the administrator role for this workspace type' using errcode = '22023';
     end if;
   else
-    if v_unit.unit_type <> 'team' or p_invite_role not in ('employee', 'team_lead') then
-      raise exception 'Choose a valid role for this organisation team' using errcode = '22023';
+    select * into v_unit from public.organization_units
+    where id = p_unit_id and organization_id = p_organization_id and status = 'active';
+    if p_unit_id is null or v_unit.id is null then
+      raise exception 'Choose a valid class or team' using errcode = 'P0002';
+    end if;
+    if not v_org_admin and not public.can_manage_organization_unit(p_unit_id) then
+      raise exception 'You cannot create invitations for this unit' using errcode = '42501';
+    end if;
+    if v_org.organization_type = 'school' then
+      if v_unit.unit_type <> 'class' or p_invite_role not in ('student', 'lecturer', 'class_admin') then
+        raise exception 'Choose a valid role for this institute class' using errcode = '22023';
+      end if;
+    else
+      if v_unit.unit_type <> 'team' or p_invite_role not in ('employee', 'team_lead') then
+        raise exception 'Choose a valid role for this organisation team' using errcode = '22023';
+      end if;
     end if;
   end if;
 
-  if p_invite_role in ('class_admin', 'team_lead') and not v_org_admin then
+  if p_invite_role in ('class_admin', 'team_lead', 'school_admin', 'corporate_admin') and not v_org_admin then
     raise exception 'Only a general administrator can appoint another unit administrator' using errcode = '42501';
   end if;
 
