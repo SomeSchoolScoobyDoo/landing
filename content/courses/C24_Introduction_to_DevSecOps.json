@@ -1,0 +1,738 @@
+{
+  "course_id": "C24",
+  "title": "Introduction to DevSecOps",
+  "category": "Category 6: Cybersecurity and Secure Development",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "24 hours",
+  "description": "Learn how development, security and operations work together across the software delivery lifecycle. The course focuses on defensive controls such as code review, dependency checks, secrets management, CI gates, container hardening and vulnerability triage.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Secure Delivery Mindset",
+      "module_goal": "Map security responsibilities and control points across a delivery lifecycle.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "DevOps, DevSecOps and Shared Ownership",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "DevSecOps treats security as a continuous responsibility rather than a final approval step. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, map the people, code, pipeline and deployment controls that protect one release.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for devops, devsecops and shared ownership.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Map the people, code, pipeline and deployment controls that protect one release.",
+            "Complete the exercise: Draw a simple path from commit to production and add one security responsibility at each stage.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Shift left",
+              "meaning": "Addressing quality and security earlier in development."
+            },
+            {
+              "term": "Threat model",
+              "meaning": "A structured view of assets, trust boundaries and possible harms."
+            },
+            {
+              "term": "Release gate",
+              "meaning": "A check that must pass before a change can proceed."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a delivery lifecycle",
+            "deliverables": [
+              "A delivery lifecycle map with control owners.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Draw a simple path from commit to production and add one security responsibility at each stage. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A delivery lifecycle map with control owners.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Secrets and Environment Configuration\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to separate preview and production configuration and restrict access to secrets.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Threat Modelling a Small Application",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A threat model helps teams identify what they protect and where trust changes. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, list assets, users, external services and trust boundaries before selecting controls.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for threat modelling a small application.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: List assets, users, external services and trust boundaries before selecting controls.",
+            "Complete the exercise: Threat-model a fictional booking app and document its sensitive data and trust boundaries.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Shift left",
+              "meaning": "Addressing quality and security earlier in development."
+            },
+            {
+              "term": "Threat model",
+              "meaning": "A structured view of assets, trust boundaries and possible harms."
+            },
+            {
+              "term": "Release gate",
+              "meaning": "A check that must pass before a change can proceed."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a lightweight threat model",
+            "deliverables": [
+              "A threat model with prioritised defensive controls.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Threat-model a fictional booking app and document its sensitive data and trust boundaries. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A threat model with prioritised defensive controls.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Source and Dependency Security",
+      "module_goal": "Reduce code, dependency and secret risks before changes enter a release.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Code Review and Static Analysis",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Review and static analysis catch different classes of problems and work best together. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, use peer review and static checks to inspect input handling, permissions and error paths.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for code review and static analysis.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Use peer review and static checks to inspect input handling, permissions and error paths.",
+            "Complete the exercise: Review a fictional pull request and record correctness, security and maintainability findings.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "SAST",
+              "meaning": "Static analysis of source code for potential defects."
+            },
+            {
+              "term": "SCA",
+              "meaning": "Software composition analysis of third-party dependencies."
+            },
+            {
+              "term": "Secret scanning",
+              "meaning": "Detection of credentials accidentally committed to source control."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review a sample change",
+            "deliverables": [
+              "A code review report with severity and remediation.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Review a fictional pull request and record correctness, security and maintainability findings. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A code review report with severity and remediation.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Dependencies and Secret Hygiene",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Third-party packages and leaked credentials can introduce risks outside the code a team wrote. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, track dependencies, review advisories and keep credentials in managed secret storage.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for dependencies and secret hygiene.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Track dependencies, review advisories and keep credentials in managed secret storage.",
+            "Complete the exercise: Write rules for package updates, secret storage, rotation and incident response.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "SAST",
+              "meaning": "Static analysis of source code for potential defects."
+            },
+            {
+              "term": "SCA",
+              "meaning": "Software composition analysis of third-party dependencies."
+            },
+            {
+              "term": "Secret scanning",
+              "meaning": "Detection of credentials accidentally committed to source control."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a dependency and secret policy",
+            "deliverables": [
+              "A dependency and secret-management policy.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Write rules for package updates, secret storage, rotation and incident response. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A dependency and secret-management policy.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "CI Pipeline Controls",
+      "module_goal": "Add repeatable security and quality checks to a continuous integration workflow.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Build a Secure CI Workflow",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A CI workflow makes checks repeatable and visible to the team. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, order tests, linting and security checks so failures are visible before release.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build a secure ci workflow.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Order tests, linting and security checks so failures are visible before release.",
+            "Complete the exercise: Create a workflow diagram with triggers, tests, security checks and failure handling.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "CI",
+              "meaning": "Continuous integration runs automated checks when code changes."
+            },
+            {
+              "term": "Branch protection",
+              "meaning": "Rules that prevent unsafe changes from being merged."
+            },
+            {
+              "term": "Artifact",
+              "meaning": "A built output produced by a pipeline."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a CI pipeline",
+            "deliverables": [
+              "A CI workflow plan with explicit pass conditions.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Create a workflow diagram with triggers, tests, security checks and failure handling. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A CI workflow plan with explicit pass conditions.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Branch Protection and Release Gates",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Branch rules reduce the chance that unreviewed or failing changes reach a release branch. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, require review and passing checks for sensitive branches and document emergency exceptions.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for branch protection and release gates.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Require review and passing checks for sensitive branches and document emergency exceptions.",
+            "Complete the exercise: Draft branch protection rules for a small team and explain which checks are mandatory.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "CI",
+              "meaning": "Continuous integration runs automated checks when code changes."
+            },
+            {
+              "term": "Branch protection",
+              "meaning": "Rules that prevent unsafe changes from being merged."
+            },
+            {
+              "term": "Artifact",
+              "meaning": "A built output produced by a pipeline."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Set release rules",
+            "deliverables": [
+              "A branch protection policy and release checklist.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Draft branch protection rules for a small team and explain which checks are mandatory. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A branch protection policy and release checklist.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Map security responsibilities and control points across a delivery lifecycle.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Deployment and Runtime Security",
+      "module_goal": "Deploy software with bounded permissions and predictable configuration.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Container and Image Hygiene",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A container should contain only what the application needs and should be built from trusted sources. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, use maintained base images, scan dependencies and avoid running services with unnecessary privileges.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for container and image hygiene.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Use maintained base images, scan dependencies and avoid running services with unnecessary privileges.",
+            "Complete the exercise: Inspect a fictional Dockerfile and list improvements to base image, user, packages and exposed ports.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Container image",
+              "meaning": "A packaged filesystem and configuration used to run an application."
+            },
+            {
+              "term": "Least privilege",
+              "meaning": "Giving a process only the permissions it needs."
+            },
+            {
+              "term": "Configuration drift",
+              "meaning": "A difference between intended and actual environment settings."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review a container plan",
+            "deliverables": [
+              "A container hardening checklist.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Inspect a fictional Dockerfile and list improvements to base image, user, packages and exposed ports. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A container hardening checklist.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Secrets and Environment Configuration",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Configuration belongs outside source code and must be scoped to the environment and service. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, separate preview and production configuration and restrict access to secrets.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for secrets and environment configuration.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Separate preview and production configuration and restrict access to secrets.",
+            "Complete the exercise: Map the environment variables required by a fictional app and assign safe owners and scopes.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Container image",
+              "meaning": "A packaged filesystem and configuration used to run an application."
+            },
+            {
+              "term": "Least privilege",
+              "meaning": "Giving a process only the permissions it needs."
+            },
+            {
+              "term": "Configuration drift",
+              "meaning": "A difference between intended and actual environment settings."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an environment map",
+            "deliverables": [
+              "An environment configuration map.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Map the environment variables required by a fictional app and assign safe owners and scopes. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An environment configuration map.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Monitor and Improve",
+      "module_goal": "Triage findings and use operational evidence to improve security over time.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Triage Vulnerability Findings",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A scanner finding needs context, ownership and a remediation decision. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, validate the finding, assess exposure and impact, assign an owner and track remediation.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for triage vulnerability findings.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Validate the finding, assess exposure and impact, assign an owner and track remediation.",
+            "Complete the exercise: Rank five fictional findings using severity, exploitability, exposure and business impact.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Severity",
+              "meaning": "A rating of how serious a finding is in context."
+            },
+            {
+              "term": "MTTR",
+              "meaning": "Mean time to remediate an issue."
+            },
+            {
+              "term": "Post-incident review",
+              "meaning": "A structured review of what happened and what should improve."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prioritise a finding queue",
+            "deliverables": [
+              "A prioritised remediation queue.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Rank five fictional findings using severity, exploitability, exposure and business impact. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A prioritised remediation queue.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Measure and Improve the Pipeline",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A secure pipeline improves when teams measure recurring failures and learn from incidents. This matters because introduction to devsecops decisions affect real people, systems and outcomes. In practice, track useful indicators and turn repeated failures into improvements to tests or controls.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for measure and improve the pipeline.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Track useful indicators and turn repeated failures into improvements to tests or controls.",
+            "Complete the exercise: Review fictional pipeline metrics and propose three measurable improvements.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Severity",
+              "meaning": "A rating of how serious a finding is in context."
+            },
+            {
+              "term": "MTTR",
+              "meaning": "Mean time to remediate an issue."
+            },
+            {
+              "term": "Post-incident review",
+              "meaning": "A structured review of what happened and what should improve."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Secure Delivery Pipeline Plan",
+            "deliverables": [
+              "Pipeline diagram, sample workflow configuration, test evidence, threat assumptions and remediation notes."
+            ],
+            "instructions": "Design a simple software delivery pipeline with code review, dependency checks, secret scanning and tests using free tools.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Pipeline diagram, sample workflow configuration, test evidence, threat assumptions and remediation notes.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must map security responsibilities and control points across a delivery lifecycle.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must reduce code, dependency and secret risks before changes enter a release.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must add repeatable security and quality checks to a continuous integration workflow.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must deploy software with bounded permissions and predictable configuration.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must triage findings and use operational evidence to improve security over time.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must map security responsibilities and control points across a delivery lifecycle.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must reduce code, dependency and secret risks before changes enter a release.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must add repeatable security and quality checks to a continuous integration workflow.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Secure Delivery Pipeline Plan. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
