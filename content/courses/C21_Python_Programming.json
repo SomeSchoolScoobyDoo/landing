@@ -82,6 +82,13 @@
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C21_Python_Programming_Foundations.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C21_Python_Programming_Foundations.ipynb",
+            "objective": "Practise Python data structures, functions, validation, exceptions and tests.",
+            "alternative": "Run the examples in a local Python 3 environment or work through them as annotated code exercises.",
+            "requires_api_key": false
           }
         },
         {
@@ -997,5 +1004,12 @@
       }
     ]
   },
-  "resources": []
+  "resources": [
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C21_Python_Programming_Foundations.ipynb",
+      "language": "English",
+      "use": "Practise Python data structures, functions, validation, exceptions and tests. Run the examples in a local Python 3 environment or work through them as annotated code exercises."
+    }
+  ]
 }
