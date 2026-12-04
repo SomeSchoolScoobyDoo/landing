@@ -62,23 +62,23 @@
               {
                 "question": "A team is working on \"Set Up Python and Run Your First Program\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Create a project folder, run a Python file and record the Python version used.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Create a project folder, run a Python file and record the Python version used.",
                 "explanation": "The lesson focuses on a reliable coding environment makes errors easier to reproduce and projects easier to maintain. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Set Up Python and Run Your First Program\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -132,23 +132,23 @@
               {
                 "question": "A team is working on \"Strings, Numbers, Booleans and Collections\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Choose strings, numbers, booleans, lists and dictionaries based on the information being represented."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose strings, numbers, booleans, lists and dictionaries based on the information being represented.",
                 "explanation": "The lesson focuses on python types determine which operations are valid and how values should be stored. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Strings, Numbers, Booleans and Collections\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -157,41 +157,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Write small Python programs using clear variables and built-in data types.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -247,23 +213,23 @@
               {
                 "question": "A team is working on \"Conditions and Loops\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Use clear conditions and loops to handle normal cases, empty inputs and boundary values."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use clear conditions and loops to handle normal cases, empty inputs and boundary values.",
                 "explanation": "The lesson focuses on control flow decides which work happens and how repeated records are processed. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Conditions and Loops\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -317,23 +283,23 @@
               {
                 "question": "A team is working on \"Functions, Parameters and Return Values\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Write small functions with meaningful parameters, return values and one responsibility.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Write small functions with meaningful parameters, return values and one responsibility.",
                 "explanation": "The lesson focuses on functions make programs easier to test because each function has a clear responsibility. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Functions, Parameters and Return Values\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -342,41 +308,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Make programs respond to conditions and reuse logic safely.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -432,23 +364,23 @@
               {
                 "question": "A team is working on \"Lists, Dictionaries and Sets\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.",
                 "explanation": "The lesson focuses on the right collection makes lookup, grouping and duplicate handling simpler. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Lists, Dictionaries and Sets\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -502,23 +434,23 @@
               {
                 "question": "A team is working on \"Modules, Imports and Project Structure\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Move reusable functions into a module and import them without creating circular dependencies.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Move reusable functions into a module and import them without creating circular dependencies.",
                 "explanation": "The lesson focuses on a small project structure separates program entry points from reusable logic. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Modules, Imports and Project Structure\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -529,36 +461,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which sequence best supports the goal \"Organise information and split code into understandable parts.\"?",
+            "question": "Which sequence best supports the goal \"Write small Python programs using clear variables and built-in data types.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the result, follow the module workflow and verify it with evidence.",
+              "Choose a tool first, then invent a reason to use it.",
+              "Build everything at once and test only after release.",
+              "Skip documentation because the work is understandable to its author."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the result, follow the module workflow and verify it with evidence.",
             "explanation": "The module goal is achieved through a deliberate sequence and verification."
           },
           {
             "question": "Which artifact provides the strongest evidence of success?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A screenshot without the inputs or context.",
+              "A confident summary with no reproducible result.",
+              "A tool log that does not show whether the outcome is correct.",
+              "A working deliverable plus a short test record mapped to acceptance criteria."
             ],
-            "correct_answer": "",
+            "correct_answer": "A working deliverable plus a short test record mapped to acceptance criteria.",
             "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
           },
           {
             "question": "Which shortcut creates the greatest risk in this module?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a realistic edge case.",
+              "Keeping a short decision log.",
+              "Treating an unverified tool or AI output as fact.",
+              "Recording assumptions before work begins."
             ],
-            "correct_answer": "",
+            "correct_answer": "Treating an unverified tool or AI output as fact.",
             "explanation": "Verification is essential when tools can produce plausible but incorrect results."
           }
         ]
@@ -646,23 +578,23 @@
               {
                 "question": "A team is working on \"Read and Write Files Safely\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Use context managers to read and write files and handle missing or malformed input.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use context managers to read and write files and handle missing or malformed input.",
                 "explanation": "The lesson focuses on file handling needs predictable paths, encoding and error handling. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Read and Write Files Safely\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -716,23 +648,23 @@
               {
                 "question": "A team is working on \"Exceptions, JSON and HTTP Responses\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Parse JSON, check response status and catch expected exceptions without hiding failures.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Parse JSON, check response status and catch expected exceptions without hiding failures.",
                 "explanation": "The lesson focuses on external services and files can fail, so programs must validate responses and handle errors. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Exceptions, JSON and HTTP Responses\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -741,41 +673,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Work with external data while handling failures clearly.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -831,23 +729,23 @@
               {
                 "question": "A team is working on \"Plan a Small Command-Line Utility\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Write a small specification with inputs, outputs, errors and test cases before coding.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Write a small specification with inputs, outputs, errors and test cases before coding.",
                 "explanation": "The lesson focuses on a useful program starts with a clear user task, input format and expected output. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Plan a Small Command-Line Utility\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -935,23 +833,23 @@
               {
                 "question": "A team is working on \"Implement, Test and Document the Utility\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Implement the tool, test normal and invalid inputs and document how to run it."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Implement the tool, test normal and invalid inputs and document how to run it.",
                 "explanation": "The lesson focuses on a working program needs repeatable tests and instructions that another person can follow. and the action in the correct answer is the practical way to apply it."
               },
               {
                 "question": "Which evidence best shows that the work in \"Implement, Test and Document the Utility\" is ready to hand over?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover makes the result reproducible and shows how it was checked."
               }
             ]
@@ -960,41 +858,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which sequence best supports the goal \"Combine Python fundamentals into a small, documented and testable application.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module goal is achieved through a deliberate sequence and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk in this module?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -1004,89 +868,89 @@
       {
         "question": "A real project needs to write small python programs using clear variables and built-in data types.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Use the practice \"Create a project folder, run a Python file and record the Python version used.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Create a project folder, run a Python file and record the Python version used.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to make programs respond to conditions and reuse logic safely.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Write small functions with meaningful parameters, return values and one responsibility.\", then test the deliverable against acceptance criteria and record the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Write small functions with meaningful parameters, return values and one responsibility.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to organise information and split code into understandable parts.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Choose a list for ordered records, a dictionary for named fields and a set for uniqueness checks.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to work with external data while handling failures clearly.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Parse JSON, check response status and catch expected exceptions without hiding failures.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Parse JSON, check response status and catch expected exceptions without hiding failures.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to combine python fundamentals into a small, documented and testable application.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Use the practice \"Write a small specification with inputs, outputs, errors and test cases before coding.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Write a small specification with inputs, outputs, errors and test cases before coding.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to write small python programs using clear variables and built-in data types.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Choose strings, numbers, booleans, lists and dictionaries based on the information being represented.\", then test the deliverable against acceptance criteria and record the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Choose strings, numbers, booleans, lists and dictionaries based on the information being represented.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to make programs respond to conditions and reuse logic safely.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip discovery and testing to finish faster.",
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Use clear conditions and loops to handle normal cases, empty inputs and boundary values.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Use clear conditions and loops to handle normal cases, empty inputs and boundary values.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       },
       {
         "question": "A real project needs to organise information and split code into understandable parts.. What is the most defensible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Publish the first output and correct errors only if reported.",
+          "Use the practice \"Move reusable functions into a module and import them without creating circular dependencies.\", then test the deliverable against acceptance criteria and record the evidence.",
+          "Start with the most complex tool and trust its default result.",
+          "Skip discovery and testing to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Use the practice \"Move reusable functions into a module and import them without creating circular dependencies.\", then test the deliverable against acceptance criteria and record the evidence.",
         "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
       }
     ]
