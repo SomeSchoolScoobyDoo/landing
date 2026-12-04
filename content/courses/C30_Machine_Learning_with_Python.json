@@ -62,34 +62,34 @@
               {
                 "question": "A team is working on \"Choose a Prediction Target and Success Metric\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Define the target, unit of prediction, prediction time and business cost of different errors.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define the target, unit of prediction, prediction time and business cost of different errors.",
                 "explanation": "The lesson teaches a controlled way to define the target, unit of prediction, prediction time and business cost of different errors.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -143,34 +143,34 @@
               {
                 "question": "A team is working on \"Create a Baseline and Avoid Leakage\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Build a simple baseline and inspect every feature for information that would leak from the future."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Build a simple baseline and inspect every feature for information that would leak from the future.",
                 "explanation": "The lesson teaches a controlled way to build a simple baseline and inspect every feature for information that would leak from the future.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -179,52 +179,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Define a machine learning task and create a simple baseline before complex modelling.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          },
-          {
-            "question": "Which control is most useful when the system affects sensitive data or external services?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Advanced systems need clear boundaries and traceability."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -280,34 +235,34 @@
               {
                 "question": "A team is working on \"Missing Values, Categories and Scaling\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Choose imputation, encoding and scaling methods that are fitted inside a training pipeline."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose imputation, encoding and scaling methods that are fitted inside a training pipeline.",
                 "explanation": "The lesson teaches a controlled way to choose imputation, encoding and scaling methods that are fitted inside a training pipeline.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -361,34 +316,34 @@
               {
                 "question": "A team is working on \"Train-Test Splits and Cross-Validation\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Choose a split strategy that matches the data structure and use cross-validation for model selection.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose a split strategy that matches the data structure and use cross-validation for model selection.",
                 "explanation": "The lesson teaches a controlled way to choose a split strategy that matches the data structure and use cross-validation for model selection.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -397,52 +352,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Prepare training data consistently while preserving a valid evaluation boundary.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          },
-          {
-            "question": "Which control is most useful when the system affects sensitive data or external services?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Advanced systems need clear boundaries and traceability."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -498,34 +408,34 @@
               {
                 "question": "A team is working on \"Regression Models and Error\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Train a baseline regression model and compare MAE or RMSE against the target scale.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Train a baseline regression model and compare MAE or RMSE against the target scale.",
                 "explanation": "The lesson teaches a controlled way to train a baseline regression model and compare mae or rmse against the target scale.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -611,34 +521,34 @@
               {
                 "question": "A team is working on \"Classification and Decision Thresholds\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Compare precision, recall and F1 and choose a threshold based on the decision cost.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Compare precision, recall and F1 and choose a threshold based on the decision cost.",
                 "explanation": "The lesson teaches a controlled way to compare precision, recall and f1 and choose a threshold based on the decision cost.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -649,47 +559,47 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Train and compare regression and classification models for a defined problem.\"?",
+            "question": "Which approach best achieves \"Define a machine learning task and create a simple baseline before complex modelling.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the outcome, follow the module workflow and verify it with evidence.",
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module workflow and verify it with evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "Which artifact provides the strongest evidence of success?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A screenshot without inputs or context.",
+              "A confident summary with no reproducible result.",
+              "A tool log that does not show whether the outcome is correct.",
+              "A working deliverable plus a short test record mapped to acceptance criteria."
             ],
-            "correct_answer": "",
+            "correct_answer": "A working deliverable plus a short test record mapped to acceptance criteria.",
             "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
           },
           {
             "question": "Which shortcut creates the greatest risk?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a realistic edge case.",
+              "Keeping a short decision log.",
+              "Treating an unverified tool or AI output as fact.",
+              "Recording assumptions before work begins."
             ],
-            "correct_answer": "",
+            "correct_answer": "Treating an unverified tool or AI output as fact.",
             "explanation": "Verification is essential when tools can produce plausible but incorrect results."
           },
           {
             "question": "Which control is most useful when the system affects sensitive data or external services?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Removing logs to reduce noise.",
+              "Least privilege, explicit approval and auditable activity.",
+              "Shared administrator access for every user.",
+              "Unrestricted access to every tool."
             ],
-            "correct_answer": "",
+            "correct_answer": "Least privilege, explicit approval and auditable activity.",
             "explanation": "Advanced systems need clear boundaries and traceability."
           }
         ]
@@ -748,34 +658,34 @@
               {
                 "question": "A team is working on \"Confusion Matrices and Class Imbalance\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Inspect per-class precision and recall and compare results to the class distribution.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Inspect per-class precision and recall and compare results to the class distribution.",
                 "explanation": "The lesson teaches a controlled way to inspect per-class precision and recall and compare results to the class distribution.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -829,34 +739,34 @@
               {
                 "question": "A team is working on \"Error Analysis and Model Calibration\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Group errors by segment, inspect representative examples and document uncertainty.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Group errors by segment, inspect representative examples and document uncertainty.",
                 "explanation": "The lesson teaches a controlled way to group errors by segment, inspect representative examples and document uncertainty.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -865,52 +775,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Understand model performance across classes, segments and failure conditions.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          },
-          {
-            "question": "Which control is most useful when the system affects sensitive data or external services?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Advanced systems need clear boundaries and traceability."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -995,34 +860,34 @@
               {
                 "question": "A team is working on \"Clustering and Segmentation\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Scale suitable features, fit a clustering model and profile the resulting groups.",
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Scale suitable features, fit a clustering model and profile the resulting groups.",
                 "explanation": "The lesson teaches a controlled way to scale suitable features, fit a clustering model and profile the resulting groups.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -1076,34 +941,34 @@
               {
                 "question": "A team is working on \"Feature Engineering and Selection\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Create features from domain logic and test whether they improve validation performance."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Create features from domain logic and test whether they improve validation performance.",
                 "explanation": "The lesson teaches a controlled way to create features from domain logic and test whether they improve validation performance.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -1112,52 +977,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Explore structure in data and improve features without inventing meaning.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "Which artifact provides the strongest evidence of success?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
-          },
-          {
-            "question": "Which shortcut creates the greatest risk?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
-          },
-          {
-            "question": "Which control is most useful when the system affects sensitive data or external services?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Advanced systems need clear boundaries and traceability."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -1213,34 +1033,34 @@
               {
                 "question": "A team is working on \"Build a Reproducible Training Pipeline\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Choose a tool before defining the outcome.",
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Organise preprocessing and model training into a reproducible pipeline with saved configuration."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Organise preprocessing and model training into a reproducible pipeline with saved configuration.",
                 "explanation": "The lesson teaches a controlled way to organise preprocessing and model training into a reproducible pipeline with saved configuration.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "An AI-generated answer with no source or test.",
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Publish first and investigate only if someone complains.",
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -1301,34 +1121,34 @@
               {
                 "question": "A team is working on \"Monitor, Document and Retire Models\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip validation because the first result looks plausible.",
+                  "Copy the output without checking assumptions or source evidence.",
+                  "Define monitoring indicators, review cadence, rollback criteria and retirement triggers.",
+                  "Choose a tool before defining the outcome."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define monitoring indicators, review cadence, rollback criteria and retirement triggers.",
                 "explanation": "The lesson teaches a controlled way to define monitoring indicators, review cadence, rollback criteria and retirement triggers.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A successful first run with no edge-case check.",
+                  "A reproducible result that meets the acceptance criteria and records its assumptions.",
+                  "A polished screenshot with no context.",
+                  "An AI-generated answer with no source or test."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A reproducible result that meets the acceptance criteria and records its assumptions.",
                 "explanation": "A useful handover is reproducible and supported by checks."
               },
               {
                 "question": "A result conflicts with trusted evidence. What should happen next?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Pause, verify the source and correct the result before relying on it.",
+                  "Keep the result because it sounds confident.",
+                  "Remove the conflicting source from the report.",
+                  "Publish first and investigate only if someone complains."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Pause, verify the source and correct the result before relying on it.",
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
@@ -1339,47 +1159,47 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Package model work so another person can reproduce and monitor it.\"?",
+            "question": "Which approach best achieves \"Prepare training data consistently while preserving a valid evaluation boundary.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result.",
+              "Define the outcome, follow the module workflow and verify it with evidence."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module workflow and verify it with evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "Which artifact provides the strongest evidence of success?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A confident summary with no reproducible result.",
+              "A tool log that does not show whether the outcome is correct.",
+              "A working deliverable plus a short test record mapped to acceptance criteria.",
+              "A screenshot without inputs or context."
             ],
-            "correct_answer": "",
+            "correct_answer": "A working deliverable plus a short test record mapped to acceptance criteria.",
             "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
           },
           {
             "question": "Which shortcut creates the greatest risk?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Keeping a short decision log.",
+              "Treating an unverified tool or AI output as fact.",
+              "Recording assumptions before work begins.",
+              "Testing a realistic edge case."
             ],
-            "correct_answer": "",
+            "correct_answer": "Treating an unverified tool or AI output as fact.",
             "explanation": "Verification is essential when tools can produce plausible but incorrect results."
           },
           {
             "question": "Which control is most useful when the system affects sensitive data or external services?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Least privilege, explicit approval and auditable activity.",
+              "Shared administrator access for every user.",
+              "Unrestricted access to every tool.",
+              "Removing logs to reduce noise."
             ],
-            "correct_answer": "",
+            "correct_answer": "Least privilege, explicit approval and auditable activity.",
             "explanation": "Advanced systems need clear boundaries and traceability."
           }
         ]
@@ -1392,133 +1212,133 @@
       {
         "question": "A project must define a machine learning task and create a simple baseline before complex modelling.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Define the target, unit of prediction, prediction time and business cost of different errors.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define the target, unit of prediction, prediction time and business cost of different errors.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must prepare training data consistently while preserving a valid evaluation boundary.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Choose a split strategy that matches the data structure and use cross-validation for model selection.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Choose a split strategy that matches the data structure and use cross-validation for model selection.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must train and compare regression and classification models for a defined problem.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Train a baseline regression model and compare MAE or RMSE against the target scale.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Train a baseline regression model and compare MAE or RMSE against the target scale.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must understand model performance across classes, segments and failure conditions.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Group errors by segment, inspect representative examples and document uncertainty.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Group errors by segment, inspect representative examples and document uncertainty.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explore structure in data and improve features without inventing meaning.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Scale suitable features, fit a clustering model and profile the resulting groups.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Scale suitable features, fit a clustering model and profile the resulting groups.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must package model work so another person can reproduce and monitor it.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Define monitoring indicators, review cadence, rollback criteria and retirement triggers.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define monitoring indicators, review cadence, rollback criteria and retirement triggers.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must define a machine learning task and create a simple baseline before complex modelling.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Define the target, unit of prediction, prediction time and business cost of different errors.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define the target, unit of prediction, prediction time and business cost of different errors.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must prepare training data consistently while preserving a valid evaluation boundary.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Choose a split strategy that matches the data structure and use cross-validation for model selection.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Choose a split strategy that matches the data structure and use cross-validation for model selection.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must train and compare regression and classification models for a defined problem.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Train a baseline regression model and compare MAE or RMSE against the target scale.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Train a baseline regression model and compare MAE or RMSE against the target scale.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must understand model performance across classes, segments and failure conditions.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Group errors by segment, inspect representative examples and document uncertainty.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Group errors by segment, inspect representative examples and document uncertainty.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explore structure in data and improve features without inventing meaning.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Scale suitable features, fit a clustering model and profile the resulting groups.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Scale suitable features, fit a clustering model and profile the resulting groups.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must package model work so another person can reproduce and monitor it.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Define monitoring indicators, review cadence, rollback criteria and retirement triggers.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Define monitoring indicators, review cadence, rollback criteria and retirement triggers.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       }
     ]
