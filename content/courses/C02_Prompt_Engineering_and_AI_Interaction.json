@@ -2325,21 +2325,7 @@
     "requirements": "Complete every lesson; pass every module quiz at 80%; score at least 85% on the final assessment; submit all required practical evidence; and score at least 80% on the prompt library and AI workflow rubric. Lesson viewing alone does not qualify.",
     "verification": "Each certificate carries a unique ID that can be independently verified."
   },
-  "resources": [
-    {
-      "title": "ChatGPT explained in Yoruba",
-      "url": "https://techinyoruba.com/",
-      "language": "Yoruba",
-      "subtitles": "English subtitles on many lessons",
-      "use": "Optional support for understanding language models and prompt interactions."
-    },
-    {
-      "title": "Microsoft AI for Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "language": "Multiple languages including Nigerian Pidgin",
-      "use": "Optional multilingual extension and practice material."
-    }
-  ],
+  "resources": [],
   "video_language_policy": "Core teaching remains available in English. Non-English videos are optional language-support resources and must not replace written explanations, practical instructions or assessment criteria. Include Nigerian language resources where a relevant, verifiable lesson exists.",
   "project_rubric": {
     "passing_score_percentage": 80,
