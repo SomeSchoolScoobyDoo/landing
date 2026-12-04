@@ -8,18 +8,20 @@ Upload each complete course as **one JSON file** directly into this folder.
 
 Use:
 `S3_Developer_Environment_Setup.json`
+`S5_Git_and_GitHub_Foundations.json`
 `C01_Introduction_to_Artificial_Intelligence.json`
 `C02_Prompt_Engineering_and_AI_Interaction.json`
 
-Use the course ID/order below as the filename prefix. Keep the existing S1 and S2 filenames.
+Use the course ID/order below as the filename prefix. Keep the existing setup-course filenames.
 
 ## Catalogue structure
 
-### Setup courses (4)
+### Setup courses (5)
 - S1 — Computer and Internet Readiness — Beginner
 - S2 — AI Toolkit Setup — Beginner
 - S3 — Developer Environment Setup — Beginner
 - S4 — Automation Lab Setup — Beginner
+- S5 — Git & GitHub Foundations — Beginner
 
 ### Category 1: AI Foundations (4)
 - 01 — Introduction to Artificial Intelligence — Beginner
@@ -74,7 +76,7 @@ Use the course ID/order below as the filename prefix. Keep the existing S1 and S
 ## Required course metadata
 
 Every JSON file must include:
-- `course_id`: unique ID matching the catalogue (S1–S4 or C01–C32; keep the catalogue number in the ID even though the display order is listed above).
+- `course_id`: unique ID matching the catalogue (S1–S5 or C01–C32; keep the catalogue number in the ID even though the display order is listed above).
 - `title`
 - `category`: exact category name from this README
 - `level`: Beginner, Intermediate, or Advanced
@@ -84,10 +86,14 @@ Every JSON file must include:
 Preserve the full lesson content, exercises, assessments, and answer keys in the course JSON format already used by S1 and S2. Do not put secrets, API keys, passwords, or real learner information in course files.
 
 ## Catalogue totals
-- 4 setup courses + 32 main courses = **36 courses**
-- Beginner: **8**
+- 5 setup courses + 32 main courses = **37 courses**
+- Beginner: **9**
 - Intermediate: **22**
 - Advanced: **6**
+
+### Upload status
+- Currently present in this folder: **22 course JSON files** (5 setup courses and 17 main courses).
+- Still to be authored and uploaded: **15 main courses** (C17–C19 and C21–C32).
 
 ## Import safety
 Uploading a JSON file here does **not** publish it to the LMS by itself. Course files must be schema-validated and imported into the development database first. Production publishing is a separate approval step.
