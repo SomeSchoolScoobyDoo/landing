@@ -215,7 +215,7 @@ Level calibration:
 **Assessment:** working prototype and evaluation brief. Use free/local tools or mock model responses for core completion; API use optional.
 
 ### C11 — AI for Business Management
-**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 14–18 hours  
+**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 20–22 hours  
 **Learner outcome:** use AI to support planning, operations and decisions without surrendering judgement.
 1. Business goals, operating models and management questions.
 2. Process maps, roles, responsibilities and bottlenecks.
