@@ -60,7 +60,7 @@
             "passing_score_percentage": 70,
             "questions": [
               {
-                "question": "A team is working on \"Indexes, Transactions and Query Plans\". Which action best supports the intended outcome?",
+                "question": "A team is working on \"Tables, Rows, Columns and Data Types\". Which action best supports the intended outcome?",
                 "options": [
                   null,
                   null,
@@ -68,10 +68,10 @@
                   null
                 ],
                 "correct_answer": "",
-                "explanation": "The lesson focuses on indexes and transactions solve different problems: lookup performance and safe multi-step changes. and the action in the correct answer is the practical way to apply it."
+                "explanation": "The lesson focuses on a relational database stores related facts in tables with defined columns and data types. and the action in the correct answer is the practical way to apply it."
               },
               {
-                "question": "Which evidence best shows that the work in \"Indexes, Transactions and Query Plans\" is ready to hand over?",
+                "question": "Which evidence best shows that the work in \"Tables, Rows, Columns and Data Types\" is ready to hand over?",
                 "options": [
                   null,
                   null,
@@ -128,13 +128,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Primary Keys, Foreign Keys and Relationships\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on keys preserve identity and relationships without duplicating the same facts everywhere. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Primary Keys, Foreign Keys and Relationships\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Translate a real-world information problem into a clean relational schema.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -186,7 +243,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"SELECT, WHERE, ORDER BY and LIMIT\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on a useful query asks a precise question and returns only the columns and rows needed. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"SELECT, WHERE, ORDER BY and LIMIT\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -233,13 +313,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"INSERT, UPDATE and DELETE Safely\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on data-changing statements need narrow conditions and a clear recovery plan. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"INSERT, UPDATE and DELETE Safely\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Use SQL to retrieve, insert and update records predictably.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -291,7 +428,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"INNER JOIN and LEFT JOIN\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on joins connect related records, but the join type changes which rows remain in the result. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"INNER JOIN and LEFT JOIN\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -338,7 +498,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"COUNT, SUM, AVG and GROUP BY\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on aggregates answer questions about groups, totals and averages when the data grain is understood. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"COUNT, SUM, AVG and GROUP BY\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
@@ -346,7 +529,7 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which sequence best supports the goal \"Translate a real-world information problem into a clean relational schema.\"?",
+            "question": "Which sequence best supports the goal \"Combine related tables and summarise records without double counting.\"?",
             "options": [
               null,
               null,
@@ -430,7 +613,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Constraints and Data Integrity\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on constraints make invalid states harder to store and protect the quality of the data. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Constraints and Data Integrity\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -477,13 +683,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Indexes, Transactions and Query Plans\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on indexes and transactions solve different problems: lookup performance and safe multi-step changes. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Indexes, Transactions and Query Plans\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Protect data correctness and understand the basics of query performance.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -535,7 +798,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Migrations and Application Integration\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on migrations make schema changes reviewable and repeatable across environments. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Migrations and Application Integration\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -589,13 +875,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Roles, Permissions and Row-Level Security\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on database permissions must reflect who owns a record and what each role is allowed to do. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Roles, Permissions and Row-Level Security\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Connect application behaviour to database permissions and safe schema changes.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     }
   ],
