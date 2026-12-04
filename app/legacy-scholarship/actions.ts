@@ -21,15 +21,17 @@ export async function redeemLegacyScholarshipAction() {
 
   try {
     const admin = createAdminClient();
-    const { data: member } = await admin
-      .from("legacy_cohort_members")
-      .select("id,email,full_name")
-      .eq("user_id", auth.user.id)
-      .maybeSingle();
+    if (admin) {
+      const { data: member } = await admin
+        .from("legacy_cohort_members")
+        .select("id,email,full_name")
+        .eq("user_id", auth.user.id)
+        .maybeSingle();
 
-    if (member) {
-      // This is the only post-redemption email. The email ledger prevents a second send.
-      await sendLegacyScholarshipEmail(member, "redeemed_welcome");
+      if (member) {
+        // This is the only post-redemption email. The email ledger prevents a second send.
+        await sendLegacyScholarshipEmail(member, "redeemed_welcome");
+      }
     }
   } catch {
     // Course access has already been granted by the verified redemption RPC.

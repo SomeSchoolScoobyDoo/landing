@@ -21,12 +21,8 @@ export default async function C08ReviewPage({
   const overview = await getEagleEyeOverview(user.id);
   if (!overview.configured || !overview.authorized) notFound();
 
-  let admin;
-  try {
-    admin = createAdminClient();
-  } catch {
-    notFound();
-  }
+  const admin = createAdminClient();
+  if (!admin) notFound();
 
   const { data: course, error: courseError } = await admin
     .from("courses")
