@@ -1,0 +1,696 @@
+{
+  "what_you_will_need": [
+    {
+      "cost": "Paid (you may already own one)",
+      "item": "A laptop or desktop computer",
+      "details": "A computer with a modern browser is recommended for creating repositories and editing project files."
+    },
+    {
+      "cost": "Paid (Wi-Fi or mobile data)",
+      "item": "A reliable internet connection",
+      "details": "GitHub is a web platform. Written steps are included so you can study without watching every video."
+    },
+    {
+      "cost": "Free",
+      "item": "A GitHub account",
+      "details": "Create a free account at https://github.com. Use a professional username and protect it with two-factor authentication."
+    }
+  ],
+  "course_id": "C09",
+  "title": "GitHub Essentials: Version Control & Collaboration",
+  "slug": "github-essentials-version-control-collaboration",
+  "category": "Setup Courses",
+  "category_slug": "setup-courses",
+  "level": "Beginner",
+  "access_type": "free",
+  "description": "A beginner-first course that takes learners from creating a GitHub account and repository to writing useful project documentation, tracking changes, using branches, reviewing pull requests and protecting account credentials. No prior Git or programming experience is required.",
+  "learning_objectives": [
+    "Explain the difference between Git and GitHub.",
+    "Create and describe a repository with a useful README.",
+    "Record changes with clear commits and inspect project history.",
+    "Create branches and propose changes through pull requests.",
+    "Use issues and reviews to organise collaborative work.",
+    "Apply basic account, repository and credential safety practices."
+  ],
+  "modules": [
+    {
+      "lessons": [
+        {
+          "key_terms": [
+            {
+              "term": "Git",
+              "meaning": "A version-control system that records changes to files over time."
+            },
+            {
+              "term": "GitHub",
+              "meaning": "An online platform for hosting Git repositories and collaborating on projects."
+            },
+            {
+              "term": "Repository",
+              "meaning": "A project space containing files and their change history."
+            },
+            {
+              "term": "Version control",
+              "meaning": "A way to track, compare and restore changes to project files."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "Git",
+                "A browser",
+                "A spreadsheet",
+                "A video player"
+              ],
+              "question": "Which tool records changes to files over time?",
+              "explanation": "Git is the version-control system that records file changes.",
+              "correct_answer": "Git"
+            },
+            {
+              "options": [
+                "It replaces every file with a video",
+                "Online hosting and collaboration tools",
+                "Automatic internet access",
+                "A new operating system"
+              ],
+              "question": "What does GitHub add to Git?",
+              "explanation": "GitHub hosts repositories online and provides tools for collaboration.",
+              "correct_answer": "Online hosting and collaboration tools"
+            }
+          ],
+          "lesson_title": "What GitHub Is and Why People Use It",
+          "lesson_number": "1.1",
+          "estimated_minutes": 20,
+          "practical_exercise": {
+            "task_title": "Explore a public repository",
+            "instructions": "Find a public GitHub repository about a topic you know. Record its owner, repository name, what the project is for, one file you found and one question you could ask its maintainers.",
+            "expected_outcome": "A short repository observation note with the owner, purpose, file and question."
+          },
+          "simple_explanation": "GitHub is an online place where people store project files and work together. It is built around Git, a version-control system that records changes over time. Think of Git as the history book for a project and GitHub as the online workspace where that project can be shared and reviewed. You do not need to be a programmer to use it. Writers, designers, researchers and teams use repositories to organise work too.",
+          "step_by_step_guide": [
+            "Open the official GitHub website at https://github.com. Check the address carefully before signing in.",
+            "Look at the main page and identify the navigation, search field and profile menu. These help you find projects and account settings.",
+            "Search for a public repository about a topic you understand, such as a beginner guide or a documentation project.",
+            "Open the repository and identify its owner, name, file list, README and recent activity.",
+            "Notice the tabs for Issues, Pull requests and Actions when they are available. They support discussion, proposed changes and automated tasks.",
+            "Write one sentence explaining the difference between Git and GitHub. Remember: Git tracks changes; GitHub hosts and helps people collaborate on Git projects."
+          ],
+          "what_you_will_need": [
+            "A phone or computer with internet access",
+            "A web browser",
+            "A notebook or notes app"
+          ]
+        },
+        {
+          "key_terms": [
+            {
+              "term": "Profile",
+              "meaning": "The public page that represents your GitHub account."
+            },
+            {
+              "term": "Username",
+              "meaning": "The unique account name used to identify you on GitHub."
+            },
+            {
+              "term": "Two-factor authentication",
+              "meaning": "An additional sign-in check beyond your password."
+            },
+            {
+              "term": "Public information",
+              "meaning": "Information visible to other people, depending on your profile and repository settings."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "A username containing your password",
+                "A clear name you are comfortable showing publicly",
+                "Your bank PIN",
+                "Your home address"
+              ],
+              "question": "Which username is best for a professional GitHub profile?",
+              "explanation": "A professional username should be suitable for public display and should not expose private details.",
+              "correct_answer": "A clear name you are comfortable showing publicly"
+            },
+            {
+              "options": [
+                "It gives extra protection if your password is exposed",
+                "It makes repositories public",
+                "It deletes old commits",
+                "It replaces your username"
+              ],
+              "question": "Why should you enable two-factor authentication?",
+              "explanation": "Two-factor authentication adds another check beyond the password.",
+              "correct_answer": "It gives extra protection if your password is exposed"
+            }
+          ],
+          "lesson_title": "Create Your Account and Navigate the Workspace",
+          "lesson_number": "1.2",
+          "estimated_minutes": 25,
+          "practical_exercise": {
+            "task_title": "Set up a professional learner profile",
+            "instructions": "Create or review your GitHub account. Choose a professional username, add a short learning-focused biography and check which profile details are public. Do not include private contact details.",
+            "expected_outcome": "A GitHub profile with a suitable username and a short biography that does not expose private information."
+          },
+          "simple_explanation": "A GitHub account gives you an identity for saving projects, making changes and participating in discussions. Your profile is public-facing, so use a professional username and avoid putting private information in your biography. You can browse public repositories without an account, but you need to sign in to create your own repositories and contribute.",
+          "step_by_step_guide": [
+            "Go to https://github.com and choose Sign up.",
+            "Enter an email address you control and create a unique password. Do not reuse a password from another service.",
+            "Choose a username that you would be comfortable showing on a portfolio or CV.",
+            "Complete the email verification steps GitHub provides.",
+            "After signing in, open your profile menu and visit Settings. Find the sections for profile, password and security.",
+            "Add a short biography focused on your learning or work interests. Do not publish your phone number, home address or private credentials.",
+            "Return to the dashboard and locate the button for creating a new repository."
+          ],
+          "what_you_will_need": [
+            "An email address you can access",
+            "A strong, unique password",
+            "A browser and internet connection"
+          ]
+        }
+      ],
+      "module_goal": "Understand what GitHub is, create a safe account and find your way around a repository.",
+      "module_title": "Getting Started with GitHub",
+      "module_number": 1
+    },
+    {
+      "lessons": [
+        {
+          "key_terms": [
+            {
+              "term": "Repository",
+              "meaning": "A project folder hosted on GitHub with version history."
+            },
+            {
+              "term": "README",
+              "meaning": "A project introduction that explains its purpose and how to use it."
+            },
+            {
+              "term": "Public repository",
+              "meaning": "A repository anyone can view."
+            },
+            {
+              "term": "Private repository",
+              "meaning": "A repository visible only to people who have been granted access."
+            },
+            {
+              "term": "Commit",
+              "meaning": "A saved checkpoint describing a set of changes."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "Storing API secrets",
+                "Introducing the project and explaining how to use it",
+                "Granting account access",
+                "Replacing the repository"
+              ],
+              "question": "What is the README file mainly for?",
+              "explanation": "A README introduces the project and provides useful information to visitors.",
+              "correct_answer": "Introducing the project and explaining how to use it"
+            },
+            {
+              "options": [
+                "When you want everyone to view it",
+                "When the project should be visible only to approved people",
+                "When you want to delete its files",
+                "When you do not need version history"
+              ],
+              "question": "When should you choose a private repository?",
+              "explanation": "A private repository restricts visibility to people who have access.",
+              "correct_answer": "When the project should be visible only to approved people"
+            }
+          ],
+          "lesson_title": "Create a Repository and Add Your First Files",
+          "lesson_number": "2.1",
+          "estimated_minutes": 30,
+          "practical_exercise": {
+            "task_title": "Create your first learning repository",
+            "instructions": "Create a repository called my-learning-notes. Add a README that explains what you are learning, why the repository exists and what you plan to add next. Add a second file named progress.md with three learning goals.",
+            "expected_outcome": "A repository containing README.md and progress.md, with a clear project description and three learning goals."
+          },
+          "simple_explanation": "A repository, often shortened to repo, is the home for one project. It stores files and a history of changes. A repository can be public so others can view it, or private so access is restricted. Start with a small project and give it a clear name. You can add files directly in the browser without installing Git.",
+          "step_by_step_guide": [
+            "From your GitHub dashboard, select New repository.",
+            "Enter a short name using letters, numbers or hyphens. For example, my-learning-notes.",
+            "Add a description that explains the project's purpose in one sentence.",
+            "Choose Public only if you are comfortable with anyone viewing the files. Choose Private for personal or sensitive work.",
+            "Select the option to add a README file. A README gives visitors an introduction to the project.",
+            "Create the repository and wait for its main page to load.",
+            "Select Add file, then Create new file. Name it notes.md and add a few lines about what you are learning. Commit the new file with a clear message."
+          ],
+          "what_you_will_need": [
+            "A signed-in GitHub account",
+            "A project idea such as study notes, a portfolio or a simple website"
+          ]
+        },
+        {
+          "key_terms": [
+            {
+              "term": "Commit message",
+              "meaning": "A short description of the change saved in a commit."
+            },
+            {
+              "term": "Commit history",
+              "meaning": "The ordered record of commits made to a repository."
+            },
+            {
+              "term": "Diff",
+              "meaning": "A comparison showing what changed between versions."
+            },
+            {
+              "term": "Main branch",
+              "meaning": "The primary line of development in a repository."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "A clear description of the change",
+                "A random string of letters",
+                "A password",
+                "A copy of the entire README"
+              ],
+              "question": "What makes a useful commit message?",
+              "explanation": "Clear commit messages make the project history easier to understand.",
+              "correct_answer": "A clear description of the change"
+            },
+            {
+              "options": [
+                "A list of collaborators",
+                "A comparison of changes between versions",
+                "A repository billing statement",
+                "A password reset"
+              ],
+              "question": "What does a diff show?",
+              "explanation": "A diff highlights lines that were added, removed or changed.",
+              "correct_answer": "A comparison of changes between versions"
+            }
+          ],
+          "lesson_title": "Understand Commits, Changes and the README",
+          "lesson_number": "2.2",
+          "estimated_minutes": 30,
+          "practical_exercise": {
+            "task_title": "Make and inspect two commits",
+            "instructions": "Update your README with a project purpose section and commit it. Then update progress.md with one completed goal and commit that change separately. Open the commit history and record both commit messages.",
+            "expected_outcome": "Two separate commits with clear messages and a short note describing what each one changed."
+          },
+          "simple_explanation": "A commit is a saved checkpoint in your project's history. A good commit message tells a future reader what changed and why. The README is usually the first file a visitor sees, so it should explain the project clearly. Small, focused commits make it easier to understand what happened and to find the source of a problem.",
+          "step_by_step_guide": [
+            "Open your learning repository and select README.md.",
+            "Choose the edit icon and add a short section titled What I am learning.",
+            "Write a few sentences describing the project and the tools you plan to practise.",
+            "Scroll to the commit section. Enter a message such as Add learning goals to README.",
+            "Save the changes by committing directly to the main branch for this simple solo exercise.",
+            "Open the file's history or the repository's commits list. Find the commit you just made.",
+            "Open the commit to compare the recorded change. Notice that GitHub shows which lines were added or removed."
+          ],
+          "what_you_will_need": [
+            "The repository you created in the previous lesson",
+            "A browser"
+          ]
+        }
+      ],
+      "module_goal": "Create a repository, organise project files and use commits to record changes.",
+      "module_title": "Repositories, Files and Project History",
+      "module_number": 2
+    },
+    {
+      "lessons": [
+        {
+          "key_terms": [
+            {
+              "term": "Branch",
+              "meaning": "An independent line of development within a repository."
+            },
+            {
+              "term": "Main",
+              "meaning": "The primary branch of a repository."
+            },
+            {
+              "term": "Merge",
+              "meaning": "Combining changes from one branch into another."
+            },
+            {
+              "term": "Conflict",
+              "meaning": "A situation where Git cannot automatically combine competing edits."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "To experiment without immediately changing the main branch",
+                "To expose private files",
+                "To remove the README",
+                "To disable version control"
+              ],
+              "question": "Why create a branch for a new feature?",
+              "explanation": "A branch keeps separate work isolated until it is ready to merge.",
+              "correct_answer": "To experiment without immediately changing the main branch"
+            },
+            {
+              "options": [
+                "A disagreement between two GitHub users about usernames",
+                "A situation where changes cannot be combined automatically",
+                "A deleted profile picture",
+                "A successful repository backup"
+              ],
+              "question": "What is a merge conflict?",
+              "explanation": "Git needs help when overlapping changes cannot be merged automatically.",
+              "correct_answer": "A situation where changes cannot be combined automatically"
+            }
+          ],
+          "lesson_title": "Branches: Work on Changes Without Disrupting the Main Project",
+          "lesson_number": "3.1",
+          "estimated_minutes": 30,
+          "practical_exercise": {
+            "task_title": "Create a feature branch",
+            "instructions": "Create a branch named add-next-steps. Add a Next steps section to your README on that branch. Switch back to main and confirm the new section is not there yet.",
+            "expected_outcome": "A separate branch containing a README change while the main branch remains unchanged."
+          },
+          "simple_explanation": "A branch is a separate line of work inside a repository. It lets you try a change without immediately changing the main version of the project. When the work is ready, you can propose bringing it back into the main branch. Branches are useful even for small projects because they make experiments easier to review and undo.",
+          "step_by_step_guide": [
+            "Open your repository and find the branch selector, which usually displays main.",
+            "Open the branch selector and type a new name such as improve-readme.",
+            "Choose the option to create a branch from main.",
+            "Open README.md while the new branch is selected and choose Edit.",
+            "Add a section called Next steps with two planned improvements.",
+            "Commit the change to the new branch, not main.",
+            "Switch between main and improve-readme. Confirm that the new section appears only on the branch where you made the change."
+          ],
+          "what_you_will_need": [
+            "A repository with a README file",
+            "A signed-in GitHub account"
+          ]
+        },
+        {
+          "key_terms": [
+            {
+              "term": "Pull request",
+              "meaning": "A proposal to merge changes from one branch into another."
+            },
+            {
+              "term": "Review",
+              "meaning": "A check of proposed changes before they are merged."
+            },
+            {
+              "term": "Issue",
+              "meaning": "A tracked task, bug report, question or idea."
+            },
+            {
+              "term": "Merge",
+              "meaning": "The action of combining approved changes into a target branch."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "Merging changes from one branch into another",
+                "Changing your email password",
+                "Creating a new browser tab",
+                "Deleting every issue"
+              ],
+              "question": "What does a pull request propose?",
+              "explanation": "A pull request proposes a change and provides a place to review it.",
+              "correct_answer": "Merging changes from one branch into another"
+            },
+            {
+              "options": [
+                "A task to improve the project documentation",
+                "A private API key",
+                "A personal password",
+                "A recovery code"
+              ],
+              "question": "Which item is best tracked as an issue?",
+              "explanation": "Issues are used to track tasks, bugs, questions and ideas.",
+              "correct_answer": "A task to improve the project documentation"
+            }
+          ],
+          "lesson_title": "Pull Requests, Reviews and Issues",
+          "lesson_number": "3.2",
+          "estimated_minutes": 35,
+          "practical_exercise": {
+            "task_title": "Open a pull request and create an issue",
+            "instructions": "Create a pull request from add-next-steps into main. Explain the README change in the description. Review the Files changed tab, then create an issue titled Improve the learning repository with one clear task.",
+            "expected_outcome": "One pull request with a useful description and one issue describing a future improvement."
+          },
+          "simple_explanation": "A pull request is a proposal to merge changes from one branch into another. It gives teammates a place to inspect the difference, ask questions and suggest improvements before the work becomes part of the main project. An issue is different: it tracks a question, bug, task or idea. Teams use issues to discuss work and pull requests to propose specific changes.",
+          "step_by_step_guide": [
+            "Switch to your feature branch and make sure its README change has been committed.",
+            "Open the repository's Pull requests tab and select New pull request.",
+            "Choose main as the base branch and your feature branch as the compare branch.",
+            "Review the changed files. Check that the proposed changes are the ones you intended.",
+            "Give the pull request a clear title and describe what changed and why.",
+            "Create the pull request. Read the conversation and Files changed tabs.",
+            "If you are working alone, review your own change and merge it when satisfied. In a team, wait for the required review before merging.",
+            "Open the Issues tab and create a small task describing one improvement you would like to make next."
+          ],
+          "what_you_will_need": [
+            "A repository with a feature branch",
+            "A browser"
+          ]
+        }
+      ],
+      "module_goal": "Work on changes safely with branches, pull requests, issues and reviews.",
+      "module_title": "Branches and Collaboration",
+      "module_number": 3
+    },
+    {
+      "lessons": [
+        {
+          "key_terms": [
+            {
+              "term": "Collaborator",
+              "meaning": "A person who has been granted access to contribute to a repository."
+            },
+            {
+              "term": "Permission",
+              "meaning": "The actions a user is allowed to perform in a repository."
+            },
+            {
+              "term": "Least privilege",
+              "meaning": "Giving someone only the access needed for their task."
+            },
+            {
+              "term": "Code review",
+              "meaning": "A structured check of changes before they are accepted."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "Giving everyone administrator access",
+                "Giving people only the access needed for their task",
+                "Making every repository public",
+                "Sharing one password with the team"
+              ],
+              "question": "What does least privilege mean?",
+              "explanation": "Least privilege reduces unnecessary access and limits the impact of mistakes.",
+              "correct_answer": "Giving people only the access needed for their task"
+            },
+            {
+              "options": [
+                "When the person no longer needs access",
+                "Only after the repository is deleted",
+                "Never",
+                "Whenever they open an issue"
+              ],
+              "question": "When should collaborator access be removed?",
+              "explanation": "Access should be reviewed and removed when it is no longer required.",
+              "correct_answer": "When the person no longer needs access"
+            }
+          ],
+          "lesson_title": "Collaborate with Other People",
+          "lesson_number": "4.1",
+          "estimated_minutes": 30,
+          "practical_exercise": {
+            "task_title": "Plan a safe collaboration",
+            "instructions": "Write a short collaboration plan for a two-person project. State what each person will do, which repository permission is needed, how changes will be reviewed and when access should be removed. Do not invite anyone unless you have a trusted partner and a real reason.",
+            "expected_outcome": "A one-page collaboration plan that uses least privilege and includes a review process."
+          },
+          "simple_explanation": "Collaboration works best when project access and responsibilities are clear. Repository owners can invite collaborators and choose an appropriate permission level. A contributor can propose changes through a branch and pull request. Before granting access, confirm that the person needs it and understand what their permission allows them to do.",
+          "step_by_step_guide": [
+            "Open a repository you own and visit Settings.",
+            "Find Collaborators or the repository access section. The exact menu label can change over time.",
+            "Review the available roles and understand the difference between reading, writing and administering a repository.",
+            "Only if you have a trusted practice partner, invite their GitHub username and choose the least powerful role that supports the task.",
+            "Ask the collaborator to open an issue describing a small improvement.",
+            "Have them create a branch, make a change and open a pull request.",
+            "Review the pull request and leave a helpful comment before approving or requesting changes.",
+            "Remove access when it is no longer needed."
+          ],
+          "what_you_will_need": [
+            "A GitHub repository",
+            "A collaborator's GitHub username, if you are practising with a partner"
+          ]
+        },
+        {
+          "key_terms": [
+            {
+              "term": "Secret",
+              "meaning": "A credential such as an API key, password or access token that must remain private."
+            },
+            {
+              "term": "Two-factor authentication",
+              "meaning": "An additional identity check used during sign-in."
+            },
+            {
+              "term": "Environment variable",
+              "meaning": "A value supplied to a program through its runtime environment rather than hard-coded into source code."
+            },
+            {
+              "term": "Secret rotation",
+              "meaning": "Replacing an exposed or outdated credential with a new one."
+            }
+          ],
+          "lesson_quiz": [
+            {
+              "options": [
+                "Rename the file and keep using the key",
+                "Revoke or rotate the key and investigate exposure",
+                "Post the key in an issue",
+                "Ignore it if the file is deleted"
+              ],
+              "question": "What should you do if an API key is exposed in a public repository?",
+              "explanation": "Deleting a file does not erase its history. Revoke the credential and review exposure.",
+              "correct_answer": "Revoke or rotate the key and investigate exposure"
+            },
+            {
+              "options": [
+                "In a public README",
+                "In a public commit message",
+                "In environment variables or a trusted secrets manager",
+                "In a screenshot"
+              ],
+              "question": "Where should application secrets be stored?",
+              "explanation": "Secrets should stay outside source code and public repositories.",
+              "correct_answer": "In environment variables or a trusted secrets manager"
+            }
+          ],
+          "lesson_title": "Protect Your Account, Repositories and Secrets",
+          "lesson_number": "4.2",
+          "estimated_minutes": 30,
+          "practical_exercise": {
+            "task_title": "Run a repository safety review",
+            "instructions": "Review your learning repository and profile. Confirm the repository visibility is intentional, no private details or credentials have been uploaded, and your account uses two-factor authentication if available. Record three checks you completed. Never paste a real secret into the exercise notes.",
+            "expected_outcome": "A short security review listing three completed checks and any action still needed."
+          },
+          "simple_explanation": "A public repository can be copied by anyone, so never upload passwords, API keys, private keys, personal records or confidential files. A secret accidentally committed to Git history may remain exposed even after the file is deleted. Use two-factor authentication, review access, and keep sensitive configuration outside public source code. If a credential is exposed, revoke or rotate it immediately.",
+          "step_by_step_guide": [
+            "Open GitHub Settings and find the Password and authentication or security section.",
+            "Enable two-factor authentication using a supported method and store recovery codes somewhere private and secure.",
+            "Review your active sessions and authorised applications. Remove anything you do not recognise or no longer use.",
+            "Before uploading a file, inspect it for passwords, API keys, access tokens, private data and personal information.",
+            "Use environment variables or a trusted secrets manager for application credentials. Do not place secrets in README files or source code.",
+            "If a secret is exposed, revoke it at the service that issued it. Create a replacement and review the repository history and logs.",
+            "Check repository visibility and collaborator access before sharing a project."
+          ],
+          "what_you_will_need": [
+            "Your GitHub account",
+            "A checklist or notebook"
+          ]
+        }
+      ],
+      "module_goal": "Prepare a useful project repository and apply basic account and repository security.",
+      "module_title": "Portfolio Project and Safe Sharing",
+      "module_number": 4
+    }
+  ],
+  "final_assessment": {
+    "title": "GitHub Essentials Final Check",
+    "questions": [
+      {
+        "options": [
+          "To track changes to files over time",
+          "To design images",
+          "To host video calls",
+          "To replace a web browser"
+        ],
+        "question": "What is the main purpose of Git?",
+        "explanation": "Git records project changes so people can compare versions and restore earlier work.",
+        "correct_answer": "To track changes to files over time"
+      },
+      {
+        "options": [
+          "Only passwords",
+          "Project files and their version history",
+          "Only images",
+          "A list of internet providers"
+        ],
+        "question": "What does a GitHub repository contain?",
+        "explanation": "A repository is the project space for files and their change history.",
+        "correct_answer": "Project files and their version history"
+      },
+      {
+        "options": [
+          "To store private access tokens",
+          "To delete old commits",
+          "To introduce a project and explain how to use it",
+          "To grant administrator access"
+        ],
+        "question": "What is a README normally used for?",
+        "explanation": "A README introduces the project, its purpose and useful instructions.",
+        "correct_answer": "To introduce a project and explain how to use it"
+      },
+      {
+        "options": [
+          "A saved checkpoint describing project changes",
+          "A type of computer monitor",
+          "A person invited to a repository",
+          "A private browser window"
+        ],
+        "question": "What is a commit?",
+        "explanation": "A commit records a set of changes in the project's history.",
+        "correct_answer": "A saved checkpoint describing project changes"
+      },
+      {
+        "options": [
+          "To make your repository public automatically",
+          "To work on a change separately from the main branch",
+          "To remove the commit history",
+          "To share your password"
+        ],
+        "question": "Why would you create a branch?",
+        "explanation": "A branch lets you work on a change without immediately altering the main line of work.",
+        "correct_answer": "To work on a change separately from the main branch"
+      },
+      {
+        "options": [
+          "Requests a new GitHub account",
+          "Downloads every repository on GitHub",
+          "Proposes merging changes from one branch into another",
+          "Deletes an issue"
+        ],
+        "question": "What does a pull request do?",
+        "explanation": "A pull request is a proposal to merge and review branch changes.",
+        "correct_answer": "Proposes merging changes from one branch into another"
+      },
+      {
+        "options": [
+          "A tracked task, bug, question or idea",
+          "A saved password",
+          "A branch that cannot be changed",
+          "A private repository owner"
+        ],
+        "question": "Which statement best describes an issue?",
+        "explanation": "Issues help teams track and discuss work.",
+        "correct_answer": "A tracked task, bug, question or idea"
+      },
+      {
+        "options": [
+          "Only delete the visible file and assume it is safe",
+          "Share the key with collaborators",
+          "Rename the repository",
+          "Revoke or rotate the key at the issuing service and review exposure"
+        ],
+        "question": "What should you do if an API key is accidentally committed to a public repository?",
+        "explanation": "Deleting a file does not erase it from all history. Revoke or rotate the credential and investigate exposure.",
+        "correct_answer": "Revoke or rotate the key at the issuing service and review exposure"
+      }
+    ],
+    "instructions": "Answer all eight questions. You need at least 70% to pass. You may make up to three attempts.",
+    "max_attempts": 3,
+    "passing_score_percentage": 70
+  }
+}

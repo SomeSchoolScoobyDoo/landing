@@ -1,0 +1,790 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for building formulas, reviewing workbook structure and testing models.",
+      "cost": "Paid (if not already owned)"
+    },
+    {
+      "item": "Spreadsheet application",
+      "details": "Use Google Sheets or LibreOffice Calc. Core exercises do not require paid finance add-ons.",
+      "cost": "Free option available"
+    },
+    {
+      "item": "Fictional sales and expense records",
+      "details": "Use synthetic records only. Do not upload bank statements, payroll or customer details to unapproved AI tools.",
+      "cost": "Free"
+    },
+    {
+      "item": "Basic arithmetic",
+      "details": "The course explains formulas and units step by step. Advanced mathematics is not required.",
+      "cost": "Free"
+    }
+  ],
+  "course_id": "C19",
+  "title": "AI for Spreadsheets and Finance",
+  "slug": "ai-for-spreadsheets-and-finance",
+  "category": "Automation and Business Applications",
+  "category_slug": "automation-and-business-applications",
+  "level": "Intermediate",
+  "access_type": "free",
+  "estimated_duration": "About 24 hours including workbook design, formula testing, scenario modelling, cash-flow analysis and a financial operations capstone.",
+  "description": "Build reliable spreadsheets for operational and financial decisions, then use AI carefully to support analysis. Learn data structure, validation, formulas, scenario models, cash-flow tracking, reconciliation, visual reporting and workbook controls using fictional data and free spreadsheet tools.",
+  "audience": "Small business operators, analysts and professionals who use spreadsheets for routine reporting and want safer, more reliable workflows.",
+  "learning_objectives": [
+    "Structure and validate spreadsheet data.",
+    "Build and test formulas and reusable models.",
+    "Use AI to support analysis while protecting data and verifying calculations.",
+    "Create charts and decision briefs with honest limitations.",
+    "Build a controlled financial operations workbook."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Spreadsheet Structure and Data Quality",
+      "module_goal": "Build trustworthy workbooks with consistent structure and traceable source data.",
+      "terms": [
+        [
+          "Data dictionary",
+          "A record explaining fields, formats, units and allowed values."
+        ],
+        [
+          "Raw data",
+          "Source records retained before analysis or transformation."
+        ]
+      ],
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Design a Spreadsheet for Reliable Work",
+          "estimated_minutes": 90,
+          "simple_explanation": "A spreadsheet is a small information system. Good structure separates raw inputs, calculations and outputs. Consistent columns, clear headers, one record per row and documented units make analysis easier to check and maintain.",
+          "step_by_step_guide": [
+            "Define the decision the workbook should support.",
+            "Create one record per row and one field per column.",
+            "Use clear headers and consistent units.",
+            "Separate inputs, calculations and outputs.",
+            "Document field meanings and source."
+          ],
+          "key_terms": [
+            {
+              "term": "Data dictionary",
+              "meaning": "A record explaining fields, formats, units and allowed values."
+            },
+            {
+              "term": "Raw data",
+              "meaning": "Source records retained before analysis or transformation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a structured operations workbook",
+            "instructions": "Build a fictional order register with order ID, date, category, quantity, unit price and status. Separate raw data from a summary sheet and add a data dictionary.",
+            "expected_outcome": "A structured workbook with raw data, summary and field definitions.",
+            "deliverables": [
+              "A structured workbook with raw data, summary and field definitions."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why keep raw data separate from calculations?",
+              "options": [
+                "To preserve source records and make transformations auditable",
+                "To make the workbook larger",
+                "To hide errors",
+                "To prevent filtering"
+              ],
+              "correct_answer": "To preserve source records and make transformations auditable",
+              "explanation": "Separation makes it easier to trace and review calculations."
+            },
+            {
+              "question": "Which structure is easiest to analyse?",
+              "options": [
+                "One record per row with consistent fields",
+                "Merged cells across every record",
+                "Different units in the same column",
+                "Blank headers"
+              ],
+              "correct_answer": "One record per row with consistent fields",
+              "explanation": "Consistent structure supports reliable formulas and filtering."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Clean and Validate Spreadsheet Data",
+          "estimated_minutes": 90,
+          "simple_explanation": "Spreadsheet analysis is only as reliable as the data. Missing values, duplicate IDs, inconsistent dates and text stored as numbers can distort totals. Cleaning decisions should be recorded rather than silently changing source data.",
+          "step_by_step_guide": [
+            "Check required fields for blanks.",
+            "Test unique identifiers for duplicates.",
+            "Standardise dates, categories and units.",
+            "Separate invalid records from unusual but valid values.",
+            "Record every cleaning decision."
+          ],
+          "key_terms": [
+            {
+              "term": "Data dictionary",
+              "meaning": "A record explaining fields, formats, units and allowed values."
+            },
+            {
+              "term": "Raw data",
+              "meaning": "Source records retained before analysis or transformation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Run a data quality review",
+            "instructions": "Use a fictional sales sheet containing missing dates, duplicate order IDs, inconsistent category labels and a value stored as text. Identify each issue and create a cleaned analysis view.",
+            "expected_outcome": "A data quality log and cleaned analysis copy.",
+            "deliverables": [
+              "A data quality log and cleaned analysis copy."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Should every unusual value be deleted?",
+              "options": [
+                "No, investigate whether it is an error or a valid observation",
+                "Yes, always",
+                "Replace it with zero",
+                "Hide the row"
+              ],
+              "correct_answer": "No, investigate whether it is an error or a valid observation",
+              "explanation": "An unusual value may be real and important."
+            },
+            {
+              "question": "Why keep a cleaning log?",
+              "options": [
+                "To make changes traceable and explain how the analysis dataset was created",
+                "To increase the number of worksheets",
+                "To hide source data",
+                "To avoid validation"
+              ],
+              "correct_answer": "To make changes traceable and explain how the analysis dataset was created",
+              "explanation": "A cleaning log supports reproducibility."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What is a data dictionary for?",
+            "options": [
+              "Explaining fields, formats, units and allowed values",
+              "Calculating tax automatically",
+              "Changing the source",
+              "Replacing a workbook"
+            ],
+            "correct_answer": "Explaining fields, formats, units and allowed values",
+            "explanation": "Definitions make a workbook easier to understand."
+          },
+          {
+            "question": "What should happen to duplicate records?",
+            "options": [
+              "Investigate them using the chosen unique key before removing them from an analysis copy",
+              "Delete them without checking",
+              "Add them to totals twice",
+              "Change their IDs randomly"
+            ],
+            "correct_answer": "Investigate them using the chosen unique key before removing them from an analysis copy",
+            "explanation": "Duplicate handling needs a documented rule."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Formulas, Models and Controls",
+      "module_goal": "Use formulas and models that are transparent, tested and protected against common errors.",
+      "terms": [
+        [
+          "Absolute reference",
+          "A fixed cell reference that does not shift when copied."
+        ],
+        [
+          "Sensitivity analysis",
+          "A method for checking how changes in inputs affect a model's output."
+        ]
+      ],
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Build Formulas and Reusable Calculations",
+          "estimated_minutes": 90,
+          "simple_explanation": "Formulas turn inputs into repeatable calculations. Relative and absolute references behave differently when copied. Named ranges, lookup functions and error handling can improve clarity, but formulas must be tested against known examples.",
+          "step_by_step_guide": [
+            "Identify input and output cells.",
+            "Choose appropriate functions and references.",
+            "Use named ranges or clear cell labels.",
+            "Add validation and error handling.",
+            "Test normal, boundary and invalid cases."
+          ],
+          "key_terms": [
+            {
+              "term": "Absolute reference",
+              "meaning": "A fixed cell reference that does not shift when copied."
+            },
+            {
+              "term": "Sensitivity analysis",
+              "meaning": "A method for checking how changes in inputs affect a model's output."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a pricing and stock calculator",
+            "instructions": "Create a workbook that calculates line totals, discounts, tax and reorder flags. Use references that copy correctly and test zero quantity and missing prices.",
+            "expected_outcome": "A tested calculator with documented assumptions and formula checks.",
+            "deliverables": [
+              "A tested calculator with documented assumptions and formula checks."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "When should an absolute reference be used?",
+              "options": [
+                "When a formula must keep pointing to a fixed rate or assumption cell",
+                "Whenever the workbook has more than one sheet",
+                "Only in text fields",
+                "When no formula is needed"
+              ],
+              "correct_answer": "When a formula must keep pointing to a fixed rate or assumption cell",
+              "explanation": "Absolute references preserve a fixed input when formulas are copied."
+            },
+            {
+              "question": "Why test a formula with zero and missing inputs?",
+              "options": [
+                "To reveal boundary errors and unintended results",
+                "To make the sheet colourful",
+                "To avoid documenting formulas",
+                "To prove the model is always correct"
+              ],
+              "correct_answer": "To reveal boundary errors and unintended results",
+              "explanation": "Edge cases expose formula assumptions."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Create Scenario Models and Sensitivity Checks",
+          "estimated_minutes": 90,
+          "simple_explanation": "A scenario model compares outcomes under different assumptions. It should make assumptions visible and avoid implying that a forecast is guaranteed. Sensitivity checks show which inputs have the greatest effect on the result.",
+          "step_by_step_guide": [
+            "List the variables that drive the result.",
+            "Set realistic ranges for each assumption.",
+            "Create base, optimistic and cautious scenarios.",
+            "Compare outputs and identify sensitive inputs.",
+            "Document limitations and refresh dates."
+          ],
+          "key_terms": [
+            {
+              "term": "Absolute reference",
+              "meaning": "A fixed cell reference that does not shift when copied."
+            },
+            {
+              "term": "Sensitivity analysis",
+              "meaning": "A method for checking how changes in inputs affect a model's output."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a three-scenario budget model",
+            "instructions": "Create base, optimistic and cautious cases for a fictional small business. Vary sales volume, costs and collection delays. Show which assumptions most affect cash available.",
+            "expected_outcome": "A scenario model with visible assumptions and a sensitivity note.",
+            "deliverables": [
+              "A scenario model with visible assumptions and a sensitivity note."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does a scenario model compare?",
+              "options": [
+                "Possible outputs under different assumptions",
+                "A guaranteed future result",
+                "The actual bank balance",
+                "A replacement for accounting records"
+              ],
+              "correct_answer": "Possible outputs under different assumptions",
+              "explanation": "Scenarios explore possibilities rather than guarantee outcomes."
+            },
+            {
+              "question": "Why display assumptions next to model outputs?",
+              "options": [
+                "So users can understand and challenge the basis of the result",
+                "To hide uncertainty",
+                "To make formulas longer",
+                "To prevent review"
+              ],
+              "correct_answer": "So users can understand and challenge the basis of the result",
+              "explanation": "Visible assumptions make models transparent."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Which test is useful for a copied formula?",
+            "options": [
+              "Check whether relative and absolute references behave as intended",
+              "Change the font only",
+              "Delete the source table",
+              "Assume the formula is correct"
+            ],
+            "correct_answer": "Check whether relative and absolute references behave as intended",
+            "explanation": "Formula references are a common source of errors."
+          },
+          {
+            "question": "What does sensitivity analysis help identify?",
+            "options": [
+              "Which assumptions have the greatest effect on an output",
+              "Which font is easiest to read",
+              "Which worksheet is newest",
+              "Which user opened the file"
+            ],
+            "correct_answer": "Which assumptions have the greatest effect on an output",
+            "explanation": "Sensitivity focuses attention on influential inputs."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "AI-Assisted Analysis and Reporting",
+      "module_goal": "Use AI to support analysis while retaining data privacy, formula checks and human interpretation.",
+      "terms": [
+        [
+          "De-identification",
+          "Removing or transforming information that identifies a person."
+        ],
+        [
+          "Hallucination",
+          "A plausible-sounding output that is not supported by evidence."
+        ]
+      ],
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Use AI to Explore Spreadsheet Data",
+          "estimated_minutes": 90,
+          "simple_explanation": "AI can help explain formulas, suggest analysis questions and draft summaries. It can also misunderstand columns, invent trends or expose sensitive data if a workbook is uploaded to an unsuitable service. Prepare a safe, minimal dataset and verify every calculation independently.",
+          "step_by_step_guide": [
+            "Remove personal or confidential fields from the sample.",
+            "Describe columns, units and missing values clearly.",
+            "Ask for analysis ideas rather than unquestioned conclusions.",
+            "Recalculate important numbers in the spreadsheet.",
+            "Record accepted and rejected AI suggestions."
+          ],
+          "key_terms": [
+            {
+              "term": "De-identification",
+              "meaning": "Removing or transforming information that identifies a person."
+            },
+            {
+              "term": "Hallucination",
+              "meaning": "A plausible-sounding output that is not supported by evidence."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a safe AI analysis workflow",
+            "instructions": "Take a fictional, de-identified dataset. Write prompts for summary statistics and possible questions. Compare AI suggestions with spreadsheet calculations and record any errors or unsupported interpretations.",
+            "expected_outcome": "A prompt log, checked calculations and a safe-data checklist.",
+            "deliverables": [
+              "A prompt log, checked calculations and a safe-data checklist."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should happen before uploading a workbook to an AI tool?",
+              "options": [
+                "Check permission and remove unnecessary personal or confidential data",
+                "Upload every available sheet",
+                "Assume the tool is private",
+                "Include passwords so the model understands"
+              ],
+              "correct_answer": "Check permission and remove unnecessary personal or confidential data",
+              "explanation": "Data minimisation and tool review protect information."
+            },
+            {
+              "question": "AI suggests a total that differs from the spreadsheet formula. What should you do?",
+              "options": [
+                "Recalculate and trace the discrepancy before using the result",
+                "Choose the larger number",
+                "Trust the AI because it explains itself",
+                "Hide the formula"
+              ],
+              "correct_answer": "Recalculate and trace the discrepancy before using the result",
+              "explanation": "AI outputs need independent verification."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Visualise Results and Write a Decision Brief",
+          "estimated_minutes": 90,
+          "simple_explanation": "A chart should answer a specific question. Chart type, axis scale, labels and time period affect interpretation. A decision brief should state the finding, evidence, limitations and recommended next step without claiming more than the data supports.",
+          "step_by_step_guide": [
+            "State the question each chart should answer.",
+            "Choose a chart that fits the comparison or trend.",
+            "Label units, time periods and data sources.",
+            "Check scale and avoid misleading visual choices.",
+            "Write a finding, limitation and next step."
+          ],
+          "key_terms": [
+            {
+              "term": "De-identification",
+              "meaning": "Removing or transforming information that identifies a person."
+            },
+            {
+              "term": "Hallucination",
+              "meaning": "A plausible-sounding output that is not supported by evidence."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a management data brief",
+            "instructions": "Choose two charts for a fictional scenario model. Write a one-page brief that explains the result, identifies uncertainty and recommends one action to test.",
+            "expected_outcome": "Two labelled charts and a concise evidence-based decision brief.",
+            "deliverables": [
+              "Two labelled charts and a concise evidence-based decision brief."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should a chart title communicate?",
+              "options": [
+                "The measure and comparison or time period being shown",
+                "A dramatic claim unsupported by the data",
+                "Only the organisation name",
+                "The author's opinion"
+              ],
+              "correct_answer": "The measure and comparison or time period being shown",
+              "explanation": "A useful title helps readers interpret the chart."
+            },
+            {
+              "question": "Why should a report state limitations?",
+              "options": [
+                "So readers understand what the data can and cannot support",
+                "To make the report longer",
+                "To avoid citing sources",
+                "To hide uncertainty"
+              ],
+              "correct_answer": "So readers understand what the data can and cannot support",
+              "explanation": "Limitations prevent overclaiming."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "Why verify AI-generated calculations?",
+            "options": [
+              "The model may misread data or produce unsupported numbers",
+              "AI calculations are always exact",
+              "Verification changes the dataset",
+              "It removes the need for a formula"
+            ],
+            "correct_answer": "The model may misread data or produce unsupported numbers",
+            "explanation": "Important calculations need independent checks."
+          },
+          {
+            "question": "What should a decision brief avoid?",
+            "options": [
+              "Claiming causation from a simple correlation",
+              "Stating the time period",
+              "Naming data limitations",
+              "Linking recommendations to evidence"
+            ],
+            "correct_answer": "Claiming causation from a simple correlation",
+            "explanation": "Correlation alone does not establish cause."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Financial Controls and Practical Capstone",
+      "module_goal": "Use spreadsheets to support routine financial decisions without replacing accounting controls or professional review.",
+      "terms": [
+        [
+          "Cash flow",
+          "The movement of cash into and out of an organisation."
+        ],
+        [
+          "Reconciliation",
+          "Comparing records with an independent source to identify differences."
+        ]
+      ],
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Cash Flow, Budgets and Reconciliation",
+          "estimated_minutes": 90,
+          "simple_explanation": "A cash-flow view tracks when money is expected to enter and leave an organisation. Profit and cash are not the same: sales may be recorded before payment arrives, and expenses may be due before revenue is collected. Reconciliation checks records against an independent statement.",
+          "step_by_step_guide": [
+            "Separate expected and actual cash movements.",
+            "Record timing and due dates.",
+            "Calculate opening and closing balances.",
+            "Compare planned and actual amounts.",
+            "Flag shortfalls and explain likely causes."
+          ],
+          "key_terms": [
+            {
+              "term": "Cash flow",
+              "meaning": "The movement of cash into and out of an organisation."
+            },
+            {
+              "term": "Reconciliation",
+              "meaning": "Comparing records with an independent source to identify differences."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a monthly cash-flow tracker",
+            "instructions": "Create a fictional 12-week cash tracker with opening balance, expected receipts, actual receipts, planned payments and closing balance. Flag weeks where cash may fall below a chosen buffer.",
+            "expected_outcome": "A cash-flow tracker with assumptions and exception flags.",
+            "deliverables": [
+              "A cash-flow tracker with assumptions and exception flags."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why can a profitable business still have a cash shortage?",
+              "options": [
+                "Customers may pay later than bills become due",
+                "Profit and cash are identical",
+                "The spreadsheet uses too many colours",
+                "Revenue is always collected immediately"
+              ],
+              "correct_answer": "Customers may pay later than bills become due",
+              "explanation": "Timing differences can create cash pressure."
+            },
+            {
+              "question": "What is the purpose of reconciliation?",
+              "options": [
+                "Identify differences between internal records and an independent statement",
+                "Make every total larger",
+                "Replace the budget",
+                "Remove transaction dates"
+              ],
+              "correct_answer": "Identify differences between internal records and an independent statement",
+              "explanation": "Reconciliation helps detect omissions and errors."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Build and Review a Financial Operations Workbook",
+          "estimated_minutes": 90,
+          "simple_explanation": "A useful financial workbook connects source records, calculations, checks and a clear summary. It should make assumptions visible, protect formulas, document ownership and avoid storing sensitive credentials or unnecessary personal data.",
+          "step_by_step_guide": [
+            "Organise source data and calculation sheets.",
+            "Protect formula cells while leaving inputs clear.",
+            "Add validation and exception checks.",
+            "Document assumptions, owners and refresh dates.",
+            "Test the workbook with sample and boundary cases.",
+            "Prepare a short handover and limitation note."
+          ],
+          "key_terms": [
+            {
+              "term": "Cash flow",
+              "meaning": "The movement of cash into and out of an organisation."
+            },
+            {
+              "term": "Reconciliation",
+              "meaning": "Comparing records with an independent source to identify differences."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Deliver a financial operations workbook",
+            "instructions": "Combine the order register, formula calculator, scenario model, cash tracker and management brief. Add a control sheet with assumptions, checks, owners and limitations. Use fictional data only.",
+            "expected_outcome": "A review-ready workbook with source, calculations, controls and decision summary.",
+            "deliverables": [
+              "A review-ready workbook with source, calculations, controls and decision summary."
+            ],
+            "acceptance_criteria": [
+              "The workbook is reproducible and formulas can be inspected.",
+              "Assumptions, units and limitations are documented."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which feature makes a financial workbook easier to audit?",
+              "options": [
+                "A control sheet with source, assumptions, checks and owners",
+                "Hidden formulas",
+                "Unlabelled manual overrides",
+                "A password written in a cell"
+              ],
+              "correct_answer": "A control sheet with source, assumptions, checks and owners",
+              "explanation": "Auditability depends on traceable inputs and decisions."
+            },
+            {
+              "question": "Should a spreadsheet replace an organisation's accounting system?",
+              "options": [
+                "No, it can support analysis but formal records and controls still apply",
+                "Yes, every time",
+                "Only when it has charts",
+                "Only when AI wrote the formulas"
+              ],
+              "correct_answer": "No, it can support analysis but formal records and controls still apply",
+              "explanation": "A spreadsheet is not automatically a controlled accounting system."
+            }
+          ]
+        }
+      ],
+      "module_assessment": {
+        "questions": [
+          {
+            "question": "What is the difference between profit and cash flow?",
+            "options": [
+              "Profit measures income less expenses under accounting rules; cash flow tracks cash timing",
+              "They are always identical",
+              "Cash flow ignores payment dates",
+              "Profit only counts bank transfers"
+            ],
+            "correct_answer": "Profit measures income less expenses under accounting rules; cash flow tracks cash timing",
+            "explanation": "Timing can differ between recorded revenue and cash received."
+          },
+          {
+            "question": "Why protect formula cells?",
+            "options": [
+              "To reduce accidental changes to calculations while keeping inputs editable",
+              "To hide all workbook logic",
+              "To prevent review",
+              "To remove the need for backups"
+            ],
+            "correct_answer": "To reduce accidental changes to calculations while keeping inputs editable",
+            "explanation": "Protection helps preserve model integrity."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "C19 Spreadsheet and Finance Assessment",
+    "instructions": "Complete the questions and submit the financial operations workbook with fictional data, formula checks and a handover note.",
+    "questions": [
+      {
+        "question": "Which workbook structure is easiest to audit?",
+        "options": [
+          "Separate source inputs, calculations and outputs",
+          "Mix raw data and manual totals in one table",
+          "Use merged cells for every record",
+          "Hide formulas"
+        ],
+        "correct_answer": "Separate source inputs, calculations and outputs",
+        "explanation": "Clear separation supports traceability."
+      },
+      {
+        "question": "What should happen to a suspicious outlier?",
+        "options": [
+          "Investigate it and document the decision",
+          "Delete it automatically",
+          "Replace it with the average",
+          "Hide the row"
+        ],
+        "correct_answer": "Investigate it and document the decision",
+        "explanation": "Outliers may be valid."
+      },
+      {
+        "question": "When is an absolute cell reference useful?",
+        "options": [
+          "When a formula must keep pointing to a fixed assumption cell",
+          "When no formulas are used",
+          "When a column contains text",
+          "When the workbook is printed"
+        ],
+        "correct_answer": "When a formula must keep pointing to a fixed assumption cell",
+        "explanation": "Absolute references keep a reference fixed when copied."
+      },
+      {
+        "question": "What does a scenario model compare?",
+        "options": [
+          "Possible outputs under different assumptions",
+          "Only historical actuals",
+          "User permissions",
+          "File formats"
+        ],
+        "correct_answer": "Possible outputs under different assumptions",
+        "explanation": "Scenarios test how assumptions affect outcomes."
+      },
+      {
+        "question": "What should happen before using AI to analyse a workbook?",
+        "options": [
+          "Check permission and remove unnecessary sensitive data",
+          "Upload all sheets immediately",
+          "Include account credentials",
+          "Assume the AI tool is approved"
+        ],
+        "correct_answer": "Check permission and remove unnecessary sensitive data",
+        "explanation": "Privacy checks come before analysis."
+      },
+      {
+        "question": "AI returns a total that differs from the spreadsheet. What is the correct response?",
+        "options": [
+          "Trace and independently recalculate the result",
+          "Choose the most confident answer",
+          "Hide the discrepancy",
+          "Publish both numbers"
+        ],
+        "correct_answer": "Trace and independently recalculate the result",
+        "explanation": "Important outputs need verification."
+      },
+      {
+        "question": "Why reconcile cash records?",
+        "options": [
+          "To identify differences between internal records and independent statements",
+          "To make revenue appear higher",
+          "To remove due dates",
+          "To replace source data"
+        ],
+        "correct_answer": "To identify differences between internal records and independent statements",
+        "explanation": "Reconciliation detects errors and omissions."
+      },
+      {
+        "question": "What should a financial workbook control sheet include?",
+        "options": [
+          "Assumptions, checks, sources, owners and limitations",
+          "Passwords and private tokens",
+          "Only chart colours",
+          "Unexplained manual totals"
+        ],
+        "correct_answer": "Assumptions, checks, sources, owners and limitations",
+        "explanation": "Controls make the workbook reviewable."
+      }
+    ]
+  }
+}

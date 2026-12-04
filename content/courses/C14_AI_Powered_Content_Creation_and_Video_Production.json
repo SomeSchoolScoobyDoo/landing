@@ -1,0 +1,875 @@
+{
+  "what_you_will_need": [
+    {
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for editing video, managing files and comparing timelines. Written lessons can be read on a phone.",
+      "cost": "Paid (you may already own one)"
+    },
+    {
+      "item": "Free video editor",
+      "details": "Use DaVinci Resolve, Clipchamp, CapCut free features or another editor with a free workflow. Paid effects are not required.",
+      "cost": "Free option available"
+    },
+    {
+      "item": "Free writing and design workspace",
+      "details": "Use a document editor and free design tool for scripts, thumbnails and planning.",
+      "cost": "Free"
+    },
+    {
+      "item": "Original or licensed media",
+      "details": "Use your own footage, public-domain assets or media with a licence permitting the intended use.",
+      "cost": "Free options available"
+    },
+    {
+      "item": "Headphones and storage",
+      "details": "Useful for audio review and organised project files.",
+      "cost": "Paid (if not already owned)"
+    }
+  ],
+  "course_id": "C14",
+  "title": "AI-Powered Content Creation and Video Production",
+  "slug": "ai-powered-content-creation-video-production",
+  "category": "AI Content and Creativity",
+  "category_slug": "ai-content-and-creativity",
+  "level": "Intermediate",
+  "access_type": "paid",
+  "certificate_type": "certificate",
+  "estimated_duration": "About 28 hours including production practice, a multi-format content portfolio and a reviewed final video project.",
+  "description": "Plan and produce useful written, visual and video content with AI support. Develop a repeatable workflow from audience research and creative brief through scripting, editing, quality control, accessibility and publishing. The course focuses on original work, editorial judgement, safe asset use and measurable content outcomes.",
+  "audience": "Creators, marketers and professionals who can use common digital tools and want to produce reliable, platform-ready content rather than depend on one-click generation.",
+  "learning_objectives": [
+    "Develop a content strategy from audience needs and a measurable objective.",
+    "Use AI for research support, ideation, drafting and production planning with source checks.",
+    "Write scripts and storyboards for short-form and long-form video.",
+    "Edit video and audio with clear pacing, continuity and accessibility.",
+    "Create platform-ready versions while preserving factual accuracy and rights.",
+    "Deliver a documented portfolio and defend production decisions."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Content Strategy and Creative Briefs",
+      "module_goal": "Translate audience needs into a content plan with clear objectives and editorial boundaries.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Audience Research and Content Objectives",
+          "estimated_minutes": 90,
+          "simple_explanation": "Content production starts with a specific audience and an outcome. A post that earns views but does not help the intended audience may not be successful. AI can organise research questions, but sources and audience assumptions must be checked.",
+          "step_by_step_guide": [
+            "Define one audience segment and its context.",
+            "Identify the question, problem or decision the content should support.",
+            "Choose a measurable objective such as qualified enquiries or useful completion.",
+            "Review credible sources and separate evidence from assumptions.",
+            "Write a content brief with exclusions and success measures."
+          ],
+          "key_terms": [
+            {
+              "term": "Content objective",
+              "meaning": "The measurable result a piece of content is intended to support."
+            },
+            {
+              "term": "Audience insight",
+              "meaning": "A supported understanding of what a particular audience needs or struggles with."
+            },
+            {
+              "term": "Editorial boundary",
+              "meaning": "A rule defining what the content will not claim or cover."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an audience-led content brief",
+            "instructions": "Choose a fictional service or a project you have permission to represent. Write an audience profile, one content objective, the audience question, source requirements and prohibited claims.",
+            "expected_outcome": "A brief that links the audience need to a measurable content outcome.",
+            "deliverables": [
+              "A brief that links the audience need to a measurable content outcome."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A video gets many views but produces no useful audience action. What should the creator review?",
+              "options": [
+                "Whether the content objective and audience need were correctly defined",
+                "Whether the video needs more effects",
+                "Whether the title should be longer",
+                "Whether all comments should be deleted"
+              ],
+              "correct_answer": "Whether the content objective and audience need were correctly defined",
+              "explanation": "Views alone do not prove that content achieved its intended purpose."
+            },
+            {
+              "question": "What is the safest way to use AI-generated research notes?",
+              "options": [
+                "Treat them as leads and verify important claims against reliable sources",
+                "Publish them without checking",
+                "Use them as proof of audience sentiment",
+                "Remove all source references"
+              ],
+              "correct_answer": "Treat them as leads and verify important claims against reliable sources",
+              "explanation": "AI summaries can contain omissions or invented details."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Editorial Planning and Content Systems",
+          "estimated_minutes": 90,
+          "simple_explanation": "A content system connects ideas to formats, deadlines, review steps and reuse rules. It prevents disconnected assets that do not support a clear objective.",
+          "step_by_step_guide": [
+            "Create content pillars linked to audience needs.",
+            "Choose formats suited to each objective.",
+            "Build a production calendar with owners and review points.",
+            "Define how each asset can be adapted without losing context.",
+            "Set a source and approval record for factual claims."
+          ],
+          "key_terms": [
+            {
+              "term": "Content pillar",
+              "meaning": "A recurring topic area that supports the audience and objectives."
+            },
+            {
+              "term": "Repurposing",
+              "meaning": "Adapting an original asset into another format while preserving its meaning."
+            },
+            {
+              "term": "Editorial calendar",
+              "meaning": "A schedule showing planned content, formats, owners and review dates."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a two-week content plan",
+            "instructions": "Plan one anchor video, two short clips, one written post and one carousel. Link each item to the same audience objective and identify checks before release.",
+            "expected_outcome": "A content calendar with format, objective, owner and review criteria.",
+            "deliverables": [
+              "A content calendar with format, objective, owner and review criteria."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the strongest reason to create content pillars?",
+              "options": [
+                "They keep recurring content connected to audience needs and strategy",
+                "They guarantee viral reach",
+                "They remove the need for research",
+                "They make every post identical"
+              ],
+              "correct_answer": "They keep recurring content connected to audience needs and strategy",
+              "explanation": "Pillars create coherence without forcing every asset to be the same."
+            },
+            {
+              "question": "When repurposing a long video into a short clip, what must be preserved?",
+              "options": [
+                "The context needed to understand the clip accurately",
+                "Only the most dramatic sentence",
+                "The original video length",
+                "Every background sound"
+              ],
+              "correct_answer": "The context needed to understand the clip accurately",
+              "explanation": "A short clip must not misrepresent the original meaning."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which measure is most useful when the objective is qualified enquiries?",
+            "options": [
+              "The number of relevant enquiries attributed to the content",
+              "The number of decorative effects",
+              "The total number of words",
+              "The number of unused drafts"
+            ],
+            "correct_answer": "The number of relevant enquiries attributed to the content",
+            "explanation": "Metrics should match the intended outcome."
+          },
+          {
+            "question": "Why should a content calendar include a review owner?",
+            "options": [
+              "So factual, brand and rights checks have clear responsibility",
+              "So no one can edit the draft",
+              "So every post uses the same format",
+              "So deadlines can be ignored"
+            ],
+            "correct_answer": "So factual, brand and rights checks have clear responsibility",
+            "explanation": "Clear ownership prevents review steps from being skipped."
+          },
+          {
+            "question": "What should happen before turning research into a factual claim?",
+            "options": [
+              "Check the source, date, context and whether it supports the exact wording",
+              "Ask AI to repeat the claim",
+              "Remove the date",
+              "Assume a citation proves every interpretation"
+            ],
+            "correct_answer": "Check the source, date, context and whether it supports the exact wording",
+            "explanation": "Source checking must verify the claim itself."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Writing, Scripting and Pre-Production",
+      "module_goal": "Use AI to accelerate drafting while retaining original voice, factual control and production readiness.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "AI-Assisted Writing and Editorial Control",
+          "estimated_minutes": 90,
+          "simple_explanation": "AI can help produce outlines, alternative hooks and first drafts. The editor remains responsible for factual claims, tone, originality, disclosure and suitability. A useful workflow keeps source material and human revisions visible.",
+          "step_by_step_guide": [
+            "Gather verified source notes before drafting.",
+            "Write the audience promise and one-sentence takeaway.",
+            "Ask AI for outline options with a defined tone and format.",
+            "Check claims, examples, names and numbers against sources.",
+            "Edit for clarity, voice, originality and repetition."
+          ],
+          "key_terms": [
+            {
+              "term": "Editorial pass",
+              "meaning": "A deliberate review of structure, accuracy, tone and clarity before publication."
+            },
+            {
+              "term": "Source note",
+              "meaning": "A record of where a factual statement or statistic came from."
+            },
+            {
+              "term": "Voice",
+              "meaning": "The consistent personality and style expressed through a brand's communication."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Produce a sourced script draft",
+            "instructions": "Write a 60-90 second educational script. Include a hook, explanation, example, takeaway and source notes. Compare an AI-assisted draft with your edited version and explain five changes.",
+            "expected_outcome": "A final script with source notes and an editorial change log.",
+            "deliverables": [
+              "A final script with source notes and an editorial change log."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "AI drafts a statistic that cannot be found in the cited report. What should the editor do?",
+              "options": [
+                "Remove or replace it with a verified statement",
+                "Keep it because it sounds plausible",
+                "Change the number slightly",
+                "Hide the source notes"
+              ],
+              "correct_answer": "Remove or replace it with a verified statement",
+              "explanation": "Unsupported claims should not be published."
+            },
+            {
+              "question": "What makes an AI writing prompt more useful?",
+              "options": [
+                "A clear audience, purpose, format, tone and constraints",
+                "A request to write anything interesting",
+                "A demand for maximum length",
+                "A list of unrelated keywords"
+              ],
+              "correct_answer": "A clear audience, purpose, format, tone and constraints",
+              "explanation": "A scoped brief gives the model a task it can be evaluated against."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Storyboards, Shot Lists and Production Planning",
+          "estimated_minutes": 90,
+          "simple_explanation": "A script becomes easier to film when the creator plans what viewers will see and hear. A storyboard connects each spoken point to a visual, while a shot list makes production more efficient.",
+          "step_by_step_guide": [
+            "Break the script into visual beats.",
+            "Choose the image, screen recording, demonstration or b-roll for each beat.",
+            "Estimate shot length and transitions.",
+            "List props, locations, permissions and audio needs.",
+            "Identify footage that must be captured rather than generated."
+          ],
+          "key_terms": [
+            {
+              "term": "Storyboard",
+              "meaning": "A sequence of visual frames describing how a video will unfold."
+            },
+            {
+              "term": "Shot list",
+              "meaning": "A practical list of shots to capture during production."
+            },
+            {
+              "term": "B-roll",
+              "meaning": "Supporting footage used to illustrate or bridge the main action."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a production-ready storyboard",
+            "instructions": "Turn the script into 8-12 visual beats. For each beat, write the narration, shot type, on-screen text, source or asset and approximate duration.",
+            "expected_outcome": "A storyboard and shot list another creator could follow.",
+            "deliverables": [
+              "A storyboard and shot list another creator could follow."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A storyboard includes a visual that requires footage you do not own. What should happen?",
+              "options": [
+                "Replace it with footage you can create or properly license",
+                "Download the first matching clip",
+                "Assume educational use permits everything",
+                "Remove the shot list"
+              ],
+              "correct_answer": "Replace it with footage you can create or properly license",
+              "explanation": "Production plans must account for permissions and rights."
+            },
+            {
+              "question": "Why create a shot list before filming?",
+              "options": [
+                "To organise capture and reduce missing or unusable footage",
+                "To guarantee a perfect performance",
+                "To remove the need for editing",
+                "To make every shot the same length"
+              ],
+              "correct_answer": "To organise capture and reduce missing or unusable footage",
+              "explanation": "A shot list turns the storyboard into an actionable plan."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which edit best preserves an original voice?",
+            "options": [
+              "Use AI drafts as options, then revise them against the brand's own examples and editorial rules",
+              "Accept the first draft without review",
+              "Remove all source notes",
+              "Ask the tool to imitate a living creator exactly"
+            ],
+            "correct_answer": "Use AI drafts as options, then revise them against the brand's own examples and editorial rules",
+            "explanation": "Editorial control requires human decisions and originality."
+          },
+          {
+            "question": "What should a storyboard connect?",
+            "options": [
+              "Script beats, visuals, sound and production requirements",
+              "Only the final export size",
+              "Only the thumbnail",
+              "The creator's private login details"
+            ],
+            "correct_answer": "Script beats, visuals, sound and production requirements",
+            "explanation": "A storyboard aligns the story with what must be produced."
+          },
+          {
+            "question": "Why should a production plan record permissions?",
+            "options": [
+              "So the team knows which footage and assets can be used",
+              "So every image becomes public domain",
+              "So attribution is never needed",
+              "So AI outputs are automatically cleared"
+            ],
+            "correct_answer": "So the team knows which footage and assets can be used",
+            "explanation": "Permissions are part of production readiness."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Video, Audio and Visual Production",
+      "module_goal": "Create technically usable footage and edit it into a coherent story with deliberate pacing.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Capture Clean Video and Audio",
+          "estimated_minutes": 90,
+          "simple_explanation": "A strong edit cannot fully repair unclear speech, missing shots or inconsistent lighting. Production basics include framing, stable recording, clean sound, sufficient storage and backups.",
+          "step_by_step_guide": [
+            "Choose frame size and orientation for the target platform.",
+            "Position the camera and check exposure and focus.",
+            "Record an audio test and listen with headphones.",
+            "Capture room tone and supporting shots.",
+            "Back up original files before editing."
+          ],
+          "key_terms": [
+            {
+              "term": "Frame rate",
+              "meaning": "The number of video frames displayed each second."
+            },
+            {
+              "term": "Room tone",
+              "meaning": "The natural background sound of a location recorded for audio editing."
+            },
+            {
+              "term": "White balance",
+              "meaning": "A camera setting that keeps neutral colours from appearing unnaturally tinted."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Record a controlled sample sequence",
+            "instructions": "Capture a talking-head segment, a supporting shot and a clean voice recording. Document device, orientation, lighting and audio checks.",
+            "expected_outcome": "Source footage with clear speech and a brief capture log.",
+            "deliverables": [
+              "Source footage with clear speech and a brief capture log."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "The voice recording contains strong room echo. What is the best first improvement?",
+              "options": [
+                "Move to a quieter, softer-surfaced space and position the microphone closer",
+                "Add more background music",
+                "Increase video saturation",
+                "Export at a higher resolution"
+              ],
+              "correct_answer": "Move to a quieter, softer-surfaced space and position the microphone closer",
+              "explanation": "Audio capture conditions matter more than export resolution."
+            },
+            {
+              "question": "Why keep a backup of original media?",
+              "options": [
+                "So edits can be revised without losing the source material",
+                "So the final video becomes smaller",
+                "So copyright checks are unnecessary",
+                "So every edit becomes automatic"
+              ],
+              "correct_answer": "So edits can be revised without losing the source material",
+              "explanation": "Originals protect the workflow from destructive changes."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Edit for Structure, Pacing and Sound",
+          "estimated_minutes": 90,
+          "simple_explanation": "Editing shapes viewer understanding. Cuts should support the story, not merely add motion. Audio levels, captions, transitions and continuity need deliberate review on more than one device.",
+          "step_by_step_guide": [
+            "Assemble the story in the planned order.",
+            "Remove pauses and repetitions that do not add meaning.",
+            "Balance dialogue, music and effects without masking speech.",
+            "Add readable captions and verify timing.",
+            "Review transitions, continuity and pacing at normal speed."
+          ],
+          "key_terms": [
+            {
+              "term": "Timeline",
+              "meaning": "The editing workspace where video, audio and graphics are arranged over time."
+            },
+            {
+              "term": "J-cut",
+              "meaning": "An edit where the next scene's audio begins before its video appears."
+            },
+            {
+              "term": "Caption timing",
+              "meaning": "The alignment of on-screen text with spoken words or sounds."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Edit a one-minute story",
+            "instructions": "Create a one-minute edit from your source footage. Use clean dialogue, purposeful cuts, captions and no more transitions than the story needs.",
+            "expected_outcome": "An exported review cut and a note explaining key editing choices.",
+            "deliverables": [
+              "An exported review cut and a note explaining key editing choices."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Music makes the speaker difficult to understand. What should be adjusted?",
+              "options": [
+                "Lower or rebalance music so dialogue remains clear",
+                "Increase music volume",
+                "Remove captions",
+                "Add a faster transition"
+              ],
+              "correct_answer": "Lower or rebalance music so dialogue remains clear",
+              "explanation": "Dialogue intelligibility takes priority when speech carries the message."
+            },
+            {
+              "question": "What is the best way to review caption timing?",
+              "options": [
+                "Watch the full video and compare every caption with spoken audio",
+                "Check only the first caption",
+                "Trust automatic captions without review",
+                "Read the transcript without playing the video"
+              ],
+              "correct_answer": "Watch the full video and compare every caption with spoken audio",
+              "explanation": "Captions need timing and wording checks."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which capture issue is usually cheapest to solve before editing?",
+            "options": [
+              "Poor microphone placement and avoidable background noise",
+              "A missing shot discovered after filming",
+              "An incorrect story structure",
+              "An unlicensed clip discovered at delivery"
+            ],
+            "correct_answer": "Poor microphone placement and avoidable background noise",
+            "explanation": "Capture checks prevent avoidable post-production problems."
+          },
+          {
+            "question": "What should guide a cut?",
+            "options": [
+              "Story clarity, continuity and pacing",
+              "The number of transitions available",
+              "A rule that every shot lasts two seconds",
+              "The export file name"
+            ],
+            "correct_answer": "Story clarity, continuity and pacing",
+            "explanation": "Editing choices should support the intended message."
+          },
+          {
+            "question": "Why review captions in the finished video?",
+            "options": [
+              "To verify wording, timing and readability in context",
+              "To add more animation",
+              "To avoid checking audio",
+              "To remove the source notes"
+            ],
+            "correct_answer": "To verify wording, timing and readability in context",
+            "explanation": "Captions must work in the real viewing experience."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Post-Production, Publishing and Portfolio",
+      "module_goal": "Deliver platform-ready content with verified assets, accessible versions and evidence of professional judgement.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Thumbnails, Versions and Platform Delivery",
+          "estimated_minutes": 90,
+          "simple_explanation": "A video may need several versions for different placements. Aspect ratio, duration, file size, title and thumbnail should support the content objective without misleading the audience.",
+          "step_by_step_guide": [
+            "Confirm platform specifications from current official documentation.",
+            "Create a thumbnail that accurately represents the video.",
+            "Export a master file and platform-specific versions.",
+            "Check audio, captions, aspect ratio and playback.",
+            "Record title, description, source credits and version details."
+          ],
+          "key_terms": [
+            {
+              "term": "Aspect ratio",
+              "meaning": "The proportional relationship between a video's width and height."
+            },
+            {
+              "term": "Master export",
+              "meaning": "The high-quality final file retained as the source for later versions."
+            },
+            {
+              "term": "Thumbnail",
+              "meaning": "A preview image that helps viewers understand what a video contains."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare two platform versions",
+            "instructions": "Export one landscape and one vertical version from the same master. Check that the crop preserves important text and subjects and neither version misrepresents the message.",
+            "expected_outcome": "Two checked exports, thumbnail, title and a version log.",
+            "deliverables": [
+              "Two checked exports, thumbnail, title and a version log."
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the brief and can be reviewed by another creator.",
+              "The learner records sources, decisions and quality checks."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "A vertical crop cuts off a key chart label. What should be done?",
+              "options": [
+                "Reframe or redesign the visual for the vertical version",
+                "Publish the crop unchanged",
+                "Shrink all text until unreadable",
+                "Remove the chart source"
+              ],
+              "correct_answer": "Reframe or redesign the visual for the vertical version",
+              "explanation": "Each format must preserve the information needed to understand the content."
+            },
+            {
+              "question": "What should a thumbnail promise?",
+              "options": [
+                "A truthful preview of the video's actual subject",
+                "A result the video never demonstrates",
+                "A random trend unrelated to the video",
+                "A guarantee of success"
+              ],
+              "correct_answer": "A truthful preview of the video's actual subject",
+              "explanation": "Thumbnails should attract attention without misleading viewers."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Portfolio, Rights and Production Handover",
+          "estimated_minutes": 90,
+          "simple_explanation": "Professional content work includes source records, consent, licences, editable files and a clear explanation of what was produced. A portfolio should demonstrate process and judgement, not just attractive final images.",
+          "step_by_step_guide": [
+            "Organise the brief, script, storyboard, media and exports.",
+            "Record permissions, licences and attribution where required.",
+            "Include the final video and platform versions.",
+            "Explain how AI was used and which decisions were made by a person.",
+            "Write a retrospective with evidence and next improvements."
+          ],
+          "key_terms": [
+            {
+              "term": "Usage rights",
+              "meaning": "The permissions and restrictions governing how media may be used."
+            },
+            {
+              "term": "Release",
+              "meaning": "A documented permission for use of a person's image, voice or performance where required."
+            },
+            {
+              "term": "Production handover",
+              "meaning": "The delivery of editable assets, exports, notes and rights information to the next owner."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Assemble the final content portfolio",
+            "instructions": "Submit the brief, source notes, script, storyboard, editable project, final exports, thumbnail, captions, media rights log and a reflection. Record AI-assisted steps and human review.",
+            "expected_outcome": "A complete portfolio with reproducible files and rights evidence.",
+            "deliverables": [
+              "A complete portfolio with reproducible files and rights evidence."
+            ],
+            "acceptance_criteria": [
+              "Video communicates the stated audience objective and factual claims are sourced.",
+              "Editing, audio, captions and platform exports pass the stated checks.",
+              "All media rights and permissions are documented.",
+              "Editable project files and a complete handover are included."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which item is essential in a responsible media handover?",
+              "options": [
+                "Source and permission records for third-party assets",
+                "Only the final MP4",
+                "A private password in the project notes",
+                "An undocumented AI prompt"
+              ],
+              "correct_answer": "Source and permission records for third-party assets",
+              "explanation": "The recipient needs to know which assets can be reused and under what terms."
+            },
+            {
+              "question": "How should AI involvement be documented?",
+              "options": [
+                "Describe which tasks used AI and which outputs were reviewed or changed by a person",
+                "Claim AI made every decision",
+                "Hide all tool use",
+                "List tools without explaining their role"
+              ],
+              "correct_answer": "Describe which tasks used AI and which outputs were reviewed or changed by a person",
+              "explanation": "A clear production record supports transparency."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "questions": [
+          {
+            "question": "Which export should be retained for future versions?",
+            "options": [
+              "A high-quality master export",
+              "Only a compressed social upload",
+              "A screenshot of the timeline",
+              "An unlabelled preview"
+            ],
+            "correct_answer": "A high-quality master export",
+            "explanation": "A master provides a reliable source for platform adaptations."
+          },
+          {
+            "question": "What makes a thumbnail responsible?",
+            "options": [
+              "It accurately represents the video and does not promise unsupported results",
+              "It uses the most shocking image",
+              "It hides the actual topic",
+              "It copies another creator's artwork"
+            ],
+            "correct_answer": "It accurately represents the video and does not promise unsupported results",
+            "explanation": "The preview should be truthful."
+          },
+          {
+            "question": "What should a final portfolio demonstrate?",
+            "options": [
+              "The brief, production decisions, final assets, rights and review evidence",
+              "Only the creator's favourite frame",
+              "A list of AI tools",
+              "The number of hours spent"
+            ],
+            "correct_answer": "The brief, production decisions, final assets, rights and review evidence",
+            "explanation": "A portfolio must show process and competence."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "C14 Content Production Assessment",
+    "instructions": "Complete the questions, then submit the final portfolio and video capstone for review. Certificate eligibility requires the assessment gates and an approved capstone.",
+    "questions": [
+      {
+        "question": "Which production decision should be made before selecting a video format?",
+        "options": [
+          "The audience, content objective and viewing context",
+          "The transition pack",
+          "The export preset",
+          "The thumbnail colour"
+        ],
+        "correct_answer": "The audience, content objective and viewing context",
+        "explanation": "Format follows the communication objective."
+      },
+      {
+        "question": "An AI draft includes an unsupported claim. What should the editor do?",
+        "options": [
+          "Verify it against a reliable source or remove it",
+          "Publish because it reads smoothly",
+          "Replace the source with a guess",
+          "Leave it in the caption only"
+        ],
+        "correct_answer": "Verify it against a reliable source or remove it",
+        "explanation": "The editor is responsible for factual accuracy."
+      },
+      {
+        "question": "What is the role of a storyboard?",
+        "options": [
+          "Connect each script beat to planned visuals and production needs",
+          "Replace the final video",
+          "Guarantee audience growth",
+          "Store project passwords"
+        ],
+        "correct_answer": "Connect each script beat to planned visuals and production needs",
+        "explanation": "A storyboard supports efficient production."
+      },
+      {
+        "question": "A creator has no permission to use a clip. What is responsible?",
+        "options": [
+          "Replace it with original or properly licensed media",
+          "Crop out the watermark",
+          "Use it because it is short",
+          "Remove the credit"
+        ],
+        "correct_answer": "Replace it with original or properly licensed media",
+        "explanation": "Rights must be checked before publishing."
+      },
+      {
+        "question": "What should be checked before a platform-specific export?",
+        "options": [
+          "Aspect ratio, audio, captions, playback and crop accuracy",
+          "Only the file name",
+          "Only export speed",
+          "Whether the thumbnail is bright"
+        ],
+        "correct_answer": "Aspect ratio, audio, captions, playback and crop accuracy",
+        "explanation": "Delivery checks protect quality across formats."
+      },
+      {
+        "question": "What makes a portfolio demonstrate competence?",
+        "options": [
+          "Brief, process, editable files, final work and review evidence",
+          "Only attractive screenshots",
+          "A list of AI tools used",
+          "Hidden source material"
+        ],
+        "correct_answer": "Brief, process, editable files, final work and review evidence",
+        "explanation": "A portfolio shows decisions and evidence behind the result."
+      },
+      {
+        "question": "Which is a good accessibility practice for video?",
+        "options": [
+          "Provide accurate, synchronised captions and check readability",
+          "Use colour alone to communicate meaning",
+          "Make captions flash quickly",
+          "Put dialogue in tiny text"
+        ],
+        "correct_answer": "Provide accurate, synchronised captions and check readability",
+        "explanation": "Captions support people who cannot hear audio and many others."
+      },
+      {
+        "question": "Why keep original source media?",
+        "options": [
+          "To support revisions and preserve the production record",
+          "To avoid reviewing the final export",
+          "To make every file public",
+          "To remove the need for a handover"
+        ],
+        "correct_answer": "To support revisions and preserve the production record",
+        "explanation": "Originals allow future changes without recreating the production."
+      }
+    ]
+  },
+  "capstone_rubric": {
+    "pass_threshold": 80,
+    "criteria": [
+      {
+        "name": "Audience strategy and creative brief",
+        "weight": 15,
+        "pass_standard": "Audience, objective, content promise and editorial boundaries are clear."
+      },
+      {
+        "name": "Research and editorial accuracy",
+        "weight": 15,
+        "pass_standard": "Claims are checked, sources are recorded and AI-assisted drafts are meaningfully reviewed."
+      },
+      {
+        "name": "Script and storyboard",
+        "weight": 15,
+        "pass_standard": "The script has a coherent structure and the storyboard maps narration to suitable visuals."
+      },
+      {
+        "name": "Video and audio production",
+        "weight": 20,
+        "pass_standard": "Footage, sound, pacing, continuity and captions meet the production brief."
+      },
+      {
+        "name": "Platform delivery and accessibility",
+        "weight": 15,
+        "pass_standard": "Exports fit the intended platforms and pass playback, crop and caption checks."
+      },
+      {
+        "name": "Rights, originality and handover",
+        "weight": 20,
+        "pass_standard": "Permissions, asset sources, editable files and production decisions are documented."
+      }
+    ],
+    "certificate_requirements": [
+      "Complete all published lessons.",
+      "Pass all required module assessments and the final assessment at 70% or above.",
+      "Submit the Lesson 4.2 capstone with video, editable project, source log and test evidence.",
+      "Receive at least 80/100 on the published capstone rubric."
+    ]
+  }
+}

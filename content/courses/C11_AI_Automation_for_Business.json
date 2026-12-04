@@ -1,0 +1,140 @@
+{
+  "what_you_will_need": [
+    {"item":"A laptop or desktop computer","details":"Recommended for mapping workflows and testing an automation builder. You can read the course on a phone.","cost":"Paid (you may already own one)"},
+    {"item":"Internet access and a modern browser","details":"Written lessons are primary. Videos and tool accounts are optional.","cost":"Paid (Wi-Fi or mobile data)"},
+    {"item":"A free automation workspace","details":"Use n8n, Make or another tool with a free learning option. You can complete the planning exercises on paper if you cannot create an account.","cost":"Free option available"},
+    {"item":"A fictional business process","details":"Use a made-up business and sample records. Do not upload real customer information for practice.","cost":"Free"}
+  ],
+  "course_id":"C11",
+  "title":"AI Automation for Business",
+  "category":"Automation and Business Applications",
+  "level":"Beginner",
+  "description":"Learn how to spot repetitive work, map a simple process and build a small automation that saves time without creating confusion. Start with no-code workflows, then add AI only where it genuinely helps. Every practical uses fictional data and can be completed without a paid subscription.",
+  "learning_objectives":[
+    "Identify repetitive tasks that are suitable for automation.",
+    "Map a business process before choosing tools.",
+    "Explain triggers, actions, conditions and workflow steps.",
+    "Use AI for a narrow task such as classifying or drafting text.",
+    "Add human review to decisions that need judgement.",
+    "Test, monitor and improve a workflow safely."
+  ],
+  "modules":[
+    {
+      "module_number":1,
+      "module_title":"Find the Right Work to Automate",
+      "module_goal":"Choose a small, repeatable process and describe what a good result looks like.",
+      "lessons":[
+        {
+          "lesson_number":"1.1",
+          "lesson_title":"What Business Automation Actually Does",
+          "simple_explanation":"Automation uses software to carry out repeatable steps when a condition is met. It is most useful when the steps are clear, happen often and have predictable outcomes. Automation does not automatically make a broken process better. First understand the work, then decide whether software should handle part of it.",
+          "step_by_step_guide":["Write down a task that happens more than once.","List the steps a person currently performs.","Mark which steps are repetitive and follow clear rules.","Identify exceptions that still need a person.","Describe what a successful result looks like."],
+          "key_terms":[{"term":"Automation","definition":"Using technology to perform defined tasks with less manual effort."},{"term":"Process","definition":"A series of steps used to complete a piece of work."},{"term":"Exception","definition":"A situation that does not follow the normal process and may need human attention."}],
+          "practical_exercise":{"title":"Spot one automation opportunity","instructions":"Imagine a small salon receives appointment requests through a form. Write down three steps staff repeat for every request. Circle one step that could be automated safely and one exception that should go to a person.","deliverable":"A short process description with one automation opportunity and one human-handled exception.","estimated_minutes":10,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"What should you do before choosing an automation tool?","options":["Understand and map the process","Buy the most expensive subscription","Automate every step immediately","Remove all human review"],"correct_answer":"Understand and map the process","explanation":"A clear process makes it easier to choose the right automation and spot exceptions."},{"question":"Which task is usually a better first automation candidate?","options":["Copying a standard form response into a tracking sheet","Deciding whether to dismiss an employee","Handling every unusual customer complaint automatically","Making an unreviewed medical decision"],"correct_answer":"Copying a standard form response into a tracking sheet","explanation":"A predictable, repetitive task is a safer starting point."}]
+        },
+        {
+          "lesson_number":"1.2",
+          "lesson_title":"Map a Process Before Building",
+          "simple_explanation":"A workflow map shows what starts a process, what happens next and where a decision is needed. A simple map prevents you from building steps in the wrong order. It also helps you notice missing information and cases that need a person.",
+          "step_by_step_guide":["Write the starting event, such as a new form submission.","List each action in the order it happens.","Add a decision point where the path can change.","Mark where a person must review or approve something.","Write down the final outcome and how you will know it worked."],
+          "key_terms":[{"term":"Trigger","definition":"The event that starts a workflow."},{"term":"Action","definition":"A task the workflow performs after it starts."},{"term":"Condition","definition":"A rule that decides which path the workflow follows."}],
+          "practical_exercise":{"title":"Draw a four-step workflow","instructions":"Map this fictional process: a customer submits a repair request, the business checks whether required details are present, complete requests are added to a queue and incomplete requests are sent to a staff member for follow-up. Use arrows and one decision point.","deliverable":"A simple workflow map or numbered sequence.","estimated_minutes":12,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"What is a trigger?","options":["The event that starts a workflow","The final report","A colour theme","A password"],"correct_answer":"The event that starts a workflow","explanation":"A trigger starts the workflow, such as a new form response."},{"question":"Why add a human review point?","options":["Some cases need judgement or approval","It makes the workflow impossible to test","It removes the need for clear rules","It guarantees every result is correct"],"correct_answer":"Some cases need judgement or approval","explanation":"Human review is useful for exceptions and consequential decisions."}]
+        }
+      ],
+      "module_assessment":{"questions":[{"question":"What is a sensible first step when considering automation?","options":["Map the current process","Choose random tools","Automate every decision","Ignore exceptions"],"correct_answer":"Map the current process","explanation":"Understand the work before automating it."},{"question":"A condition in a workflow is used to:","options":["Choose a path based on a rule","Store a password publicly","Replace the trigger","Guarantee zero errors"],"correct_answer":"Choose a path based on a rule","explanation":"Conditions route work based on whether a rule is met."}]}
+    },
+    {
+      "module_number":2,
+      "module_title":"Build a Simple No-Code Workflow",
+      "module_goal":"Understand the basic parts of a workflow and test a small process using sample data.",
+      "lessons":[
+        {
+          "lesson_number":"2.1",
+          "lesson_title":"Triggers, Actions and Data",
+          "simple_explanation":"A basic workflow often has a trigger, one or more actions and data passed between steps. For example, a new form response can trigger an action that adds a row to a spreadsheet. Each step needs the information it expects, so check field names and sample values.",
+          "step_by_step_guide":["Choose a trigger that represents the start of the process.","Choose one simple action, such as adding a row to a test sheet.","Connect the output fields from the trigger to the action inputs.","Use fictional sample data to test the connection.","Check that the result matches the expected output."],
+          "key_terms":[{"term":"Workflow","definition":"A connected sequence of steps that performs a task."},{"term":"Field mapping","definition":"Connecting a value from one step to the matching input in another step."},{"term":"Test data","definition":"Sample information used to check a workflow without affecting real records."}],
+          "practical_exercise":{"title":"Plan a form-to-spreadsheet workflow","instructions":"Using a fictional contact form, map the fields name, email and request type to columns in a test spreadsheet. Identify the trigger and the action. Do not use real personal data.","deliverable":"A field mapping table showing each form field and its destination column.","estimated_minutes":12,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"What is field mapping?","options":["Connecting an output value to the correct input field","Changing the colour of a workflow","Deleting every field","Publishing a password"],"correct_answer":"Connecting an output value to the correct input field","explanation":"Field mapping passes the right information between workflow steps."},{"question":"Why begin with fictional test data?","options":["To test without exposing or changing real records","To make the workflow harder","To avoid checking the result","To publish private customer information"],"correct_answer":"To test without exposing or changing real records","explanation":"Sample data reduces privacy and operational risk during practice."}]
+        },
+        {
+          "lesson_number":"2.2",
+          "lesson_title":"Conditions and Simple Branches",
+          "simple_explanation":"A condition lets a workflow choose between paths. For example, a request with all required fields can continue, while an incomplete request can be sent for review. Keep the first condition simple and make sure every possible path has a sensible outcome.",
+          "step_by_step_guide":["Choose one field that matters to the process.","Write a clear rule, such as email is not empty.","Define what happens when the rule is true.","Define what happens when the rule is false.","Test both paths with sample records."],
+          "key_terms":[{"term":"Branch","definition":"One of the paths a workflow can follow."},{"term":"Boolean","definition":"A true or false value often used in conditions."},{"term":"Fallback","definition":"A safe alternative path when the normal path cannot continue."}],
+          "practical_exercise":{"title":"Route complete and incomplete requests","instructions":"Create two fictional records. One has a name and email, and one is missing an email. Write a condition that sends the complete record to a review queue and the incomplete record to a follow-up list.","deliverable":"The condition and the expected outcome for both records.","estimated_minutes":10,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"Why should both sides of a condition be defined?","options":["So every case has a clear outcome","So one path can be ignored","So testing is unnecessary","So missing data is always accepted"],"correct_answer":"So every case has a clear outcome","explanation":"A workflow should handle both matching and non-matching cases."},{"question":"What is a fallback path?","options":["A safe alternative when the normal path cannot continue","A secret API key","A decorative workflow icon","A paid plan"],"correct_answer":"A safe alternative when the normal path cannot continue","explanation":"Fallbacks prevent unusual cases from disappearing silently."}]
+        }
+      ],
+      "module_assessment":{"questions":[{"question":"What should you do after connecting a trigger and action?","options":["Test the workflow with sample data","Assume it works forever","Connect customer records immediately","Disable all error handling"],"correct_answer":"Test the workflow with sample data","explanation":"Testing confirms that the expected information reaches the right step."},{"question":"A condition is useful when:","options":["Different cases need different paths","Every case is identical","You want to hide failures","You want to remove all review"],"correct_answer":"Different cases need different paths","explanation":"Conditions route cases based on rules."}]}
+    },
+    {
+      "module_number":3,
+      "module_title":"Add AI Where It Helps",
+      "module_goal":"Use AI for a narrow, reviewable task instead of handing it uncontrolled authority.",
+      "lessons":[
+        {
+          "lesson_number":"3.1",
+          "lesson_title":"Good Uses of AI in a Workflow",
+          "simple_explanation":"AI can help classify messages, summarise long text or draft a reply. These tasks produce suggestions that a person can review. AI is less suitable as the only decision-maker for payments, employment, health, legal outcomes or other high-impact decisions.",
+          "step_by_step_guide":["Choose one narrow text task, such as sorting a message into a category.","Provide only the information needed for that task.","Define the categories or output format clearly.","Ask the AI to mark uncertain cases instead of guessing.","Send the result to a person for review before consequential action."],
+          "key_terms":[{"term":"Classification","definition":"Assigning an item to one of a set of categories."},{"term":"Summarisation","definition":"Creating a shorter version that preserves the important points."},{"term":"Human-in-the-loop","definition":"A process where a person reviews or approves an AI-assisted result."}],
+          "practical_exercise":{"title":"Design a message classifier","instructions":"Create three fictional customer messages. Define three categories such as booking, billing and general enquiry. Write a short instruction asking an AI tool to classify each message and mark unclear messages as needs review. Do not include real customer details.","deliverable":"The category definitions and one sample AI instruction.","estimated_minutes":15,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"Which is a sensible AI automation task?","options":["Suggesting a category for a support message","Making an unreviewed medical diagnosis","Approving every loan automatically","Deciding who should be fired"],"correct_answer":"Suggesting a category for a support message","explanation":"A low-risk suggestion can be reviewed by a person."},{"question":"What should happen when the AI is unsure?","options":["Mark the case for human review","Invent an answer","Hide the uncertainty","Take the most serious action"],"correct_answer":"Mark the case for human review","explanation":"Uncertain cases should be routed safely instead of forcing a guess."}]
+        },
+        {
+          "lesson_number":"3.2",
+          "lesson_title":"Write Clear Instructions and Review Outputs",
+          "simple_explanation":"An AI step works better when the task, context, limits and expected format are clear. Ask for a specific output, provide only relevant information and check the result before it is used. A confident answer can still be wrong.",
+          "step_by_step_guide":["State the exact task the AI should perform.","Provide the minimum context needed.","Define the allowed categories or output fields.","Tell the AI not to invent missing information.","Review a few normal and unusual examples.","Keep a person responsible for approving important outputs."],
+          "key_terms":[{"term":"Prompt","definition":"An instruction or input given to an AI system."},{"term":"Output validation","definition":"Checking whether a result follows the required format and rules."},{"term":"Hallucination","definition":"An AI-generated claim that is unsupported or incorrect."}],
+          "practical_exercise":{"title":"Improve a vague AI instruction","instructions":"Rewrite this vague instruction: 'Read this message and do something useful.' Turn it into a clear task that classifies a fictional message as booking, billing or general enquiry, returns one category and a one-sentence reason, and uses needs_review when uncertain.","deliverable":"One improved AI instruction and one sentence explaining how a person will review the result.","estimated_minutes":12,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"What should a good AI instruction specify?","options":["The task and expected output","Only the word 'help'","A private password","An instruction to guess missing facts"],"correct_answer":"The task and expected output","explanation":"Clear tasks and output formats make results easier to review."},{"question":"Why validate an AI output?","options":["It may be incorrect or fail the required format","AI outputs are always guaranteed","Validation makes privacy irrelevant","It removes the need for testing"],"correct_answer":"It may be incorrect or fail the required format","explanation":"AI output needs checks before it affects a real workflow."}]
+        }
+      ],
+      "module_assessment":{"questions":[{"question":"Which task is most appropriate for a beginner AI workflow?","options":["Drafting a reply for staff review","Making final legal decisions","Approving medical treatment","Firing employees automatically"],"correct_answer":"Drafting a reply for staff review","explanation":"Drafting is reviewable and keeps a person responsible for the final message."},{"question":"What should an AI step do when it lacks enough information?","options":["Flag uncertainty for review","Invent missing details","Ignore the instructions","Publish private data"],"correct_answer":"Flag uncertainty for review","explanation":"Uncertainty should be visible and handled by a person."}]}
+    },
+    {
+      "module_number":4,
+      "module_title":"Test, Monitor and Improve",
+      "module_goal":"Check workflow behaviour, handle failures and decide whether the automation is genuinely useful.",
+      "lessons":[
+        {
+          "lesson_number":"4.1",
+          "lesson_title":"Test the Normal Case and the Exceptions",
+          "simple_explanation":"A workflow should be tested with more than one perfect example. Check normal records, missing fields, unexpected values and temporary service failures. A useful test compares what should happen with what actually happened.",
+          "step_by_step_guide":["Write down the expected result for a normal case.","Create a case with a missing required field.","Create a case with an unexpected value.","Simulate or review what happens when a connected service is unavailable.","Record the actual result and any difference.","Fix one problem at a time and repeat the tests."],
+          "key_terms":[{"term":"Test case","definition":"A specific input and expected result used to check a workflow."},{"term":"Error handling","definition":"The steps a workflow takes when something goes wrong."},{"term":"Monitoring","definition":"Checking a workflow over time to notice failures or unusual behaviour."}],
+          "practical_exercise":{"title":"Create three workflow tests","instructions":"For a fictional appointment workflow, write three test cases: a complete request, a request missing a date and a duplicate request. For each, state the expected outcome. Keep all information fictional.","deliverable":"Three test cases with input description and expected result.","estimated_minutes":12,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"Why test missing information?","options":["To confirm the workflow handles incomplete cases safely","To make the form look nicer","To avoid documenting behaviour","To publish incomplete records"],"correct_answer":"To confirm the workflow handles incomplete cases safely","explanation":"Missing data is a common real-world exception."},{"question":"What should you compare during a test?","options":["Expected result and actual result","The user's wallpaper and browser theme","The price of unrelated software","The number of icons"],"correct_answer":"Expected result and actual result","explanation":"The difference reveals whether the workflow behaves as intended."}]
+        },
+        {
+          "lesson_number":"4.2",
+          "lesson_title":"Privacy, Access and Keeping Work Reliable",
+          "simple_explanation":"Automation can move information quickly, so access and privacy matter. Collect only what the workflow needs, restrict who can see it, protect credentials and avoid sending sensitive information to AI services without approval. Keep a simple record of failures and provide a way for a person to take over.",
+          "step_by_step_guide":["List the information the workflow truly needs.","Remove fields that are not required for the task.","Limit access to the people and services that need it.","Keep passwords and API keys in protected secret storage.","Decide who receives failure alerts.","Document how a person can pause or take over the process."],
+          "key_terms":[{"term":"Data minimisation","definition":"Collecting and using only the information needed for a defined purpose."},{"term":"Least privilege","definition":"Giving a user or service only the access required to do its job."},{"term":"Audit trail","definition":"A record of important actions and events that helps explain what happened."}],
+          "practical_exercise":{"title":"Complete a simple automation safety check","instructions":"Review your fictional form-to-task workflow. List the data it needs, who should access it, where credentials belong, what happens if a step fails and who can pause the workflow. Do not include real credentials or personal information.","deliverable":"A five-point safety checklist for the workflow.","estimated_minutes":12,"difficulty":"Easy"},
+          "lesson_quiz":[{"question":"What does data minimisation mean?","options":["Use only the information needed for the task","Collect every possible field","Share all records publicly","Store passwords in workflow notes"],"correct_answer":"Use only the information needed for the task","explanation":"Limiting data reduces unnecessary exposure."},{"question":"Why should a person be able to pause or take over a workflow?","options":["To handle failures and unusual situations","To make the workflow impossible to monitor","To remove all accountability","To expose credentials"],"correct_answer":"To handle failures and unusual situations","explanation":"A human fallback helps keep the process safe and recoverable."}]
+        }
+      ],
+      "module_assessment":{"questions":[{"question":"Which is a useful workflow test?","options":["A normal case and an incomplete case","Only one perfect example forever","A test with real customer passwords","No test at all"],"correct_answer":"A normal case and an incomplete case","explanation":"Testing different cases helps reveal weaknesses."},{"question":"What is least privilege?","options":["Giving a service only the access it needs","Giving every user administrator access","Sharing API keys with everyone","Removing authentication"],"correct_answer":"Giving a service only the access it needs","explanation":"Limited access reduces the impact of mistakes or compromise."}]}
+    }
+  ],
+  "final_assessment":{
+    "instructions":"Answer using the course lessons. A passing result requires at least 70%.",
+    "passing_score":70,
+    "questions":[
+      {"question":"What should happen before choosing an automation tool?","options":["Map the current process","Buy a paid plan","Automate every task","Ignore exceptions"],"correct_answer":"Map the current process","explanation":"Understand the process first."},
+      {"question":"What starts a workflow?","options":["A trigger","A colour","A footer","A password"],"correct_answer":"A trigger","explanation":"A trigger is the event that starts the workflow."},
+      {"question":"What does field mapping do?","options":["Connects values between workflow steps","Deletes every field","Changes the theme","Publishes credentials"],"correct_answer":"Connects values between workflow steps","explanation":"Mapping connects outputs to the right inputs."},
+      {"question":"What should an AI step do when it is uncertain?","options":["Flag the result for human review","Invent missing facts","Hide the uncertainty","Take an irreversible action"],"correct_answer":"Flag the result for human review","explanation":"Uncertainty should be routed safely."},
+      {"question":"Why test incomplete records?","options":["To check exception handling","To avoid validation","To make the process longer","To expose private data"],"correct_answer":"To check exception handling","explanation":"Real workflows receive incomplete and unexpected inputs."},
+      {"question":"What is data minimisation?","options":["Using only the data needed","Collecting every available field","Publishing customer records","Storing passwords in plain text"],"correct_answer":"Using only the data needed","explanation":"Less unnecessary data means less exposure."},
+      {"question":"What is a useful role for a human in an AI-assisted workflow?","options":["Review uncertain or consequential outputs","Approve every output without reading it","Share credentials publicly","Disable all error alerts"],"correct_answer":"Review uncertain or consequential outputs","explanation":"Human review preserves judgement and accountability."}
+    ]
+  }
+}
