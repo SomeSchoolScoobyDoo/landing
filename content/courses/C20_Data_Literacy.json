@@ -1,0 +1,1098 @@
+{
+  "course_id": "C20",
+  "title": "Data Literacy",
+  "category": "Category 5: Data and Programming",
+  "level": "Beginner",
+  "audience": "",
+  "estimated_duration": "About 8 to 10 hours including guided practice and a small data story project.",
+  "description": "Learn to read, question and explain data without needing advanced mathematics. Work with simple tables, percentages, charts and practical examples. The focus is on asking better questions, spotting misleading claims and communicating what the evidence can and cannot tell you.",
+  "what_you_will_need": [
+    {
+      "cost": "Paid (you may already own one)",
+      "item": "A laptop, tablet or phone",
+      "details": "You can complete most lessons on a phone. A larger screen helps when comparing tables and charts."
+    },
+    {
+      "cost": "Free",
+      "item": "A spreadsheet tool",
+      "details": "Use Google Sheets, LibreOffice Calc or another spreadsheet tool. A free option is enough."
+    },
+    {
+      "cost": "Free",
+      "item": "Sample data",
+      "details": "Use the fictional examples in the lessons. Do not upload private customer or employee records."
+    }
+  ],
+  "learning_objectives": [
+    "Explain what data is and distinguish common data types.",
+    "Read a small table and identify its rows, columns and units.",
+    "Calculate and interpret simple totals, averages and percentages.",
+    "Choose a suitable chart for a question.",
+    "Recognise missing data, outliers and misleading comparisons.",
+    "Communicate findings with context and limitations."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Understand Data and Ask Good Questions",
+      "module_goal": "Recognise common data types and turn a vague topic into a clear question.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "What Counts as Data?",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "Data is recorded information that can help answer a question. It may be a number, a category, a date, a written response or an observation. Data does not automatically tell the truth. You need to understand where it came from, what it represents and how it was collected.",
+          "step_by_step_guide": [
+            "Name the topic you want to understand.",
+            "List the information you would need to answer a question about it.",
+            "Separate numbers from labels or categories.",
+            "Write down who or what each record describes.",
+            "Note where the information came from and when it was collected."
+          ],
+          "key_terms": [
+            {
+              "term": "Data",
+              "meaning": "Recorded facts, observations or measurements."
+            },
+            {
+              "term": "Dataset",
+              "meaning": "A structured collection of related data."
+            },
+            {
+              "term": "Variable",
+              "meaning": "A characteristic that can take different values, such as age or product category."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Sort everyday information",
+            "difficulty": "Easy",
+            "task_title": "Sort everyday information",
+            "deliverable": "Four field types and one clear question.",
+            "deliverables": [
+              "Four field types and one clear question."
+            ],
+            "instructions": "Classify these fictional fields as number, category, date or text: order total, payment method, order date and customer comment. Then write one question the four fields could help answer.",
+            "expected_outcome": "Four field types and one clear question.",
+            "estimated_minutes": 8
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which is an example of categorical data?",
+                "options": [
+                  "Payment method",
+                  "Order total",
+                  "Delivery time in minutes",
+                  "Temperature"
+                ],
+                "correct_answer": "Payment method",
+                "explanation": "Payment method is a label or category."
+              },
+              {
+                "question": "Does having data automatically prove a claim?",
+                "options": [
+                  "No, the source and collection method matter",
+                  "Yes, every dataset is complete",
+                  "Yes, numbers cannot be wrong",
+                  "No, data is never useful"
+                ],
+                "correct_answer": "No, the source and collection method matter",
+                "explanation": "Data needs context and quality checks before it can support a conclusion."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Turn a Topic into a Useful Question",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "A useful data question is specific enough to investigate. 'How is the business doing?' is broad. 'How many orders were completed each week in October?' identifies a measure, a group and a time period. A clear question helps you decide which data to collect and which chart to use.",
+          "step_by_step_guide": [
+            "Write the broad topic.",
+            "Choose one measurable outcome.",
+            "Define the group or category you are studying.",
+            "Set a time period or boundary.",
+            "Check that the question can be answered with available information."
+          ],
+          "key_terms": [
+            {
+              "term": "Metric",
+              "meaning": "A measurement used to track or describe something."
+            },
+            {
+              "term": "Population",
+              "meaning": "The full group a question is about."
+            },
+            {
+              "term": "Sample",
+              "meaning": "A subset of the population used for analysis."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Improve a vague question",
+            "difficulty": "Easy",
+            "task_title": "Improve a vague question",
+            "deliverable": "One improved question and the metric it needs.",
+            "deliverables": [
+              "One improved question and the metric it needs."
+            ],
+            "instructions": "Rewrite 'Are customers happy?' into a more specific question that could be explored using fictional survey ratings from the last month. State what is being measured and the time period.",
+            "expected_outcome": "One improved question and the metric it needs.",
+            "estimated_minutes": 8
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which is the clearest data question?",
+                "options": [
+                  "How many support requests arrived each week in May?",
+                  "Is everything good?",
+                  "Why is the company bad?",
+                  "What is the best thing ever?"
+                ],
+                "correct_answer": "How many support requests arrived each week in May?",
+                "explanation": "It defines a count, a time grouping and a period."
+              },
+              {
+                "question": "What is a sample?",
+                "options": [
+                  "A subset of a larger group",
+                  "Every person in the world",
+                  "A chart title",
+                  "A type of password"
+                ],
+                "correct_answer": "A subset of a larger group",
+                "explanation": "A sample represents part of the population being studied."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which field is categorical?",
+            "options": [
+              "Product type",
+              "Revenue amount",
+              "Duration in seconds",
+              "Distance in kilometres"
+            ],
+            "correct_answer": "Product type",
+            "explanation": "Product type is a label."
+          },
+          {
+            "question": "Why define a data question before collecting information?",
+            "options": [
+              "It clarifies what information is needed",
+              "It guarantees the answer will be positive",
+              "It removes the need for context",
+              "It makes every chart correct"
+            ],
+            "correct_answer": "It clarifies what information is needed",
+            "explanation": "A clear question guides collection and analysis."
+          },
+          {
+            "question": "What makes a research question useful?",
+            "options": [
+              "It is specific enough to guide what data is needed",
+              "It includes every possible topic",
+              "It assumes the answer",
+              "It avoids defining the audience"
+            ],
+            "correct_answer": "It is specific enough to guide what data is needed",
+            "explanation": "A focused question guides collection and analysis."
+          },
+          {
+            "question": "Why should a data source be checked?",
+            "options": [
+              "To understand how, when and why the data was collected",
+              "To make the chart colourful",
+              "To avoid noting limitations",
+              "To guarantee causation"
+            ],
+            "correct_answer": "To understand how, when and why the data was collected",
+            "explanation": "Source context affects reliability and interpretation."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Read Tables and Summarise Numbers",
+      "module_goal": "Interpret simple tables and use basic summaries without overstating what they mean.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Rows, Columns and Units",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "A table organises records into rows and fields into columns. A heading should explain what each column contains, and units matter. A value of 12 could mean 12 naira, 12 orders or 12 minutes. Without a clear unit and time period, a number can be misunderstood.",
+          "step_by_step_guide": [
+            "Read the table title.",
+            "Read each column heading.",
+            "Check what one row represents.",
+            "Look for units, dates and filters.",
+            "Check whether blank cells mean missing, not applicable or zero."
+          ],
+          "key_terms": [
+            {
+              "term": "Row",
+              "meaning": "A record or observation in a table."
+            },
+            {
+              "term": "Column",
+              "meaning": "A field or variable recorded for each row."
+            },
+            {
+              "term": "Unit",
+              "meaning": "The scale used to express a measurement, such as naira or minutes."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Interpret a small table",
+            "difficulty": "Easy",
+            "task_title": "Interpret a small table",
+            "deliverable": "Three short answers about the table structure and units.",
+            "deliverables": [
+              "Three short answers about the table structure and units."
+            ],
+            "instructions": "Use this fictional table: Monday, 4 orders, ₦8,000; Tuesday, 6 orders, ₦12,000; Wednesday, 5 orders, ₦10,000. State what each row represents, identify the two measures and explain why the currency unit matters.",
+            "expected_outcome": "Three short answers about the table structure and units.",
+            "estimated_minutes": 8
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What does a row usually represent in a simple sales table?",
+                "options": [
+                  "One record or observation",
+                  "The chart colour",
+                  "A password",
+                  "The entire internet"
+                ],
+                "correct_answer": "One record or observation",
+                "explanation": "Rows represent individual records or grouped observations depending on the table design."
+              },
+              {
+                "question": "Why are units important?",
+                "options": [
+                  "They explain what a number measures",
+                  "They make data private",
+                  "They replace column names",
+                  "They guarantee accuracy"
+                ],
+                "correct_answer": "They explain what a number measures",
+                "explanation": "Units give meaning to numerical values."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Totals, Averages and Percentages",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "A total adds values together. An average gives a summary by dividing the total by the number of values. A percentage expresses a part out of 100. These summaries are useful, but they can hide differences between individual records, so keep the original context nearby.",
+          "step_by_step_guide": [
+            "Add the values to find a total.",
+            "Count how many values are included.",
+            "Divide the total by the count to find the mean average.",
+            "For a percentage, divide the part by the whole and multiply by 100.",
+            "Label the result and state the group or period it describes."
+          ],
+          "key_terms": [
+            {
+              "term": "Total",
+              "meaning": "The result of adding values together."
+            },
+            {
+              "term": "Mean",
+              "meaning": "The arithmetic average, calculated by dividing the sum by the number of values."
+            },
+            {
+              "term": "Percentage",
+              "meaning": "A value expressed as a proportion out of 100."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Calculate a simple summary",
+            "difficulty": "Easy",
+            "task_title": "Calculate a simple summary",
+            "deliverable": "Three calculations with units and one sentence interpreting the return rate.",
+            "deliverables": [
+              "Three calculations with units and one sentence interpreting the return rate."
+            ],
+            "instructions": "A fictional shop receives 10, 15 and 5 orders on three days. Calculate the total orders and the mean daily orders. If 6 of 30 orders were returned, calculate the return percentage. Show your working.",
+            "expected_outcome": "Three calculations with units and one sentence interpreting the return rate.",
+            "estimated_minutes": 12
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What is the mean of 4, 6 and 8?",
+                "options": [
+                  "6",
+                  "4",
+                  "8",
+                  "18"
+                ],
+                "correct_answer": "6",
+                "explanation": "The sum is 18 and 18 divided by 3 is 6."
+              },
+              {
+                "question": "What percentage is 5 out of 20?",
+                "options": [
+                  "25%",
+                  "5%",
+                  "20%",
+                  "50%"
+                ],
+                "correct_answer": "25%",
+                "explanation": "5 divided by 20 equals 0.25, which is 25%."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "What should a clear table heading include when relevant?",
+            "options": [
+              "The measure and its unit",
+              "Only a decorative emoji",
+              "A private password",
+              "An unrelated slogan"
+            ],
+            "correct_answer": "The measure and its unit",
+            "explanation": "Units help readers interpret values correctly."
+          },
+          {
+            "question": "How do you calculate a percentage?",
+            "options": [
+              "Part divided by whole, multiplied by 100",
+              "Whole divided by part, plus 10",
+              "Part multiplied by whole",
+              "Add all values and stop"
+            ],
+            "correct_answer": "Part divided by whole, multiplied by 100",
+            "explanation": "This converts a proportion into a value out of 100."
+          },
+          {
+            "question": "Why should a table include units?",
+            "options": [
+              "So values can be interpreted correctly",
+              "So the table has more columns",
+              "So missing data is hidden",
+              "So the average is always larger"
+            ],
+            "correct_answer": "So values can be interpreted correctly",
+            "explanation": "Units explain what a number measures."
+          },
+          {
+            "question": "What is the mean?",
+            "options": [
+              "The sum of values divided by the number of values",
+              "The middle value after sorting",
+              "The most frequent value",
+              "The largest value"
+            ],
+            "correct_answer": "The sum of values divided by the number of values",
+            "explanation": "The mean is the arithmetic average."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Charts and Comparisons",
+      "module_goal": "Choose a chart that matches the question and compare values fairly.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Choose a Chart That Fits the Question",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "Charts make patterns easier to see when the design matches the question. Bar charts compare categories. Line charts show change over time. Pie charts can show a small number of parts of one whole. A chart should have a clear title, labelled axes and readable scales.",
+          "step_by_step_guide": [
+            "Decide whether you are comparing categories, showing a trend or showing parts of a whole.",
+            "Choose a bar chart for category comparisons.",
+            "Choose a line chart for change over ordered time.",
+            "Use a pie chart only for a small number of parts that add up to one meaningful total.",
+            "Add a title, labels, units and source."
+          ],
+          "key_terms": [
+            {
+              "term": "Bar chart",
+              "meaning": "A chart that compares values across categories."
+            },
+            {
+              "term": "Line chart",
+              "meaning": "A chart that shows how a measure changes across an ordered sequence, often time."
+            },
+            {
+              "term": "Axis",
+              "meaning": "A reference line on a chart that shows categories or a numerical scale."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Match a question to a chart",
+            "difficulty": "Easy",
+            "task_title": "Match a question to a chart",
+            "deliverable": "Three questions, chart choices and reasons.",
+            "deliverables": [
+              "Three questions, chart choices and reasons."
+            ],
+            "instructions": "Choose a chart for each question: compare sales across four product types, show weekly orders over three months, and show how a monthly budget is split across four expense categories. Explain each choice in one sentence.",
+            "expected_outcome": "Three questions, chart choices and reasons.",
+            "estimated_minutes": 10
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which chart is usually suitable for showing weekly orders over time?",
+                "options": [
+                  "Line chart",
+                  "Pie chart",
+                  "Word cloud",
+                  "Decorative icon grid"
+                ],
+                "correct_answer": "Line chart",
+                "explanation": "A line chart shows change across an ordered time sequence."
+              },
+              {
+                "question": "Which chart is usually suitable for comparing product categories?",
+                "options": [
+                  "Bar chart",
+                  "Line chart with unrelated dates",
+                  "A map without locations",
+                  "A paragraph only"
+                ],
+                "correct_answer": "Bar chart",
+                "explanation": "Bars make category values easy to compare."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Fair Comparisons and Misleading Charts",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "A chart can be technically accurate and still mislead. A shortened axis can exaggerate small differences. Comparing groups of very different sizes using raw totals can be unfair. Always check the scale, time period, group size and what has been left out.",
+          "step_by_step_guide": [
+            "Check where the numerical axis begins and ends.",
+            "Compare equivalent time periods.",
+            "Check whether groups have similar sizes.",
+            "Use rates or percentages when group sizes differ and the question calls for them.",
+            "Read the source and note missing information."
+          ],
+          "key_terms": [
+            {
+              "term": "Scale",
+              "meaning": "The numerical range and intervals used on a chart axis."
+            },
+            {
+              "term": "Rate",
+              "meaning": "A measure expressed relative to another quantity, such as per 100 people."
+            },
+            {
+              "term": "Bias",
+              "meaning": "A systematic influence that can distort collection, analysis or interpretation."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Spot a misleading comparison",
+            "difficulty": "Easy",
+            "task_title": "Spot a misleading comparison",
+            "deliverable": "Two rates and a short explanation.",
+            "deliverables": [
+              "Two rates and a short explanation."
+            ],
+            "instructions": "A post says Store A is better because it received 100 complaints and Store B received 40. Store A served 10,000 customers and Store B served 1,000. Explain why raw totals alone may be misleading and calculate the complaints per 1,000 customers for each store.",
+            "expected_outcome": "Two rates and a short explanation.",
+            "estimated_minutes": 12
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Why might raw totals be unfair when comparing groups of different sizes?",
+                "options": [
+                  "The larger group may naturally have more events",
+                  "Totals are never useful",
+                  "Percentages cannot be calculated",
+                  "The chart title changes the data"
+                ],
+                "correct_answer": "The larger group may naturally have more events",
+                "explanation": "Rates or percentages can make comparisons more meaningful when group sizes differ."
+              },
+              {
+                "question": "What should you check on a chart axis?",
+                "options": [
+                  "The scale and starting point",
+                  "Only the font style",
+                  "The device wallpaper",
+                  "The number of emojis"
+                ],
+                "correct_answer": "The scale and starting point",
+                "explanation": "A truncated or unusual scale can exaggerate differences."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which chart is commonly used to compare categories?",
+            "options": [
+              "Bar chart",
+              "Line chart",
+              "Audio waveform",
+              "Calendar"
+            ],
+            "correct_answer": "Bar chart",
+            "explanation": "Bar charts compare values across categories."
+          },
+          {
+            "question": "What helps make comparisons fair across groups of different sizes?",
+            "options": [
+              "A suitable rate or percentage",
+              "A larger title",
+              "A brighter colour",
+              "Removing the source"
+            ],
+            "correct_answer": "A suitable rate or percentage",
+            "explanation": "Relative measures account for differences in group size."
+          },
+          {
+            "question": "Which chart is often suitable for comparing categories?",
+            "options": [
+              "Bar chart",
+              "A map of unrelated locations",
+              "A decorative word cloud",
+              "A 3D pie with many slices"
+            ],
+            "correct_answer": "Bar chart",
+            "explanation": "Bar charts make category comparisons clear."
+          },
+          {
+            "question": "How can a truncated axis mislead a reader?",
+            "options": [
+              "It can exaggerate the apparent size of differences",
+              "It always improves accuracy",
+              "It removes the need for labels",
+              "It converts correlation into causation"
+            ],
+            "correct_answer": "It can exaggerate the apparent size of differences",
+            "explanation": "Axis choices affect visual interpretation."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Data Quality and Communicating Findings",
+      "module_goal": "Check the limits of a dataset and communicate findings honestly.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Missing Values, Outliers and Data Quality",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "Data quality affects how much confidence you should place in a result. Missing values, duplicate records, inconsistent labels and unusual outliers can change an analysis. Do not automatically delete unusual values. First investigate whether they are errors or genuine observations.",
+          "step_by_step_guide": [
+            "Check whether important fields are blank.",
+            "Look for duplicate records.",
+            "Check that dates and categories use consistent formats.",
+            "Notice unusually high or low values.",
+            "Investigate unusual records before correcting or excluding them.",
+            "Record any cleaning decisions."
+          ],
+          "key_terms": [
+            {
+              "term": "Missing value",
+              "meaning": "A field with no recorded value."
+            },
+            {
+              "term": "Duplicate",
+              "meaning": "A record that appears more than once when it should be unique."
+            },
+            {
+              "term": "Outlier",
+              "meaning": "A value that is unusually far from other observations."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Review a small dataset",
+            "difficulty": "Easy",
+            "task_title": "Review a small dataset",
+            "deliverable": "Two checks and one explanation about the unusual value.",
+            "deliverables": [
+              "Two checks and one explanation about the unusual value."
+            ],
+            "instructions": "A fictional table contains these order totals: 100, 120, blank, 110, 120 and 9,900. List two quality checks you would perform before calculating an average. Explain why you should investigate 9,900 instead of deleting it immediately.",
+            "expected_outcome": "Two checks and one explanation about the unusual value.",
+            "estimated_minutes": 10
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Load the synthetic dataset into pandas.",
+              "Calculate totals and averages by category.",
+              "Identify missing values and duplicates.",
+              "Create a chart and state what it does not prove.",
+              "Export a cleaned CSV."
+            ],
+            "title": "Data Quality and Visualisation Lab",
+            "checks": [
+              {
+                "key": "rows_loaded",
+                "expected": 8
+              },
+              {
+                "key": "missing_values_found",
+                "expected": true
+              },
+              {
+                "key": "cleaned_export_created",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Use a tiny synthetic dataset in pandas to calculate summary measures, find missing values and produce a simple chart. No paid analytics software is required.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import pandas as pd\nfrom io import StringIO\ncsv='''week,channel,leads,cost\n1,Social,12,4\n1,Referral,8,0\n2,Social,15,5\n2,Referral,9,0\n3,Social,11,4\n3,Referral,,0\n4,Social,18,6\n4,Referral,10,0\n'''\ndf=pd.read_csv(StringIO(csv))\nprint(df.groupby('channel')['leads'].agg(['count','mean','sum']))\nprint('Missing values:',df.isna().sum().to_dict())\nclean=df.dropna().drop_duplicates()\nclean.to_csv('cleaned_leads.csv',index=False)\nevidence={'rows_loaded':len(df),'missing_values_found':bool(df.isna().any().any()),'cleaned_export_created':True}\nprint(evidence)\nassert evidence['rows_loaded']==8 and evidence['missing_values_found']"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What should you do with an unusual outlier first?",
+                "options": [
+                  "Investigate whether it is an error or a genuine value",
+                  "Delete it automatically",
+                  "Change it to the average",
+                  "Hide it from the report"
+                ],
+                "correct_answer": "Investigate whether it is an error or a genuine value",
+                "explanation": "Outliers can be real and should not be removed without a reason."
+              },
+              {
+                "question": "Why check for duplicate records?",
+                "options": [
+                  "They can cause counts or totals to be overstated",
+                  "They always improve accuracy",
+                  "They change the chart colour",
+                  "They make units unnecessary"
+                ],
+                "correct_answer": "They can cause counts or totals to be overstated",
+                "explanation": "Duplicate records may count the same event more than once."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Explain What the Data Says and Does Not Say",
+          "estimated_minutes": 20,
+          "youtube_url": "",
+          "simple_explanation": "A good data summary states the question, the main finding and the limits of the evidence. A pattern does not automatically prove that one thing caused another. Explain the time period, source and important gaps so readers can judge the result fairly.",
+          "step_by_step_guide": [
+            "Restate the question being answered.",
+            "Give the main result with its unit and time period.",
+            "Explain the most relevant comparison or pattern.",
+            "Mention missing data or limitations.",
+            "Avoid claiming cause and effect unless the study design supports it.",
+            "Suggest a reasonable next question."
+          ],
+          "key_terms": [
+            {
+              "term": "Correlation",
+              "meaning": "A relationship where two variables change together."
+            },
+            {
+              "term": "Causation",
+              "meaning": "A relationship where a change in one factor produces a change in another."
+            },
+            {
+              "term": "Limitation",
+              "meaning": "A constraint that affects how confidently a result can be interpreted."
+            }
+          ],
+          "practical_exercise": {
+            "title": "Write a careful data summary",
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "difficulty": "Easy",
+            "task_title": "Data Story in One Page",
+            "deliverable": "A two-sentence finding and one follow-up question.",
+            "deliverables": [
+              "A cleaned dataset, one chart, three evidence-based findings and a limitations paragraph."
+            ],
+            "instructions": "Use a public or synthetic dataset to answer one question. Show the evidence, uncertainty and limitations without overstating correlation.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "A cleaned dataset, one chart, three evidence-based findings and a limitations paragraph.",
+            "estimated_minutes": 10,
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Load the fictional records into a table.",
+              "Count missing amounts and duplicate order IDs.",
+              "Investigate the unusually large order instead of deleting it automatically.",
+              "Write a short summary with the dataset limitations.",
+              "Run the separate verification cell to submit the required evidence."
+            ],
+            "title": "Optional Data Quality Notebook",
+            "checks": [
+              {
+                "key": "raw_rows",
+                "expected": 6
+              },
+              {
+                "key": "missing_amounts",
+                "expected": 1
+              },
+              {
+                "key": "duplicate_rows",
+                "expected": 1
+              },
+              {
+                "key": "unique_orders",
+                "expected": 4
+              },
+              {
+                "key": "outlier_candidates",
+                "expected": 1
+              }
+            ],
+            "enabled": true,
+            "description": "Use a free Colab notebook to inspect fictional order records, identify missing values and duplicates, and flag a value for investigation. You can complete the same exercise in Google Sheets or LibreOffice Calc without Colab.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import pandas as pd\n\nrecords = [\n    {\"order_id\": \"A1\", \"amount\": 100},\n    {\"order_id\": \"A2\", \"amount\": 120},\n    {\"order_id\": \"A3\", \"amount\": None},\n    {\"order_id\": \"A4\", \"amount\": 110},\n    {\"order_id\": \"A2\", \"amount\": 120},\n    {\"order_id\": \"A5\", \"amount\": 9900},\n]\ndf = pd.DataFrame(records)\n# TODO: count missing amounts and duplicate order IDs.\n# TODO: remove duplicate IDs for a separate analysis view, not from the source.\n# TODO: flag values above 500 for investigation, not automatic deletion.\nmissing_amounts = int(df[\"amount\"].isna().sum())\nduplicate_rows = int(df.duplicated(subset=[\"order_id\"], keep=\"first\").sum())\nunique_orders = int(df.dropna(subset=[\"amount\"]).drop_duplicates(subset=[\"order_id\"]).shape[0])\noutlier_candidates = int((df[\"amount\"] > 500).sum())\nevidence = {\"raw_rows\": int(len(df)), \"missing_amounts\": missing_amounts, \"duplicate_rows\": duplicate_rows, \"unique_orders\": unique_orders, \"outlier_candidates\": outlier_candidates}\nprint(df)\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Does correlation automatically prove causation?",
+                "options": [
+                  "No, other explanations may exist",
+                  "Yes, always",
+                  "Only when a chart is colourful",
+                  "Only when the values are large"
+                ],
+                "correct_answer": "No, other explanations may exist",
+                "explanation": "A relationship between variables does not by itself prove that one caused the other."
+              },
+              {
+                "question": "What should a responsible data summary include?",
+                "options": [
+                  "The finding and important limitations",
+                  "Only the most exciting number",
+                  "A claim about cause without evidence",
+                  "The removal of the source"
+                ],
+                "correct_answer": "The finding and important limitations",
+                "explanation": "Limitations help readers understand how far the evidence can be trusted."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Why investigate an outlier before removing it?",
+            "options": [
+              "It may be a genuine observation",
+              "It is always a typo",
+              "It cannot affect an average",
+              "It has no meaning"
+            ],
+            "correct_answer": "It may be a genuine observation",
+            "explanation": "Unusual values can be valid and important."
+          },
+          {
+            "question": "What is the difference between correlation and causation?",
+            "options": [
+              "Correlation is a relationship; causation means one factor produces a change in another",
+              "They always mean the same thing",
+              "Causation is just a chart type",
+              "Correlation proves intent"
+            ],
+            "correct_answer": "Correlation is a relationship; causation means one factor produces a change in another",
+            "explanation": "A relationship alone does not prove cause and effect."
+          },
+          {
+            "question": "What is a missing value?",
+            "options": [
+              "A field with no recorded value for an observation",
+              "A value that is always zero",
+              "A value that is always incorrect",
+              "A chart title"
+            ],
+            "correct_answer": "A field with no recorded value for an observation",
+            "explanation": "Missingness should be identified and handled deliberately."
+          },
+          {
+            "question": "Why does correlation not prove causation?",
+            "options": [
+              "Two variables may move together for other reasons or due to a third factor",
+              "Correlation is always a mistake",
+              "Causation requires no evidence",
+              "A chart can prove any cause"
+            ],
+            "correct_answer": "Two variables may move together for other reasons or due to a third factor",
+            "explanation": "Association alone does not establish cause."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "What is a variable?",
+        "options": [
+          "A characteristic that can take different values",
+          "A chart title",
+          "A password",
+          "A type of keyboard"
+        ],
+        "correct_answer": "A characteristic that can take different values",
+        "explanation": "Variables describe characteristics such as date, category or amount."
+      },
+      {
+        "question": "Why define a question before collecting data?",
+        "options": [
+          "To identify the information needed",
+          "To guarantee a preferred answer",
+          "To remove context",
+          "To avoid checking the source"
+        ],
+        "correct_answer": "To identify the information needed",
+        "explanation": "The question guides the data collection."
+      },
+      {
+        "question": "What does a mean average represent?",
+        "options": [
+          "The sum divided by the number of values",
+          "The largest value only",
+          "The smallest value only",
+          "The number of columns"
+        ],
+        "correct_answer": "The sum divided by the number of values",
+        "explanation": "That is the arithmetic mean."
+      },
+      {
+        "question": "Which chart is commonly used for trends over time?",
+        "options": [
+          "Line chart",
+          "Pie chart",
+          "Word cloud",
+          "Icon grid"
+        ],
+        "correct_answer": "Line chart",
+        "explanation": "Line charts show ordered change."
+      },
+      {
+        "question": "Why check the axis scale?",
+        "options": [
+          "It can exaggerate or minimise apparent differences",
+          "It changes the source data automatically",
+          "It removes missing values",
+          "It proves causation"
+        ],
+        "correct_answer": "It can exaggerate or minimise apparent differences",
+        "explanation": "Scale affects how visual differences appear."
+      },
+      {
+        "question": "What should you do before removing an outlier?",
+        "options": [
+          "Investigate it",
+          "Always replace it with zero",
+          "Hide it",
+          "Assume it is false"
+        ],
+        "correct_answer": "Investigate it",
+        "explanation": "An outlier may be a valid observation."
+      },
+      {
+        "question": "Does correlation prove causation?",
+        "options": [
+          "No",
+          "Yes, in every case",
+          "Only for percentages",
+          "Only for small datasets"
+        ],
+        "correct_answer": "No",
+        "explanation": "Other factors may explain a relationship."
+      },
+      {
+        "question": "What is the median?",
+        "options": [
+          "The middle value after sorting the data",
+          "The sum divided by count",
+          "The most common value",
+          "The largest value"
+        ],
+        "correct_answer": "The middle value after sorting the data",
+        "explanation": "The median is the central value in ordered data."
+      },
+      {
+        "question": "What is an outlier?",
+        "options": [
+          "A value that is unusually distant from the rest of the observations",
+          "A chart title",
+          "A missing column name",
+          "A unit of measurement"
+        ],
+        "correct_answer": "A value that is unusually distant from the rest of the observations",
+        "explanation": "Outliers may be errors or meaningful unusual cases."
+      },
+      {
+        "question": "What should be stated when presenting a percentage?",
+        "options": [
+          "The denominator or group it refers to",
+          "Only the colour of the chart",
+          "The font used",
+          "Nothing else"
+        ],
+        "correct_answer": "The denominator or group it refers to",
+        "explanation": "Percentages need a clear base for interpretation."
+      },
+      {
+        "question": "What is a misleading chart practice?",
+        "options": [
+          "Using an inconsistent scale that distorts comparisons",
+          "Labelling axes and units",
+          "Showing the time period",
+          "Providing the data source"
+        ],
+        "correct_answer": "Using an inconsistent scale that distorts comparisons",
+        "explanation": "Visual choices can distort the message."
+      },
+      {
+        "question": "What should a learner do when data is incomplete?",
+        "options": [
+          "Describe the missingness and explain how it affects the conclusion",
+          "Fill every gap with zero without checking",
+          "Hide the affected rows",
+          "Claim the data is perfect"
+        ],
+        "correct_answer": "Describe the missingness and explain how it affects the conclusion",
+        "explanation": "Missing values affect interpretation and should be documented."
+      },
+      {
+        "question": "What is a limitation in a data story?",
+        "options": [
+          "A factor that restricts what the data can support",
+          "A decorative chart",
+          "A font choice",
+          "A file name"
+        ],
+        "correct_answer": "A factor that restricts what the data can support",
+        "explanation": "Limitations help readers understand the scope of a conclusion."
+      },
+      {
+        "question": "Which statement is most careful?",
+        "options": [
+          "The data shows an association; more evidence is needed to establish a cause",
+          "The chart proves the policy caused the change",
+          "Every result applies to everyone",
+          "The sample has no limitations"
+        ],
+        "correct_answer": "The data shows an association; more evidence is needed to establish a cause",
+        "explanation": "Careful communication distinguishes observation from causal claims."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete the guided exercises and submit the supporting evidence described in each lesson.",
+    "final_project": "Submit a one-page data story with a clear question, source notes, a suitable chart, interpretation and limitations.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Accuracy, accessibility, privacy or evidence issues must be corrected before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and submit the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the submitted project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the submitted project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the submitted project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the submitted project and supporting evidence."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "Our World in Data",
+      "url": "https://ourworldindata.org/",
+      "language": "English",
+      "use": "Public data and clear examples for data literacy practice."
+    },
+    {
+      "title": "Datawrapper Academy",
+      "url": "https://academy.datawrapper.de/",
+      "language": "English",
+      "use": "Free guides for clear data visualisation."
+    },
+    {
+      "title": "LibreOffice Calc",
+      "url": "https://www.libreoffice.org/discover/calc/",
+      "language": "English",
+      "use": "Free spreadsheet tool for summaries and charts."
+    }
+  ]
+}
