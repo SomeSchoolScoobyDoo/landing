@@ -1,0 +1,1015 @@
+{
+  "course_id": "C30",
+  "title": "Machine Learning with Python",
+  "category": "Category 9: Advanced AI Engineering",
+  "level": "Advanced",
+  "audience": "",
+  "estimated_duration": "42 hours",
+  "description": "An applied advanced course covering problem framing, data preparation, supervised and unsupervised learning, evaluation, feature work and reproducible delivery. Learners use Python notebooks and scikit-learn to build and evaluate models with careful attention to leakage and generalisation.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Problem Framing and Baselines",
+      "module_goal": "Define a machine learning task and create a simple baseline before complex modelling.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Choose a Prediction Target and Success Metric",
+          "estimated_minutes": 180,
+          "youtube_url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+          "simple_explanation": "A model is only useful when the target, prediction moment and success measure match the real decision. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, define the target, unit of prediction, prediction time and business cost of different errors.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for choose a prediction target and success metric.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define the target, unit of prediction, prediction time and business cost of different errors.",
+            "Complete the exercise: Frame a fictional churn prediction problem and define target, prediction time and evaluation metric.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Target",
+              "meaning": "The outcome a supervised model is trained to predict."
+            },
+            {
+              "term": "Feature",
+              "meaning": "An input variable used by a model."
+            },
+            {
+              "term": "Data leakage",
+              "meaning": "Information that would not be available at prediction time entering training or evaluation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a modelling brief",
+            "deliverables": [
+              "A modelling brief with a clear prediction contract.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Frame a fictional churn prediction problem and define target, prediction time and evaluation metric. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A modelling brief with a clear prediction contract.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Error Analysis and Model Calibration\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to group errors by segment, inspect representative examples and document uncertainty.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              },
+              {
+                "question": "A result conflicts with trusted evidence. What should happen next?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Verification is required before relying on a plausible but conflicting result."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Create a Baseline and Avoid Leakage",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A baseline provides a simple comparison and helps detect whether a complex model adds value. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, build a simple baseline and inspect every feature for information that would leak from the future.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for create a baseline and avoid leakage.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Build a simple baseline and inspect every feature for information that would leak from the future.",
+            "Complete the exercise: Classify fictional features as available, unavailable or leakage-prone at prediction time.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Target",
+              "meaning": "The outcome a supervised model is trained to predict."
+            },
+            {
+              "term": "Feature",
+              "meaning": "An input variable used by a model."
+            },
+            {
+              "term": "Data leakage",
+              "meaning": "Information that would not be available at prediction time entering training or evaluation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review a feature list",
+            "deliverables": [
+              "A feature availability table and baseline plan.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Classify fictional features as available, unavailable or leakage-prone at prediction time. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A feature availability table and baseline plan.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Data Preparation and Pipelines",
+      "module_goal": "Prepare training data consistently while preserving a valid evaluation boundary.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Missing Values, Categories and Scaling",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Preprocessing choices affect model behaviour and must be fitted only on training data. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, choose imputation, encoding and scaling methods that are fitted inside a training pipeline.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for missing values, categories and scaling.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose imputation, encoding and scaling methods that are fitted inside a training pipeline.",
+            "Complete the exercise: Design a pipeline for a mixed numeric and categorical dataset and explain each transformation.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Imputation",
+              "meaning": "Replacing missing values using a documented method."
+            },
+            {
+              "term": "Encoding",
+              "meaning": "Converting categories into numeric representations."
+            },
+            {
+              "term": "Pipeline",
+              "meaning": "A repeatable sequence of transformations and model steps."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Plan a preprocessing pipeline",
+            "deliverables": [
+              "A preprocessing plan with leakage controls.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Design a pipeline for a mixed numeric and categorical dataset and explain each transformation. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A preprocessing plan with leakage controls.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Train-Test Splits and Cross-Validation",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Evaluation is trustworthy only when the test data remains separate from model selection. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, choose a split strategy that matches the data structure and use cross-validation for model selection.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for train-test splits and cross-validation.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose a split strategy that matches the data structure and use cross-validation for model selection.",
+            "Complete the exercise: Choose a split for a time-based dataset and explain why random splitting could mislead.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Imputation",
+              "meaning": "Replacing missing values using a documented method."
+            },
+            {
+              "term": "Encoding",
+              "meaning": "Converting categories into numeric representations."
+            },
+            {
+              "term": "Pipeline",
+              "meaning": "A repeatable sequence of transformations and model steps."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design an evaluation split",
+            "deliverables": [
+              "An evaluation plan with a leakage check.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Choose a split for a time-based dataset and explain why random splitting could mislead. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An evaluation plan with a leakage check.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Supervised Learning",
+      "module_goal": "Train and compare regression and classification models for a defined problem.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Regression Models and Error",
+          "estimated_minutes": 180,
+          "youtube_url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+          "simple_explanation": "Regression models estimate numeric outcomes and should be evaluated using metrics that reflect the cost of error. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, train a baseline regression model and compare mae or rmse against the target scale.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for regression models and error.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Train a baseline regression model and compare MAE or RMSE against the target scale.",
+            "Complete the exercise: Use a small fictional dataset to compare a baseline and a linear regression model.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Regression",
+              "meaning": "Predicting a numeric value."
+            },
+            {
+              "term": "Classification",
+              "meaning": "Predicting a category or class."
+            },
+            {
+              "term": "Hyperparameter",
+              "meaning": "A model setting selected before or during training."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Evaluate a regression model",
+            "deliverables": [
+              "A regression comparison with metric interpretation.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Use a small fictional dataset to compare a baseline and a linear regression model. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A regression comparison with metric interpretation.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Classification and Decision Thresholds",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Classification metrics describe different trade-offs and a default threshold is not always appropriate. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, compare precision, recall and f1 and choose a threshold based on the decision cost.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for classification and decision thresholds.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Compare precision, recall and F1 and choose a threshold based on the decision cost.",
+            "Complete the exercise: Use a confusion matrix to explain the impact of false positives and false negatives.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Regression",
+              "meaning": "Predicting a numeric value."
+            },
+            {
+              "term": "Classification",
+              "meaning": "Predicting a category or class."
+            },
+            {
+              "term": "Hyperparameter",
+              "meaning": "A model setting selected before or during training."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Choose a classification threshold",
+            "deliverables": [
+              "A classification evaluation note.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Use a confusion matrix to explain the impact of false positives and false negatives. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A classification evaluation note.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Load the Iris dataset.",
+              "Split data into training and test sets with a fixed random seed.",
+              "Train a decision tree classifier.",
+              "Record the test-set size, feature count, class count and whether accuracy meets the threshold.",
+              "Run the final verification cell."
+            ],
+            "title": "Machine Learning Model Evaluation Notebook",
+            "checks": [
+              {
+                "key": "test_rows",
+                "expected": 30
+              },
+              {
+                "key": "feature_count",
+                "expected": 4
+              },
+              {
+                "key": "class_count",
+                "expected": 3
+              },
+              {
+                "key": "accuracy_pass",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Use a free Colab notebook and scikit-learn to train a small classifier on the Iris dataset and submit deterministic evaluation evidence.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "from sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.tree import DecisionTreeClassifier\nfrom sklearn.metrics import accuracy_score\ndata = load_iris()\nX_train, X_test, y_train, y_test = train_test_split(data.data, data.target, test_size=0.2, random_state=42, stratify=data.target)\nmodel = DecisionTreeClassifier(random_state=42)\nmodel.fit(X_train, y_train)\npredictions = model.predict(X_test)\naccuracy = accuracy_score(y_test, predictions)\nevidence = {\"test_rows\": int(len(y_test)), \"feature_count\": int(X_test.shape[1]), \"class_count\": int(len(set(data.target))), \"accuracy_pass\": bool(accuracy >= 0.8)}\nprint(\"accuracy:\", accuracy)\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Define a machine learning task and create a simple baseline before complex modelling.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Model Evaluation and Error Analysis",
+      "module_goal": "Understand model performance across classes, segments and failure conditions.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Confusion Matrices and Class Imbalance",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Accuracy can hide poor performance on a minority class. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, inspect per-class precision and recall and compare results to the class distribution.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for confusion matrices and class imbalance.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Inspect per-class precision and recall and compare results to the class distribution.",
+            "Complete the exercise: Interpret a fictional confusion matrix and recommend a metric for the use case.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Confusion matrix",
+              "meaning": "A table comparing predicted and actual classes."
+            },
+            {
+              "term": "Calibration",
+              "meaning": "How well predicted probabilities match observed frequencies."
+            },
+            {
+              "term": "Error analysis",
+              "meaning": "Reviewing incorrect predictions to understand failure patterns."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review class performance",
+            "deliverables": [
+              "A per-class performance report.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Interpret a fictional confusion matrix and recommend a metric for the use case. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A per-class performance report.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Error Analysis and Model Calibration",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A model's errors reveal where the data or modelling assumptions are weak. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, group errors by segment, inspect representative examples and document uncertainty.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for error analysis and model calibration.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Group errors by segment, inspect representative examples and document uncertainty.",
+            "Complete the exercise: Review fictional model errors and identify two data issues and two product risks.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Confusion matrix",
+              "meaning": "A table comparing predicted and actual classes."
+            },
+            {
+              "term": "Calibration",
+              "meaning": "How well predicted probabilities match observed frequencies."
+            },
+            {
+              "term": "Error analysis",
+              "meaning": "Reviewing incorrect predictions to understand failure patterns."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write an error analysis",
+            "deliverables": [
+              "An error analysis with proposed improvements.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Review fictional model errors and identify two data issues and two product risks. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An error analysis with proposed improvements.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Unsupervised Learning and Feature Work",
+      "module_goal": "Explore structure in data and improve features without inventing meaning.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Clustering and Segmentation",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Clustering can reveal structure but the groups need interpretation and validation. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, scale suitable features, fit a clustering model and profile the resulting groups.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for clustering and segmentation.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Scale suitable features, fit a clustering model and profile the resulting groups.",
+            "Complete the exercise: Create a cluster profile for fictional customer records and identify what the groups do and do not mean.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Clustering",
+              "meaning": "Grouping records based on similarity."
+            },
+            {
+              "term": "Dimensionality reduction",
+              "meaning": "Representing data with fewer dimensions while preserving useful structure."
+            },
+            {
+              "term": "Feature engineering",
+              "meaning": "Creating useful model inputs from available data."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Profile clusters",
+            "deliverables": [
+              "A cluster profile with caveats.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a cluster profile for fictional customer records and identify what the groups do and do not mean. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A cluster profile with caveats.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Load the Iris dataset.",
+              "Split data into train and test sets.",
+              "Train a baseline classifier.",
+              "Report accuracy and a confusion matrix.",
+              "Explain why a single metric is not enough."
+            ],
+            "title": "Classical Machine Learning Lab",
+            "checks": [
+              {
+                "key": "train_rows",
+                "expected": 112
+              },
+              {
+                "key": "test_rows",
+                "expected": 38
+              },
+              {
+                "key": "model_trained",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Train and evaluate a small scikit-learn model on a built-in public dataset. CPU-only Colab is enough and no paid model API is needed.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "from sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import accuracy_score, confusion_matrix\nX,y=load_iris(return_X_y=True)\nX_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=42,stratify=y)\nmodel=LogisticRegression(max_iter=300).fit(X_train,y_train)\npred=model.predict(X_test)\nevidence={'train_rows':len(X_train),'test_rows':len(X_test),'model_trained':True,'accuracy':float(accuracy_score(y_test,pred))}\nprint(evidence); print(confusion_matrix(y_test,pred))\nassert evidence['train_rows']==112 and evidence['test_rows']==38"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Feature Engineering and Selection",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Features should encode useful information available at prediction time and avoid leakage. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, create features from domain logic and test whether they improve validation performance.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for feature engineering and selection.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Create features from domain logic and test whether they improve validation performance.",
+            "Complete the exercise: Propose and evaluate three features for a fictional prediction task.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Clustering",
+              "meaning": "Grouping records based on similarity."
+            },
+            {
+              "term": "Dimensionality reduction",
+              "meaning": "Representing data with fewer dimensions while preserving useful structure."
+            },
+            {
+              "term": "Feature engineering",
+              "meaning": "Creating useful model inputs from available data."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design new features",
+            "deliverables": [
+              "A feature engineering note with validation evidence.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Propose and evaluate three features for a fictional prediction task. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A feature engineering note with validation evidence.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Reproducible ML Delivery",
+      "module_goal": "Package model work so another person can reproduce and monitor it.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Build a Reproducible Training Pipeline",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A reliable pipeline records data versions, transformations, parameters and evaluation results. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, organise preprocessing and model training into a reproducible pipeline with saved configuration.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build a reproducible training pipeline.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Organise preprocessing and model training into a reproducible pipeline with saved configuration.",
+            "Complete the exercise: Create a pipeline diagram and a run record for a fictional model.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Model artifact",
+              "meaning": "A saved model and its required metadata."
+            },
+            {
+              "term": "Drift",
+              "meaning": "A change in input data or relationships that affects model performance."
+            },
+            {
+              "term": "Reproducibility",
+              "meaning": "The ability to repeat a process with recorded inputs and settings."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Plan a model pipeline",
+            "deliverables": [
+              "A reproducible training plan and run metadata.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a pipeline diagram and a run record for a fictional model. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A reproducible training plan and run metadata.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Monitor, Document and Retire Models",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A deployed model needs monitoring and a plan for when performance or data conditions change. This matters because machine learning with python work has to be useful, reviewable and safe for the people who rely on it. In practice, define monitoring indicators, review cadence, rollback criteria and retirement triggers.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for monitor, document and retire models.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define monitoring indicators, review cadence, rollback criteria and retirement triggers.",
+            "Complete the exercise: Prepare a model card and monitoring plan for the fictional churn model.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Model artifact",
+              "meaning": "A saved model and its required metadata."
+            },
+            {
+              "term": "Drift",
+              "meaning": "A change in input data or relationships that affects model performance."
+            },
+            {
+              "term": "Reproducibility",
+              "meaning": "The ability to repeat a process with recorded inputs and settings."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Model Evaluation Mini-Project",
+            "deliverables": [
+              "Notebook, data split explanation, baseline comparison, confusion matrix or suitable metric and error analysis."
+            ],
+            "instructions": "Train a baseline model on a public dataset, compare it with a simple alternative and explain performance and limitations.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Notebook, data split explanation, baseline comparison, confusion matrix or suitable metric and error analysis.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Prepare training data consistently while preserving a valid evaluation boundary.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must define a machine learning task and create a simple baseline before complex modelling.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must prepare training data consistently while preserving a valid evaluation boundary.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must train and compare regression and classification models for a defined problem.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must understand model performance across classes, segments and failure conditions.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explore structure in data and improve features without inventing meaning.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must package model work so another person can reproduce and monitor it.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must define a machine learning task and create a simple baseline before complex modelling.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must prepare training data consistently while preserving a valid evaluation boundary.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must train and compare regression and classification models for a defined problem.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must understand model performance across classes, segments and failure conditions.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explore structure in data and improve features without inventing meaning.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must package model work so another person can reproduce and monitor it.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Model Evaluation Mini-Project. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
