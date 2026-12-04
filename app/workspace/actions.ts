@@ -137,12 +137,15 @@ export async function acceptOrganizationInviteAction(formData: FormData) {
   const { data, error } = await supabase.rpc("accept_organization_invite", {
     p_token_hash: sha256(token),
   });
-  if (error || !data?.organization_id || !data?.unit_id) {
+  if (error || !data?.organization_id) {
     redirect(`/join/${token}?error=accept`);
   }
   revalidatePath("/dashboard");
   revalidatePath("/workspace");
-  redirect(`/workspace/${data.organization_id}/units/${data.unit_id}?joined=1`);
+  if (data.unit_id) {
+    redirect(`/workspace/${data.organization_id}/units/${data.unit_id}?joined=1`);
+  }
+  redirect(`/workspace/${data.organization_id}?joined=1`);
 }
 
 export async function revokeOrganizationInviteAction(formData: FormData) {
