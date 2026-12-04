@@ -1258,6 +1258,18 @@
       "url": "https://www.knime.com/get-started",
       "language": "English",
       "use": "Optional free and open-source visual workflow exploration."
+    },
+    {
+      "title": "Introduction to Artificial Intelligence (Google AI Essentials)",
+      "url": "https://www.youtube.com/watch?v=bknUn7yMwNI",
+      "language": "English",
+      "use": "English-language introductory AI video from Google's official AI learning collection."
+    },
+    {
+      "title": "A Guide to Artificial Intelligence",
+      "url": "https://learn.microsoft.com/en-us/training/modules/a-guide-to-artificial-intelligence/",
+      "language": "English",
+      "use": "Free English-language learning module covering AI, machine learning and learning types."
     }
   ]
 }
