@@ -35,6 +35,16 @@ type Attempt = {
   submitted_at: string;
   assessments: { course_id: string; title: string; assessment_type: string };
 };
+type LearningGroup = {
+  organization_id: string;
+  organization_name: string;
+  organization_type: "school" | "corporation";
+  unit_id: string;
+  unit_name: string;
+  unit_type: "class" | "team";
+  membership_role: string;
+  assigned_courses: number;
+};
 
 export default async function DashboardPage({ searchParams }: { searchParams: Promise<{ enrolment?: string }> }) {
   const params = await searchParams;
@@ -63,7 +73,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
 
   const { data: isAcademyAdmin } = await supabase.rpc("is_academy_admin");
 
-  const [profileResult, enrollmentResult, badgeResult, certificateResult] = await Promise.all([
+  const [profileResult, enrollmentResult, badgeResult, certificateResult, groupResult] = await Promise.all([
     supabase.from("profiles").select("full_name").eq("id", user.id).maybeSingle(),
     supabase
       .from("course_enrollments")
@@ -73,6 +83,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       .order("enrolled_at", { ascending: false }),
     supabase.from("course_badges").select("id", { count: "exact", head: true }).eq("user_id", user.id),
     supabase.from("course_certificates").select("id", { count: "exact", head: true }).eq("user_id", user.id).eq("status", "issued"),
+    supabase.rpc("get_my_organization_units"),
   ]);
 
   if (enrollmentResult.error || badgeResult.error || certificateResult.error) {
@@ -80,6 +91,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   }
 
   const enrollments = (enrollmentResult.data ?? []) as unknown as Enrollment[];
+  const learningGroups = (Array.isArray(groupResult.data) ? groupResult.data : []) as LearningGroup[];
   const courseIds = enrollments.map((item) => item.courses.id);
   const [moduleResult, progressResult, attemptResult] = courseIds.length > 0
     ? await Promise.all([
@@ -169,6 +181,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           <Link href="/badges">Certificates & badges</Link>
           <Link href="/settings">Settings</Link>
           <Link href="/certificates">My certificates</Link>
+          <Link href="/workspace">My workspaces</Link>
           {isAcademyAdmin === true && <Link href="/admin/certificates">Certificate admin</Link>}
         </nav>
         <form action={signOutAction}><ActionSubmitButton className="signout-button" pendingLabel="Signing out…">Sign out</ActionSubmitButton></form>
@@ -189,6 +202,22 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           <article className="learner-stat"><span>Badges earned</span><strong>{badgeResult.count ?? 0}</strong><small>Course completion recognition</small></article>
           <article className="learner-stat"><span>Certificates issued</span><strong>{certificateResult.count ?? 0}</strong><small>Verified course credentials</small></article>
         </div>
+
+        {learningGroups.length > 0 && (
+          <section className="dashboard-section">
+            <div className="dashboard-section-heading"><div><p className="eyebrow">LEARNING WITH OTHERS</p><h2>My classes and teams</h2></div><span>{learningGroups.length} group{learningGroups.length === 1 ? "" : "s"}</span></div>
+            <div className="dashboard-group-grid">
+              {learningGroups.map((group) => (
+                <article className="dashboard-group-card" key={group.unit_id}>
+                  <span className="eyebrow">{group.unit_type === "class" ? "INSTITUTE CLASS" : "ORGANISATION TEAM"}</span>
+                  <h3>{group.unit_name}</h3>
+                  <p>{group.organization_name}</p>
+                  <div><span>{group.membership_role.replaceAll("_", " ")}</span><span>{group.assigned_courses} assigned course{group.assigned_courses === 1 ? "" : "s"}</span></div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section className="dashboard-section" aria-label="Your credentials">
           <div className="dashboard-section-heading"><div><p className="eyebrow">YOUR ACHIEVEMENTS</p><h2>Badges and certificates</h2></div></div>
