@@ -3,7 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import { Brand } from "@/components/brand";
 import { LearnerNavigation } from "@/components/learner-navigation";
 import { createClient } from "@/lib/supabase/server";
-import { CreateInviteForm, CreateUnitForm, InviteList } from "../workspace-controls";
+import { CreateGeneralAdminInviteForm, CreateInviteForm, CreateUnitForm, InviteList } from "../workspace-controls";
 
 type Unit = {
   id: string;
@@ -145,8 +145,15 @@ export default async function OrganizationWorkspacePage({
 
         <section className="workspace-section workspace-admin-tools">
           <div><p className="eyebrow">ADD PEOPLE</p><h2>Invite {inviteRole}.</h2><p>Generate a secure, expiring link for a class or team. You can restrict a link to one email address, limit its uses and revoke it at any time.</p></div>
-          <CreateInviteForm organizationId={organizationId} organizationType={workspace.organization.organization_type} units={units} />
+          <CreateInviteForm organizationId={organizationId} organizationType={workspace.organization.organization_type} units={units} allowUnitAdmin={isAdmin} />
         </section>
+
+        {isAdmin && (
+          <section className="workspace-section workspace-admin-tools">
+            <div><p className="eyebrow">SHARE ADMINISTRATION</p><h2>Appoint another general administrator.</h2><p>Give a trusted colleague full institute or organisation oversight. This invitation is single-use and can be restricted to their email.</p></div>
+            <CreateGeneralAdminInviteForm organizationId={organizationId} organizationType={workspace.organization.organization_type} />
+          </section>
+        )}
 
         <section className="workspace-section">
           <div className="workspace-section-heading"><div><p className="eyebrow">ACCESS CONTROL</p><h2>Invitation links</h2></div><span>{invites.length} created</span></div>
