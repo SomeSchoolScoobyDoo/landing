@@ -1,0 +1,1015 @@
+{
+  "course_id": "C32",
+  "title": "LLM Engineering",
+  "category": "Category 9: Advanced AI Engineering",
+  "level": "Advanced",
+  "audience": "",
+  "estimated_duration": "42 hours",
+  "description": "An advanced applied course on building reliable applications around large language models. Learners study tokenisation, transformers, prompting, structured outputs, embeddings, retrieval, tool use, fine-tuning, evaluation, safety and deployment. Practical labs use free notebooks and small public examples.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "LLM Architecture and Tokenisation",
+      "module_goal": "Explain how text is represented and processed by transformer-based language models.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Tokens, Context Windows and Model Limits",
+          "estimated_minutes": 180,
+          "youtube_url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+          "simple_explanation": "LLMs process token sequences rather than human concepts directly, and context limits shape application design. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, estimate token use and define what context must be included or excluded for a task.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for tokens, context windows and model limits.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Estimate token use and define what context must be included or excluded for a task.",
+            "Complete the exercise: Create a context budget for a fictional support assistant and prioritise system rules, retrieved content and conversation history.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Token",
+              "meaning": "A unit of text processed by a language model."
+            },
+            {
+              "term": "Context window",
+              "meaning": "The maximum input and output token space available to a model call."
+            },
+            {
+              "term": "Transformer",
+              "meaning": "A neural network architecture built around attention mechanisms."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Plan a context budget",
+            "deliverables": [
+              "A context budget with truncation rules.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a context budget for a fictional support assistant and prioritise system rules, retrieved content and conversation history. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A context budget with truncation rules.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"State, Retries and Human Approval\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to track task state and require approval before irreversible or sensitive operations.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              },
+              {
+                "question": "A result conflicts with trusted evidence. What should happen next?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Verification is required before relying on a plausible but conflicting result."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Transformer Blocks and Attention",
+          "estimated_minutes": 180,
+          "youtube_url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+          "simple_explanation": "Transformer models use attention and feed-forward layers to build contextual representations. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, explain the role of attention, embeddings and repeated transformer blocks at a high level.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for transformer blocks and attention.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Explain the role of attention, embeddings and repeated transformer blocks at a high level.",
+            "Complete the exercise: Draw a simplified transformer block and annotate the data flow.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Token",
+              "meaning": "A unit of text processed by a language model."
+            },
+            {
+              "term": "Context window",
+              "meaning": "The maximum input and output token space available to a model call."
+            },
+            {
+              "term": "Transformer",
+              "meaning": "A neural network architecture built around attention mechanisms."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a transformer block",
+            "deliverables": [
+              "A labelled transformer diagram.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Draw a simplified transformer block and annotate the data flow. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A labelled transformer diagram.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Prompting and Structured Outputs",
+      "module_goal": "Design prompts and validate model outputs against explicit schemas and rules.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Prompt Design and Instruction Hierarchy",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Reliable prompts define the task, context, constraints and expected response while separating trusted instructions from untrusted input. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, write prompts with a clear role, task, context, constraints and output requirements.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for prompt design and instruction hierarchy.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Write prompts with a clear role, task, context, constraints and output requirements.",
+            "Complete the exercise: Write a prompt for a fictional support task and identify which parts are trusted instructions and which are user data.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "System instruction",
+              "meaning": "A high-priority instruction that defines application behaviour."
+            },
+            {
+              "term": "Structured output",
+              "meaning": "A response constrained to a defined format or schema."
+            },
+            {
+              "term": "Validation",
+              "meaning": "Checking that an output meets required rules before use."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a prompt template",
+            "deliverables": [
+              "A prompt template with boundaries.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Write a prompt for a fictional support task and identify which parts are trusted instructions and which are user data. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A prompt template with boundaries.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Structured Outputs and Validation",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Structured output is useful only when the application validates types, required fields and allowed values. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, define a schema and reject or repair outputs that fail validation.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for structured outputs and validation.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define a schema and reject or repair outputs that fail validation.",
+            "Complete the exercise: Define a JSON schema for a support ticket summary and list validation failures.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "System instruction",
+              "meaning": "A high-priority instruction that defines application behaviour."
+            },
+            {
+              "term": "Structured output",
+              "meaning": "A response constrained to a defined format or schema."
+            },
+            {
+              "term": "Validation",
+              "meaning": "Checking that an output meets required rules before use."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a response schema",
+            "deliverables": [
+              "A response schema with validation rules.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Define a JSON schema for a support ticket summary and list validation failures. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A response schema with validation rules.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Embeddings and Retrieval",
+      "module_goal": "Build a retrieval workflow that finds relevant source material and supports grounded responses.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Embeddings and Semantic Search",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Embeddings represent text in a vector space so related content can be retrieved by similarity. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, choose a chunking approach and compare retrieval results against a small set of known queries.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for embeddings and semantic search.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose a chunking approach and compare retrieval results against a small set of known queries.",
+            "Complete the exercise: Create a small set of fictional knowledge-base documents and write queries with expected relevant sources.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Embedding",
+              "meaning": "A vector representation used to compare semantic similarity."
+            },
+            {
+              "term": "Vector search",
+              "meaning": "Retrieval based on similarity between vectors."
+            },
+            {
+              "term": "Chunking",
+              "meaning": "Splitting source material into smaller pieces for retrieval."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a retrieval dataset",
+            "deliverables": [
+              "A retrieval test set with expected matches.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Create a small set of fictional knowledge-base documents and write queries with expected relevant sources. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A retrieval test set with expected matches.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "RAG Pipelines and Grounded Answers",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A retrieval-augmented generation pipeline retrieves context and asks a model to answer using that evidence. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, separate retrieval, context assembly, generation and citation checks in the application design.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for rag pipelines and grounded answers.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Separate retrieval, context assembly, generation and citation checks in the application design.",
+            "Complete the exercise: Draw a RAG workflow and specify how the app handles no-result and conflicting-source cases.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Embedding",
+              "meaning": "A vector representation used to compare semantic similarity."
+            },
+            {
+              "term": "Vector search",
+              "meaning": "Retrieval based on similarity between vectors."
+            },
+            {
+              "term": "Chunking",
+              "meaning": "Splitting source material into smaller pieces for retrieval."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a RAG pipeline",
+            "deliverables": [
+              "A RAG architecture map with fallback rules.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Draw a RAG workflow and specify how the app handles no-result and conflicting-source cases. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A RAG architecture map with fallback rules.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Load the four fictional knowledge-base documents.",
+              "Build a TF-IDF vector index.",
+              "Run three queries and retrieve the top source.",
+              "Compare retrieved source IDs with the expected source IDs.",
+              "Run the final verification cell."
+            ],
+            "title": "Retrieval Evaluation Notebook",
+            "checks": [
+              {
+                "key": "documents",
+                "expected": 4
+              },
+              {
+                "key": "queries",
+                "expected": 3
+              },
+              {
+                "key": "top1_matches",
+                "expected": 3
+              },
+              {
+                "key": "all_queries_matched",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Use a lightweight TF-IDF retrieval baseline to evaluate whether a small knowledge base returns the expected source for each query. This avoids paid API keys and keeps the exercise reproducible.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\ndocs = [\n {\"id\":\"D1\",\"text\":\"Password resets require identity verification and a secure recovery channel.\"},\n {\"id\":\"D2\",\"text\":\"Refund requests must be reviewed against the order record and approval policy.\"},\n {\"id\":\"D3\",\"text\":\"Delivery tracking is updated when a parcel receives a carrier scan.\"},\n {\"id\":\"D4\",\"text\":\"Account access is protected with multi-factor authentication and role-based permissions.\"}\n]\nqueries = [\n (\"How do I reset an account password?\",\"D1\"),\n (\"What is needed before a refund is approved?\",\"D2\"),\n (\"When does delivery tracking change?\",\"D3\")\n]\nvectorizer=TfidfVectorizer()\nmatrix=vectorizer.fit_transform([d[\"text\"] for d in docs])\nmatches=[]\nfor query,expected in queries:\n    qv=vectorizer.transform([query])\n    idx=int(cosine_similarity(qv,matrix).argmax())\n    matches.append((docs[idx][\"id\"],expected))\ntop1_matches=sum(1 for actual,expected in matches if actual==expected)\nevidence={\"documents\":len(docs),\"queries\":len(queries),\"top1_matches\":top1_matches,\"all_queries_matched\":bool(top1_matches==3)}\nprint(matches)\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain how text is represented and processed by transformer-based language models.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Tools and Agent Orchestration",
+      "module_goal": "Connect model reasoning to tools through validated contracts and permission boundaries.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Tool Schemas and Function Calling",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Tool use should be based on explicit schemas rather than free-form instructions. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, define tool inputs, validation, allowed actions and error responses before connecting a tool.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for tool schemas and function calling.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define tool inputs, validation, allowed actions and error responses before connecting a tool.",
+            "Complete the exercise: Design a read-only order lookup tool with input validation and clear error responses.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Function calling",
+              "meaning": "A model output that requests a structured application function."
+            },
+            {
+              "term": "Orchestration",
+              "meaning": "The logic that coordinates model calls, tools and state."
+            },
+            {
+              "term": "Idempotency",
+              "meaning": "A property where repeating an operation does not create unintended duplicate effects."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a tool contract",
+            "deliverables": [
+              "A tool schema and permission note.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Design a read-only order lookup tool with input validation and clear error responses. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A tool schema and permission note.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "State, Retries and Human Approval",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Agent workflows need controlled state, safe retries and human approval for consequential actions. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, track task state and require approval before irreversible or sensitive operations.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for state, retries and human approval.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Track task state and require approval before irreversible or sensitive operations.",
+            "Complete the exercise: Map an assistant that can draft a refund recommendation but cannot issue a refund without approval.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Function calling",
+              "meaning": "A model output that requests a structured application function."
+            },
+            {
+              "term": "Orchestration",
+              "meaning": "The logic that coordinates model calls, tools and state."
+            },
+            {
+              "term": "Idempotency",
+              "meaning": "A property where repeating an operation does not create unintended duplicate effects."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a safe agent workflow",
+            "deliverables": [
+              "An agent state diagram with approval gates.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Map an assistant that can draft a refund recommendation but cannot issue a refund without approval. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An agent state diagram with approval gates.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Fine-Tuning and Adaptation",
+      "module_goal": "Choose an appropriate adaptation strategy based on data, cost and evaluation needs.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Prompting, Retrieval or Fine-Tuning?",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Different adaptation methods solve different problems and have different data and maintenance costs. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, choose an approach based on whether the problem is behaviour, current knowledge or task-specific pattern learning.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for prompting, retrieval or fine-tuning?.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose an approach based on whether the problem is behaviour, current knowledge or task-specific pattern learning.",
+            "Complete the exercise: Compare three fictional use cases and recommend prompting, retrieval or fine-tuning for each.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Fine-tuning",
+              "meaning": "Updating model parameters using task-specific examples."
+            },
+            {
+              "term": "LoRA",
+              "meaning": "A parameter-efficient fine-tuning approach using low-rank updates."
+            },
+            {
+              "term": "Retrieval adaptation",
+              "meaning": "Adding external knowledge at inference time instead of changing model weights."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Choose an adaptation method",
+            "deliverables": [
+              "An adaptation decision matrix.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Compare three fictional use cases and recommend prompting, retrieval or fine-tuning for each. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An adaptation decision matrix.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Load a small open model or use a deterministic mock if model download is unavailable.",
+              "Run three fixed prompts with clear output limits.",
+              "Record response time and output length.",
+              "Score outputs for relevance, unsupported claims and instruction following.",
+              "Document hardware and memory limits."
+            ],
+            "title": "Small-Model Inference and Evaluation Lab",
+            "checks": [
+              {
+                "key": "test_prompts",
+                "expected": 3
+              },
+              {
+                "key": "evaluation_rows",
+                "expected": 3
+              },
+              {
+                "key": "limitations_documented",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Explore a small open text-generation model in a free Colab session, with a CPU-friendly fallback. Compare outputs against a fixed evaluation set rather than assuming fluent text is correct.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "prompts=['Explain what an API is in two sentences.','List three checks before importing a CSV.','State when a chatbot should hand a question to a human.']\n# Deterministic fallback keeps the evaluation exercise usable without downloading model weights.\ndef mock_model(prompt):\n    return 'Draft response for evaluation: '+prompt\nrows=[]\nfor prompt in prompts:\n    output=mock_model(prompt)\n    rows.append({'prompt':prompt,'output':output,'relevance_score':None,'unsupported_claims':None})\nprint(rows)\nlimitations_documented=True\nevidence={'test_prompts':len(prompts),'evaluation_rows':len(rows),'limitations_documented':limitations_documented}\nprint(evidence); assert len(rows)==3"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Prepare and Govern Fine-Tuning Data",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Fine-tuning data needs quality checks, provenance, privacy controls and a clear evaluation split. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, define data inclusion rules, remove sensitive fields and preserve a held-out evaluation set.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for prepare and govern fine-tuning data.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define data inclusion rules, remove sensitive fields and preserve a held-out evaluation set.",
+            "Complete the exercise: Prepare a data checklist for a fictional classification fine-tuning dataset.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Fine-tuning",
+              "meaning": "Updating model parameters using task-specific examples."
+            },
+            {
+              "term": "LoRA",
+              "meaning": "A parameter-efficient fine-tuning approach using low-rank updates."
+            },
+            {
+              "term": "Retrieval adaptation",
+              "meaning": "Adding external knowledge at inference time instead of changing model weights."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a dataset governance plan",
+            "deliverables": [
+              "A dataset governance and evaluation plan.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Prepare a data checklist for a fictional classification fine-tuning dataset. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A dataset governance and evaluation plan.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Evaluation, Safety and Deployment",
+      "module_goal": "Measure application quality and operate an LLM system with clear safety and monitoring controls.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Build an LLM Evaluation Suite",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A reliable LLM application needs tests for quality, groundedness, format, latency and policy boundaries. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, create a balanced evaluation set and score outputs using a consistent rubric.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build an llm evaluation suite.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Create a balanced evaluation set and score outputs using a consistent rubric.",
+            "Complete the exercise: Write ten fictional test cases and define pass criteria for correctness, citations and safe refusal.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Evaluation set",
+              "meaning": "A stable set of test cases used to compare system behaviour."
+            },
+            {
+              "term": "Groundedness",
+              "meaning": "Whether a response is supported by supplied evidence."
+            },
+            {
+              "term": "Observability",
+              "meaning": "The ability to understand system behaviour through useful logs and metrics."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build an evaluation rubric",
+            "deliverables": [
+              "An LLM evaluation suite with scoring rules.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Write ten fictional test cases and define pass criteria for correctness, citations and safe refusal. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An LLM evaluation suite with scoring rules.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Deploy, Monitor and Improve an LLM Application",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Production LLM systems need cost, latency, error and safety monitoring with a clear improvement loop. This matters because llm engineering work has to be useful, reviewable and safe for the people who rely on it. In practice, define operational metrics, alert thresholds, fallback behaviour and a review cadence.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for deploy, monitor and improve an llm application.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Define operational metrics, alert thresholds, fallback behaviour and a review cadence.",
+            "Complete the exercise: Write a monitoring and incident plan for a fictional retrieval assistant.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Evaluation set",
+              "meaning": "A stable set of test cases used to compare system behaviour."
+            },
+            {
+              "term": "Groundedness",
+              "meaning": "Whether a response is supported by supplied evidence."
+            },
+            {
+              "term": "Observability",
+              "meaning": "The ability to understand system behaviour through useful logs and metrics."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "LLM Application Evaluation Pack",
+            "deliverables": [
+              "Evaluation dataset, harness, scored results, error analysis, safety cases and model/resource trade-off note."
+            ],
+            "instructions": "Create a small evaluation harness for a text model or deterministic mock. Test instruction following, groundedness, output format and failure cases.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Evaluation dataset, harness, scored results, error analysis, safety cases and model/resource trade-off note.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Design prompts and validate model outputs against explicit schemas and rules.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must explain how text is represented and processed by transformer-based language models.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design prompts and validate model outputs against explicit schemas and rules.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must build a retrieval workflow that finds relevant source material and supports grounded responses.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must connect model reasoning to tools through validated contracts and permission boundaries.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must choose an appropriate adaptation strategy based on data, cost and evaluation needs.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must measure application quality and operate an llm system with clear safety and monitoring controls.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how text is represented and processed by transformer-based language models.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design prompts and validate model outputs against explicit schemas and rules.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must build a retrieval workflow that finds relevant source material and supports grounded responses.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must connect model reasoning to tools through validated contracts and permission boundaries.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must choose an appropriate adaptation strategy based on data, cost and evaluation needs.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must measure application quality and operate an llm system with clear safety and monitoring controls.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: LLM Application Evaluation Pack. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
