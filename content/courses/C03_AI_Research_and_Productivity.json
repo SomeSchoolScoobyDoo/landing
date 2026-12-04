@@ -2016,20 +2016,6 @@
   },
   "resources": [
     {
-      "title": "Introduction to Data Science in Yoruba",
-      "url": "https://www.youtube.com/watch?v=NGcvBV82IIg",
-      "language": "Yoruba",
-      "subtitles": "English subtitles",
-      "use": "Optional support for research data and analysis concepts."
-    },
-    {
-      "title": "Data Analysis in Yoruba (Part 1 and Part 2)",
-      "url": "https://techinyoruba.com/",
-      "language": "Yoruba",
-      "subtitles": "English subtitles",
-      "use": "Optional language support for practical data analysis."
-    },
-    {
       "title": "Zotero",
       "url": "https://www.zotero.org/",
       "language": "English",
