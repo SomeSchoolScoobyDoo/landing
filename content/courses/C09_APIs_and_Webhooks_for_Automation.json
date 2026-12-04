@@ -83,7 +83,7 @@
           "lesson_number": "1.2",
           "lesson_title": "HTTP Requests, Responses and Methods",
           "estimated_minutes": 45,
-          "youtube_url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
+          "youtube_url": "",
           "simple_explanation": "HTTP is a common protocol used for communication on the web. A request includes a method, URL, headers and sometimes a body. A response includes a status code, headers and often a body. GET commonly reads data, POST submits or creates data, PUT replaces a resource, PATCH changes selected fields and DELETE requests removal. The API documentation determines the exact behaviour.",
           "step_by_step_guide": [
             "Inspect a documented practice endpoint.",
@@ -348,7 +348,7 @@
           "lesson_number": "3.1",
           "lesson_title": "Send a Read-Only GET Request with Hoppscotch or curl",
           "estimated_minutes": 50,
-          "youtube_url": "https://www.youtube.com/watch?v=NUz8qpP0Jv8",
+          "youtube_url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
           "simple_explanation": "An API client lets you send a request and inspect the response without building a full application. Begin with a documented public test endpoint and a read-only GET request. Inspect the URL, status, headers, response body and elapsed time. Public test services are for learning and may change or impose limits.",
           "step_by_step_guide": [
             "Open Hoppscotch or a terminal with curl.",
@@ -1074,6 +1074,12 @@
       "url": "https://www.youtube.com/watch?v=97rNQsvoyCA",
       "language": "English",
       "use": "English-language explanation of webhook events, payloads and practical use."
+    },
+    {
+      "title": "Master APIs in n8n: HTTP, Webhooks and Workflows",
+      "url": "https://www.youtube.com/watch?v=SgTDNlrw31E",
+      "language": "English",
+      "use": "English-language practical demonstration of API requests and webhooks in n8n."
     }
   ]
 }
