@@ -352,7 +352,9 @@ begin
   select * into v_invite from public.organization_invites where token_hash = p_token_hash;
   if not found then return null; end if;
   select * into v_org from public.organizations where id = v_invite.organization_id;
-  select * into v_unit from public.organization_units where id = v_invite.unit_id;
+  if v_invite.unit_id is not null then
+    select * into v_unit from public.organization_units where id = v_invite.unit_id;
+  end if;
 
   v_status := case
     when v_invite.revoked_at is not null then 'revoked'
@@ -428,29 +430,38 @@ begin
     raise exception 'This workspace has reached its member limit' using errcode = 'P0001';
   end if;
 
-  v_org_role := case when v_org.organization_type = 'school'
-    then case when v_invite.invite_role = 'lecturer' then 'lecturer' else 'student' end
-    else 'employee' end;
+  v_org_role := case
+    when v_invite.invite_role in ('school_admin', 'corporate_admin') then v_invite.invite_role
+    when v_org.organization_type = 'school' and v_invite.invite_role = 'lecturer' then 'lecturer'
+    when v_org.organization_type = 'school' then 'student'
+    else 'employee'
+  end;
 
   insert into public.organization_memberships (organization_id, user_id, membership_role, invited_by)
   values (v_org.id, v_user_id, v_org_role, v_invite.created_by)
-  on conflict (organization_id, user_id) do nothing;
-
-  insert into public.organization_unit_memberships (
-    organization_id, unit_id, user_id, membership_role, added_by
-  ) values (
-    v_org.id, v_unit.id, v_user_id, v_invite.invite_role, v_invite.created_by
-  )
-  on conflict (unit_id, user_id) do update
+  on conflict (organization_id, user_id) do update
   set membership_role = excluded.membership_role
-  where public.organization_unit_memberships.membership_role not in ('class_admin', 'team_lead');
+  where excluded.membership_role in ('school_admin', 'corporate_admin');
+
+  if v_invite.unit_id is not null then
+    insert into public.organization_unit_memberships (
+      organization_id, unit_id, user_id, membership_role, added_by
+    ) values (
+      v_org.id, v_unit.id, v_user_id, v_invite.invite_role, v_invite.created_by
+    )
+    on conflict (unit_id, user_id) do update
+    set membership_role = excluded.membership_role
+    where public.organization_unit_memberships.membership_role not in ('class_admin', 'team_lead');
+  end if;
 
   update public.organization_invites
   set use_count = use_count + 1
   where id = v_invite.id;
 
   insert into public.audit_events (actor_user_id, organization_id, action, target_type, target_id, metadata)
-  values (v_user_id, v_org.id, 'organization.invite.accepted', 'organization_unit', v_unit.id::text,
+  values (v_user_id, v_org.id, 'organization.invite.accepted',
+    case when v_invite.unit_id is null then 'organization' else 'organization_unit' end,
+    coalesce(v_unit.id::text, v_org.id::text),
     jsonb_build_object('role', v_invite.invite_role));
 
   return jsonb_build_object(
