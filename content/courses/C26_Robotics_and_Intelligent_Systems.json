@@ -63,23 +63,23 @@
               {
                 "question": "A team is working on \"Robot Components and System Architecture\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Draw the system boundary and label sensors, controller, actuators, power and safety limits.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Draw the system boundary and label sensors, controller, actuators, power and safety limits.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to draw the system boundary and label sensors, controller, actuators, power and safety limits.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -134,23 +134,23 @@
               {
                 "question": "A team is working on \"Tasks, Environments and Constraints\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Define the task, environment, obstacles, operating limits and success criteria."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define the task, environment, obstacles, operating limits and success criteria.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to define the task, environment, obstacles, operating limits and success criteria.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -159,41 +159,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Explain how a robot combines sensing, decision-making and action.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -250,23 +216,23 @@
               {
                 "question": "A team is working on \"Distance, Light and Motion Sensors\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Choose sensors based on the quantity, range, accuracy and environment required."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Choose sensors based on the quantity, range, accuracy and environment required.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to choose sensors based on the quantity, range, accuracy and environment required.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -321,23 +287,23 @@
               {
                 "question": "A team is working on \"Noise, Calibration and Sensor Fusion\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Identify noisy readings, calibrate against a reference and combine signals cautiously.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Identify noisy readings, calibrate against a reference and combine signals cautiously.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to identify noisy readings, calibrate against a reference and combine signals cautiously.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -346,41 +312,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Understand sensor readings, noise and basic perception decisions.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -437,23 +369,23 @@
               {
                 "question": "A team is working on \"Feedback and Basic Control Loops\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Describe the target, measurement, error and corrective action in a simple control loop.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Describe the target, measurement, error and corrective action in a simple control loop.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to describe the target, measurement, error and corrective action in a simple control loop.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -537,23 +469,23 @@
               {
                 "question": "A team is working on \"Movement, Paths and Obstacle Awareness\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Plan a simple route and define how the robot detects and responds to an obstacle.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Plan a simple route and define how the robot detects and responds to an obstacle.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to plan a simple route and define how the robot detects and responds to an obstacle.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -564,36 +496,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Explain how feedback and planning support controlled robot movement.\"?",
+            "question": "Which approach best achieves \"Explain how a robot combines sensing, decision-making and action.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the outcome, follow the module's control steps and verify the evidence.",
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module's control steps and verify the evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "What is the strongest evidence that the work is ready?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A polished result without test evidence.",
+              "An AI-generated summary with no source.",
+              "A successful first run only.",
+              "A reviewable deliverable with documented checks and limitations."
             ],
-            "correct_answer": "",
+            "correct_answer": "A reviewable deliverable with documented checks and limitations.",
             "explanation": "Evidence must show that the work meets the stated goal."
           },
           {
             "question": "Which shortcut should be avoided?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a normal and an edge case.",
+              "Keeping access limited to what is needed.",
+              "Relying on unverified outputs or assumptions.",
+              "Documenting the decision."
             ],
-            "correct_answer": "",
+            "correct_answer": "Relying on unverified outputs or assumptions.",
             "explanation": "Unverified assumptions create avoidable risk."
           }
         ]
@@ -653,23 +585,23 @@
               {
                 "question": "A team is working on \"Use Simulation to Test Behaviour\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Define a scenario, run it in a simulator and record the expected and actual behaviour.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Define a scenario, run it in a simulator and record the expected and actual behaviour.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to define a scenario, run it in a simulator and record the expected and actual behaviour.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -735,23 +667,23 @@
               {
                 "question": "A team is working on \"Safety Cases and Human Oversight\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Identify hazards, define safe states and specify when a human must intervene.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Identify hazards, define safe states and specify when a human must intervene.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to identify hazards, define safe states and specify when a human must intervene.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -760,41 +692,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Test robot behaviour in simulation before considering physical deployment.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -804,89 +702,89 @@
       {
         "question": "A project must explain how a robot combines sensing, decision-making and action.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Draw the system boundary and label sensors, controller, actuators, power and safety limits.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Draw the system boundary and label sensors, controller, actuators, power and safety limits.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must understand sensor readings, noise and basic perception decisions.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Identify noisy readings, calibrate against a reference and combine signals cautiously.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Identify noisy readings, calibrate against a reference and combine signals cautiously.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explain how feedback and planning support controlled robot movement.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Describe the target, measurement, error and corrective action in a simple control loop.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Describe the target, measurement, error and corrective action in a simple control loop.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must test robot behaviour in simulation before considering physical deployment.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Identify hazards, define safe states and specify when a human must intervene.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Identify hazards, define safe states and specify when a human must intervene.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explain how a robot combines sensing, decision-making and action.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Draw the system boundary and label sensors, controller, actuators, power and safety limits.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Draw the system boundary and label sensors, controller, actuators, power and safety limits.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must understand sensor readings, noise and basic perception decisions.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Identify noisy readings, calibrate against a reference and combine signals cautiously.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Identify noisy readings, calibrate against a reference and combine signals cautiously.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must explain how feedback and planning support controlled robot movement.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Describe the target, measurement, error and corrective action in a simple control loop.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Describe the target, measurement, error and corrective action in a simple control loop.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must test robot behaviour in simulation before considering physical deployment.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Identify hazards, define safe states and specify when a human must intervene.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Identify hazards, define safe states and specify when a human must intervene.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       }
     ]
