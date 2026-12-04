@@ -60,7 +60,7 @@
             "passing_score_percentage": 70,
             "questions": [
               {
-                "question": "A team is working on \"Debug with Evidence Instead of Guessing\". Which action best supports the intended outcome?",
+                "question": "A team is working on \"From Problem Statement to User Story\". Which action best supports the intended outcome?",
                 "options": [
                   null,
                   null,
@@ -68,10 +68,10 @@
                   null
                 ],
                 "correct_answer": "",
-                "explanation": "The lesson focuses on reliable debugging starts with reproduction, isolation and a clear record of what changed. and the action in the correct answer is the practical way to apply it."
+                "explanation": "The lesson focuses on a software request becomes useful when it describes a real user, a task and a measurable outcome. and the action in the correct answer is the practical way to apply it."
               },
               {
-                "question": "Which evidence best shows that the work in \"Debug with Evidence Instead of Guessing\" is ready to hand over?",
+                "question": "Which evidence best shows that the work in \"From Problem Statement to User Story\" is ready to hand over?",
                 "options": [
                   null,
                   null,
@@ -128,13 +128,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Scope, Edge Cases and Acceptance Criteria\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on a feature is not ready to build until its normal path, failure path and boundaries are clear. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Scope, Edge Cases and Acceptance Criteria\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Turn a user problem into a small, testable application brief.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -186,7 +243,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Choose a Small, Maintainable Architecture\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on architecture is a set of decisions about components, data, dependencies and boundaries. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Choose a Small, Maintainable Architecture\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -233,13 +313,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Define Data Models and API Contracts\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on clear data shapes prevent front-end and back-end code from making incompatible assumptions. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Define Data Models and API Contracts\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Choose a simple architecture and define how its parts communicate.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -291,7 +428,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Give Coding Tools Useful Context\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on ai coding tools work better when they receive the relevant files, constraints, examples and expected behaviour. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Give Coding Tools Useful Context\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -338,7 +498,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Review Generated Code Before Accepting It\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on generated code can compile and still be incorrect, insecure or inconsistent with the project. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Review Generated Code Before Accepting It\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
@@ -346,7 +529,7 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which sequence best supports the goal \"Turn a user problem into a small, testable application brief.\"?",
+            "question": "Which sequence best supports the goal \"Use AI to produce small, reviewable code changes that match the requirements.\"?",
             "options": [
               null,
               null,
@@ -430,7 +613,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Build a Practical Test Plan\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on testing should trace directly to user requirements and include failure conditions. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Build a Practical Test Plan\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -477,13 +683,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Debug with Evidence Instead of Guessing\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on reliable debugging starts with reproduction, isolation and a clear record of what changed. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Debug with Evidence Instead of Guessing\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Prove that the application behaves correctly in normal and failure conditions.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -535,7 +798,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Check Security and Configuration\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on applications must protect credentials, user data and privileged actions before deployment. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Check Security and Configuration\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         },
         {
@@ -589,13 +875,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Deploy, Document and Hand Over\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on a release is complete only when another person can run, test and maintain it. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Deploy, Document and Hand Over\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Prepare an application for review with safe configuration and useful documentation.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     }
   ],
