@@ -259,6 +259,8 @@ declare
   v_invite public.organization_invites%rowtype;
   v_member_limit integer;
   v_member_count integer;
+  v_admin_limit integer;
+  v_admin_count integer;
 begin
   if v_user_id is null then
     raise exception 'Authentication required' using errcode = '28000';
@@ -310,6 +312,23 @@ begin
 
   if p_invite_role in ('class_admin', 'team_lead', 'school_admin', 'corporate_admin') and not v_org_admin then
     raise exception 'Only a general administrator can appoint another unit administrator' using errcode = '42501';
+  end if;
+
+  if p_invite_role in ('class_admin', 'team_lead', 'school_admin', 'corporate_admin') then
+    v_admin_limit := case v_org.plan_tier when 'free' then 2 when 'basic' then 5 when 'premium' then 20 else 1000 end;
+    select
+      (select count(*) from public.organization_memberships
+        where organization_id = p_organization_id and membership_role in ('school_admin', 'corporate_admin'))
+      + (select count(*) from public.organization_unit_memberships
+        where organization_id = p_organization_id and membership_role in ('class_admin', 'team_lead'))
+      + (select count(*) from public.organization_invites
+        where organization_id = p_organization_id
+          and invite_role in ('class_admin', 'team_lead', 'school_admin', 'corporate_admin')
+          and revoked_at is null and expires_at > now() and use_count < max_uses)
+    into v_admin_count;
+    if v_admin_count >= v_admin_limit then
+      raise exception 'Your % plan allows up to % administrator seats', v_org.plan_tier, v_admin_limit using errcode = 'P0001';
+    end if;
   end if;
 
   v_member_limit := case v_org.plan_tier when 'free' then 25 when 'basic' then 100 when 'premium' then 500 else 10000 end;
