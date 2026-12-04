@@ -46,9 +46,10 @@ type LearningGroup = {
   assigned_courses: number;
 };
 
-export default async function DashboardPage({ searchParams }: { searchParams: Promise<{ enrolment?: string }> }) {
+export default async function DashboardPage({ searchParams }: { searchParams: Promise<{ enrolment?: string; workspace?: string }> }) {
   const params = await searchParams;
   const enrolmentNotice = params.enrolment === "withdrawn" ? "You have unenrolled from the course. Your saved progress is kept, and you can enrol again at any time." : params.enrolment === "enrolled" ? "You are enrolled. Your course is ready in My courses below." : null;
+  const workspaceNotice = params.workspace === "joined" ? "You have joined the class or team. Your assigned courses are ready in My courses below." : null;
   if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
     return (
       <main className="dashboard-page">
@@ -189,7 +190,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       </header>
 
       <section className="learner-dashboard">
-        {enrolmentNotice && <p className="dashboard-notice" role="status">{enrolmentNotice}</p>}
+        {(enrolmentNotice || workspaceNotice) && <p className="dashboard-notice" role="status">{workspaceNotice ?? enrolmentNotice}</p>}
         <div className="learner-dashboard-heading">
           <div><p className="eyebrow">YOUR LEARNING SPACE</p><h1>Welcome back, <span>{name}</span>.</h1><p>Pick up where you left off. Every lesson completed moves you forward.</p></div>
           <Link className="button button-primary" href="/courses">Explore courses <span>→</span></Link>
