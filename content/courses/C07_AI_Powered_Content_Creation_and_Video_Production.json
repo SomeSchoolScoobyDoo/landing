@@ -1,0 +1,1182 @@
+{
+  "course_id": "7",
+  "title": "AI-Powered Content Creation and Video Production",
+  "category": "AI Content and Creativity",
+  "level": "Intermediate",
+  "audience": "Creators, marketers, educators, freelancers and small business teams who want to plan and produce clear, accessible video and digital content using affordable tools.",
+  "estimated_duration": "Approximately 28 to 36 hours including planning, recording, editing, captions, rights review, export QA and capstone revision. Plan for 5 to 6 weeks.",
+  "description": "An intermediate, hands-on course in content strategy, smartphone recording, audio, video editing, captions and AI-assisted production. Learners use free and open-source tools such as Concat where suitable, compare them with commercial platforms and deliver a complete, rights-aware content package.",
+  "what_you_will_need": [
+    "A smartphone with a camera and enough storage; a computer is recommended for editing",
+    "A quiet place to record and optional earphones or microphone",
+    "Access to a free/open-source editor such as Concat or another suitable editor",
+    "Internet access for optional tutorials and asset research",
+    "No paid editing subscription is required; commercial tools are taught for comparison"
+  ],
+  "learning_objectives": [
+    "Plan content for a defined audience and objective",
+    "Write scripts, storyboards and shot lists",
+    "Record usable smartphone video and clear audio",
+    "Edit footage using an open-source or commercial editor",
+    "Create and correct captions and assess AI narration responsibly",
+    "Compare Concat and other local-first tools with commercial alternatives",
+    "Check rights, export quality, accessibility and platform fit",
+    "Deliver a complete content package with source files and documentation"
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Content Strategy and Production Planning",
+      "module_goal": "Plan content around an audience, objective, format and distribution channel before recording or generating assets.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Audience, Message and Content Objectives",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "Effective content starts with a clear audience and purpose. A video, podcast clip or tutorial should help a specific viewer understand, decide or do something. Views alone are not a useful goal unless they connect to a defined outcome. Choose one primary message, identify the viewer's starting knowledge and define the action you want them to take.",
+          "step_by_step_guide": [
+            "Choose a topic you can explain accurately.",
+            "Describe the intended viewer and what they already know.",
+            "Write one primary message in a sentence.",
+            "Choose an objective such as awareness, explanation, demonstration or conversion.",
+            "Select one metric that matches the objective."
+          ],
+          "key_terms": [
+            {
+              "term": "Audience",
+              "meaning": "The people a piece of content is designed to reach."
+            },
+            {
+              "term": "Content objective",
+              "meaning": "The intended result of a content asset."
+            },
+            {
+              "term": "Call to action",
+              "meaning": "A clear next step requested from the audience."
+            },
+            {
+              "term": "Retention",
+              "meaning": "The extent to which viewers continue watching or listening."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Content brief",
+            "instructions": "Create a one-page brief with audience, problem, objective, key message, format, platform, call to action, metric and factual sources.",
+            "expected_outcome": "A focused brief that makes production decisions easier."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should be defined before recording a video?",
+              "options": [
+                "Audience, objective and key message",
+                "Only the editing software",
+                "The number of transitions",
+                "The background colour"
+              ],
+              "correct_answer": "Audience, objective and key message",
+              "explanation": "Production should follow a clear communication goal."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Scripts, Storyboards and Shot Lists",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "A script organises the message and keeps a video focused. A storyboard sketches what viewers will see, while a shot list describes the footage needed. For a short explainer, a simple structure is hook, context, explanation, example and next step. Avoid filler and claims you cannot support. Plan captions and accessibility before editing rather than adding them as an afterthought.",
+          "step_by_step_guide": [
+            "Write a hook that states the viewer's problem or question.",
+            "Outline context, explanation, example and next step.",
+            "Create a storyboard with one visual per section.",
+            "Prepare a shot list and identify any assets you need permission to use.",
+            "Mark technical terms and plan captions."
+          ],
+          "key_terms": [
+            {
+              "term": "Hook",
+              "meaning": "An opening that gives viewers a reason to continue."
+            },
+            {
+              "term": "Storyboard",
+              "meaning": "A sequence of sketches or frames showing the planned visuals."
+            },
+            {
+              "term": "Shot list",
+              "meaning": "A list of footage and angles needed for production."
+            },
+            {
+              "term": "B-roll",
+              "meaning": "Supplementary footage used to support the main visuals."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "60-90 second production plan",
+            "instructions": "Submit a 60-90 second script, a 6-8 frame storyboard and a shot list. Include a source note for factual claims and a caption plan.",
+            "expected_outcome": "A production-ready plan that can be filmed without guessing what comes next."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What does a storyboard help a creator plan?",
+              "options": [
+                "The sequence of visuals and how they support the message",
+                "The subscription cost",
+                "The video file codec only",
+                "The audience password"
+              ],
+              "correct_answer": "The sequence of visuals and how they support the message",
+              "explanation": "A storyboard connects the script to planned visuals."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Why is a content objective important?",
+            "options": [
+              "It guides format and measurement",
+              "It guarantees virality",
+              "It replaces audience research",
+              "It determines the camera brand"
+            ],
+            "correct_answer": "It guides format and measurement",
+            "explanation": "A defined objective makes the work measurable."
+          },
+          {
+            "question": "What is B-roll?",
+            "options": [
+              "Supplementary footage supporting the main visuals",
+              "A final exam score",
+              "A video codec",
+              "A voice model"
+            ],
+            "correct_answer": "Supplementary footage supporting the main visuals",
+            "explanation": "B-roll adds visual context and coverage."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Recording, Audio and Visual Fundamentals",
+      "module_goal": "Capture usable footage and audio with accessible, low-cost equipment and consistent technical practices.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Smartphone Video, Framing and Lighting",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "A modern phone can produce useful video when the creator controls framing, focus, exposure, lighting and stability. Clean the lens, choose an orientation for the intended platform, keep the subject in a useful part of the frame and avoid distracting backgrounds. Window light can be effective. A tripod or stable support often improves footage more than buying a new phone.",
+          "step_by_step_guide": [
+            "Clean the camera lens and check storage.",
+            "Choose vertical or horizontal framing based on the platform and use case.",
+            "Place the subject in soft, even light.",
+            "Record a 10-second test and inspect focus, exposure and background.",
+            "Capture a second take with one improvement."
+          ],
+          "key_terms": [
+            {
+              "term": "Framing",
+              "meaning": "How a subject and surroundings are arranged inside the image."
+            },
+            {
+              "term": "Exposure",
+              "meaning": "The amount of light captured by the camera."
+            },
+            {
+              "term": "White balance",
+              "meaning": "A camera setting that controls how colour temperature appears."
+            },
+            {
+              "term": "Frame rate",
+              "meaning": "The number of video frames captured per second."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Two-take camera test",
+            "instructions": "Record two 15-second clips of the same subject. Change one variable between takes, such as lighting or camera stability. Compare clarity, framing and sound, then explain which version is more usable.",
+            "expected_outcome": "Two short clips and a reasoned comparison of production quality."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is a low-cost way to improve smartphone footage?",
+              "options": [
+                "Use stable support and better available light",
+                "Add more transitions",
+                "Record with a dirty lens",
+                "Zoom digitally as far as possible"
+              ],
+              "correct_answer": "Use stable support and better available light",
+              "explanation": "Stability and lighting often matter more than expensive equipment."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Clean Audio and Voice Recording",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Viewers may tolerate simple visuals more easily than unclear speech. Record in a quiet space, keep a consistent microphone distance and monitor levels to avoid clipping. Use a phone headset or affordable external microphone if available. Noise reduction can help but cannot fully repair severe echo, distortion or poor recording. Always listen to the finished export with headphones or another device.",
+          "step_by_step_guide": [
+            "Record a short sample in a quiet room.",
+            "Keep a consistent distance from the microphone.",
+            "Listen for echo, background noise and clipping.",
+            "Record a second sample after changing the room or microphone position.",
+            "Compare both recordings at a similar volume."
+          ],
+          "key_terms": [
+            {
+              "term": "Clipping",
+              "meaning": "Audio distortion caused when a signal exceeds the available level."
+            },
+            {
+              "term": "Noise floor",
+              "meaning": "The background noise present in a recording."
+            },
+            {
+              "term": "Denoising",
+              "meaning": "Reducing unwanted background noise."
+            },
+            {
+              "term": "Peak level",
+              "meaning": "The highest level reached by an audio signal."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Voice recording comparison",
+            "instructions": "Submit two short recordings, a note on recording conditions and a comparison of clarity, noise and volume. Identify which problems editing can and cannot fix.",
+            "expected_outcome": "A clean spoken sample and an explanation of recording choices."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is clipping in audio?",
+              "options": [
+                "Distortion caused when the signal exceeds the available level",
+                "A video transition",
+                "A subtitle style",
+                "A type of microphone stand"
+              ],
+              "correct_answer": "Distortion caused when the signal exceeds the available level",
+              "explanation": "Clipping damages the recorded waveform."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which orientation should be chosen for a video?",
+            "options": [
+              "Based on the intended platform and viewing context",
+              "Always vertical",
+              "Always horizontal",
+              "Whichever uses more storage"
+            ],
+            "correct_answer": "Based on the intended platform and viewing context",
+            "explanation": "The format should match the delivery context."
+          },
+          {
+            "question": "Why is it important to listen to the final export?",
+            "options": [
+              "Editing and export can introduce or reveal audio problems",
+              "The video will automatically fix itself",
+              "Captions replace audio checks",
+              "Only the camera microphone matters"
+            ],
+            "correct_answer": "Editing and export can introduce or reveal audio problems",
+            "explanation": "Quality assurance includes checking the exported file."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Editing With Open-Source and Commercial Tools",
+      "module_goal": "Edit a complete short video using a cost-effective local-first workflow and compare it with established commercial tools.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Editing Fundamentals: Structure, Cuts and Pacing",
+          "estimated_minutes": 45,
+          "youtube_url": "",
+          "simple_explanation": "Editing shapes the viewer's experience by selecting, arranging and refining footage. A clean first edit removes pauses, mistakes and repetition while preserving meaning. Use cuts to support the story, not to decorate every sentence. Keep music below speech, use transitions sparingly and check that each shot contributes to the message.",
+          "step_by_step_guide": [
+            "Import a copy of your footage into an editor.",
+            "Arrange clips to follow the script.",
+            "Remove mistakes and unnecessary pauses.",
+            "Add only the B-roll needed to explain or support a point.",
+            "Review pacing and make one revision."
+          ],
+          "key_terms": [
+            {
+              "term": "Timeline",
+              "meaning": "A visual sequence of clips arranged over time."
+            },
+            {
+              "term": "Ripple edit",
+              "meaning": "An edit that closes or opens timeline gaps while moving later clips."
+            },
+            {
+              "term": "J-cut",
+              "meaning": "Audio from the next shot begins before its video appears."
+            },
+            {
+              "term": "L-cut",
+              "meaning": "Audio from the current shot continues after the video changes."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "First assembly edit",
+            "instructions": "Create a rough cut from supplied or self-recorded footage. Submit the project file and an exported review copy. Mark at least three edits and explain why they improve clarity.",
+            "expected_outcome": "A coherent first edit with unnecessary material removed."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the main purpose of a rough cut?",
+              "options": [
+                "Arrange usable footage into a coherent sequence",
+                "Add every available effect",
+                "Choose a thumbnail only",
+                "Compress the file before editing"
+              ],
+              "correct_answer": "Arrange usable footage into a coherent sequence",
+              "explanation": "A rough cut establishes structure before polish."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Concat, ArtCraft FilmCraft and the Professional Alternatives",
+          "estimated_minutes": 45,
+          "youtube_url": "https://github.com/jub0t/concat",
+          "simple_explanation": "Concat is a free, open-source, local-first video editor with a multi-track timeline, captions, voice tools, effects and export options. It is in beta, so learners should test it on copies and keep a fallback. ArtCraft's FilmCraft and SoundCraft are other developing tools in the creative suite; check current platform support and maturity. Common alternatives include CapCut, DaVinci Resolve and Adobe Premiere Pro. The right choice depends on hardware, reliability, workflow and licensing, not hype.",
+          "step_by_step_guide": [
+            "Review Concat's official repository and current system requirements.",
+            "Install or open it only on a compatible device and keep original media untouched.",
+            "Complete a simple trim, title and audio adjustment.",
+            "Export a short test and check playback on another device.",
+            "Compare the workflow with one established alternative such as CapCut or DaVinci Resolve."
+          ],
+          "key_terms": [
+            {
+              "term": "Non-linear editor",
+              "meaning": "Software that lets creators arrange and revise media clips without changing original source files."
+            },
+            {
+              "term": "Local-first",
+              "meaning": "A workflow designed to process files on the user's device rather than upload them by default."
+            },
+            {
+              "term": "Proxy media",
+              "meaning": "Lower-resolution copies used to make editing smoother."
+            },
+            {
+              "term": "Codec",
+              "meaning": "A method used to encode or decode audio or video."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Editor comparison test",
+            "instructions": "Edit the same 20-30 second clip in Concat or another open-source editor and compare it with a common commercial editor or a teacher-provided walkthrough. Record installation, hardware load, editing steps, captions, export quality, limits and licence or pricing.",
+            "expected_outcome": "A tool comparison based on a real editing task, including a justified fallback choice."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the safest way to test a beta editor?",
+              "options": [
+                "Work on copies and verify exports before relying on it",
+                "Delete the source footage after import",
+                "Assume every feature is stable",
+                "Use it for a paid client deadline without testing"
+              ],
+              "correct_answer": "Work on copies and verify exports before relying on it",
+              "explanation": "Beta tools may have bugs or incomplete features."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What should guide the choice between Concat and a commercial editor?",
+            "options": [
+              "Hardware, workflow, reliability, licensing and required features",
+              "Which name is most popular",
+              "The number of effects alone",
+              "A promise of viral results"
+            ],
+            "correct_answer": "Hardware, workflow, reliability, licensing and required features",
+            "explanation": "Tool choice should be based on fit and total cost."
+          },
+          {
+            "question": "Why keep original footage untouched?",
+            "options": [
+              "To preserve source material if an edit or export goes wrong",
+              "To make the timeline longer",
+              "To prevent captions",
+              "To avoid project documentation"
+            ],
+            "correct_answer": "To preserve source material if an edit or export goes wrong",
+            "explanation": "Non-destructive practice protects the source files."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Captions, Voice and AI-Assisted Production",
+      "module_goal": "Use speech and generative tools responsibly, compare local and hosted options, and review generated media.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Captions, Transcription and Accessibility",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Captions improve accessibility and help viewers watching without sound. Automatic speech recognition can create a first draft, but names, accents, technical terms and background noise can produce errors. Correct captions manually, use sensible line breaks and ensure text remains readable against the image. Do not rely on automatic captions without reviewing them.",
+          "step_by_step_guide": [
+            "Generate or draft captions for a short clip.",
+            "Check names, numbers, local language words and technical terms.",
+            "Correct timing and line breaks.",
+            "Check contrast and placement on a phone screen.",
+            "Export and inspect the captioned video."
+          ],
+          "key_terms": [
+            {
+              "term": "Speech recognition",
+              "meaning": "Technology that converts spoken audio into text."
+            },
+            {
+              "term": "Caption",
+              "meaning": "Text representing spoken dialogue and relevant audio information."
+            },
+            {
+              "term": "Subtitle timing",
+              "meaning": "The start and end times for displayed text."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Designing content so people with different abilities can use it."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Caption correction exercise",
+            "instructions": "Create captions for a 30-60 second clip. Submit the original automatic transcript, corrected captions and a list of at least five corrections or checks.",
+            "expected_outcome": "A readable caption file or captioned export with verified words and timing."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why must automatic captions be reviewed?",
+              "options": [
+                "Speech recognition can mishear accents, names and technical terms",
+                "Captions are always perfect",
+                "Captions do not contain text",
+                "Only paid editors support captions"
+              ],
+              "correct_answer": "Speech recognition can mishear accents, names and technical terms",
+              "explanation": "Automatic transcription needs human correction."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "AI Voice, Text-to-Speech and Consent",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Text-to-speech can create narration from written text, and voice cloning can imitate a person's voice. Open-source local tools can reduce recurring fees and keep recordings on a device, but model quality, language coverage and hardware needs vary. Use only voices you own or have explicit permission to use. Never clone a real person's voice to deceive, impersonate or imply endorsement. For commercial work, check licence terms and disclose synthetic narration where appropriate.",
+          "step_by_step_guide": [
+            "Compare a human-recorded sample with a permitted synthetic voice.",
+            "Check pronunciation of names and local-language words.",
+            "Review the tool's licence and voice consent requirements.",
+            "Listen for unnatural pacing and correct the script or pronunciation.",
+            "Add a disclosure note if the audience could reasonably be misled."
+          ],
+          "key_terms": [
+            {
+              "term": "Text-to-speech",
+              "meaning": "Technology that converts written text into spoken audio."
+            },
+            {
+              "term": "Voice cloning",
+              "meaning": "Creating a synthetic voice resembling a particular speaker."
+            },
+            {
+              "term": "Voice consent",
+              "meaning": "Permission to use a person's voice or a model of it."
+            },
+            {
+              "term": "Synthetic media",
+              "meaning": "Audio, image or video generated or materially altered by AI."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Responsible narration test",
+            "instructions": "Create a short narration using your own recorded voice or a properly licensed synthetic voice. Submit the script, tool and licence note, sample audio and pronunciation review. Do not clone another person's voice.",
+            "expected_outcome": "A usable narration sample with consent and disclosure decisions documented."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is required before cloning another person's voice?",
+              "options": [
+                "Explicit permission and compliance with the tool's terms",
+                "A public social media profile",
+                "A clear recording only",
+                "No permission if the output is short"
+              ],
+              "correct_answer": "Explicit permission and compliance with the tool's terms",
+              "explanation": "Voice likeness is sensitive and must not be used without authorisation."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What is the correct approach to auto-captions?",
+            "options": [
+              "Review and correct them before delivery",
+              "Publish them without checking",
+              "Remove all punctuation",
+              "Assume accents are always recognised"
+            ],
+            "correct_answer": "Review and correct them before delivery",
+            "explanation": "Automatic captions can contain serious errors."
+          },
+          {
+            "question": "Which voice-cloning use is acceptable?",
+            "options": [
+              "Using your own voice or a voice with explicit permission",
+              "Impersonating a public figure",
+              "Creating a fake endorsement",
+              "Deceiving a listener"
+            ],
+            "correct_answer": "Using your own voice or a voice with explicit permission",
+            "explanation": "Consent and lawful use are essential."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Polish, Export and Distribute",
+      "module_goal": "Create polished exports, thumbnails and distribution assets while checking rights, platform requirements and quality.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Titles, Thumbnails, Music and Rights",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "Titles and thumbnails should accurately represent the content and help the intended audience recognise its value. Avoid misleading claims or deceptive imagery. Music, footage, fonts and images may be protected by copyright or licence conditions. Keep a source log and confirm that assets are permitted for the intended use. AI-generated material is not automatically free of rights or consent issues.",
+          "step_by_step_guide": [
+            "Draft three accurate title options.",
+            "Create two thumbnail variations that match the video.",
+            "Check image, music, font and footage licences.",
+            "Record each asset source and permitted use.",
+            "Reject any misleading or unlicensed asset."
+          ],
+          "key_terms": [
+            {
+              "term": "Thumbnail",
+              "meaning": "A preview image representing a video."
+            },
+            {
+              "term": "Copyright",
+              "meaning": "Legal rights controlling certain uses of creative works."
+            },
+            {
+              "term": "Licence",
+              "meaning": "Permission describing how a work may be used."
+            },
+            {
+              "term": "Attribution",
+              "meaning": "Credit identifying the source or creator where required."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Rights and thumbnail pack",
+            "instructions": "Submit two thumbnail variations, three title options and an asset register covering footage, music, fonts, images and AI-generated assets. Record licences or permissions.",
+            "expected_outcome": "A compelling but accurate packaging set with traceable asset rights."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Does AI generation automatically make an image free of copyright or consent concerns?",
+              "options": [
+                "No, rights and consent still need review",
+                "Yes, always",
+                "Only if the image is realistic",
+                "Only if the prompt is short"
+              ],
+              "correct_answer": "No, rights and consent still need review",
+              "explanation": "Generated material can still raise legal and ethical issues."
+            }
+          ]
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Export Settings and Quality Assurance",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Export settings affect quality, file size and compatibility. Choose resolution, frame rate, aspect ratio and codec based on the source footage and destination. A higher bitrate can preserve more detail but creates larger files. Always inspect the exported file, not only the editor preview. Check audio sync, captions, spelling, black frames, crop, playback and file size.",
+          "step_by_step_guide": [
+            "Choose the target platform and required aspect ratio.",
+            "Match the export frame rate to the source where practical.",
+            "Select a supported codec and sensible bitrate.",
+            "Export a short test before the final render.",
+            "Inspect the exported file on a second device or player."
+          ],
+          "key_terms": [
+            {
+              "term": "Resolution",
+              "meaning": "The pixel dimensions of a video frame."
+            },
+            {
+              "term": "Aspect ratio",
+              "meaning": "The proportional relationship between frame width and height."
+            },
+            {
+              "term": "Bitrate",
+              "meaning": "The amount of data used per second of media."
+            },
+            {
+              "term": "Quality assurance",
+              "meaning": "A structured check that a deliverable meets requirements."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Export QA checklist",
+            "instructions": "Export one short video in two appropriate delivery settings. Compare file size and visible quality, then complete a QA checklist for sound, captions, spelling, crop, sync and playback.",
+            "expected_outcome": "A verified export with settings recorded and a reasoned choice."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why inspect the exported file instead of only the editor preview?",
+              "options": [
+                "Export can introduce sync, rendering or compatibility issues",
+                "The preview is always lower quality",
+                "Export files cannot contain audio",
+                "The editor preview is the final file"
+              ],
+              "correct_answer": "Export can introduce sync, rendering or compatibility issues",
+              "explanation": "Quality assurance must inspect the actual deliverable."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What is a source log used for?",
+            "options": [
+              "Recording where assets came from and what permissions apply",
+              "Listing editing shortcuts only",
+              "Saving account passwords",
+              "Tracking viewer comments"
+            ],
+            "correct_answer": "Recording where assets came from and what permissions apply",
+            "explanation": "A source log supports rights management."
+          },
+          {
+            "question": "Which export setting most directly affects file size and visual detail?",
+            "options": [
+              "Bitrate",
+              "Thumbnail title",
+              "Storyboard frame number",
+              "Caption font name"
+            ],
+            "correct_answer": "Bitrate",
+            "explanation": "Bitrate affects data rate, file size and quality."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Capstone: Produce and Deliver a Complete Content Package",
+      "module_goal": "Plan, produce, edit, caption and deliver a complete short-form content asset with evidence of quality and responsible use.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Plan Your Production Capstone",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "The capstone is a complete short video or tutorial package designed for a defined audience. You may use a phone, free/open-source software or commercial tools. The work must have a clear message, appropriate footage, clean audio, accurate captions, rights-cleared assets and a verified export. The project is assessed on communication and production judgement, not on expensive equipment.",
+          "step_by_step_guide": [
+            "Select a low-risk topic you can explain accurately.",
+            "Prepare the content brief, script, storyboard and shot list.",
+            "Choose a cost-effective toolchain and fallback.",
+            "Record or collect rights-cleared footage and audio.",
+            "Plan captions, thumbnail, export and delivery requirements."
+          ],
+          "key_terms": [
+            {
+              "term": "Production workflow",
+              "meaning": "The sequence from planning and recording to editing and delivery."
+            },
+            {
+              "term": "Rights-cleared asset",
+              "meaning": "Media that you own or have permission to use for the intended purpose."
+            },
+            {
+              "term": "Fallback workflow",
+              "meaning": "An alternative process if the primary tool or device fails."
+            },
+            {
+              "term": "Deliverable",
+              "meaning": "The final file or package handed to the intended recipient."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Capstone production plan",
+            "instructions": "Submit the content brief, script, storyboard, shot list, asset register, toolchain choice, fallback and delivery specification before production.",
+            "expected_outcome": "A complete plan that can be assessed before editing begins."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What matters most when choosing a production tool?",
+              "options": [
+                "Whether it meets the task, device, rights and delivery requirements",
+                "Whether it has the most effects",
+                "Whether it is the most expensive",
+                "Whether it guarantees virality"
+              ],
+              "correct_answer": "Whether it meets the task, device, rights and delivery requirements",
+              "explanation": "The tool must fit the job and the learner's constraints."
+            }
+          ]
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Edit, Review and Deliver",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Produce the final content and check it against the brief. Ask a peer to review clarity, pacing and captions. Revise at least two issues, then export and inspect the actual file. Deliver the project source, final export, captions, thumbnail, source register and a short production note explaining your decisions.",
+          "step_by_step_guide": [
+            "Edit the footage into a coherent sequence.",
+            "Add titles, captions and only necessary effects.",
+            "Check audio levels, rights and factual accuracy.",
+            "Ask a peer to review and record the feedback.",
+            "Revise at least two issues and export the final file.",
+            "Inspect the export and prepare the handover package."
+          ],
+          "key_terms": [
+            {
+              "term": "Peer review",
+              "meaning": "Feedback from another learner or practitioner."
+            },
+            {
+              "term": "Revision log",
+              "meaning": "A record of changes and why they were made."
+            },
+            {
+              "term": "Handover package",
+              "meaning": "The organised source files, exports and documentation delivered to another person."
+            },
+            {
+              "term": "Production note",
+              "meaning": "A short explanation of tools, decisions and limitations."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Final content production capstone",
+            "instructions": "Submit: (1) content brief and script, (2) storyboard and shot list, (3) source and licence register, (4) editable project file, (5) final 60-180 second video, (6) corrected captions, (7) thumbnail and title options, (8) export QA checklist, (9) revision log showing at least two improvements, and (10) a 3-5 minute production handover explanation.",
+            "expected_outcome": "A complete, rights-aware content package with a verified export and editable project sources."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is required for a professional content handover?",
+              "options": [
+                "Editable project, final export, captions, thumbnail and source records",
+                "Only a link to a social post",
+                "Only a screenshot of the timeline",
+                "A list of paid subscriptions"
+              ],
+              "correct_answer": "Editable project, final export, captions, thumbnail and source records",
+              "explanation": "A usable handover includes both the finished content and supporting materials."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Why is peer review useful before final export?",
+            "options": [
+              "It can reveal unclear messaging and production issues the creator missed",
+              "It guarantees viral reach",
+              "It removes the need for QA",
+              "It replaces rights checks"
+            ],
+            "correct_answer": "It can reveal unclear messaging and production issues the creator missed",
+            "explanation": "A second reviewer can catch problems before delivery."
+          },
+          {
+            "question": "What is included in the final capstone package?",
+            "options": [
+              "Project source, export, captions, thumbnail and source records",
+              "Only the raw camera file",
+              "Only the script",
+              "Only a social media account"
+            ],
+            "correct_answer": "Project source, export, captions, thumbnail and source records",
+            "explanation": "The project requires a complete, reusable handover."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 85,
+    "questions": [
+      {
+        "question": "What should be defined before recording?",
+        "options": [
+          "Audience, objective and key message",
+          "Only editing software",
+          "Number of transitions",
+          "Background colour"
+        ],
+        "correct_answer": "Audience, objective and key message",
+        "explanation": "Production follows communication goals."
+      },
+      {
+        "question": "What is a storyboard?",
+        "options": [
+          "A sequence of sketches showing planned visuals",
+          "A codec",
+          "A list of passwords",
+          "A final exam"
+        ],
+        "correct_answer": "A sequence of sketches showing planned visuals",
+        "explanation": "It connects the script to the visual sequence."
+      },
+      {
+        "question": "What is B-roll?",
+        "options": [
+          "Supplementary footage supporting the main visuals",
+          "A camera brand",
+          "A file extension",
+          "A caption format"
+        ],
+        "correct_answer": "Supplementary footage supporting the main visuals",
+        "explanation": "B-roll provides visual context."
+      },
+      {
+        "question": "What is clipping in audio?",
+        "options": [
+          "Distortion when a signal exceeds the available level",
+          "A video transition",
+          "A subtitle effect",
+          "A microphone stand"
+        ],
+        "correct_answer": "Distortion when a signal exceeds the available level",
+        "explanation": "Clipping distorts recorded sound."
+      },
+      {
+        "question": "What should guide a video's orientation?",
+        "options": [
+          "The intended platform and viewing context",
+          "Always vertical",
+          "Always horizontal",
+          "The largest file size"
+        ],
+        "correct_answer": "The intended platform and viewing context",
+        "explanation": "Format should match delivery context."
+      },
+      {
+        "question": "What is a rough cut for?",
+        "options": [
+          "Arranging usable footage into a coherent sequence",
+          "Adding every effect",
+          "Creating only a thumbnail",
+          "Compressing the file before editing"
+        ],
+        "correct_answer": "Arranging usable footage into a coherent sequence",
+        "explanation": "A rough cut establishes structure."
+      },
+      {
+        "question": "What is a local-first editor?",
+        "options": [
+          "An editor designed to process files on the device rather than upload them by default",
+          "An editor that requires cloud upload",
+          "A video hosting platform",
+          "A social media scheduler"
+        ],
+        "correct_answer": "An editor designed to process files on the device rather than upload them by default",
+        "explanation": "Local-first workflows can improve privacy and offline use."
+      },
+      {
+        "question": "Why should beta software be tested on copies?",
+        "options": [
+          "It may contain bugs or incomplete features",
+          "It guarantees perfect exports",
+          "It cannot edit video",
+          "It has no licence"
+        ],
+        "correct_answer": "It may contain bugs or incomplete features",
+        "explanation": "Testing on copies protects source material."
+      },
+      {
+        "question": "Why correct automatic captions?",
+        "options": [
+          "Speech recognition can mishear accents, names and technical terms",
+          "Captions are always perfect",
+          "Captions are not text",
+          "Only paid editors support captions"
+        ],
+        "correct_answer": "Speech recognition can mishear accents, names and technical terms",
+        "explanation": "Automatic transcription needs human review."
+      },
+      {
+        "question": "What is required before cloning another person's voice?",
+        "options": [
+          "Explicit permission and compliance with tool terms",
+          "A public social profile",
+          "A clear recording only",
+          "No permission for short clips"
+        ],
+        "correct_answer": "Explicit permission and compliance with tool terms",
+        "explanation": "Voice likeness requires consent."
+      },
+      {
+        "question": "Does AI generation automatically remove copyright or consent concerns?",
+        "options": [
+          "No, rights and consent still need review",
+          "Yes, always",
+          "Only for realistic images",
+          "Only for short clips"
+        ],
+        "correct_answer": "No, rights and consent still need review",
+        "explanation": "Generated media can still raise rights and consent issues."
+      },
+      {
+        "question": "What is a source log?",
+        "options": [
+          "A record of asset sources and permissions",
+          "A list of editing shortcuts",
+          "A password vault",
+          "A viewer comment list"
+        ],
+        "correct_answer": "A record of asset sources and permissions",
+        "explanation": "A source log supports rights management."
+      },
+      {
+        "question": "What is bitrate?",
+        "options": [
+          "The amount of data used per second of media",
+          "The video's title",
+          "A frame's colour",
+          "A camera lens type"
+        ],
+        "correct_answer": "The amount of data used per second of media",
+        "explanation": "Bitrate affects file size and quality."
+      },
+      {
+        "question": "Why inspect the exported file?",
+        "options": [
+          "Export can introduce sync, rendering or compatibility issues",
+          "The preview is always final",
+          "Export files cannot contain audio",
+          "The editor preview is the final file"
+        ],
+        "correct_answer": "Export can introduce sync, rendering or compatibility issues",
+        "explanation": "QA must inspect the actual deliverable."
+      },
+      {
+        "question": "What makes a content objective useful?",
+        "options": [
+          "It guides format and measurement",
+          "It guarantees virality",
+          "It replaces audience research",
+          "It selects the camera"
+        ],
+        "correct_answer": "It guides format and measurement",
+        "explanation": "A defined objective makes success measurable."
+      },
+      {
+        "question": "Which is a responsible use of synthetic narration?",
+        "options": [
+          "Use your own voice or a voice with explicit permission",
+          "Impersonate a public figure",
+          "Create a fake endorsement",
+          "Deceive a listener"
+        ],
+        "correct_answer": "Use your own voice or a voice with explicit permission",
+        "explanation": "Consent and transparency are required."
+      },
+      {
+        "question": "What is the safest way to evaluate a new editing tool?",
+        "options": [
+          "Test with copies, check exports and compare hardware needs",
+          "Use it immediately for a client deadline",
+          "Delete original footage",
+          "Assume free means reliable"
+        ],
+        "correct_answer": "Test with copies, check exports and compare hardware needs",
+        "explanation": "Test actual workflows before relying on the tool."
+      },
+      {
+        "question": "Why is caption contrast important?",
+        "options": [
+          "Captions must remain readable over changing backgrounds",
+          "It increases video resolution",
+          "It removes audio noise",
+          "It changes the codec"
+        ],
+        "correct_answer": "Captions must remain readable over changing backgrounds",
+        "explanation": "Readability is part of accessibility."
+      },
+      {
+        "question": "What is a revision log?",
+        "options": [
+          "A record of changes and why they were made",
+          "A music playlist",
+          "A video codec",
+          "A camera setting"
+        ],
+        "correct_answer": "A record of changes and why they were made",
+        "explanation": "It documents improvements."
+      },
+      {
+        "question": "What belongs in a complete production handover?",
+        "options": [
+          "Editable project, final export, captions, thumbnail and source records",
+          "Only a social post link",
+          "Only raw footage",
+          "Only a list of subscriptions"
+        ],
+        "correct_answer": "Editable project, final export, captions, thumbnail and source records",
+        "explanation": "The recipient needs a reusable and documented package."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Submit planning, recording, editing, captioning, rights and export QA evidence.",
+    "final_project": "Required: deliver the complete content production capstone.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision after feedback. Rights, consent, factual accuracy and caption errors must be corrected before passing.",
+    "credential": "Certificate requires all lessons, 80% on each module quiz, 85% on the final assessment and 80% on the capstone rubric."
+  },
+  "certificate": {
+    "eligible": true,
+    "type": "Certificate of completion",
+    "requirements": "Complete all lessons; pass each module quiz at 80%; score at least 85% on the final assessment; submit required practical evidence; and earn at least 80% on the weighted content production capstone rubric.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Content strategy and script",
+        "weight": 15,
+        "description": "Audience, objective, key message, accurate script and CTA."
+      },
+      {
+        "criterion": "Recording quality",
+        "weight": 10,
+        "description": "Usable framing, lighting, stability and intelligible audio."
+      },
+      {
+        "criterion": "Editing and pacing",
+        "weight": 15,
+        "description": "Coherent sequence, purposeful cuts and appropriate use of B-roll."
+      },
+      {
+        "criterion": "Captions and accessibility",
+        "weight": 15,
+        "description": "Accurate, readable and correctly timed captions."
+      },
+      {
+        "criterion": "Rights, consent and AI disclosure",
+        "weight": 15,
+        "description": "Asset permissions, voice consent, factual accuracy and disclosure handled."
+      },
+      {
+        "criterion": "Export and technical QA",
+        "weight": 10,
+        "description": "Correct format, playback, audio sync, crop and file quality."
+      },
+      {
+        "criterion": "Revision and reflection",
+        "weight": 10,
+        "description": "At least two meaningful revisions and a clear revision log."
+      },
+      {
+        "criterion": "Handover and reproducibility",
+        "weight": 10,
+        "description": "Editable project, final files, source register and production note."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "Concat video editor",
+      "url": "https://github.com/jub0t/concat",
+      "language": "Multilingual interface",
+      "use": "Free open-source local-first editor for captions, voice tools, effects and multi-track video. Beta; verify compatibility and export before relying on it."
+    },
+    {
+      "title": "ArtCraft Crafting Apps",
+      "url": "https://getartcraft.com/",
+      "language": "English",
+      "use": "Explore FilmCraft, SoundCraft and other developing creative tools; verify their current maturity and supported formats."
+    },
+    {
+      "title": "Kdenlive",
+      "url": "https://kdenlive.org/",
+      "language": "Multiple",
+      "use": "Established free and open-source non-linear video editor alternative."
+    },
+    {
+      "title": "Shotcut",
+      "url": "https://shotcut.org/",
+      "language": "Multiple",
+      "use": "Free and open-source video editor alternative."
+    },
+    {
+      "title": "Audacity",
+      "url": "https://www.audacityteam.org/",
+      "language": "Multiple",
+      "use": "Free and open-source audio recording and editing tool."
+    },
+    {
+      "title": "CapCut",
+      "url": "https://www.capcut.com/",
+      "language": "Multiple",
+      "use": "Common commercial/freemium editor for comparison."
+    },
+    {
+      "title": "DaVinci Resolve",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "language": "Multiple",
+      "use": "Common professional editing and colour workflow with a free version and paid Studio tier."
+    },
+    {
+      "title": "Adobe Premiere Pro",
+      "url": "https://www.adobe.com/products/premiere.html",
+      "language": "Multiple",
+      "use": "Common subscription-based professional editing workflow."
+    },
+    {
+      "title": "Hausa video content creation course",
+      "url": "https://creademy.ongraphy.com/s/store",
+      "language": "Hausa",
+      "use": "Optional Hausa-language video creation learning resource; check the course listing and access conditions."
+    },
+    {
+      "title": "Yoruba digital marketing introduction",
+      "url": "https://www.youtube.com/watch?v=Ll58bv64GxI",
+      "language": "Yoruba",
+      "use": "Optional language support for content strategy and digital promotion."
+    }
+  ]
+}
