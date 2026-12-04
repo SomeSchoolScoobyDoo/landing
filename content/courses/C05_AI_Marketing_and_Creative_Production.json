@@ -4,8 +4,8 @@
   "category": "Category 2: AI Content and Creativity",
   "level": "Intermediate",
   "audience": "Intermediate. Made for small business owners, freelancers, marketers and students who are comfortable with social media, email and everyday apps and who have tried an AI assistant. No design or marketing experience is required.",
-  "estimated_duration": "About 19 hours in total. Spread it over 4 weeks at around 1 hour a day, 5 days a week.",
-  "description": "This course shows you how to plan and run marketing with AI as your assistant. You will set clear objectives, understand audiences and positioning, and use AI to research customers, competitors and trends while checking what it tells you. You will plan a campaign and content calendar, write honest copy and ad scripts, create on-brand visuals, automate routine tasks safely and measure results with simple maths and A/B tests. You finish by building, piloting and reporting on a complete campaign for a business of your choice.",
+  "estimated_duration": "Approximately 28 to 36 hours including research, campaign planning, asset production, testing, analytics and project revision. Plan for 5 to 6 weeks.",
+  "description": "An intermediate, project-based course in marketing strategy and AI-assisted creative production. Learners research an audience, position an offer, plan a campaign, create copy and visual assets, build a publishing calendar, measure performance and improve the work. The course teaches cost-effective open-source workflows alongside common commercial platforms.",
   "what_you_will_need": [
     {
       "item": "A laptop or desktop computer",
@@ -204,7 +204,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What does STP stand for in marketing?",
@@ -463,7 +463,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which input gives the best base for audience research?",
@@ -722,7 +722,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which stage is a customer in when they compare options and read reviews?",
@@ -920,7 +920,7 @@
           "lesson_title": "Writing Marketing Copy With AI",
           "estimated_minutes": 60,
           "youtube_url": "https://www.youtube.com/watch?v=dwlxUL8ZY3Q",
-          "simple_explanation": "AI can produce drafts quickly, but the quality of the draft depends on what you give it. A good brief includes your audience and persona, the offer, the tone of voice, proof you can use and any rules. AI will often write generic copy that sounds like everyone else, so you edit for your brand voice and for truth. You are responsible for every claim in your ads. False or unproven claims, such as miracle results, can break advertising rules and platform policies, and destroy trust.",
+          "simple_explanation": "AI can produce drafts quickly, but the quality of the draft depends on what you give it. A good brief includes your audience and persona, the offer, the tone of voice, proof you can use and any rules. AI will often write generic copy that sounds like everyone else, so you edit for your brand voice and for truth. You are responsible for every claim in your ads. False or unproven claims, such as miracle results, can break advertising rules and platform policies, and destroy trust. Use a document editor to keep drafts, versions and approvals together. WordCraft is a free open-source option for DOCX-based briefs and copy documents; Google Docs and Microsoft Word are common alternatives. Compare collaboration, compatibility and available devices before choosing.",
           "step_by_step_guide": [
             "Step 1: Click the video link and watch the video. It shows a system for writing sales copy with AI. Note what information the presenter feeds into the AI.",
             "Step 2: Write a short brand voice guide: three words that describe your tone, words you like, words you avoid and an example sentence.",
@@ -984,7 +984,7 @@
           "lesson_title": "Ad Scripts and Short Video Hooks",
           "estimated_minutes": 45,
           "youtube_url": "https://www.youtube.com/watch?v=KKp3rA0QK9A",
-          "simple_explanation": "Short video ads decide in the first seconds whether people keep watching. A common script structure has a hook that grabs attention, a problem, the solution or demonstration, proof and a call to action. Creating several different hooks for the same ad lets you test which opening works best. AI can draft scripts quickly. You then adapt them to your real product, real people and real results.",
+          "simple_explanation": "Short video ads decide in the first seconds whether people keep watching. A common script structure has a hook that grabs attention, a problem, the solution or demonstration, proof and a call to action. Creating several different hooks for the same ad lets you test which opening works best. AI can draft scripts quickly. You then adapt them to your real product, real people and real results. For low-cost editing, Concat is an open-source local-first video editor with captions, voice tools and effects, but it is still beta software and requires suitable hardware. CapCut and Adobe Premiere are common commercial alternatives. Learners should compare workflow, export, device requirements and licensing rather than assume one tool is universally best.",
           "step_by_step_guide": [
             "Step 1: Click the video link and watch the video. It shows how to write ad scripts. Note the parts of the script and what each does.",
             "Step 2: Learn the structure. Hook: the first two or three seconds that stop the scroll, such as a question, a surprising fact or a visual. Problem: the pain the viewer feels. Solution: your product in use. Proof: reviews, results or demonstration. Call to action: what to do next.",
@@ -1045,7 +1045,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which headline is the most customer focused?",
@@ -1315,7 +1315,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which action keeps visuals on brand?",
@@ -1510,7 +1510,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What should happen before an AI drafted post is scheduled?",
@@ -1769,7 +1769,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "An ad had 200,000 impressions and cost 4,000 naira. What is the CPM?",
@@ -1977,7 +1977,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which best describes a pilot campaign?",
@@ -2039,7 +2039,7 @@
     }
   ],
   "final_assessment": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 85,
     "questions": [
       {
         "question": "A bakery wants more customers but has no plan. What should it do first?",
@@ -2260,20 +2260,175 @@
         ],
         "correct_answer": "Get permission first, because using people's images without consent can cause legal and trust problems",
         "explanation": "Consent protects people and the business."
+      },
+      {
+        "question": "A campaign gets many likes but no qualified enquiries. Which metric should be investigated next?",
+        "options": [
+          "Lead conversion and cost per qualified lead",
+          "Only follower count",
+          "Number of colours in the creative",
+          "The length of the brand name"
+        ],
+        "correct_answer": "Lead conversion and cost per qualified lead",
+        "explanation": "Engagement is not the same as business outcome."
+      },
+      {
+        "question": "A small creator cannot afford a paid design suite. What is the strongest approach?",
+        "options": [
+          "Compare suitable open-source tools and free tiers, then test export quality and workflow fit",
+          "Use pirated software",
+          "Assume free tools cannot produce professional work",
+          "Buy every subscription at once"
+        ],
+        "correct_answer": "Compare suitable open-source tools and free tiers, then test export quality and workflow fit",
+        "explanation": "Cost-effective production requires testing capability, limitations and total workflow cost."
+      },
+      {
+        "question": "A team uses WordCraft to draft campaign documents and Concat to edit a short video. What should it do before delivery?",
+        "options": [
+          "Review factual claims, brand consistency, rights, captions, audio and export quality",
+          "Assume open-source software guarantees quality",
+          "Skip human review",
+          "Publish the first generated draft"
+        ],
+        "correct_answer": "Review factual claims, brand consistency, rights, captions, audio and export quality",
+        "explanation": "Tools support production but do not replace quality control."
+      },
+      {
+        "question": "Which is the best way to evaluate an A/B test?",
+        "options": [
+          "Change one meaningful variable, define the metric and avoid declaring a winner before enough evidence",
+          "Change every element at once",
+          "Stop as soon as one version gets a single click",
+          "Choose the design the team likes most"
+        ],
+        "correct_answer": "Change one meaningful variable, define the metric and avoid declaring a winner before enough evidence",
+        "explanation": "A controlled test needs a clear variable and sufficient evidence."
+      },
+      {
+        "question": "An AI-generated campaign uses an unlicensed celebrity image. What is the right action?",
+        "options": [
+          "Do not publish it; replace it with properly licensed or consented material",
+          "Publish because AI made it",
+          "Remove the creator's name and publish",
+          "Assume all generated likenesses are free to use"
+        ],
+        "correct_answer": "Do not publish it; replace it with properly licensed or consented material",
+        "explanation": "Generated content can still create rights, consent and reputational risks."
       }
     ]
   },
   "completion_requirements": {
     "complete_all_lessons": true,
-    "lesson_knowledge_checks": "Ungraded. They help you learn and can be repeated.",
-    "module_quiz_passing_score_percentage": 70,
-    "final_assessment_passing_score_percentage": 80,
-    "practical_exercises": "Recommended. You check your own work against the expected outcome. They are not graded and are not part of the final assessment."
+    "lesson_knowledge_checks": "Formative and repeatable; not a substitute for graded assessment.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Submit the core research, positioning, copy, asset, calendar and measurement exercises.",
+    "final_project": "Required: produce an AI-assisted campaign pack for a defined offer and audience, then evaluate and improve it.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One revision attempt after feedback. Rights, factual accuracy and disclosure issues must be corrected before passing.",
+    "credential": "Certificate of completion requires passing all module quizzes, final assessment and weighted campaign project rubric. Lesson viewing alone does not qualify."
   },
   "certificate": {
     "eligible": true,
     "type": "Certificate of completion",
-    "requirements": "Complete all lessons, pass every module quiz and pass the final assessment.",
-    "verification": "Each certificate carries a unique ID so anyone can check that it is genuine."
+    "requirements": "Complete all lessons; pass every module quiz at 80%; score at least 85% on the final assessment; submit required practical evidence; and earn at least 80% on the campaign project rubric.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "video_language_policy": "Core instruction and assessment remain in English. Include relevant Yoruba, Hausa and Nigerian Pidgin resources as optional language support where their content can be verified. Non-English videos do not replace the written lesson.",
+  "resources": [
+    {
+      "title": "Digital Marketing Introduction in Yoruba",
+      "url": "https://www.youtube.com/watch?v=Ll58bv64GxI",
+      "language": "Yoruba",
+      "use": "Optional support for the digital marketing foundations module."
+    },
+    {
+      "title": "Social Media Marketing for Small Business",
+      "url": "https://www.youtube.com/watch?v=xKhqCA5ob4s",
+      "language": "English",
+      "use": "Nigeria-specific platform and WhatsApp Business strategy example."
+    },
+    {
+      "title": "Different Marketing wey fit help your business",
+      "url": "https://academy.pob.ng/different-marketing-wey-fit-help-you-business-how-you-fit-take-use-them/",
+      "language": "Nigerian Pidgin",
+      "use": "Optional Pidgin-language explanation of practical marketing approaches."
+    },
+    {
+      "title": "WordCraft by ArtCraft",
+      "url": "https://getartcraft.com/apps/wordcraft",
+      "language": "English",
+      "use": "Free open-source option for campaign briefs, copy documents, content calendars and review using DOCX."
+    },
+    {
+      "title": "ArtCraft Crafting Apps",
+      "url": "https://getartcraft.com/",
+      "language": "English",
+      "use": "Explore free open-source creative and office tools; verify each app's current maturity and platform support before relying on it."
+    },
+    {
+      "title": "Concat video editor",
+      "url": "https://github.com/jub0t/concat",
+      "language": "Multilingual interface",
+      "use": "Free open-source local-first editor for short-form video, captions, voice and effects. Beta software; test on a copy and check hardware support."
+    },
+    {
+      "title": "Canva",
+      "url": "https://www.canva.com/",
+      "language": "English",
+      "use": "Common commercial/freemium design workflow; teach its free tier and explain paid-plan limitations."
+    },
+    {
+      "title": "Adobe Express",
+      "url": "https://www.adobe.com/express/",
+      "language": "English",
+      "use": "Common commercial creative platform for comparison with open-source alternatives."
+    }
+  ],
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Audience and market research",
+        "weight": 15,
+        "description": "Evidence-based audience segment, customer needs, competitor context and clear assumptions."
+      },
+      {
+        "criterion": "Positioning and campaign strategy",
+        "weight": 15,
+        "description": "Specific offer, value proposition, campaign objective, funnel and channel rationale."
+      },
+      {
+        "criterion": "Copy and message quality",
+        "weight": 15,
+        "description": "Audience-appropriate copy, hooks, calls to action and consistent brand voice."
+      },
+      {
+        "criterion": "Creative assets and production",
+        "weight": 15,
+        "description": "A coherent set of usable assets with appropriate typography, visuals, accessibility and export quality."
+      },
+      {
+        "criterion": "Publishing plan and workflow",
+        "weight": 10,
+        "description": "Practical calendar, approvals, reuse plan and cost-aware tool selection."
+      },
+      {
+        "criterion": "Measurement and optimisation",
+        "weight": 15,
+        "description": "Relevant KPIs, baseline, test plan, results or simulated test data clearly labelled, and a reasoned improvement."
+      },
+      {
+        "criterion": "Ethics, rights and disclosure",
+        "weight": 10,
+        "description": "Rights, consent, factual accuracy, AI disclosure and audience safety are addressed."
+      },
+      {
+        "criterion": "Presentation and reflection",
+        "weight": 5,
+        "description": "Clear campaign handover and reflection on what changed after review."
+      }
+    ]
   }
 }
