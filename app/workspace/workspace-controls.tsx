@@ -2,6 +2,7 @@
 
 import { useActionState } from "react";
 import {
+  assignCourseToUnitAction,
   createOrganizationInviteAction,
   createOrganizationUnitAction,
   revokeOrganizationInviteAction,
@@ -123,6 +124,34 @@ export function CreateGeneralAdminInviteForm({
           <button type="button" onClick={() => navigator.clipboard?.writeText(state.inviteUrl ?? "")}>Copy link</button>
         </div>
       )}
+    </form>
+  );
+}
+
+export function AssignCourseForm({
+  organizationId,
+  unitId,
+  courses,
+}: {
+  organizationId: string;
+  unitId: string;
+  courses: Array<{ id: string; title: string; summary: string }>;
+}) {
+  const [state, action, pending] = useActionState(assignCourseToUnitAction, initialState);
+  return (
+    <form action={action} className="workspace-form">
+      <input type="hidden" name="organizationId" value={organizationId} />
+      <input type="hidden" name="unitId" value={unitId} />
+      <label>Published course
+        <select name="courseId" required defaultValue="">
+          <option value="" disabled>Choose a course</option>
+          {courses.map((course) => <option key={course.id} value={course.id}>{course.title}</option>)}
+        </select>
+      </label>
+      <label>Optional due date<input name="dueDate" type="date" min={new Date(Date.now() + 86400000).toISOString().slice(0, 10)} /></label>
+      <button type="submit" disabled={pending || courses.length === 0}>{pending ? "Assigning…" : "Assign course and enrol members"}</button>
+      {courses.length === 0 && <p className="workspace-help">There are no published free courses available to assign right now.</p>}
+      <ActionFeedback state={state} />
     </form>
   );
 }
