@@ -15,9 +15,7 @@
     "typecheck": "tsc --noEmit",
     "test:certificate-render": "node --experimental-strip-types --conditions=react-server scripts/verify-certificate-render.mjs",
     "audit:course-videos": "node scripts/audit-course-videos.mjs",
-    "validate:course-content": "node scripts/validate-course-json.mjs",
-    "import:c06-dev": "node scripts/import-c06-dev.mjs",
-    "export:c06-payload": "node scripts/export-c06-payload.mjs"
+    "validate:course-content": "node scripts/validate-course-json.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
