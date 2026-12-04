@@ -1,0 +1,1011 @@
+{
+  "course_id": "C31",
+  "title": "Deep Learning and Neural Networks",
+  "category": "Category 9: Advanced AI Engineering",
+  "level": "Advanced",
+  "audience": "",
+  "estimated_duration": "42 hours",
+  "description": "An advanced, practical introduction to neural networks. Learners study layers, activations, loss, backpropagation, optimisation, regularisation, convolutional and sequence models, transfer learning and responsible evaluation using small Colab experiments.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Neural Network Foundations",
+      "module_goal": "Explain how layers, weights and activation functions transform inputs.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Perceptrons, Layers and Activations",
+          "estimated_minutes": 180,
+          "youtube_url": "https://www.youtube.com/watch?v=aircAruvnKk",
+          "simple_explanation": "A neural network applies learned transformations through layers to represent patterns in data. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, trace how inputs pass through weights, bias and activation functions in a small network.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for perceptrons, layers and activations.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Trace how inputs pass through weights, bias and activation functions in a small network.",
+            "Complete the exercise: Draw a two-layer network for a simple classification task and label inputs, weights and outputs.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Neuron",
+              "meaning": "A computational unit that combines inputs and applies an activation."
+            },
+            {
+              "term": "Weight",
+              "meaning": "A learned parameter that controls the contribution of an input."
+            },
+            {
+              "term": "Activation",
+              "meaning": "A function that introduces non-linearity into a network."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Draw a network by hand",
+            "deliverables": [
+              "A labelled neural network diagram.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Draw a two-layer network for a simple classification task and label inputs, weights and outputs. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A labelled neural network diagram.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Build and Evaluate a Small CNN\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to map a small cnn architecture and choose metrics appropriate to the image task.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              },
+              {
+                "question": "A result conflicts with trusted evidence. What should happen next?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Verification is required before relying on a plausible but conflicting result."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Tensors, Shapes and Forward Passes",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Tensor shapes determine how data moves through a neural network. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, track the shape of inputs, weights and outputs through a forward pass.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for tensors, shapes and forward passes.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Track the shape of inputs, weights and outputs through a forward pass.",
+            "Complete the exercise: Work through a small batch and record the shape after each layer.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Neuron",
+              "meaning": "A computational unit that combines inputs and applies an activation."
+            },
+            {
+              "term": "Weight",
+              "meaning": "A learned parameter that controls the contribution of an input."
+            },
+            {
+              "term": "Activation",
+              "meaning": "A function that introduces non-linearity into a network."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Annotate tensor shapes",
+            "deliverables": [
+              "A tensor shape worksheet.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Work through a small batch and record the shape after each layer. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A tensor shape worksheet.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Training and Backpropagation",
+      "module_goal": "Explain how loss and gradient-based optimisation update network parameters.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Loss Functions and Gradient Descent",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Training adjusts model parameters to reduce a defined loss. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, choose a loss function that matches the task and explain how an optimizer uses gradients.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for loss functions and gradient descent.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose a loss function that matches the task and explain how an optimizer uses gradients.",
+            "Complete the exercise: Compare mean squared error and cross-entropy for two different learning tasks.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Loss function",
+              "meaning": "A measure of how far a prediction is from its target."
+            },
+            {
+              "term": "Gradient",
+              "meaning": "The direction and rate of change of a function."
+            },
+            {
+              "term": "Optimizer",
+              "meaning": "An algorithm that updates parameters during training."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Compare loss functions",
+            "deliverables": [
+              "A loss selection note.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Compare mean squared error and cross-entropy for two different learning tasks. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A loss selection note.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Backpropagation and Training Loops",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Backpropagation calculates gradients so an optimizer can update model parameters. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, trace the training loop through forward pass, loss, backward pass and parameter update.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for backpropagation and training loops.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Trace the training loop through forward pass, loss, backward pass and parameter update.",
+            "Complete the exercise: Annotate a small training loop and explain the role of each step.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Loss function",
+              "meaning": "A measure of how far a prediction is from its target."
+            },
+            {
+              "term": "Gradient",
+              "meaning": "The direction and rate of change of a function."
+            },
+            {
+              "term": "Optimizer",
+              "meaning": "An algorithm that updates parameters during training."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Explain a training loop",
+            "deliverables": [
+              "A labelled training loop.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Annotate a small training loop and explain the role of each step. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A labelled training loop.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Create a small two-class synthetic dataset.",
+              "Build a compact neural network.",
+              "Train for 20 epochs and record the loss.",
+              "Check that loss decreased and that the model returns five predictions.",
+              "Run the final verification cell."
+            ],
+            "title": "Neural Network Training Notebook",
+            "checks": [
+              {
+                "key": "epochs_completed",
+                "expected": 20
+              },
+              {
+                "key": "loss_decreased",
+                "expected": true
+              },
+              {
+                "key": "prediction_count",
+                "expected": 5
+              }
+            ],
+            "enabled": true,
+            "description": "Use a free Colab notebook and PyTorch to train a small neural network on a deterministic synthetic dataset.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import torch\nfrom torch import nn\ntorch.manual_seed(7)\nX = torch.randn(200, 2)\ny = (X[:, 0] + X[:, 1] > 0).long()\nmodel = nn.Sequential(nn.Linear(2, 8), nn.ReLU(), nn.Linear(8, 2))\noptimizer = torch.optim.Adam(model.parameters(), lr=0.03)\nloss_fn = nn.CrossEntropyLoss()\nlosses = []\nfor epoch in range(20):\n    optimizer.zero_grad()\n    logits = model(X)\n    loss = loss_fn(logits, y)\n    loss.backward()\n    optimizer.step()\n    losses.append(float(loss.detach()))\npreds = model(X[:5]).argmax(dim=1)\nevidence = {\"epochs_completed\": len(losses), \"loss_decreased\": bool(losses[-1] < losses[0]), \"prediction_count\": int(len(preds))}\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Generalisation and Regularisation",
+      "module_goal": "Reduce overfitting and evaluate whether a model generalises beyond training data.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Training, Validation and Test Behaviour",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Separate datasets help distinguish learning progress from genuine generalisation. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, track training and validation metrics and keep the final test set untouched until evaluation.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for training, validation and test behaviour.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Track training and validation metrics and keep the final test set untouched until evaluation.",
+            "Complete the exercise: Review fictional learning curves and identify overfitting, underfitting and healthy convergence.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Overfitting",
+              "meaning": "When a model learns training details that do not generalise."
+            },
+            {
+              "term": "Dropout",
+              "meaning": "A training technique that randomly disables units to reduce co-adaptation."
+            },
+            {
+              "term": "Validation set",
+              "meaning": "Data used to compare model choices during development."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Interpret learning curves",
+            "deliverables": [
+              "A learning curve interpretation note.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Review fictional learning curves and identify overfitting, underfitting and healthy convergence. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A learning curve interpretation note.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Regularisation, Dropout and Early Stopping",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Regularisation discourages a model from memorising noise in the training data. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, choose a regularisation approach and explain how it changes training behaviour.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for regularisation, dropout and early stopping.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose a regularisation approach and explain how it changes training behaviour.",
+            "Complete the exercise: Recommend dropout, weight decay or early stopping for three fictional training patterns.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Overfitting",
+              "meaning": "When a model learns training details that do not generalise."
+            },
+            {
+              "term": "Dropout",
+              "meaning": "A training technique that randomly disables units to reduce co-adaptation."
+            },
+            {
+              "term": "Validation set",
+              "meaning": "Data used to compare model choices during development."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a regularisation plan",
+            "deliverables": [
+              "A regularisation decision table.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Recommend dropout, weight decay or early stopping for three fictional training patterns. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A regularisation decision table.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain how layers, weights and activation functions transform inputs.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Convolutional Neural Networks",
+      "module_goal": "Explain how convolutional layers learn spatial patterns from image data.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Image Tensors and Convolution",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Convolutional networks preserve local spatial relationships while learning reusable filters. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, explain image tensor dimensions and trace a filter across a small input.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for image tensors and convolution.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Explain image tensor dimensions and trace a filter across a small input.",
+            "Complete the exercise: Calculate the output shape for a small image and kernel example.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Convolution",
+              "meaning": "A sliding operation that applies a filter across an input."
+            },
+            {
+              "term": "Kernel",
+              "meaning": "A small matrix of weights used by a convolution."
+            },
+            {
+              "term": "Pooling",
+              "meaning": "A downsampling operation that reduces spatial dimensions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Trace a convolution",
+            "deliverables": [
+              "A convolution worksheet with output dimensions.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Calculate the output shape for a small image and kernel example. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A convolution worksheet with output dimensions.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Build and Evaluate a Small CNN",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A CNN combines convolution, activation, pooling and classification layers. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, map a small cnn architecture and choose metrics appropriate to the image task.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for build and evaluate a small cnn.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Map a small CNN architecture and choose metrics appropriate to the image task.",
+            "Complete the exercise: Propose a compact CNN for a small image dataset and explain the purpose of each layer.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Convolution",
+              "meaning": "A sliding operation that applies a filter across an input."
+            },
+            {
+              "term": "Kernel",
+              "meaning": "A small matrix of weights used by a convolution."
+            },
+            {
+              "term": "Pooling",
+              "meaning": "A downsampling operation that reduces spatial dimensions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Design a CNN",
+            "deliverables": [
+              "A CNN architecture note.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Propose a compact CNN for a small image dataset and explain the purpose of each layer. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A CNN architecture note.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Sequence Models and Attention",
+      "module_goal": "Explain how models represent ordered information and focus on relevant context.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Sequence Data and Embeddings",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Sequence models need representations that preserve useful information about order and context. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, explain how token or feature embeddings represent sequence elements.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for sequence data and embeddings.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Explain how token or feature embeddings represent sequence elements.",
+            "Complete the exercise: Describe how a short text sequence becomes token IDs and vectors.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sequence",
+              "meaning": "An ordered series of tokens or measurements."
+            },
+            {
+              "term": "Embedding",
+              "meaning": "A vector representation of an item."
+            },
+            {
+              "term": "Attention",
+              "meaning": "A mechanism that weighs the relevance of other positions in a sequence."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map a sequence representation",
+            "deliverables": [
+              "A sequence representation diagram.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Describe how a short text sequence becomes token IDs and vectors. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A sequence representation diagram.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Generate a deterministic synthetic binary dataset.",
+              "Train a small neural network.",
+              "Track loss over 20 epochs.",
+              "Check five predictions.",
+              "Explain why synthetic performance does not establish real-world usefulness."
+            ],
+            "title": "Small Neural Network Lab",
+            "checks": [
+              {
+                "key": "epochs_completed",
+                "expected": 20
+              },
+              {
+                "key": "loss_decreased",
+                "expected": true
+              },
+              {
+                "key": "prediction_count",
+                "expected": 5
+              }
+            ],
+            "enabled": true,
+            "description": "Train a tiny neural network on synthetic data in free Colab. Use CPU if no GPU is available and keep the dataset small.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import torch\nfrom torch import nn\ntorch.manual_seed(7)\nX=torch.randn(200,2); y=(X[:,0]+X[:,1]>0).long()\nmodel=nn.Sequential(nn.Linear(2,8),nn.ReLU(),nn.Linear(8,2))\nopt=torch.optim.Adam(model.parameters(),lr=0.03); loss_fn=nn.CrossEntropyLoss(); losses=[]\nfor _ in range(20):\n    opt.zero_grad(); loss=loss_fn(model(X),y); loss.backward(); opt.step(); losses.append(float(loss.detach()))\npreds=model(X[:5]).argmax(dim=1)\nevidence={'epochs_completed':len(losses),'loss_decreased':losses[-1]<losses[0],'prediction_count':len(preds)}\nprint(evidence); assert evidence['epochs_completed']==20 and evidence['prediction_count']==5"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Attention and Context",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Attention lets a model combine information from different positions based on learned relevance. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, trace the role of queries, keys and values at a conceptual level.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for attention and context.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Trace the role of queries, keys and values at a conceptual level.",
+            "Complete the exercise: Annotate a small attention example and explain why context changes interpretation.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Sequence",
+              "meaning": "An ordered series of tokens or measurements."
+            },
+            {
+              "term": "Embedding",
+              "meaning": "A vector representation of an item."
+            },
+            {
+              "term": "Attention",
+              "meaning": "A mechanism that weighs the relevance of other positions in a sequence."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Explain an attention example",
+            "deliverables": [
+              "An attention explanation with a diagram.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Annotate a small attention example and explain why context changes interpretation. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "An attention explanation with a diagram.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Transfer Learning and Evaluation",
+      "module_goal": "Adapt pretrained models responsibly and document their limitations.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Use Pretrained Models and Fine-Tuning",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "Pretrained models can reduce training effort but still require task fit and data review. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, choose a suitable pretrained model and define whether feature extraction or fine-tuning is appropriate.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for use pretrained models and fine-tuning.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Choose a suitable pretrained model and define whether feature extraction or fine-tuning is appropriate.",
+            "Complete the exercise: Choose a pretrained image model for a fictional task and document data, licence and evaluation needs.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Transfer learning",
+              "meaning": "Using a pretrained model as a starting point for a related task."
+            },
+            {
+              "term": "Fine-tuning",
+              "meaning": "Updating model parameters on task-specific data."
+            },
+            {
+              "term": "Inference",
+              "meaning": "Using a trained model to produce predictions."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare a transfer learning plan",
+            "deliverables": [
+              "A transfer learning plan.",
+              "A short note explaining the checks and limitations."
+            ],
+            "instructions": "Choose a pretrained image model for a fictional task and document data, licence and evaluation needs. Use fictional, public or non-sensitive information only. Record your assumptions, complete the work and check the result before handover.",
+            "expected_outcome": "A transfer learning plan.",
+            "acceptance_criteria": [
+              "Another person can review the deliverable and understand the decision.",
+              "The result is checked against the stated goal.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Evaluate, Document and Deploy a Model",
+          "estimated_minutes": 180,
+          "youtube_url": "",
+          "simple_explanation": "A model's score is only one part of its readiness; robustness, data limits and monitoring matter too. This matters because deep learning and neural networks work has to be useful, reviewable and safe for the people who rely on it. In practice, document evaluation, failure cases, intended use and monitoring requirements.. Use clear evidence and record limitations rather than treating a tool's output as proof.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for evaluate, document and deploy a model.",
+            "Identify the inputs, dependencies and assumptions that affect the result.",
+            "Apply this practice: Document evaluation, failure cases, intended use and monitoring requirements.",
+            "Complete the exercise: Create a model card for a fictional image classifier with intended use, limitations and monitoring.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Transfer learning",
+              "meaning": "Using a pretrained model as a starting point for a related task."
+            },
+            {
+              "term": "Fine-tuning",
+              "meaning": "Updating model parameters on task-specific data."
+            },
+            {
+              "term": "Inference",
+              "meaning": "Using a trained model to produce predictions."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Neural Network Experiment Report",
+            "deliverables": [
+              "Notebook, experiment log, training curves, evaluation metric, reproducibility note and compute-cost explanation."
+            ],
+            "instructions": "Run a small neural network experiment on synthetic or public data. Compare one design choice and record training behaviour.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Notebook, experiment log, training curves, evaluation metric, reproducibility note and compute-cost explanation.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain how loss and gradient-based optimisation update network parameters.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          },
+          {
+            "question": "Which control is most useful when the system affects sensitive data or external services?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Advanced systems need clear boundaries and traceability."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must explain how layers, weights and activation functions transform inputs.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how loss and gradient-based optimisation update network parameters.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must reduce overfitting and evaluate whether a model generalises beyond training data.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how convolutional layers learn spatial patterns from image data.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how models represent ordered information and focus on relevant context.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must adapt pretrained models responsibly and document their limitations.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how layers, weights and activation functions transform inputs.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how loss and gradient-based optimisation update network parameters.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must reduce overfitting and evaluate whether a model generalises beyond training data.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how convolutional layers learn spatial patterns from image data.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how models represent ordered information and focus on relevant context.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must adapt pretrained models responsibly and document their limitations.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Neural Network Experiment Report. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
