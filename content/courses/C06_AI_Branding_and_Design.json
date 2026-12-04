@@ -1,0 +1,1175 @@
+{
+  "course_id": "6",
+  "title": "AI Branding and Design",
+  "category": "AI Content and Creativity",
+  "level": "Intermediate",
+  "audience": "Learners, creators, freelancers and small teams who need to plan and produce coherent brand identities using AI-assisted and conventional design workflows.",
+  "estimated_duration": "Approximately 30 to 38 hours including strategy, visual systems, tool practice, asset production, testing and capstone revision. Plan for 5 to 7 weeks.",
+  "description": "An intermediate, project-based course in brand strategy and AI-assisted design. Learn to define an audience and position, create visual systems, use AI for research and concept exploration, work with open-source ArtCraft tools and common commercial platforms, and deliver a complete brand identity package.",
+  "what_you_will_need": [
+    "A phone or computer; a computer is strongly recommended for design production",
+    "A document editor and access to a basic image or vector editor",
+    "Internet access for optional AI tools and tutorials",
+    "A folder for source files, exports and project evidence",
+    "No paid design subscription is required; open-source and free-tier routes are taught first"
+  ],
+  "learning_objectives": [
+    "Develop a brand strategy before creating visuals",
+    "Define audience, positioning, value proposition and brand voice",
+    "Apply visual hierarchy, typography, colour and accessibility principles",
+    "Use AI for research and creative exploration without copying or trusting unverified claims",
+    "Compare open-source ArtCraft tools with common commercial alternatives",
+    "Create a logo system, templates and channel-specific assets",
+    "Prepare professional editable files, guidelines and handover documentation"
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Brand Strategy Before Design",
+      "module_goal": "Define a brand through audience, positioning, values, voice and practical constraints before producing visuals.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Brand Identity Is More Than a Logo",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "A brand is the set of expectations and associations people form from repeated experiences with an organisation, product or creator. A visual identity helps people recognise the brand, but a logo alone cannot create trust. Strong branding connects audience needs, positioning, promise, voice, service quality and visual choices. Design decisions should follow a clear strategy rather than personal taste alone.",
+          "step_by_step_guide": [
+            "Choose a real or fictional organisation.",
+            "Describe its audience and the problem it solves.",
+            "Write one clear brand promise.",
+            "List three traits the brand should communicate and three it should avoid.",
+            "Explain how the customer experience must support the promise."
+          ],
+          "key_terms": [
+            {
+              "term": "Brand",
+              "meaning": "The expectations and associations people form from experiences with an organisation or product."
+            },
+            {
+              "term": "Brand promise",
+              "meaning": "The value or experience an organisation commits to deliver."
+            },
+            {
+              "term": "Positioning",
+              "meaning": "The distinct place a brand aims to occupy for a chosen audience."
+            },
+            {
+              "term": "Visual identity",
+              "meaning": "The coordinated visual elements used to make a brand recognisable."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Brand strategy one-pager",
+            "instructions": "Create a one-page strategy containing audience, problem, promise, positioning, values, personality, proof points and exclusions. Avoid starting with logo sketches.",
+            "expected_outcome": "A focused brand strategy that can guide later design decisions."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should guide visual identity decisions?",
+              "options": [
+                "Audience, positioning and brand strategy",
+                "The designer's favourite colour only",
+                "Whatever is trending today",
+                "The number of fonts available"
+              ],
+              "correct_answer": "Audience, positioning and brand strategy",
+              "explanation": "Visual choices should communicate a deliberate strategy."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Audience, Positioning and Brand Voice",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "A useful identity speaks to a defined audience. Segmenting means grouping people with relevant needs or behaviours, not inventing stereotypes. Positioning explains why a particular audience should choose the offer over alternatives. Brand voice defines how the brand communicates consistently across documents, social posts, support and advertising.",
+          "step_by_step_guide": [
+            "Create one evidence-based audience segment.",
+            "Write the audience's problem in their own likely words.",
+            "Compare two alternatives the audience could choose.",
+            "Draft a positioning statement using audience, category, benefit and reason to believe.",
+            "Create three voice rules and rewrite one message to follow them."
+          ],
+          "key_terms": [
+            {
+              "term": "Audience segment",
+              "meaning": "A group of people with relevant shared needs or characteristics."
+            },
+            {
+              "term": "Value proposition",
+              "meaning": "A clear statement of the benefit an offer provides."
+            },
+            {
+              "term": "Brand voice",
+              "meaning": "The consistent character of a brand's communication."
+            },
+            {
+              "term": "Reason to believe",
+              "meaning": "Evidence supporting a brand promise."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Positioning and voice sheet",
+            "instructions": "Submit one audience profile, a positioning statement, three differentiators, three voice rules and a before-and-after message rewrite.",
+            "expected_outcome": "A usable positioning and voice guide grounded in a real audience need."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is a reason to believe?",
+              "options": [
+                "Evidence supporting a brand promise",
+                "A decorative slogan",
+                "A font pairing",
+                "A competitor's logo"
+              ],
+              "correct_answer": "Evidence supporting a brand promise",
+              "explanation": "Claims should be supported by evidence."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which statement about a brand is most accurate?",
+            "options": [
+              "A brand includes experiences and expectations, not only a logo",
+              "A brand is only a colour palette",
+              "A brand is always a registered trademark",
+              "A brand is a single social media post"
+            ],
+            "correct_answer": "A brand includes experiences and expectations, not only a logo",
+            "explanation": "Brand meaning is shaped by repeated interactions."
+          },
+          {
+            "question": "What is positioning?",
+            "options": [
+              "The distinct place a brand aims to occupy for an audience",
+              "The location of a logo on a page",
+              "A list of font sizes",
+              "A video export setting"
+            ],
+            "correct_answer": "The distinct place a brand aims to occupy for an audience",
+            "explanation": "Positioning establishes a relevant distinction in the market."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Visual Systems and Design Fundamentals",
+      "module_goal": "Apply layout, hierarchy, colour, typography, spacing and accessibility principles consistently.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Visual Hierarchy, Layout and Typography",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Visual hierarchy guides attention through size, contrast, placement, spacing and typography. A viewer should understand the most important message before noticing decorative details. Typography affects tone and readability. A small, consistent type scale is usually more effective than many unrelated fonts and sizes. Layout should work on phone screens as well as larger displays.",
+          "step_by_step_guide": [
+            "Choose one design brief and identify its single most important message.",
+            "Create a rough layout using headline, supporting text, proof and action.",
+            "Use no more than two font families and a small type scale.",
+            "Check alignment, spacing and reading order.",
+            "Preview at phone width and correct any crowded areas."
+          ],
+          "key_terms": [
+            {
+              "term": "Hierarchy",
+              "meaning": "The order in which visual elements attract attention."
+            },
+            {
+              "term": "Typography",
+              "meaning": "The design and arrangement of text."
+            },
+            {
+              "term": "Grid",
+              "meaning": "A layout structure that helps align content."
+            },
+            {
+              "term": "Contrast",
+              "meaning": "A difference in visual properties that helps elements stand apart."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "One-page layout study",
+            "instructions": "Create two versions of the same flyer or social post: one with weak hierarchy and one improved. Annotate the changes and explain how they guide attention.",
+            "expected_outcome": "Two comparable layouts and a short rationale for the improved version."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the main purpose of visual hierarchy?",
+              "options": [
+                "Guide attention in a meaningful order",
+                "Make every element equally prominent",
+                "Add more decorative fonts",
+                "Hide the call to action"
+              ],
+              "correct_answer": "Guide attention in a meaningful order",
+              "explanation": "Hierarchy helps viewers understand what matters first."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Colour, Contrast and Accessible Design",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "Colour can communicate mood and help distinguish elements, but it should not be the only way information is conveyed. Text needs sufficient contrast with its background. Accessible design also considers font size, readable spacing, meaningful alt text, captions and predictable structure. A brand palette should be tested in common real-world contexts, including low-quality phone displays and grayscale.",
+          "step_by_step_guide": [
+            "Choose a primary, secondary and neutral palette.",
+            "Check text and background contrast using a contrast checker.",
+            "Test the design in grayscale to see whether meaning survives without colour.",
+            "Add alt text or a descriptive caption for meaningful images.",
+            "Review the design at a small screen size."
+          ],
+          "key_terms": [
+            {
+              "term": "Colour palette",
+              "meaning": "A selected group of colours used consistently."
+            },
+            {
+              "term": "Contrast ratio",
+              "meaning": "A measurement comparing the luminance of foreground and background colours."
+            },
+            {
+              "term": "Alt text",
+              "meaning": "A text alternative describing meaningful image content."
+            },
+            {
+              "term": "Accessibility",
+              "meaning": "Designing so people with different abilities can use the content."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Accessible palette and contrast audit",
+            "instructions": "Submit a five-colour palette, contrast results for key text combinations, grayscale check and accessibility notes. Revise any failing text combinations.",
+            "expected_outcome": "A palette with tested readable combinations and documented revisions."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should colour not be the only way to communicate meaning?",
+              "options": [
+                "Some users cannot distinguish the colour difference and other contexts remove colour",
+                "Colour is always distracting",
+                "Screens cannot display colour",
+                "Brand guidelines forbid labels"
+              ],
+              "correct_answer": "Some users cannot distinguish the colour difference and other contexts remove colour",
+              "explanation": "Use labels, shape or text alongside colour."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which combination most directly creates visual hierarchy?",
+            "options": [
+              "Size, contrast, placement and spacing",
+              "Random font changes",
+              "More gradients",
+              "A longer logo"
+            ],
+            "correct_answer": "Size, contrast, placement and spacing",
+            "explanation": "These properties help control attention."
+          },
+          {
+            "question": "What should you do if text contrast is too low?",
+            "options": [
+              "Change text or background colours and retest",
+              "Make the text smaller",
+              "Remove the text label",
+              "Add more decoration"
+            ],
+            "correct_answer": "Change text or background colours and retest",
+            "explanation": "Readability requires adequate contrast."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "AI-Assisted Brand Research and Creative Direction",
+      "module_goal": "Use AI for research and ideation while checking claims, avoiding imitation and retaining human creative judgement.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Research Competitors and Build a Moodboard",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "AI can help organise public competitor information and suggest visual directions, but it can also invent facts or flatten a brand into generic trends. Use public evidence, record source links and distinguish observation from interpretation. A moodboard should communicate a direction through references, materials, colour, typography and imagery, not copy another organisation's identity.",
+          "step_by_step_guide": [
+            "Choose three relevant competitors or reference brands.",
+            "Collect public screenshots or links and record what each is known for.",
+            "Use AI to organise patterns, then verify every factual claim.",
+            "Create a moodboard with at least eight references and short annotations.",
+            "Write what you will deliberately avoid copying."
+          ],
+          "key_terms": [
+            {
+              "term": "Competitor audit",
+              "meaning": "A structured review of relevant alternatives in a market."
+            },
+            {
+              "term": "Moodboard",
+              "meaning": "A collection of visual references that communicates a creative direction."
+            },
+            {
+              "term": "Visual territory",
+              "meaning": "A coherent direction for a brand's visual expression."
+            },
+            {
+              "term": "Source traceability",
+              "meaning": "The ability to identify where a research claim came from."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Competitor audit and moodboard",
+            "instructions": "Submit a three-brand competitor audit, source links, an annotated moodboard and a paragraph describing your original direction. Do not use another brand's logo as your own.",
+            "expected_outcome": "A source-backed creative direction that is distinct rather than a copy."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the correct role of AI in competitor research?",
+              "options": [
+                "Help organise leads and patterns while the learner verifies claims",
+                "Invent market facts",
+                "Replace source checking",
+                "Copy a competitor's identity"
+              ],
+              "correct_answer": "Help organise leads and patterns while the learner verifies claims",
+              "explanation": "AI can assist research but cannot replace verification."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Create an Original Concept With AI",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "Generative tools can produce reference images, concept variations and draft copy. They are useful for exploration, not for deciding whether a design is appropriate or legally safe. Avoid prompts that request a near-copy of a living artist's distinctive work or a competitor's protected identity. Use your own brief, references you have rights to use and deliberate iteration.",
+          "step_by_step_guide": [
+            "Write a creative brief with audience, purpose, format and constraints.",
+            "Generate or sketch three distinct concept directions using an approved tool or manual method.",
+            "Evaluate each against the brief rather than personal excitement.",
+            "Select one direction and revise it with specific changes.",
+            "Record tool, prompt, source assets and edits."
+          ],
+          "key_terms": [
+            {
+              "term": "Creative brief",
+              "meaning": "A document describing the purpose, audience, deliverables and constraints of creative work."
+            },
+            {
+              "term": "Iteration",
+              "meaning": "A deliberate cycle of producing, reviewing and improving a result."
+            },
+            {
+              "term": "Reference asset",
+              "meaning": "An image, text or other material used to guide a design."
+            },
+            {
+              "term": "Derivative risk",
+              "meaning": "The risk that a new work copies protected or distinctive elements of another work."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Three-concept exploration",
+            "instructions": "Produce three concept directions from one brief. Submit the brief, prompts or sketches, outputs, selection matrix and the revisions that made the final concept more original and useful.",
+            "expected_outcome": "Three distinguishable concepts and a documented, reasoned selection."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the best way to select an AI-generated concept?",
+              "options": [
+                "Evaluate it against the creative brief, audience and rights constraints",
+                "Choose the first image",
+                "Choose the most realistic output",
+                "Use the competitor's logo"
+              ],
+              "correct_answer": "Evaluate it against the creative brief, audience and rights constraints",
+              "explanation": "The brief and rights checks matter more than novelty alone."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Why should AI-generated competitor research be checked?",
+            "options": [
+              "AI can invent or misrepresent facts",
+              "AI outputs are always primary sources",
+              "Competitor information never changes",
+              "Source links are unnecessary"
+            ],
+            "correct_answer": "AI can invent or misrepresent facts",
+            "explanation": "Claims must be checked against the underlying evidence."
+          },
+          {
+            "question": "What makes a moodboard useful?",
+            "options": [
+              "It communicates an annotated, coherent visual direction",
+              "It copies one competitor exactly",
+              "It contains only random images",
+              "It replaces the brand strategy"
+            ],
+            "correct_answer": "It communicates an annotated, coherent visual direction",
+            "explanation": "A moodboard should express a direction with reasons."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "The Cost-Effective ArtCraft and Design Toolchain",
+      "module_goal": "Use free and open-source tools where appropriate while understanding commercial equivalents and compatibility trade-offs.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Explore ArtCraft: Photo, Vector, Layout and Office Work",
+          "estimated_minutes": 45,
+          "youtube_url": "https://getartcraft.com/",
+          "simple_explanation": "ArtCraft's Crafting Apps include specialised tools for image editing, vector illustration, documents, spreadsheets, presentations and page layout. Examples include PhotoCraft, VectorCraft, WordCraft, GridCraft, DeckCraft and DesignCraft. These tools can reduce software licence costs, but individual apps may be early-stage and feature coverage can change. Keep original files, test exports and use commercial or established alternatives when reliability or compatibility matters.",
+          "step_by_step_guide": [
+            "Review the ArtCraft app list and identify which app matches each task.",
+            "Choose a small non-critical practice file and make a copy.",
+            "Open the copy in the relevant app and try one basic edit.",
+            "Export to a common format and reopen it in another application if possible.",
+            "Record missing features, layout differences and hardware requirements."
+          ],
+          "key_terms": [
+            {
+              "term": "Raster editor",
+              "meaning": "Software for editing pixel-based images."
+            },
+            {
+              "term": "Vector editor",
+              "meaning": "Software for creating graphics from scalable paths and shapes."
+            },
+            {
+              "term": "Interoperability",
+              "meaning": "How reliably files move between different applications."
+            },
+            {
+              "term": "Alpha or beta software",
+              "meaning": "Software still under active development that may have incomplete features or bugs."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "ArtCraft toolchain test",
+            "instructions": "Test two relevant ArtCraft apps on copies of sample files. Record operating system, file formats, features tried, export quality, issues and one established alternative for each task.",
+            "expected_outcome": "A practical toolchain report based on actual tests, not feature-list assumptions."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should a learner do before relying on an early-stage creative app for client work?",
+              "options": [
+                "Test it on copies, verify exports and keep a reliable fallback",
+                "Assume all formats are perfectly compatible",
+                "Delete the original files",
+                "Skip testing because it is open source"
+              ],
+              "correct_answer": "Test it on copies, verify exports and keep a reliable fallback",
+              "explanation": "Alpha and beta tools require cautious evaluation."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "WordCraft for Brand Documents and Collaboration",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "WordCraft is an open-source word processor in the ArtCraft family. Its project describes DOCX support, styles, tables, review tools and reference features. It can be used for brand guidelines, creative briefs, proposals, copy decks and feedback documents. Microsoft Word and Google Docs remain common workplace tools, so learners should practise exchanging DOCX files and checking formatting instead of assuming every feature transfers perfectly.",
+          "step_by_step_guide": [
+            "Create a brand guideline document with heading styles and a table of contents.",
+            "Add a colour and typography specification table.",
+            "Use comments or tracked changes to review a partner's copy.",
+            "Export a DOCX and PDF copy.",
+            "Open the DOCX in another common editor and check layout."
+          ],
+          "key_terms": [
+            {
+              "term": "Style",
+              "meaning": "A reusable set of formatting rules applied to document elements."
+            },
+            {
+              "term": "Track changes",
+              "meaning": "A review feature that records edits for acceptance or rejection."
+            },
+            {
+              "term": "DOCX",
+              "meaning": "A widely used word-processing document format."
+            },
+            {
+              "term": "Brand guideline",
+              "meaning": "A document describing how a brand should be represented and communicated."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Brand guideline document",
+            "instructions": "Create a 4-6 page brand guideline in WordCraft or a suitable alternative. Include brand promise, voice, logo usage rules, palette, typography, imagery rules and examples. Submit editable DOCX plus PDF export.",
+            "expected_outcome": "A consistent, reusable guideline document with tested file exports."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a learner test a WordCraft DOCX in another editor?",
+              "options": [
+                "Shared file formats do not guarantee identical rendering of every feature",
+                "DOCX files cannot be opened elsewhere",
+                "WordCraft cannot export documents",
+                "Only paid software can read DOCX"
+              ],
+              "correct_answer": "Shared file formats do not guarantee identical rendering of every feature",
+              "explanation": "Compatibility should be checked across applications."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which ArtCraft app is designed for word processing?",
+            "options": [
+              "WordCraft",
+              "PhotoCraft",
+              "SoundCraft",
+              "CADCraft"
+            ],
+            "correct_answer": "WordCraft",
+            "explanation": "WordCraft is the document editor in the Crafting Apps family."
+          },
+          {
+            "question": "What is interoperability?",
+            "options": [
+              "How reliably files move between applications",
+              "How quickly a logo loads",
+              "A type of colour palette",
+              "A social media metric"
+            ],
+            "correct_answer": "How reliably files move between applications",
+            "explanation": "Interoperability matters when collaborators use different tools."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Build a Consistent Brand Identity System",
+      "module_goal": "Produce a coherent identity system and reusable assets that work across print, social, web and document formats.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Logo Systems, Variations and File Formats",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "A logo system may include a primary mark, a compact mark, a wordmark and approved monochrome versions. A logo should remain legible at small sizes and on different backgrounds. Vector formats such as SVG are useful for scalable artwork, while PNG is useful for transparent raster exports. Do not stretch, recolour or add effects outside the documented rules.",
+          "step_by_step_guide": [
+            "Sketch or build a primary logo concept from the approved brief.",
+            "Create a compact variation and a monochrome version.",
+            "Test each at small and large sizes.",
+            "Export SVG and PNG where supported.",
+            "Write clear rules for spacing, minimum size and incorrect use."
+          ],
+          "key_terms": [
+            {
+              "term": "Wordmark",
+              "meaning": "A logo built primarily from the brand name in distinctive type."
+            },
+            {
+              "term": "Vector graphic",
+              "meaning": "Artwork defined by scalable paths and shapes."
+            },
+            {
+              "term": "SVG",
+              "meaning": "A vector graphics file format."
+            },
+            {
+              "term": "Clear space",
+              "meaning": "The minimum empty area around a logo."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Logo system package",
+            "instructions": "Submit primary, compact and monochrome logo variants, SVG and PNG exports, minimum-size tests, clear-space rules and examples of incorrect use.",
+            "expected_outcome": "A coherent logo family with usable exports and documented rules."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why is an SVG useful for a logo?",
+              "options": [
+                "It can scale without becoming pixelated in normal vector workflows",
+                "It is always smaller than every file",
+                "It contains no design information",
+                "It can only be used in video"
+              ],
+              "correct_answer": "It can scale without becoming pixelated in normal vector workflows",
+              "explanation": "SVG stores vector shapes rather than only fixed pixels."
+            }
+          ]
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Templates, Social Assets and Brand Consistency",
+          "estimated_minutes": 40,
+          "youtube_url": "",
+          "simple_explanation": "A brand system becomes useful when it can be applied repeatedly. Templates should define safe areas, text hierarchy, image treatment and required information. Build for the actual platform dimensions, but do not rely on a single layout for every context. Check that a design remains recognisable without making every asset identical or monotonous.",
+          "step_by_step_guide": [
+            "Choose three channels or formats used by the target audience.",
+            "Create a reusable template for each format.",
+            "Apply the same type, colour, spacing and image rules.",
+            "Test one long headline and one short headline.",
+            "Check readability and export settings on a phone."
+          ],
+          "key_terms": [
+            {
+              "term": "Template",
+              "meaning": "A reusable starting layout with defined styles and structure."
+            },
+            {
+              "term": "Safe area",
+              "meaning": "A region where essential text or graphics will not be cropped."
+            },
+            {
+              "term": "Brand consistency",
+              "meaning": "Using identity rules coherently across touchpoints."
+            },
+            {
+              "term": "Responsive design",
+              "meaning": "Adapting a design to different screen sizes and contexts."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Three-channel asset kit",
+            "instructions": "Create three related assets for different placements, such as a square social post, a story and a web banner. Submit editable sources, exports and a checklist showing how each follows the brand system.",
+            "expected_outcome": "Three usable, consistent assets that are adapted rather than blindly resized."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why should a square post not simply be stretched into a story format?",
+              "options": [
+                "Different formats have different safe areas, hierarchy and viewing contexts",
+                "The colours will change automatically",
+                "Stories cannot contain text",
+                "Square posts are always higher quality"
+              ],
+              "correct_answer": "Different formats have different safe areas, hierarchy and viewing contexts",
+              "explanation": "Each placement needs deliberate adaptation."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What belongs in a usable logo system?",
+            "options": [
+              "Primary, compact and monochrome variations with usage rules",
+              "Only a large PNG",
+              "A competitor's logo",
+              "An unlabelled folder of sketches"
+            ],
+            "correct_answer": "Primary, compact and monochrome variations with usage rules",
+            "explanation": "A system includes variants and guidance."
+          },
+          {
+            "question": "What should a template make reusable?",
+            "options": [
+              "Layout, styles and required information",
+              "The exact same text in every post",
+              "Only the background image",
+              "The platform password"
+            ],
+            "correct_answer": "Layout, styles and required information",
+            "explanation": "Templates create consistency while allowing content to change."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 6,
+      "module_title": "Capstone: Complete Brand Identity and Handover",
+      "module_goal": "Deliver a practical brand identity package with evidence, revisions, accessibility checks and professional handover.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Prepare the Identity Project",
+          "estimated_minutes": 35,
+          "youtube_url": "",
+          "simple_explanation": "The project brings together strategy, visual design, document systems and asset production. Choose a real or fictional small organisation with a clear audience and low-risk brief. Your work must be original, traceable and practical. You may use ArtCraft apps, Canva, Adobe tools or other suitable software, but the submitted work must include editable source files and common export formats.",
+          "step_by_step_guide": [
+            "Confirm the audience, problem and brand promise.",
+            "Review your positioning and voice sheet.",
+            "Define the asset list and delivery formats.",
+            "Choose a cost-effective toolchain and one fallback.",
+            "Create a production checklist and file naming system."
+          ],
+          "key_terms": [
+            {
+              "term": "Handover",
+              "meaning": "The organised delivery of files, documentation and usage guidance."
+            },
+            {
+              "term": "Source file",
+              "meaning": "An editable project file used to create the final output."
+            },
+            {
+              "term": "Asset inventory",
+              "meaning": "A list of all deliverables and their formats."
+            },
+            {
+              "term": "Design QA",
+              "meaning": "A structured check for visual, technical and accessibility issues."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Project production plan",
+            "instructions": "Submit a project plan with audience, brand strategy, required assets, selected tools, fallback tools, file formats, risks and a delivery schedule.",
+            "expected_outcome": "A realistic production plan that can be followed and reviewed."
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why include editable source files in a client handover?",
+              "options": [
+                "They allow future revisions without rebuilding everything from exports",
+                "They make the PDF smaller",
+                "They replace all documentation",
+                "They prevent feedback"
+              ],
+              "correct_answer": "They allow future revisions without rebuilding everything from exports",
+              "explanation": "A professional handover includes editable working files where agreed."
+            }
+          ]
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Produce, Review and Handover the Brand",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Complete the identity system and test it in realistic situations. Ask another person to review whether the message is clear and the assets are readable. Correct issues before delivery. A professional brand package includes not only attractive visuals but also clear rules, accessible choices, usable files and an organised handover.",
+          "step_by_step_guide": [
+            "Produce the identity package from your approved plan.",
+            "Review logo legibility, colour contrast, type hierarchy and asset consistency.",
+            "Ask a peer or test user to interpret the brand and identify unclear elements.",
+            "Revise at least two issues and document why.",
+            "Prepare the final folder and a short handover presentation."
+          ],
+          "key_terms": [
+            {
+              "term": "Peer review",
+              "meaning": "Feedback from another learner or practitioner."
+            },
+            {
+              "term": "Revision log",
+              "meaning": "A record of changes and why they were made."
+            },
+            {
+              "term": "Delivery specification",
+              "meaning": "The required file formats, dimensions and naming conventions."
+            },
+            {
+              "term": "Brand governance",
+              "meaning": "The rules and responsibilities that keep brand use consistent."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Final brand identity capstone",
+            "instructions": "Submit: (1) strategy and voice guide, (2) primary/compact/monochrome logo files, (3) tested palette and typography system, (4) three channel-specific assets, (5) 4-6 page brand guideline DOCX and PDF, (6) editable source files and exports, (7) accessibility and compatibility checklist, (8) revision log, and (9) 5-minute recorded or live handover explanation.",
+            "expected_outcome": "A complete, original and reusable brand identity package with documented decisions and verified exports."
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is required before a brand package is considered ready for handover?",
+              "options": [
+                "Review, revision, tested exports and organised documentation",
+                "Only a logo image",
+                "A list of AI prompts",
+                "A paid software receipt"
+              ],
+              "correct_answer": "Review, revision, tested exports and organised documentation",
+              "explanation": "A professional handover includes QA and usable files."
+            }
+          ]
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What is a revision log for?",
+            "options": [
+              "Recording changes and why they were made",
+              "Listing software advertisements",
+              "Replacing source files",
+              "Hiding design mistakes"
+            ],
+            "correct_answer": "Recording changes and why they were made",
+            "explanation": "A revision log supports traceability and reflection."
+          },
+          {
+            "question": "Which is a complete brand handover?",
+            "options": [
+              "Guidelines, editable sources, exports and usage rules",
+              "Only a social media screenshot",
+              "Only a logo in a chat",
+              "A list of subscriptions"
+            ],
+            "correct_answer": "Guidelines, editable sources, exports and usage rules",
+            "explanation": "The recipient needs both assets and instructions."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 85,
+    "questions": [
+      {
+        "question": "What is a brand?",
+        "options": [
+          "The expectations and associations people form through repeated experiences",
+          "Only a logo",
+          "Only a registered company name",
+          "A colour palette"
+        ],
+        "correct_answer": "The expectations and associations people form through repeated experiences",
+        "explanation": "Brand meaning includes the whole experience."
+      },
+      {
+        "question": "What should precede visual identity design?",
+        "options": [
+          "Audience and positioning strategy",
+          "A random font selection",
+          "An AI image generation session",
+          "A competitor logo download"
+        ],
+        "correct_answer": "Audience and positioning strategy",
+        "explanation": "Visual decisions should follow the strategy."
+      },
+      {
+        "question": "What is a value proposition?",
+        "options": [
+          "A clear statement of the benefit an offer provides",
+          "A file format",
+          "A colour contrast ratio",
+          "A social media handle"
+        ],
+        "correct_answer": "A clear statement of the benefit an offer provides",
+        "explanation": "The value proposition explains why the offer matters."
+      },
+      {
+        "question": "Which practice improves visual hierarchy?",
+        "options": [
+          "Use deliberate size, contrast, placement and spacing",
+          "Make every element equally prominent",
+          "Use as many fonts as possible",
+          "Hide the main message"
+        ],
+        "correct_answer": "Use deliberate size, contrast, placement and spacing",
+        "explanation": "Hierarchy guides attention."
+      },
+      {
+        "question": "Why should colour not be the only signal?",
+        "options": [
+          "Some users cannot distinguish colour differences and contexts may remove colour",
+          "Colour is not supported on screens",
+          "It is illegal to use colour",
+          "Colour always reduces contrast"
+        ],
+        "correct_answer": "Some users cannot distinguish colour differences and contexts may remove colour",
+        "explanation": "Use labels or shape as additional cues."
+      },
+      {
+        "question": "What is a moodboard for?",
+        "options": [
+          "Communicating an annotated visual direction",
+          "Replacing a logo system",
+          "Copying a competitor",
+          "Measuring ad conversion"
+        ],
+        "correct_answer": "Communicating an annotated visual direction",
+        "explanation": "A moodboard expresses a coherent creative direction."
+      },
+      {
+        "question": "What should be done with AI-generated research claims?",
+        "options": [
+          "Verify them against underlying sources",
+          "Assume they are correct",
+          "Remove all links",
+          "Publish without review"
+        ],
+        "correct_answer": "Verify them against underlying sources",
+        "explanation": "AI may invent or misrepresent facts."
+      },
+      {
+        "question": "Which ArtCraft app is intended for word processing?",
+        "options": [
+          "WordCraft",
+          "PhotoCraft",
+          "SoundCraft",
+          "CADCraft"
+        ],
+        "correct_answer": "WordCraft",
+        "explanation": "WordCraft is the document editor."
+      },
+      {
+        "question": "What should be tested before using an early-stage design tool for client delivery?",
+        "options": [
+          "File exports, compatibility, reliability and hardware needs",
+          "Only its logo",
+          "Only its number of features",
+          "Nothing if it is free"
+        ],
+        "correct_answer": "File exports, compatibility, reliability and hardware needs",
+        "explanation": "Early-stage tools may have incomplete features."
+      },
+      {
+        "question": "Why keep editable source files?",
+        "options": [
+          "They support future revisions and handover",
+          "They guarantee more social likes",
+          "They remove the need for a PDF",
+          "They prevent collaboration"
+        ],
+        "correct_answer": "They support future revisions and handover",
+        "explanation": "Editable files preserve the ability to update the work."
+      },
+      {
+        "question": "What is a vector graphic?",
+        "options": [
+          "Artwork defined by scalable paths and shapes",
+          "A fixed-size photograph only",
+          "A spreadsheet",
+          "A video timeline"
+        ],
+        "correct_answer": "Artwork defined by scalable paths and shapes",
+        "explanation": "Vector artwork scales without pixelation in normal use."
+      },
+      {
+        "question": "What should a logo clear-space rule define?",
+        "options": [
+          "Minimum empty area around the logo",
+          "The number of social posts",
+          "The cost of a font",
+          "The audience age"
+        ],
+        "correct_answer": "Minimum empty area around the logo",
+        "explanation": "Clear space protects legibility."
+      },
+      {
+        "question": "Why adapt a square social post for a story format?",
+        "options": [
+          "The formats have different safe areas and reading contexts",
+          "Stories cannot contain text",
+          "The colours change automatically",
+          "Square posts are always sharper"
+        ],
+        "correct_answer": "The formats have different safe areas and reading contexts",
+        "explanation": "Each placement needs deliberate adaptation."
+      },
+      {
+        "question": "What is interoperability?",
+        "options": [
+          "How reliably files move between applications",
+          "How fast a computer starts",
+          "How a brand chooses its audience",
+          "How many images a prompt generates"
+        ],
+        "correct_answer": "How reliably files move between applications",
+        "explanation": "Compatibility must be tested across tools."
+      },
+      {
+        "question": "What is an appropriate use of AI in brand concepting?",
+        "options": [
+          "Generate variations for human review against the brief and rights constraints",
+          "Copy a competitor's protected identity",
+          "Replace all user research",
+          "Skip originality checks"
+        ],
+        "correct_answer": "Generate variations for human review against the brief and rights constraints",
+        "explanation": "AI supports exploration; judgement remains with the designer."
+      },
+      {
+        "question": "Which file type is commonly useful for scalable vector logos?",
+        "options": [
+          "SVG",
+          "MP3",
+          "CSV",
+          "ZIP only"
+        ],
+        "correct_answer": "SVG",
+        "explanation": "SVG stores vector graphics."
+      },
+      {
+        "question": "What should a brand guideline contain?",
+        "options": [
+          "Voice, logo rules, palette, typography, imagery and examples",
+          "Only a slogan",
+          "Only the founder's biography",
+          "Only AI prompts"
+        ],
+        "correct_answer": "Voice, logo rules, palette, typography, imagery and examples",
+        "explanation": "Guidelines make the identity usable by others."
+      },
+      {
+        "question": "What is a revision log?",
+        "options": [
+          "A record of changes and reasons",
+          "A list of font names only",
+          "A backup password",
+          "A social media calendar"
+        ],
+        "correct_answer": "A record of changes and reasons",
+        "explanation": "It documents how the work improved."
+      },
+      {
+        "question": "Which is the strongest accessibility check?",
+        "options": [
+          "Check contrast, small-screen readability and meaningful image alternatives",
+          "Use pale text on pale backgrounds",
+          "Remove all captions",
+          "Use colour alone to label status"
+        ],
+        "correct_answer": "Check contrast, small-screen readability and meaningful image alternatives",
+        "explanation": "Accessibility needs multiple checks."
+      },
+      {
+        "question": "What is a professional brand handover?",
+        "options": [
+          "Guidelines, editable source files, exports and usage rules",
+          "A single compressed screenshot",
+          "Only a logo in a chat message",
+          "A list of paid subscriptions"
+        ],
+        "correct_answer": "Guidelines, editable source files, exports and usage rules",
+        "explanation": "The recipient needs usable assets and instructions."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Submit the core strategy, design, accessibility, toolchain and asset exercises.",
+    "final_project": "Required: complete the brand identity and handover capstone.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision after feedback. Critical accessibility, rights or file-integrity issues must be corrected before passing.",
+    "credential": "Certificate requires all lessons, 80% on each module quiz, 85% on the final assessment and 80% on the capstone rubric."
+  },
+  "certificate": {
+    "eligible": true,
+    "type": "Certificate of completion",
+    "requirements": "Complete all lessons; pass each module quiz at 80%; score at least 85% on the final assessment; submit practical evidence; and earn at least 80% on the weighted brand identity capstone rubric.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Brand strategy and audience",
+        "weight": 15,
+        "description": "Clear audience, problem, positioning, promise and voice."
+      },
+      {
+        "criterion": "Visual system",
+        "weight": 20,
+        "description": "Coherent logo family, typography, palette and hierarchy."
+      },
+      {
+        "criterion": "Accessibility and usability",
+        "weight": 10,
+        "description": "Contrast, small-size legibility, responsive adaptation and image alternatives."
+      },
+      {
+        "criterion": "Creative originality and AI judgement",
+        "weight": 10,
+        "description": "AI use is documented; concepts are original and do not imitate protected identities."
+      },
+      {
+        "criterion": "Asset quality and consistency",
+        "weight": 15,
+        "description": "Three channel-specific assets follow the identity system."
+      },
+      {
+        "criterion": "Toolchain and compatibility",
+        "weight": 10,
+        "description": "Appropriate open-source/commercial comparison, editable sources and verified exports."
+      },
+      {
+        "criterion": "Guidelines and handover",
+        "weight": 10,
+        "description": "Complete, usable brand guide and organised file structure."
+      },
+      {
+        "criterion": "Revision and explanation",
+        "weight": 10,
+        "description": "At least two meaningful revisions and clear explanation of decisions."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "ArtCraft Crafting Apps",
+      "url": "https://getartcraft.com/",
+      "language": "English",
+      "use": "Free open-source creative and office suite. Check current app maturity and supported platforms."
+    },
+    {
+      "title": "WordCraft",
+      "url": "https://getartcraft.com/apps/wordcraft",
+      "language": "English",
+      "use": "Open-source word processor for brand guidelines and editable DOCX handovers."
+    },
+    {
+      "title": "PhotoCraft",
+      "url": "https://getartcraft.com/",
+      "language": "English",
+      "use": "Explore the ArtCraft image editing tool; verify current availability and export support."
+    },
+    {
+      "title": "VectorCraft",
+      "url": "https://getartcraft.com/",
+      "language": "English",
+      "use": "Explore vector illustration workflows; use SVG as a portable vector deliverable."
+    },
+    {
+      "title": "Canva",
+      "url": "https://www.canva.com/",
+      "language": "English",
+      "use": "Common free-tier and commercial design workflow for comparison."
+    },
+    {
+      "title": "Adobe Illustrator",
+      "url": "https://www.adobe.com/products/illustrator.html",
+      "language": "English",
+      "use": "Common commercial vector design workflow."
+    },
+    {
+      "title": "Inkscape",
+      "url": "https://inkscape.org/",
+      "language": "Multiple",
+      "use": "Established free and open-source vector editor alternative."
+    },
+    {
+      "title": "GIMP",
+      "url": "https://www.gimp.org/",
+      "language": "Multiple",
+      "use": "Established free and open-source raster image editor alternative."
+    },
+    {
+      "title": "Tech in Yoruba",
+      "url": "https://techinyoruba.com/",
+      "language": "Yoruba",
+      "subtitles": "English subtitles on many lessons",
+      "use": "Optional language-support library for AI and digital technology concepts."
+    }
+  ]
+}
