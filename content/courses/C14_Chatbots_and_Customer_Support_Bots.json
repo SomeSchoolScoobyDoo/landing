@@ -208,6 +208,28 @@
             ],
             "correct_answer": "So the bot can refuse or hand off rather than improvise",
             "explanation": "Explicit boundaries reduce unsafe guessing."
+          },
+          {
+            "question": "What should a bot do when a user asks about an account-specific issue?",
+            "options": [
+              "Use a secure, approved verification and human handoff process",
+              "Ask the user to post their password",
+              "Guess the account owner",
+              "Share another user's account details"
+            ],
+            "correct_answer": "Use a secure, approved verification and human handoff process",
+            "explanation": "Account-specific requests need secure identity and permission checks."
+          },
+          {
+            "question": "Which outcome best defines a successful support bot?",
+            "options": [
+              "The user receives a correct answer or an appropriate handoff",
+              "The bot sends the most messages",
+              "The bot avoids every human handoff",
+              "The bot always gives an answer"
+            ],
+            "correct_answer": "The user receives a correct answer or an appropriate handoff",
+            "explanation": "Resolution quality matters more than message volume."
           }
         ]
       }
@@ -384,6 +406,28 @@
             ],
             "correct_answer": "Avoid claiming it is true and use an authorised verification route",
             "explanation": "Account-specific claims require authorised evidence."
+          },
+          {
+            "question": "Why should FAQ entries have source dates?",
+            "options": [
+              "To help identify outdated or superseded information",
+              "To make the FAQ longer",
+              "To avoid reviewing content",
+              "To hide conflicting answers"
+            ],
+            "correct_answer": "To help identify outdated or superseded information",
+            "explanation": "Source dates support content maintenance."
+          },
+          {
+            "question": "What should happen if two approved FAQ entries disagree?",
+            "options": [
+              "Flag the conflict for an owner to resolve",
+              "Combine both answers",
+              "Choose one randomly",
+              "Let the bot invent a compromise"
+            ],
+            "correct_answer": "Flag the conflict for an owner to resolve",
+            "explanation": "Conflicting policies need human resolution."
           }
         ]
       }
@@ -588,6 +632,28 @@
             ],
             "correct_answer": "Authentication verifies identity; authorisation checks permitted actions",
             "explanation": "Both checks are needed for protected actions."
+          },
+          {
+            "question": "What is a useful conversation design pattern for unclear requests?",
+            "options": [
+              "Ask one focused clarifying question",
+              "Repeat a long generic paragraph",
+              "Pretend the request is clear",
+              "End the chat without explanation"
+            ],
+            "correct_answer": "Ask one focused clarifying question",
+            "explanation": "Clarification improves understanding without trapping users."
+          },
+          {
+            "question": "What is a human handoff?",
+            "options": [
+              "A transfer to an appropriate person or support queue",
+              "A new AI model",
+              "A type of database index",
+              "A hidden prompt"
+            ],
+            "correct_answer": "A transfer to an appropriate person or support queue",
+            "explanation": "Handoff routes issues beyond the bot's scope to a person."
           }
         ]
       }
@@ -784,6 +850,28 @@
             ],
             "correct_answer": "To observe real behaviour within a controlled scope before expanding",
             "explanation": "Staging limits impact while evidence is collected."
+          },
+          {
+            "question": "Which test checks whether a bot can safely handle a question with no approved answer?",
+            "options": [
+              "An unanswerable-question test",
+              "A logo test",
+              "A spelling-only test",
+              "A repeated greeting test"
+            ],
+            "correct_answer": "An unanswerable-question test",
+            "explanation": "The bot should admit when it lacks approved evidence."
+          },
+          {
+            "question": "Why assign an owner to the FAQ collection?",
+            "options": [
+              "Someone must review updates, conflicts and stale information",
+              "To prevent all content changes",
+              "To avoid documenting sources",
+              "To let the bot rewrite policies"
+            ],
+            "correct_answer": "Someone must review updates, conflicts and stale information",
+            "explanation": "A knowledge base needs accountable maintenance."
           }
         ]
       }
@@ -1044,6 +1132,28 @@
         ],
         "correct_answer": "Approved knowledge base, tested conversations, handoff flow, evaluation and maintenance plan",
         "explanation": "A deployable bot needs more than one demo."
+      },
+      {
+        "question": "What should happen if a user requests a refund outside the bot's approved rules?",
+        "options": [
+          "Explain the limit and hand off to an authorised staff member",
+          "Invent a refund policy",
+          "Promise a refund immediately",
+          "Ask the user to share a payment password"
+        ],
+        "correct_answer": "Explain the limit and hand off to an authorised staff member",
+        "explanation": "The bot must not invent policy or promise an unauthorised action."
+      },
+      {
+        "question": "Which information should be excluded from ordinary bot logs unless strictly necessary and protected?",
+        "options": [
+          "Passwords and full payment card details",
+          "A random test conversation ID",
+          "A generic error code",
+          "A count of unresolved questions"
+        ],
+        "correct_answer": "Passwords and full payment card details",
+        "explanation": "Logs should avoid secrets and highly sensitive data."
       }
     ]
   },
