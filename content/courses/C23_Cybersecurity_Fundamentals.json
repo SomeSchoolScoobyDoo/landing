@@ -1,0 +1,483 @@
+{
+  "course_id": "C23",
+  "title": "Cybersecurity Fundamentals",
+  "category": "Category 6: Cybersecurity and Secure Development",
+  "level": "Beginner",
+  "audience": "",
+  "estimated_duration": "8 hours",
+  "description": "A practical introduction to protecting accounts, devices and information. Learners identify common threats, apply everyday defensive controls and practise how to report and respond to a suspected incident. All exercises use fictional scenarios and defensive actions.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Security Foundations",
+      "module_goal": "Explain what needs protection and how common risks are described.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "The CIA Triad and Everyday Assets",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "Confidentiality, integrity and availability describe three important security outcomes. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, identify the information or service at risk and state whether confidentiality, integrity or availability is affected.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for the cia triad and everyday assets.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Identify the information or service at risk and state whether confidentiality, integrity or availability is affected.",
+            "Complete the exercise: List five fictional personal or business assets and describe the harm caused by loss, exposure or alteration.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Asset",
+              "meaning": "Something valuable that needs protection."
+            },
+            {
+              "term": "Threat",
+              "meaning": "A possible cause of harm."
+            },
+            {
+              "term": "Risk",
+              "meaning": "The likelihood and impact of a threat exploiting a weakness."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Map everyday assets",
+            "deliverables": [
+              "An asset map with CIA impact notes.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "List five fictional personal or business assets and describe the harm caused by loss, exposure or alteration. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An asset map with CIA impact notes.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Threats, Vulnerabilities and Risk",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "A threat is not the same as a vulnerability, and neither automatically means a loss has occurred. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, describe a risk using the asset, threat, weakness, likelihood and impact.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for threats, vulnerabilities and risk.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Describe a risk using the asset, threat, weakness, likelihood and impact.",
+            "Complete the exercise: Create three fictional risk entries and rank them by likely impact and urgency.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Asset",
+              "meaning": "Something valuable that needs protection."
+            },
+            {
+              "term": "Threat",
+              "meaning": "A possible cause of harm."
+            },
+            {
+              "term": "Risk",
+              "meaning": "The likelihood and impact of a threat exploiting a weakness."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a simple risk register",
+            "deliverables": [
+              "A small risk register with clear descriptions.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Create three fictional risk entries and rank them by likely impact and urgency. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A small risk register with clear descriptions.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Everyday Defensive Practices",
+      "module_goal": "Apply practical controls that reduce common account and device risks.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Passwords, MFA and Account Recovery",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "Strong authentication reduces the chance that one exposed password leads to account loss. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, use unique passwords, a password manager, mfa and secure recovery options.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for passwords, mfa and account recovery.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Use unique passwords, a password manager, MFA and secure recovery options.",
+            "Complete the exercise: Review a fictional account setup and identify missing MFA, weak recovery and reused-password risks.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "MFA",
+              "meaning": "Multi-factor authentication adds another proof of identity."
+            },
+            {
+              "term": "Phishing",
+              "meaning": "A deceptive message designed to trick someone into unsafe action."
+            },
+            {
+              "term": "Patch",
+              "meaning": "A software update that fixes defects or security weaknesses."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an account safety checklist",
+            "deliverables": [
+              "An account protection checklist.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Review a fictional account setup and identify missing MFA, weak recovery and reused-password risks. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "An account protection checklist.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Safer Devices, Updates and Backups",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "Device updates and recoverable backups reduce the impact of common failures and attacks. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, enable automatic updates, use supported software and verify that important backups can be restored.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for safer devices, updates and backups.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Enable automatic updates, use supported software and verify that important backups can be restored.",
+            "Complete the exercise: Write a monthly maintenance and backup plan for a fictional student or small office device.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "MFA",
+              "meaning": "Multi-factor authentication adds another proof of identity."
+            },
+            {
+              "term": "Phishing",
+              "meaning": "A deceptive message designed to trick someone into unsafe action."
+            },
+            {
+              "term": "Patch",
+              "meaning": "A software update that fixes defects or security weaknesses."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a device care plan",
+            "deliverables": [
+              "A device maintenance and backup plan.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Write a monthly maintenance and backup plan for a fictional student or small office device. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A device maintenance and backup plan.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Recognise and Report Incidents",
+      "module_goal": "Recognise suspicious activity and follow a safe reporting process.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Spot Suspicious Messages and Requests",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "Suspicious messages often create urgency, impersonate trusted people or ask for unusual actions. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, pause, verify the sender through a trusted channel and report suspicious messages without opening unknown attachments.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for spot suspicious messages and requests.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Pause, verify the sender through a trusted channel and report suspicious messages without opening unknown attachments.",
+            "Complete the exercise: Classify fictional messages as expected, suspicious or uncertain and explain the evidence for each choice.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Incident",
+              "meaning": "An event that may affect the confidentiality, integrity or availability of a system."
+            },
+            {
+              "term": "Evidence",
+              "meaning": "Information that helps explain what happened."
+            },
+            {
+              "term": "Containment",
+              "meaning": "A controlled action that limits further harm."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review a message set",
+            "deliverables": [
+              "A message triage sheet with reasons.",
+              "A short evidence and limitations note."
+            ],
+            "instructions": "Classify fictional messages as expected, suspicious or uncertain and explain the evidence for each choice. Use fictional, public or non-sensitive information only. Record the decision, the evidence you used and any limitation.",
+            "expected_outcome": "A message triage sheet with reasons.",
+            "acceptance_criteria": [
+              "The deliverable is clear enough for another person to review.",
+              "The work follows the stated scope and does not expose private data.",
+              "The result is checked against a documented criterion."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Report, Preserve and Recover",
+          "estimated_minutes": 70,
+          "youtube_url": "",
+          "simple_explanation": "A safe response avoids destroying evidence and routes the issue to the right support team. This matters because cybersecurity fundamentals decisions affect real people, systems and outcomes. In practice, record what happened, preserve relevant evidence and follow the organisation's reporting process.. Keep the work within the stated scope and verify it before relying on it.",
+          "step_by_step_guide": [
+            "State the outcome and constraints for report, preserve and recover.",
+            "Identify the relevant inputs, permissions, assumptions and failure conditions.",
+            "Apply this practice: Record what happened, preserve relevant evidence and follow the organisation's reporting process.",
+            "Complete the exercise: Complete a short report for a fictional account compromise, including what is known and what remains uncertain.",
+            "Check the result against the stated criteria and record limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Incident",
+              "meaning": "An event that may affect the confidentiality, integrity or availability of a system."
+            },
+            {
+              "term": "Evidence",
+              "meaning": "Information that helps explain what happened."
+            },
+            {
+              "term": "Containment",
+              "meaning": "A controlled action that limits further harm."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Personal Digital Safety Audit",
+            "deliverables": [
+              "Threat list, risk ranking, account/device checklist, backup and recovery plan and a short incident response guide."
+            ],
+            "instructions": "Audit a fictional user's security posture and recommend practical defensive improvements. Use only your own devices or a supplied fictional scenario.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Threat list, risk ranking, account/device checklist, backup and recovery plan and a short incident response guide.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain what needs protection and how common risks are described.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must explain what needs protection and how common risks are described.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must apply practical controls that reduce common account and device risks.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must recognise suspicious activity and follow a safe reporting process.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain what needs protection and how common risks are described.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must apply practical controls that reduce common account and device risks.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must recognise suspicious activity and follow a safe reporting process.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Personal Digital Safety Audit. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
