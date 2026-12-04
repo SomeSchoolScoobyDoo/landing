@@ -479,7 +479,7 @@
           "lesson_number": "4.1",
           "lesson_title": "Installing Git and Setting Your Name",
           "estimated_minutes": 30,
-          "youtube_url": "https://www.youtube.com/watch?v=2j7fD92g-gE",
+          "youtube_url": "",
           "simple_explanation": "Git is a tool that saves versions of your work, like save points in a video game. If you break something, you can go back to an earlier save point. It also lets many people work on the same project without overwriting each other. You install Git once and tell it your name and email so every save point is labelled with who made it.",
           "step_by_step_guide": [
             "Step 1: Click the video link and watch how to install Git on Windows. Notice that the presenter mostly keeps the default choices.",
