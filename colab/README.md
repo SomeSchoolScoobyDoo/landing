@@ -74,3 +74,30 @@ colab/
 ```
 
 The list above is an initial candidate set, not a claim that those notebooks have already been authored. The course curriculum decides whether Colab is genuinely useful. Each notebook must have a local or non-Colab alternative when feasible.
+
+
+## Additional integration and security rules
+
+- A standard Colab notebook does **not** need a Colab API key.
+- The free CPU runtime is the default learning path. GPU use is optional and must not be required for course completion.
+- Use public or synthetic datasets. Do not upload personal, customer, financial, health or confidential data.
+- Explain each important code block and include expected outputs, checkpoints, learner exercises and self-checks.
+- Keep secrets out of notebooks. Never commit API keys, access tokens or private datasets.
+- Never execute learner notebook code on Kaizora servers.
+- If a future notebook submits structured evidence to Kaizora, that is a Kaizora backend integration using a scoped learner token. It is not a Colab API integration. The backend must validate submitted evidence independently; never expose a Supabase service-role key.
+- Provide a local Python or written alternative where possible.
+
+## Curriculum notebook candidates
+
+- C03: structured source/evidence audit helper (optional).
+- C08: CSV data validation and transformation lab.
+- C13: embeddings and retrieval evaluation lab.
+- C15: spreadsheet/CSV analysis with synthetic financial records.
+- C21: Python practice notebook as an alternative to local setup.
+- C22: pandas cleaning and visualisation lab.
+- C26: robotics maths or simulation data lab where useful.
+- C30: scikit-learn baseline and evaluation lab.
+- C31: small neural-network training experiment.
+- C32: local/open-model evaluation harness using lightweight examples.
+
+These are candidates, not mandatory notebook dependencies. Each course's JSON and curriculum must explain whether a notebook is required or optional.
