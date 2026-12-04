@@ -19,7 +19,7 @@ type Workspace = {
 export default async function WorkspaceIndexPage({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string }>;
+  searchParams: Promise<{ error?: string; type?: string }>;
 }) {
   const params = await searchParams;
   const supabase = await createClient();
@@ -79,7 +79,7 @@ export default async function WorkspaceIndexPage({
           <div><p className="eyebrow">START A WORKSPACE</p><h2>Set up an institute or organisation.</h2><p>New workspaces start on the Free plan. You can add classes or teams, then invite learners and staff once the organisation is verified.</p></div>
           <form action={createOrganizationAction} className="workspace-form workspace-create-form">
             <label>Workspace name<input name="name" required minLength={2} maxLength={160} placeholder="e.g. Bright Future Institute" /></label>
-            <label>Workspace type<select name="organizationType" defaultValue="school"><option value="school">Institute / school</option><option value="corporation">Company / organisation</option></select></label>
+            <label>Workspace type<select name="organizationType" defaultValue={params.type === "corporation" ? "corporation" : "school"}><option value="school">Institute / school</option><option value="corporation">Company / organisation</option></select></label>
             <button type="submit">Create workspace</button>
           </form>
           <Link className="workspace-pricing-link" href="/pricing">Compare Free, Basic, Premium and Custom plans →</Link>
