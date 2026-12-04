@@ -60,7 +60,7 @@
             "passing_score_percentage": 70,
             "questions": [
               {
-                "question": "A team is working on \"Verify Content and Preserve Learner Agency\". Which action best supports the intended outcome?",
+                "question": "A team is working on \"Write Measurable Learning Outcomes\". Which action best supports the intended outcome?",
                 "options": [
                   null,
                   null,
@@ -68,7 +68,7 @@
                   null
                 ],
                 "correct_answer": "",
-                "explanation": "The lesson teaches a controlled way to verify claims against trusted sources and design tasks that require learner reasoning and reflection.."
+                "explanation": "The lesson teaches a controlled way to write observable learning outcomes using clear action verbs and a realistic success condition.."
               },
               {
                 "question": "Which evidence best shows the work is ready?",
@@ -131,13 +131,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Build a Lesson Sequence and Activities\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to plan a lesson sequence that moves from prior knowledge to modelling, practice and a learning check.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Use learning outcomes to plan a coherent lesson with useful AI assistance.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -189,7 +246,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Create Multiple Explanations and Examples\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to generate varied examples and explanations, then check that they preserve the same core concept.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         },
         {
@@ -236,13 +316,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Accessible Formats and Learning Support\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to review readability, structure, captions, contrast and alternative ways to participate.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Adapt learning materials without lowering the intended learning outcome.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     },
     {
@@ -294,7 +431,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Draft Questions and Assessment Tasks\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to create varied questions aligned to outcomes and review each for clarity, fairness and answerability.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         },
         {
@@ -341,7 +501,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Use Rubrics and Feedback Responsibly\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to use a rubric to describe performance and provide a clear next step without allowing ai to make unsupported judgements.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         }
       ],
@@ -349,7 +532,7 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Use learning outcomes to plan a coherent lesson with useful AI assistance.\"?",
+            "question": "Which approach best achieves \"Create fair assessments and feedback that align with the learning outcomes.\"?",
             "options": [
               null,
               null,
@@ -433,7 +616,30 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Privacy, Consent and Age-Appropriate Use\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to avoid uploading identifiable learner data and use approved tools and age-appropriate settings.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         },
         {
@@ -487,13 +693,70 @@
           },
           "lesson_quiz": {
             "passing_score_percentage": 70,
-            "questions": []
+            "questions": [
+              {
+                "question": "A team is working on \"Verify Content and Preserve Learner Agency\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled way to verify claims against trusted sources and design tasks that require learner reasoning and reflection.."
+              },
+              {
+                "question": "Which evidence best shows the work is ready?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover is reproducible and supported by checks."
+              }
+            ]
           }
         }
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": []
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Set clear rules for privacy, fairness, source checking and learner agency.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence connects the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
       }
     }
   ],
