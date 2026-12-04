@@ -1,0 +1,674 @@
+{
+  "course_id": "C27",
+  "title": "Voice AI",
+  "category": "Category 7: Emerging Technology",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "20 hours",
+  "description": "Design, prototype and evaluate accessible voice interfaces using free and low-cost speech tools, with attention to accents, privacy, reliability and user control.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Voice Interfaces and Speech Systems",
+      "module_goal": "Understand how speech becomes data and how applications return spoken responses.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "How a Voice AI System Works",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "A voice interface usually follows a pipeline: capture audio, detect speech, convert speech to text, interpret intent, decide what to do, generate a response and optionally convert that response to speech. Each stage can introduce errors. A useful system makes those stages observable instead of pretending the model understood everything.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "How a Voice AI System Works",
+            "deliverables": [
+              "A labelled pipeline with at least six stages and three failure points."
+            ],
+            "instructions": "Draw and label a voice pipeline for a student-help assistant. Mark where the system can fail and what fallback should happen.",
+            "expected_outcome": "A labelled pipeline with at least six stages and three failure points.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Evaluate Voice Agent Performance\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson teaches a controlled, evidence-based way to create a test set and score recognition, response quality, interruption handling and escalation.."
+              },
+              {
+                "question": "Which evidence best supports a responsible handover?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "Good handovers make the reasoning and limitations reviewable."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Audio Basics, Sampling and Accessibility",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Digital audio is a sequence of measurements. Sample rate describes how often the signal is measured, bit depth affects the precision of each sample, and channels describe the number of audio tracks. Voice products also need captions, replay, keyboard controls and a non-voice alternative.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Audio Basics, Sampling and Accessibility",
+            "deliverables": [
+              "An audio comparison sheet and an accessibility checklist."
+            ],
+            "instructions": "Compare two short audio files or supplied examples. Record sample rate, channels, duration and likely impact on transcription. Add a text alternative to your proposed interface.",
+            "expected_outcome": "An audio comparison sheet and an accessibility checklist.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Speech Recognition and Language Understanding",
+      "module_goal": "Build transcription workflows and reason about errors, accents and noisy audio.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Speech-to-Text and Transcription Quality",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Automatic speech recognition predicts words from sound. Word error rate is based on substitutions, deletions and insertions, but a low score does not guarantee that names, numbers or meaning are correct. Accents, code-switching, background noise and microphone quality matter.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Speech-to-Text and Transcription Quality",
+            "deliverables": [
+              "A transcript with corrections and an error log."
+            ],
+            "instructions": "Transcribe a short public or self-recorded clip. Correct the transcript manually and label uncertain words, names and numbers.",
+            "expected_outcome": "A transcript with corrections and an error log.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Intents, Entities and Conversation State",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Intent describes what a speaker wants to do. Entities are the values needed to complete that task. Conversation state holds relevant context between turns. Keep the scope small and ask for confirmation before consequential actions such as payments, account changes or sending messages.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Intents, Entities and Conversation State",
+            "deliverables": [
+              "An intent table with example utterances, entities and safe fallback responses."
+            ],
+            "instructions": "Design five intents for a fictional campus information assistant. Define required entities, missing-information prompts and confirmation rules.",
+            "expected_outcome": "An intent table with example utterances, entities and safe fallback responses.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Speech Generation and Conversational Design",
+      "module_goal": "Create spoken responses and design natural, accessible voice interactions.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Text-to-Speech and Voice Output",
+          "estimated_minutes": 90,
+          "youtube_url": "https://www.youtube.com/watch?v=rpj1m0wYs8M",
+          "simple_explanation": "Text-to-speech converts text into audio. Voice quality depends on pronunciation, pacing, language support and intelligibility, not just whether the audio sounds human. Free local engines can be adequate for prototypes, while hosted services may charge by characters or minutes.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Text-to-Speech and Voice Output",
+            "deliverables": [
+              "A short comparison and a corrected spoken script."
+            ],
+            "instructions": "Compare two free or built-in speech options available on your device. Test a short paragraph with names and numbers and note pronunciation problems.",
+            "expected_outcome": "A short comparison and a corrected spoken script.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Designing a Useful Voice Conversation",
+          "estimated_minutes": 90,
+          "youtube_url": "",
+          "simple_explanation": "Good voice interactions use short prompts, clear turn-taking, interruption handling and recovery when recognition is uncertain. A voice assistant should not make users repeat long information unnecessarily or hide important choices in speech alone.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Designing a Useful Voice Conversation",
+            "deliverables": [
+              "A conversation script and recovery-flow diagram."
+            ],
+            "instructions": "Write a six-turn conversation for a library assistant, including one misheard request, one clarification and one handoff to text or a human.",
+            "expected_outcome": "A conversation script and recovery-flow diagram.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which approach best achieves \"Explain how speech input and output become a usable interface.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module focuses on deliberate work and verification."
+          },
+          {
+            "question": "What is the strongest evidence that the work is ready?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence must show that the work meets the stated goal."
+          },
+          {
+            "question": "Which shortcut should be avoided?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Unverified assumptions create avoidable risk."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Evaluation, Privacy and Deployment",
+      "module_goal": "Test a complete voice assistant and document its limits and safe deployment plan.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Build a Low-Cost Speech Prototype",
+          "estimated_minutes": 90,
+          "youtube_url": "https://www.youtube.com/watch?v=AprRmGCTVP8",
+          "simple_explanation": "A prototype can combine a small speech recognition model with a simple response rule and a local speech engine. You do not need a paid API key for a first experiment. Free notebook compute is limited, so use a short audio clip and a small model, and keep a text-only fallback.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative.",
+            "Use Audacity for the required audio recording and editing workflow.",
+            "Optionally explore ArtCraft SoundCraft for multitrack recording and mixing, but check its development status and keep an Audacity copy.",
+            "Use local transcription tools where device resources allow, then correct the transcript by listening to the source audio.",
+            "Export a common audio format and verify that the file plays on another device."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a Low-Cost Speech Prototype",
+            "deliverables": [
+              "A runnable notebook, sample transcript and limitation note."
+            ],
+            "instructions": "Use the supplied Colab notebook to transcribe a short clip, inspect the result and generate a response from a simple rule. Record where it fails.",
+            "expected_outcome": "A runnable notebook, sample transcript and limitation note.",
+            "acceptance_criteria": [
+              "The submission addresses the stated task and names its assumptions.",
+              "The work includes observable evidence or a clearly labelled simulation.",
+              "The learner explains at least one limitation or failure case.",
+              "The result uses a free or low-cost route and identifies any optional paid dependency."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Install a lightweight speech recognition package.",
+              "Upload a short WAV or MP3 recording you have permission to process.",
+              "Transcribe with a small model and inspect the result.",
+              "Correct names, numbers and code-switched words manually.",
+              "Record latency, errors and a privacy note."
+            ],
+            "title": "Speech Recognition Prototype Lab",
+            "checks": [
+              {
+                "key": "transcript_created",
+                "expected": true
+              },
+              {
+                "key": "manual_review_recorded",
+                "expected": true
+              },
+              {
+                "key": "audio_permission_confirmed",
+                "expected": true
+              }
+            ],
+            "enabled": true,
+            "description": "Run a small open speech-recognition model in free Colab. Upload only a short recording you own or have permission to use. CPU fallback is available; free GPU availability is not guaranteed.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "!pip -q install faster-whisper\nfrom faster_whisper import WhisperModel\nfrom google.colab import files\nuploaded=files.upload()\naudio_file=next(iter(uploaded))\n# int8 CPU mode is slower but avoids depending on a free GPU allocation.\nmodel=WhisperModel('tiny',device='cpu',compute_type='int8')\nsegments,info=model.transcribe(audio_file,beam_size=1)\ntranscript=' '.join(segment.text.strip() for segment in segments)\nprint('Language:',info.language)\nprint('Transcript:',transcript)\nmanual_review_recorded = input(\"Have you checked the transcript manually? Type yes: \").strip().lower() == \"yes\"\naudio_permission_confirmed = input(\"Do you own this recording or have permission to use it? Type yes: \").strip().lower() == \"yes\"\nevidence={'transcript_created':bool(transcript.strip()),'manual_review_recorded':manual_review_recorded,'audio_permission_confirmed':audio_permission_confirmed}\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Voice Assistant Portfolio Capstone",
+          "estimated_minutes": 240,
+          "youtube_url": "",
+          "simple_explanation": "Build a small voice-enabled assistant for one narrow task, such as answering questions about a public timetable or explaining a fictional service. The project must show the complete interaction loop, a fallback path and evidence that you tested it with varied speech inputs.",
+          "step_by_step_guide": [
+            "Read the task and identify the user, input and expected output.",
+            "Sketch the data flow before selecting a tool.",
+            "Use a short public or self-recorded example and avoid sensitive recordings.",
+            "Complete the practical exercise and save evidence.",
+            "Test a normal case and an ambiguous or failed case.",
+            "Record limitations, accessibility considerations and a free alternative."
+          ],
+          "key_terms": [
+            {
+              "term": "Automatic speech recognition",
+              "meaning": "Software that predicts words from audio."
+            },
+            {
+              "term": "Text-to-speech",
+              "meaning": "Software that converts text into spoken audio."
+            },
+            {
+              "term": "Turn-taking",
+              "meaning": "The rules governing when a speaker or system talks."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Working or reproducible demonstration: 30 points",
+              "Test utterances and error analysis: 25 points",
+              "Privacy, consent and accessibility: 25 points",
+              "Clarity of documentation: 20 points"
+            ],
+            "task_title": "Voice Assistant Mini-Project",
+            "deliverables": [
+              "A working prototype or reproducible demo, architecture diagram, test table, transcript samples, accessibility note and a two-minute walkthrough."
+            ],
+            "instructions": "Build a working prototype or a documented low-fidelity demo. Include at least five test utterances, two noisy or ambiguous cases, a transcript review, a text fallback, privacy notes and a short demonstration.",
+            "pass_criteria": "Badge task is complete when the prototype or documented demo runs, five test utterances are recorded, at least one failure is handled, and the privacy/accessibility note is complete.",
+            "expected_outcome": "A working prototype or reproducible demo, architecture diagram, test table, transcript samples, accessibility note and a two-minute walkthrough.",
+            "acceptance_criteria": [
+              "The project demonstrates the stated learning outcomes.",
+              "The learner submits a reproducible demo or clear design evidence.",
+              "At least one failure or edge case is tested.",
+              "The learner documents privacy, safety and cost limitations."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A project must explain how speech input and output become a usable interface.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design spoken interactions that are clear, accessible and easy to recover.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must connect speech, model reasoning and tools with clear boundaries.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must evaluate voice quality and protect user data in deployed systems.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must explain how speech input and output become a usable interface.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must design spoken interactions that are clear, accessible and easy to recover.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must connect speech, model reasoning and tools with clear boundaries.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      },
+      {
+        "question": "A project must evaluate voice quality and protect user data in deployed systems.. What is the most responsible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasises controlled decisions, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Voice Assistant Mini-Project. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Working or reproducible demonstration",
+        "weight": 30,
+        "description": "Working or reproducible demonstration is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Test utterances and error analysis",
+        "weight": 25,
+        "description": "Test utterances and error analysis is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Privacy, consent and accessibility",
+        "weight": 25,
+        "description": "Privacy, consent and accessibility is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Clarity of documentation",
+        "weight": 20,
+        "description": "Clarity of documentation is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
