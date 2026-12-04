@@ -1,5 +1,5 @@
 const base = "http://localhost:3000";
-const paths = ["/", "/legacy-homepage.html", "/styles.css", "/script.js", "/assets/kaizora-logo.svg", "/assets/kaizora-logo.png", "/workspace", "/pricing"];
+const paths = ["/", "/legacy-homepage.html", "/styles.css", "/script.js", "/assets/kaizora-logo.svg", "/assets/kaizora-logo.png", "/pricing", "/courses", "/learners", "/institutes", "/organisations"];
 const results = [];
 for (const path of paths) {
   const response = await fetch(base + path);
