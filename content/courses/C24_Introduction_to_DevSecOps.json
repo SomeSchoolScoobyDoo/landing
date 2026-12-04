@@ -62,23 +62,23 @@
               {
                 "question": "A team is working on \"DevOps, DevSecOps and Shared Ownership\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Map the people, code, pipeline and deployment controls that protect one release.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Map the people, code, pipeline and deployment controls that protect one release.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to map the people, code, pipeline and deployment controls that protect one release.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -132,23 +132,23 @@
               {
                 "question": "A team is working on \"Threat Modelling a Small Application\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "List assets, users, external services and trust boundaries before selecting controls."
                 ],
-                "correct_answer": "",
+                "correct_answer": "List assets, users, external services and trust boundaries before selecting controls.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to list assets, users, external services and trust boundaries before selecting controls.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -157,41 +157,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Map security responsibilities and control points across a delivery lifecycle.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -247,23 +213,23 @@
               {
                 "question": "A team is working on \"Code Review and Static Analysis\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Use peer review and static checks to inspect input handling, permissions and error paths."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use peer review and static checks to inspect input handling, permissions and error paths.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to use peer review and static checks to inspect input handling, permissions and error paths.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -317,23 +283,23 @@
               {
                 "question": "A team is working on \"Dependencies and Secret Hygiene\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Track dependencies, review advisories and keep credentials in managed secret storage.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Track dependencies, review advisories and keep credentials in managed secret storage.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to track dependencies, review advisories and keep credentials in managed secret storage.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -342,41 +308,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Reduce code, dependency and secret risks before changes enter a release.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -432,23 +364,23 @@
               {
                 "question": "A team is working on \"Build a Secure CI Workflow\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Order tests, linting and security checks so failures are visible before release.",
+                  "Expand the scope before defining the risk."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Order tests, linting and security checks so failures are visible before release.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to order tests, linting and security checks so failures are visible before release.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -502,23 +434,23 @@
               {
                 "question": "A team is working on \"Branch Protection and Release Gates\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Require review and passing checks for sensitive branches and document emergency exceptions.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Require review and passing checks for sensitive branches and document emergency exceptions.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to require review and passing checks for sensitive branches and document emergency exceptions.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -529,36 +461,36 @@
         "passing_score_percentage": 75,
         "questions": [
           {
-            "question": "Which approach best achieves \"Add repeatable security and quality checks to a continuous integration workflow.\"?",
+            "question": "Which approach best achieves \"Map security responsibilities and control points across a delivery lifecycle.\"?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Define the outcome, follow the module's control steps and verify the evidence.",
+              "Start with a tool and assume its default settings are safe.",
+              "Skip review to reduce delivery time.",
+              "Treat the first output as a final result."
             ],
-            "correct_answer": "",
+            "correct_answer": "Define the outcome, follow the module's control steps and verify the evidence.",
             "explanation": "The module focuses on deliberate work and verification."
           },
           {
             "question": "What is the strongest evidence that the work is ready?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "A polished result without test evidence.",
+              "An AI-generated summary with no source.",
+              "A successful first run only.",
+              "A reviewable deliverable with documented checks and limitations."
             ],
-            "correct_answer": "",
+            "correct_answer": "A reviewable deliverable with documented checks and limitations.",
             "explanation": "Evidence must show that the work meets the stated goal."
           },
           {
             "question": "Which shortcut should be avoided?",
             "options": [
-              null,
-              null,
-              null,
-              null
+              "Testing a normal and an edge case.",
+              "Keeping access limited to what is needed.",
+              "Relying on unverified outputs or assumptions.",
+              "Documenting the decision."
             ],
-            "correct_answer": "",
+            "correct_answer": "Relying on unverified outputs or assumptions.",
             "explanation": "Unverified assumptions create avoidable risk."
           }
         ]
@@ -617,23 +549,23 @@
               {
                 "question": "A team is working on \"Container and Image Hygiene\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Skip the review because the first result looks plausible.",
+                  "Use maintained base images, scan dependencies and avoid running services with unnecessary privileges.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Use maintained base images, scan dependencies and avoid running services with unnecessary privileges.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to use maintained base images, scan dependencies and avoid running services with unnecessary privileges.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -687,23 +619,23 @@
               {
                 "question": "A team is working on \"Secrets and Environment Configuration\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Separate preview and production configuration and restrict access to secrets.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Separate preview and production configuration and restrict access to secrets.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to separate preview and production configuration and restrict access to secrets.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -712,41 +644,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Deploy software with bounded permissions and predictable configuration.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     },
     {
@@ -802,23 +700,23 @@
               {
                 "question": "A team is working on \"Triage Vulnerability Findings\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Validate the finding, assess exposure and impact, assign an owner and track remediation.",
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Validate the finding, assess exposure and impact, assign an owner and track remediation.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to validate the finding, assess exposure and impact, assign an owner and track remediation.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A confident summary with no supporting evidence.",
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -879,23 +777,23 @@
               {
                 "question": "A team is working on \"Measure and Improve the Pipeline\". Which action best supports the intended outcome?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "Expand the scope before defining the risk.",
+                  "Assume a tool or policy is correct without checking.",
+                  "Skip the review because the first result looks plausible.",
+                  "Track useful indicators and turn repeated failures into improvements to tests or controls."
                 ],
-                "correct_answer": "",
+                "correct_answer": "Track useful indicators and turn repeated failures into improvements to tests or controls.",
                 "explanation": "The lesson teaches a controlled, evidence-based way to track useful indicators and turn repeated failures into improvements to tests or controls.."
               },
               {
                 "question": "Which evidence best supports a responsible handover?",
                 "options": [
-                  null,
-                  null,
-                  null,
-                  null
+                  "A screenshot that hides the inputs and context.",
+                  "A result that has not been tested against its intended use.",
+                  "A documented result, the checks performed and the remaining limitations.",
+                  "A confident summary with no supporting evidence."
                 ],
-                "correct_answer": "",
+                "correct_answer": "A documented result, the checks performed and the remaining limitations.",
                 "explanation": "Good handovers make the reasoning and limitations reviewable."
               }
             ]
@@ -904,41 +802,7 @@
       ],
       "module_quiz": {
         "passing_score_percentage": 75,
-        "questions": [
-          {
-            "question": "Which approach best achieves \"Triage findings and use operational evidence to improve security over time.\"?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "The module focuses on deliberate work and verification."
-          },
-          {
-            "question": "What is the strongest evidence that the work is ready?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Evidence must show that the work meets the stated goal."
-          },
-          {
-            "question": "Which shortcut should be avoided?",
-            "options": [
-              null,
-              null,
-              null,
-              null
-            ],
-            "correct_answer": "",
-            "explanation": "Unverified assumptions create avoidable risk."
-          }
-        ]
+        "questions": []
       }
     }
   ],
@@ -948,89 +812,89 @@
       {
         "question": "A project must map security responsibilities and control points across a delivery lifecycle.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Map the people, code, pipeline and deployment controls that protect one release.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Map the people, code, pipeline and deployment controls that protect one release.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must reduce code, dependency and secret risks before changes enter a release.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Track dependencies, review advisories and keep credentials in managed secret storage.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Track dependencies, review advisories and keep credentials in managed secret storage.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must add repeatable security and quality checks to a continuous integration workflow.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Order tests, linting and security checks so failures are visible before release.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Order tests, linting and security checks so failures are visible before release.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must deploy software with bounded permissions and predictable configuration.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Separate preview and production configuration and restrict access to secrets.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Separate preview and production configuration and restrict access to secrets.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must triage findings and use operational evidence to improve security over time.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Apply \"Validate the finding, assess exposure and impact, assign an owner and track remediation.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Validate the finding, assess exposure and impact, assign an owner and track remediation.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must map security responsibilities and control points across a delivery lifecycle.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"List assets, users, external services and trust boundaries before selecting controls.\", then verify the result against the stated criteria and document the evidence."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"List assets, users, external services and trust boundaries before selecting controls.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must reduce code, dependency and secret risks before changes enter a release.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Trust the first tool output without checking.",
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Use peer review and static checks to inspect input handling, permissions and error paths.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Use peer review and static checks to inspect input handling, permissions and error paths.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       },
       {
         "question": "A project must add repeatable security and quality checks to a continuous integration workflow.. What is the most responsible approach?",
         "options": [
-          null,
-          null,
-          null,
-          null
+          "Expand permissions and scope before understanding the need.",
+          "Apply \"Require review and passing checks for sensitive branches and document emergency exceptions.\", then verify the result against the stated criteria and document the evidence.",
+          "Skip the review to finish faster.",
+          "Trust the first tool output without checking."
         ],
-        "correct_answer": "",
+        "correct_answer": "Apply \"Require review and passing checks for sensitive branches and document emergency exceptions.\", then verify the result against the stated criteria and document the evidence.",
         "explanation": "The course emphasises controlled decisions, evidence and responsible review."
       }
     ]
