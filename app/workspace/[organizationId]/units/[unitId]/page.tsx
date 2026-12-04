@@ -3,7 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import { Brand } from "@/components/brand";
 import { LearnerNavigation } from "@/components/learner-navigation";
 import { createClient } from "@/lib/supabase/server";
-import { CreateInviteForm } from "../../../workspace-controls";
+import { AssignCourseForm, CreateInviteForm } from "../../../workspace-controls";
 
 type RosterData = {
   organization: { id: string; name: string; organization_type: "school" | "corporation" };
@@ -17,6 +17,18 @@ type RosterData = {
     completed_lessons: number;
     last_active: string | null;
   }>;
+};
+type AssignedCourse = {
+  assignment_id: string;
+  course_id: string;
+  slug: string;
+  title: string;
+  summary: string;
+  due_at: string | null;
+  assigned_at: string;
+  member_count: number;
+  enrolled_count: number;
+  completed_members: number;
 };
 
 export default async function OrganizationUnitPage({
@@ -32,13 +44,17 @@ export default async function OrganizationUnitPage({
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) redirect("/login");
 
-  const [{ data, error }, { data: workspaceData }] = await Promise.all([
+  const [{ data, error }, { data: workspaceData }, { data: assignedData }, { data: availableCourses }] = await Promise.all([
     supabase.rpc("get_organization_unit_roster", { p_unit_id: unitId }),
     supabase.rpc("get_organization_workspace", { p_organization_id: organizationId }),
+    supabase.rpc("list_organization_unit_courses", { p_unit_id: unitId }),
+    supabase.from("courses").select("id, title, summary").eq("status", "published").eq("access_type", "free").order("title"),
   ]);
   if (error || !data?.unit || data.organization?.id !== organizationId) notFound();
   const roster = data as RosterData;
   const members = Array.isArray(roster.members) ? roster.members : [];
+  const assignedCourses = (Array.isArray(assignedData) ? assignedData : []) as AssignedCourse[];
+  const courses = availableCourses ?? [];
   const isSchool = roster.organization.organization_type === "school";
   const unitLabel = isSchool ? "class" : "team";
   const memberLabel = isSchool ? "students" : "team members";
@@ -92,6 +108,34 @@ export default async function OrganizationUnitPage({
               </table>
             </div>
           )}
+        </section>
+
+        <section className="workspace-section">
+          <div className="workspace-section-heading"><div><p className="eyebrow">LEARNING PATHWAY</p><h2>Assigned courses</h2></div><span>{assignedCourses.length} active</span></div>
+          {assignedCourses.length ? (
+            <div className="workspace-course-grid">
+              {assignedCourses.map((course) => {
+                const progress = course.enrolled_count ? Math.round((course.completed_members / course.enrolled_count) * 100) : 0;
+                return (
+                  <article className="workspace-course-card" key={course.assignment_id}>
+                    <div className="workspace-course-card-top"><span className="workspace-card-type">ASSIGNED COURSE</span>{course.due_at && <span>Due {new Date(course.due_at).toLocaleDateString("en-NG", { day: "numeric", month: "short" })}</span>}</div>
+                    <h3>{course.title}</h3>
+                    <p>{course.summary}</p>
+                    <div className="workspace-course-progress"><span>{course.enrolled_count} of {course.member_count} members enrolled</span><strong>{progress}% completed</strong></div>
+                    <div className="workspace-progress-track"><span style={{ width: `${progress}%` }} /></div>
+                    <Link href={`/courses/${course.slug}`}>Open course →</Link>
+                  </article>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="workspace-empty"><h3>No courses assigned yet.</h3><p>Choose a published course below. Current members will be enrolled automatically, and future members will receive the same learning pathway when they join.</p></div>
+          )}
+        </section>
+
+        <section className="workspace-section workspace-admin-tools">
+          <div><p className="eyebrow">SET THE LEARNING PATH</p><h2>Assign a course to this {unitLabel}.</h2><p>Only published free courses can be assigned automatically. Each member gets an enrolment in their learner dashboard.</p></div>
+          <AssignCourseForm organizationId={organizationId} unitId={unitId} courses={courses} />
         </section>
 
         <section className="workspace-section workspace-admin-tools">
