@@ -130,6 +130,38 @@ export async function createOrganizationInviteAction(
   return { message: "Invitation link created. Copy it and send it to the right person.", inviteUrl };
 }
 
+export async function assignCourseToUnitAction(
+  _previous: WorkspaceActionState,
+  formData: FormData,
+): Promise<WorkspaceActionState> {
+  const organizationId = String(formData.get("organizationId") ?? "");
+  const unitId = String(formData.get("unitId") ?? "");
+  const courseId = String(formData.get("courseId") ?? "");
+  const dueDate = String(formData.get("dueDate") ?? "").trim();
+  if (!UUID_PATTERN.test(organizationId) || !UUID_PATTERN.test(unitId) || !UUID_PATTERN.test(courseId)) {
+    return { error: "Choose a valid published course." };
+  }
+  let dueAt: string | null = null;
+  if (dueDate) {
+    const parsed = new Date(`${dueDate}T23:59:59.000Z`);
+    if (Number.isNaN(parsed.getTime()) || parsed.getTime() <= Date.now()) {
+      return { error: "Choose a due date in the future." };
+    }
+    dueAt = parsed.toISOString();
+  }
+  const { supabase } = await requireUser();
+  const { error } = await supabase.rpc("assign_course_to_unit", {
+    p_unit_id: unitId,
+    p_course_id: courseId,
+    p_due_at: dueAt,
+  });
+  if (error) return { error: error.message || "The course could not be assigned to this group." };
+  revalidatePath(`/workspace/${organizationId}`);
+  revalidatePath(`/workspace/${organizationId}/units/${unitId}`);
+  revalidatePath("/dashboard");
+  return { message: "Course assigned. Current members have been enrolled, and new members will be enrolled when they join." };
+}
+
 export async function acceptOrganizationInviteAction(formData: FormData) {
   const token = String(formData.get("token") ?? "");
   if (!TOKEN_PATTERN.test(token)) redirect("/join/invalid");
