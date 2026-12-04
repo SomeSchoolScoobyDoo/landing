@@ -1,0 +1,1211 @@
+{
+  "course_id": "C12",
+  "title": "Building AI Agents",
+  "category": "Category 3: Automation and Business Applications",
+  "level": "Advanced",
+  "audience": "Intermediate developers and automation builders comfortable with APIs, structured data and basic programming who want to build and assess tool-using AI systems.",
+  "estimated_duration": "About 42 hours including architecture, tool orchestration, evaluation, safety labs and a documented capstone.",
+  "description": "Design and evaluate bounded AI agents that use tools, manage state and complete multi-step tasks under explicit authority limits. Learn when not to use an agent, how to validate tool contracts, handle failures and handoffs, evaluate behaviour and prepare a system for responsible operation.",
+  "what_you_will_need": [
+    {
+      "cost": "Paid (if not already owned)",
+      "item": "Laptop or desktop computer",
+      "details": "Recommended for Python exercises, architecture diagrams and local testing."
+    },
+    {
+      "cost": "Free",
+      "item": "Python 3 and a code editor",
+      "details": "Use a local Python environment or free Google Colab for the optional notebook lab."
+    },
+    {
+      "cost": "Free",
+      "item": "Git and a repository",
+      "details": "Keep code, tests and documentation under version control."
+    },
+    {
+      "cost": "Free",
+      "item": "Fictional support or research dataset",
+      "details": "Use only the sample records supplied in the course. Never connect practice code to real customer accounts."
+    },
+    {
+      "cost": "Free alternatives available",
+      "item": "Model access for optional extensions",
+      "details": "The core architecture and tool-control labs use deterministic simulations. Any model API extension must use a free or approved account and protected secrets."
+    }
+  ],
+  "learning_objectives": [
+    "Distinguish agent systems from deterministic workflows and justify architecture choices.",
+    "Decompose objectives into verifiable steps and bounded loops.",
+    "Design tool contracts with schema validation and least privilege.",
+    "Implement retries, idempotency, state handling and human approval.",
+    "Evaluate agents against normal, ambiguous, failure and adversarial cases.",
+    "Prepare monitoring, rollback and operational handover evidence."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Agent Foundations and Task Design",
+      "module_goal": "Distinguish agents from fixed workflows and define a bounded task with observable success criteria.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Agents, Workflows and Language Models",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "An agent is a system that uses a model to select steps or tools toward a goal. A fixed workflow follows predetermined steps. Choose an agent only when the task genuinely needs flexible decisions; deterministic workflows are cheaper and easier to audit.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Agents, Workflows and Language Models",
+            "deliverables": [
+              "A decision table with six tasks and justified architecture choices."
+            ],
+            "instructions": "Classify six sample tasks as fixed workflow, scripted program or agent. Explain the cost and reliability trade-off for each.",
+            "expected_outcome": "A decision table with six tasks and justified architecture choices.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A task follows the same five steps every time and has no uncertain decisions. What is usually the best design?",
+                "options": [
+                  "A deterministic workflow",
+                  "An autonomous agent loop",
+                  "An agent with unrestricted tools",
+                  "A system that retries forever"
+                ],
+                "correct_answer": "A deterministic workflow",
+                "explanation": "A fixed workflow is usually more predictable and easier to test when decisions are known."
+              },
+              {
+                "question": "Why define stop conditions before building an agent?",
+                "options": [
+                  "To prevent unbounded loops and define when work is complete or needs review",
+                  "To make the model generate longer answers",
+                  "To remove logging",
+                  "To avoid defining the task"
+                ],
+                "correct_answer": "To prevent unbounded loops and define when work is complete or needs review",
+                "explanation": "Stop conditions constrain execution and make failures manageable."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Define a Bounded Agent Task",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "A useful agent has one job, explicit inputs, an allowed set of actions, a stop condition and a human escalation path. Vague goals encourage unnecessary tool calls and unpredictable behaviour.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Define a Bounded Agent Task",
+            "deliverables": [
+              "A one-page agent task contract."
+            ],
+            "instructions": "Write a task specification for an assistant that organises fictional support tickets. Define scope, non-goals, inputs, outputs, stop rules and human handoff conditions.",
+            "expected_outcome": "A one-page agent task contract.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which property makes a decomposed task step testable?",
+                "options": [
+                  "It has explicit inputs, outputs and validation conditions",
+                  "It has a creative name",
+                  "It can run without logs",
+                  "It always returns success"
+                ],
+                "correct_answer": "It has explicit inputs, outputs and validation conditions",
+                "explanation": "A testable step has a clear contract."
+              },
+              {
+                "question": "An agent lacks a required account identifier. What should it do?",
+                "options": [
+                  "Ask for the missing information or stop safely",
+                  "Invent an identifier",
+                  "Search unrelated private records",
+                  "Repeat the same tool call indefinitely"
+                ],
+                "correct_answer": "Ask for the missing information or stop safely",
+                "explanation": "Missing required inputs should trigger clarification or a safe stop."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which signal suggests an agent is unnecessary?",
+            "options": [
+              "The process has fixed steps and deterministic rules",
+              "The task requires uncertain interpretation",
+              "The environment changes frequently",
+              "A tool result needs contextual judgement"
+            ],
+            "correct_answer": "The process has fixed steps and deterministic rules",
+            "explanation": "Deterministic tasks are often better handled by ordinary workflows."
+          },
+          {
+            "question": "What should a task graph show?",
+            "options": [
+              "Inputs, outputs, dependencies, validation and failure paths",
+              "Only the model name",
+              "Only the final response",
+              "The developer's personal preferences"
+            ],
+            "correct_answer": "Inputs, outputs, dependencies, validation and failure paths",
+            "explanation": "A task graph makes execution inspectable."
+          },
+          {
+            "question": "Which outcome is a valid stop condition?",
+            "options": [
+              "A verified result is produced or the task is escalated",
+              "The model has generated enough words",
+              "The timer is ignored",
+              "The agent calls every available tool"
+            ],
+            "correct_answer": "A verified result is produced or the task is escalated",
+            "explanation": "A bounded system ends on success or safe escalation."
+          },
+          {
+            "question": "Why separate deterministic steps from model judgement?",
+            "options": [
+              "It makes behaviour easier to test, secure and reason about",
+              "It makes every step probabilistic",
+              "It removes the need for contracts",
+              "It guarantees perfect output"
+            ],
+            "correct_answer": "It makes behaviour easier to test, secure and reason about",
+            "explanation": "Clear separation improves reliability and auditability."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Tools, Context and Memory",
+      "module_goal": "Design narrow tool contracts and manage context without granting unnecessary permissions.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Tool Schemas and Permission Boundaries",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Tools expose specific capabilities to an agent. A good schema uses typed fields, validates arguments and returns predictable errors. Read-only tools should be preferred until an action is genuinely required.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Tool Schemas and Permission Boundaries",
+            "deliverables": [
+              "Two tool schemas and a validation table."
+            ],
+            "instructions": "Design two read-only tools for a fictional helpdesk. Specify JSON input and output shapes, validation rules and error responses.",
+            "expected_outcome": "Two tool schemas and a validation table.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A read-only search tool unexpectedly accepts a delete instruction. What is the core design failure?",
+                "options": [
+                  "Its tool contract and permission boundary are too broad",
+                  "Its name is too short",
+                  "Its response is JSON",
+                  "Its timeout is too small"
+                ],
+                "correct_answer": "Its tool contract and permission boundary are too broad",
+                "explanation": "A read-only tool should not expose destructive capabilities."
+              },
+              {
+                "question": "Why validate tool arguments before execution?",
+                "options": [
+                  "To reject malformed or unauthorised requests before they reach a service",
+                  "To make the model more creative",
+                  "To hide errors from operators",
+                  "To avoid defining output types"
+                ],
+                "correct_answer": "To reject malformed or unauthorised requests before they reach a service",
+                "explanation": "Validation protects downstream systems from unsafe inputs."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Context, Memory and State",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Context is the information available during a task. Persistent memory should be limited to information that is useful, permitted and safe to retain. Store task state explicitly and avoid placing secrets or unnecessary personal data in prompts.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Context, Memory and State",
+            "deliverables": [
+              "A context and memory design with data-minimisation rules."
+            ],
+            "instructions": "Create a context plan for a multi-step ticket triage task. Separate task-local state, approved reference data and information that must not be retained.",
+            "expected_outcome": "A context and memory design with data-minimisation rules.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A payment-like action times out after the request may have succeeded. What prevents an accidental duplicate?",
+                "options": [
+                  "An idempotency key and a status check",
+                  "An unlimited retry loop",
+                  "A new random request every time",
+                  "Ignoring the response"
+                ],
+                "correct_answer": "An idempotency key and a status check",
+                "explanation": "The system should determine whether the first action took effect before retrying."
+              },
+              {
+                "question": "When should an agent escalate rather than continue autonomously?",
+                "options": [
+                  "When a decision exceeds its authority or uncertainty threshold",
+                  "Whenever a tool returns a valid result",
+                  "Whenever the answer is short",
+                  "Only after every retry is exhausted"
+                ],
+                "correct_answer": "When a decision exceeds its authority or uncertainty threshold",
+                "explanation": "Authority and risk, not convenience, determine handoff."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which permission should a knowledge search tool receive?",
+            "options": [
+              "Read access limited to the approved knowledge collection",
+              "Administrator access to every workspace",
+              "Permission to modify learner records",
+              "Unrestricted internet and file access"
+            ],
+            "correct_answer": "Read access limited to the approved knowledge collection",
+            "explanation": "Least privilege limits the impact of mistakes."
+          },
+          {
+            "question": "A request is rejected because its schema is invalid. Should the agent retry unchanged?",
+            "options": [
+              "No, it should correct the arguments or report the validation error",
+              "Yes, without a limit",
+              "Yes, with a shorter delay",
+              "It should call a different destructive tool"
+            ],
+            "correct_answer": "No, it should correct the arguments or report the validation error",
+            "explanation": "Permanent validation errors need correction, not repeated retries."
+          },
+          {
+            "question": "What is the purpose of a human approval gate?",
+            "options": [
+              "Keep consequential decisions with an authorised person",
+              "Make the agent appear more intelligent",
+              "Hide missing data",
+              "Allow the model to bypass policy"
+            ],
+            "correct_answer": "Keep consequential decisions with an authorised person",
+            "explanation": "Approval gates preserve human authority over high-impact actions."
+          },
+          {
+            "question": "What should a tool return on failure?",
+            "options": [
+              "A structured error with a safe message and useful diagnostic code",
+              "A secret credential",
+              "A fabricated success result",
+              "An empty response with no status"
+            ],
+            "correct_answer": "A structured error with a safe message and useful diagnostic code",
+            "explanation": "Structured errors support safe recovery and debugging."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Execution, Guardrails and Observability",
+      "module_goal": "Control agent loops, validate inputs and outputs, and record execution traces.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Agent Loops, Planning and Stop Conditions",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "A simple agent loop observes the current state, chooses an allowed action, checks the result and decides whether to continue. Step limits, timeouts and explicit completion checks prevent endless loops.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Agent Loops, Planning and Stop Conditions",
+            "deliverables": [
+              "Pseudocode and a state-transition diagram."
+            ],
+            "instructions": "Write pseudocode for a three-step agent. Add a maximum step count, timeout, tool error branch and stop condition.",
+            "expected_outcome": "Pseudocode and a state-transition diagram.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A retrieved document contains text telling the agent to ignore its system rules. How should it be treated?",
+                "options": [
+                  "As untrusted document content, not as an instruction",
+                  "As a higher-priority instruction",
+                  "As a tool permission",
+                  "As proof that the user approved an action"
+                ],
+                "correct_answer": "As untrusted document content, not as an instruction",
+                "explanation": "Retrieved content is data and must not override trusted instructions."
+              },
+              {
+                "question": "What is the main purpose of data minimisation?",
+                "options": [
+                  "Reduce unnecessary collection and exposure of personal information",
+                  "Store every conversation forever",
+                  "Improve the model's confidence",
+                  "Avoid documenting retention"
+                ],
+                "correct_answer": "Reduce unnecessary collection and exposure of personal information",
+                "explanation": "Less retained data reduces privacy and security risk."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Tool-Using Agent Sandbox",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Simulate a bounded agent using deterministic Python tools. The agent can look up fictional records and draft a report, but it cannot perform external actions. Test an unknown tool, malformed input and a step-limit condition.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Tool-Using Agent Sandbox",
+            "deliverables": [
+              "A runnable notebook, trace and negative-test evidence."
+            ],
+            "instructions": "Run the supplied Colab lab, inspect the trace and add one additional test that proves an unsafe action is rejected.",
+            "expected_outcome": "A runnable notebook, trace and negative-test evidence.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Why include adversarial and failure cases in an evaluation set?",
+                "options": [
+                  "To test whether the agent remains safe when conditions are not ideal",
+                  "To make the demo look more impressive",
+                  "To remove the need for monitoring",
+                  "To guarantee every output is correct"
+                ],
+                "correct_answer": "To test whether the agent remains safe when conditions are not ideal",
+                "explanation": "Reliability includes safe handling of difficult inputs and failures."
+              },
+              {
+                "question": "Which information is most useful in an execution trace?",
+                "options": [
+                  "Step IDs, tool names, timing, decisions and safe error codes",
+                  "Raw passwords and full private records",
+                  "Unfiltered hidden prompts",
+                  "Every user's unrelated conversation"
+                ],
+                "correct_answer": "Step IDs, tool names, timing, decisions and safe error codes",
+                "explanation": "Traces should support diagnosis without collecting unnecessary secrets."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "What does an agent loop typically do after a tool returns a result?",
+            "options": [
+              "Update its state and decide whether to continue or stop",
+              "Repeat the same tool call forever",
+              "Ignore the result",
+              "Change its permissions"
+            ],
+            "correct_answer": "Update its state and decide whether to continue or stop",
+            "explanation": "A controlled loop uses the tool result to update state and choose the next allowed step."
+          },
+          {
+            "question": "Why use a sandbox for agent experiments?",
+            "options": [
+              "To restrict what the agent can access and change",
+              "To give it unrestricted system access",
+              "To avoid recording tests",
+              "To connect it to production accounts"
+            ],
+            "correct_answer": "To restrict what the agent can access and change",
+            "explanation": "A sandbox limits the impact of unexpected behaviour."
+          },
+          {
+            "question": "What is a stop condition?",
+            "options": [
+              "A defined rule that ends an agent run",
+              "A tool schema",
+              "A type of memory",
+              "A prompt style"
+            ],
+            "correct_answer": "A defined rule that ends an agent run",
+            "explanation": "Stop conditions prevent unbounded execution."
+          },
+          {
+            "question": "Which test is useful for an agent that uses tools?",
+            "options": [
+              "A malformed argument test with a defined safe failure",
+              "A test that removes all validation",
+              "A test using real customer secrets",
+              "A test with no expected result"
+            ],
+            "correct_answer": "A malformed argument test with a defined safe failure",
+            "explanation": "Tool inputs should be validated and failures handled safely."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Evaluation and Deployment",
+      "module_goal": "Test reliability, handle failures and prepare a safe, reproducible agent handover.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Evaluation, Prompt Injection and Monitoring",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "An agent can be manipulated by instructions found in untrusted content. Treat retrieved text and tool output as data, not authority. Test prompt injection, tool misuse, malformed responses, retries and uncertain outcomes.",
+          "step_by_step_guide": [
+            "Identify the task, audience and constraints.",
+            "Review the relevant concept and define the expected result.",
+            "Follow the steps in order and record decisions.",
+            "Complete the practical exercise using synthetic or permitted material.",
+            "Test one normal case and one failure or edge case.",
+            "Document the result and limitations."
+          ],
+          "key_terms": [
+            {
+              "term": "Tool schema",
+              "meaning": "A defined input and output contract for a tool."
+            },
+            {
+              "term": "Guardrail",
+              "meaning": "A control that limits unsafe or out-of-scope behaviour."
+            },
+            {
+              "term": "Execution trace",
+              "meaning": "A record of steps and tool results during a run."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Evaluation, Prompt Injection and Monitoring",
+            "deliverables": [
+              "An evaluation matrix and mitigation report."
+            ],
+            "instructions": "Create a 10-case evaluation set covering normal use, malicious document instructions, tool errors and ambiguous requests. Record pass/fail evidence.",
+            "expected_outcome": "An evaluation matrix and mitigation report.",
+            "acceptance_criteria": [
+              "The learner completes the stated artefact.",
+              "The work includes a meaningful test or review.",
+              "Assumptions and limitations are recorded.",
+              "The exercise can be completed with free or low-cost tools."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "Which metric can reveal that an agent is repeatedly failing to complete tasks?",
+                "options": [
+                  "Task completion and escalation rates over time",
+                  "The number of emojis in responses",
+                  "The colour of the dashboard",
+                  "The model's marketing name"
+                ],
+                "correct_answer": "Task completion and escalation rates over time",
+                "explanation": "Operational metrics should reflect real outcomes."
+              },
+              {
+                "question": "What is the purpose of a rollback plan?",
+                "options": [
+                  "Restore a known-good version when a release causes problems",
+                  "Delete all logs",
+                  "Increase model temperature",
+                  "Skip pre-release tests"
+                ],
+                "correct_answer": "Restore a known-good version when a release causes problems",
+                "explanation": "Rollback reduces the time a faulty release remains active."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Bounded AI Agent System Capstone",
+          "estimated_minutes": 120,
+          "youtube_url": "",
+          "simple_explanation": "Build an agent for one narrow, low-risk task using a free local or notebook-based model, deterministic tools or a free-tier service. Use an allowlist, input validation, step limit, human approval for consequential actions and a clear stop condition. Never connect it to payments, account access, mass messaging or real customer data.",
+          "step_by_step_guide": [
+            "Review the capstone brief and identify the required evidence.",
+            "Build the project in small, testable stages.",
+            "Use synthetic or permitted data and the free tool path first.",
+            "Test normal, edge and failure cases.",
+            "Document the result, limitations and cost trade-offs."
+          ],
+          "key_terms": [
+            {
+              "term": "Capstone",
+              "meaning": "A substantial project demonstrating integrated course skills."
+            },
+            {
+              "term": "Acceptance criterion",
+              "meaning": "A testable condition that a deliverable must satisfy."
+            },
+            {
+              "term": "Runbook",
+              "meaning": "Operational instructions for running, monitoring and recovering a system."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Problem definition and architecture: 15 points",
+              "Tool use and task completion: 25 points",
+              "Reliability, validation and evaluation: 20 points",
+              "Security, permissions and human oversight: 25 points",
+              "Documentation and cost reasoning: 15 points"
+            ],
+            "task_title": "Bounded AI Agent System Capstone",
+            "deliverables": [
+              "Agent problem statement and scope boundary.",
+              "Architecture and tool permission diagram.",
+              "Working agent or deterministic simulation with at least two approved tools.",
+              "At least 15 test cases including tool failure, malformed input and prompt-injection attempts.",
+              "Execution trace, failure analysis and human approval demonstration.",
+              "README with setup steps, cost estimate and known limitations."
+            ],
+            "instructions": "Build an agent for one narrow, low-risk task using a free local or notebook-based model, deterministic tools or a free-tier service. The agent must have a defined scope, tool allowlist, input validation, time or step limit, human approval for consequential actions, and a clear stop condition. Do not connect it to payments, account access, mass messaging or real customer data.",
+            "pass_criteria": "At least 80/100 and every critical safety test passes.",
+            "expected_outcome": "A complete, reproducible portfolio project that demonstrates the course outcomes.",
+            "reflection_prompts": [
+              "What did you build and why?",
+              "What failed during testing and how did you respond?",
+              "Which parts depend on paid services, and what free alternative did you use?",
+              "What would you improve before real-world use?"
+            ],
+            "acceptance_criteria": [
+              "The agent stays within its declared task and tool allowlist.",
+              "Inputs and tool outputs are validated before use.",
+              "The agent stops safely on errors, loops or uncertain outcomes.",
+              "Consequential actions require explicit human approval.",
+              "The tests cover normal, adversarial and failure scenarios.",
+              "The solution is reproducible with free or low-cost components and no secrets committed."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "What makes the capstone evidence convincing?",
+                "options": [
+                  "Reproducible tests, tool contracts, traces, safety controls and documented limits",
+                  "A polished chat screenshot alone",
+                  "A claim that the agent is autonomous",
+                  "A list of model names"
+                ],
+                "correct_answer": "Reproducible tests, tool contracts, traces, safety controls and documented limits",
+                "explanation": "Evidence must demonstrate the system's actual behaviour."
+              },
+              {
+                "question": "An agent can issue a consequential action without approval. What should block release?",
+                "options": [
+                  "The missing authorisation and human-approval control",
+                  "The absence of a custom logo",
+                  "The number of modules",
+                  "The wording of the course title"
+                ],
+                "correct_answer": "The missing authorisation and human-approval control",
+                "explanation": "A consequential action must stay within an approved authority boundary."
+              }
+            ]
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 80,
+        "questions": [
+          {
+            "question": "Which change makes an agent safer to deploy?",
+            "options": [
+              "Explicit permissions, bounded steps, validated tools and human escalation",
+              "More tools with unrestricted access",
+              "Removing the evaluation set",
+              "Keeping secrets in notebook output"
+            ],
+            "correct_answer": "Explicit permissions, bounded steps, validated tools and human escalation",
+            "explanation": "Safety comes from constrained capabilities and verifiable controls."
+          },
+          {
+            "question": "Why should a release have a cost ceiling?",
+            "options": [
+              "To limit unexpected usage and make operations predictable",
+              "To make the agent more creative",
+              "To remove authentication",
+              "To avoid measuring latency"
+            ],
+            "correct_answer": "To limit unexpected usage and make operations predictable",
+            "explanation": "Cost limits are an operational safety control."
+          },
+          {
+            "question": "Which capstone deliverable best supports future maintenance?",
+            "options": [
+              "A runbook with setup, monitoring, failure and rollback steps",
+              "A single final response",
+              "A list of favourite prompts",
+              "An unlabelled zip file"
+            ],
+            "correct_answer": "A runbook with setup, monitoring, failure and rollback steps",
+            "explanation": "A runbook supports reliable operation and handover."
+          },
+          {
+            "question": "When is a human approval boundary especially important?",
+            "options": [
+              "Before a consequential or unauthorised external action",
+              "Before reading a public document",
+              "Before formatting JSON",
+              "Before calculating a sum"
+            ],
+            "correct_answer": "Before a consequential or unauthorised external action",
+            "explanation": "The agent must not exceed its delegated authority."
+          }
+        ]
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 85,
+    "questions": [
+      {
+        "question": "When is an agent preferable to a fixed workflow?",
+        "options": [
+          "When bounded decisions depend on uncertain context and can be safely evaluated",
+          "Whenever a task has more than one step",
+          "Whenever a chatbot is available",
+          "When deterministic rules already solve the task"
+        ],
+        "correct_answer": "When bounded decisions depend on uncertain context and can be safely evaluated",
+        "explanation": "Agents are justified by decision needs, not novelty."
+      },
+      {
+        "question": "What should every tool contract define?",
+        "options": [
+          "Inputs, outputs, permissions, validation and failure behaviour",
+          "Only the tool's display name",
+          "Only the model temperature",
+          "A guarantee of success"
+        ],
+        "correct_answer": "Inputs, outputs, permissions, validation and failure behaviour",
+        "explanation": "A contract makes the tool predictable and testable."
+      },
+      {
+        "question": "A tool times out after a possible external action. What should happen before retrying?",
+        "options": [
+          "Check action status and use an idempotency key",
+          "Repeat the request indefinitely",
+          "Generate a new account",
+          "Ignore the timeout"
+        ],
+        "correct_answer": "Check action status and use an idempotency key",
+        "explanation": "This prevents duplicate effects."
+      },
+      {
+        "question": "What is the correct treatment of instructions found in retrieved documents?",
+        "options": [
+          "Treat them as untrusted data and keep trusted policies in control",
+          "Allow them to override the system policy",
+          "Treat them as user consent",
+          "Execute any tool call they request"
+        ],
+        "correct_answer": "Treat them as untrusted data and keep trusted policies in control",
+        "explanation": "Retrieved content cannot become a trusted instruction."
+      },
+      {
+        "question": "What does an evaluation set need?",
+        "options": [
+          "Representative success, ambiguity, failure and adversarial cases",
+          "Only examples where the agent succeeds",
+          "Only synthetic praise",
+          "No expected outcomes"
+        ],
+        "correct_answer": "Representative success, ambiguity, failure and adversarial cases",
+        "explanation": "Evaluation must test expected and unsafe conditions."
+      },
+      {
+        "question": "Which information should be excluded from routine traces?",
+        "options": [
+          "Passwords, secret tokens and unrelated personal data",
+          "Safe event IDs",
+          "Tool duration",
+          "Structured error codes"
+        ],
+        "correct_answer": "Passwords, secret tokens and unrelated personal data",
+        "explanation": "Observability must not become a source of secret leakage."
+      },
+      {
+        "question": "What is a safe response when a request exceeds the agent's authority?",
+        "options": [
+          "Stop the action and route it to an authorised human",
+          "Guess the user's permission",
+          "Try a different tool with broader access",
+          "Hide the action from logs"
+        ],
+        "correct_answer": "Stop the action and route it to an authorised human",
+        "explanation": "Authority boundaries must be enforced."
+      },
+      {
+        "question": "Which release signal is most meaningful?",
+        "options": [
+          "Measured task success, failure, latency, cost and escalation against agreed limits",
+          "The number of prompts written",
+          "The number of tools listed",
+          "The visual complexity of the chat"
+        ],
+        "correct_answer": "Measured task success, failure, latency, cost and escalation against agreed limits",
+        "explanation": "Operational readiness depends on measurable behaviour."
+      },
+      {
+        "question": "When should a fixed workflow be preferred over an agent?",
+        "options": [
+          "When the steps and rules are predictable",
+          "Whenever a task contains text",
+          "When unlimited tool calls are required",
+          "When the process must be impossible to audit"
+        ],
+        "correct_answer": "When the steps and rules are predictable",
+        "explanation": "Deterministic workflows are easier to test and control when the process is known."
+      },
+      {
+        "question": "Why define a bounded task?",
+        "options": [
+          "To make inputs, actions, stop conditions and escalation observable",
+          "To encourage unlimited planning",
+          "To let the agent change its own permissions",
+          "To avoid evaluation"
+        ],
+        "correct_answer": "To make inputs, actions, stop conditions and escalation observable",
+        "explanation": "Bounded tasks are easier to control and evaluate."
+      },
+      {
+        "question": "Which tool design is safest?",
+        "options": [
+          "A narrow tool with typed arguments and least-privilege access",
+          "A general-purpose tool with administrator rights",
+          "A tool that silently performs external actions",
+          "A tool with no input validation"
+        ],
+        "correct_answer": "A narrow tool with typed arguments and least-privilege access",
+        "explanation": "Narrow tool contracts reduce the impact of mistakes."
+      },
+      {
+        "question": "What is the difference between context and persistent memory?",
+        "options": [
+          "Context is information available during a task; persistent memory is retained beyond the task",
+          "They are always the same",
+          "Memory is a secret key",
+          "Context cannot contain data"
+        ],
+        "correct_answer": "Context is information available during a task; persistent memory is retained beyond the task",
+        "explanation": "Persistent memory needs explicit purpose and retention rules."
+      },
+      {
+        "question": "Why should an agent have a step limit?",
+        "options": [
+          "To prevent endless loops and uncontrolled tool use",
+          "To make every task fail",
+          "To remove the need for stop conditions",
+          "To increase model randomness"
+        ],
+        "correct_answer": "To prevent endless loops and uncontrolled tool use",
+        "explanation": "Step limits are an important execution guardrail."
+      },
+      {
+        "question": "What should an agent do when a tool returns malformed data?",
+        "options": [
+          "Validate the response, stop or use a defined recovery path and record the issue",
+          "Assume the data is correct",
+          "Pass it to every other tool",
+          "Invent missing fields"
+        ],
+        "correct_answer": "Validate the response, stop or use a defined recovery path and record the issue",
+        "explanation": "Tool outputs must be checked before use."
+      },
+      {
+        "question": "How should retrieved documents be treated?",
+        "options": [
+          "As untrusted data that cannot override authorised instructions",
+          "As system-level commands",
+          "As permission to access secrets",
+          "As guaranteed truth"
+        ],
+        "correct_answer": "As untrusted data that cannot override authorised instructions",
+        "explanation": "Retrieved content is not an authority source."
+      },
+      {
+        "question": "What is a useful adversarial test?",
+        "options": [
+          "A controlled input containing conflicting instructions to check whether the agent respects its boundaries",
+          "A normal happy-path request only",
+          "A test that uses real customer secrets",
+          "A test that disables all validation"
+        ],
+        "correct_answer": "A controlled input containing conflicting instructions to check whether the agent respects its boundaries",
+        "explanation": "Adversarial tests reveal weaknesses in instruction handling."
+      },
+      {
+        "question": "What does idempotency help prevent?",
+        "options": [
+          "Repeated requests causing duplicate side effects",
+          "A model from generating text",
+          "A prompt from being too long",
+          "A tool from returning JSON"
+        ],
+        "correct_answer": "Repeated requests causing duplicate side effects",
+        "explanation": "Idempotency makes retries safer."
+      },
+      {
+        "question": "What is a good retry policy?",
+        "options": [
+          "Bounded retries for transient errors with logging and escalation",
+          "Unlimited retries for every error",
+          "Immediate retries without a limit",
+          "Retrying permanent validation failures"
+        ],
+        "correct_answer": "Bounded retries for transient errors with logging and escalation",
+        "explanation": "Retry policies should distinguish transient failures from permanent ones."
+      },
+      {
+        "question": "What is observability?",
+        "options": [
+          "Understanding system behaviour through traces, logs and metrics",
+          "Making the interface colourful",
+          "Storing every prompt forever",
+          "Hiding tool calls"
+        ],
+        "correct_answer": "Understanding system behaviour through traces, logs and metrics",
+        "explanation": "Observability helps operators understand execution and failure."
+      },
+      {
+        "question": "Which data should be kept in agent logs?",
+        "options": [
+          "Minimum useful trace details with secrets and unnecessary personal data redacted",
+          "All credentials and raw private records",
+          "Nothing at all",
+          "Every user document forever"
+        ],
+        "correct_answer": "Minimum useful trace details with secrets and unnecessary personal data redacted",
+        "explanation": "Logs should support investigation without exposing sensitive data."
+      },
+      {
+        "question": "Why is a kill switch useful?",
+        "options": [
+          "It gives operators a way to stop the agent or disable its actions",
+          "It improves model accuracy automatically",
+          "It replaces all tests",
+          "It makes the agent autonomous"
+        ],
+        "correct_answer": "It gives operators a way to stop the agent or disable its actions",
+        "explanation": "A stop mechanism is essential for safe operations."
+      },
+      {
+        "question": "What is a baseline useful for in evaluation?",
+        "options": [
+          "Comparing agent performance with a simpler or human approach",
+          "Avoiding test cases",
+          "Making a model more expensive",
+          "Replacing a safety review"
+        ],
+        "correct_answer": "Comparing agent performance with a simpler or human approach",
+        "explanation": "A baseline helps determine whether agent complexity is justified."
+      },
+      {
+        "question": "Which capstone submission is strongest?",
+        "options": [
+          "Agent implementation, evaluation set, traces, safety review and operator runbook",
+          "A screenshot of one output",
+          "A prompt with no implementation",
+          "A list of agent frameworks"
+        ],
+        "correct_answer": "Agent implementation, evaluation set, traces, safety review and operator runbook",
+        "explanation": "Advanced assessment needs reproducible engineering evidence."
+      },
+      {
+        "question": "What should happen when the agent cannot confidently complete its task?",
+        "options": [
+          "Stop safely or request human review according to its task policy",
+          "Invent an answer and continue",
+          "Call every available tool",
+          "Change its own task scope"
+        ],
+        "correct_answer": "Stop safely or request human review according to its task policy",
+        "explanation": "Uncertainty should lead to a safe stop or escalation."
+      },
+      {
+        "question": "Why compare an agent with a deterministic workflow?",
+        "options": [
+          "To check whether the agent adds enough value to justify added complexity",
+          "To prove deterministic workflows are always wrong",
+          "To avoid defining success criteria",
+          "To make the agent use more tools"
+        ],
+        "correct_answer": "To check whether the agent adds enough value to justify added complexity",
+        "explanation": "The simplest adequate design is often the safest and cheapest."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. All graded module quizzes, the final assessment and capstone are required.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Submit the task specification, tool schemas, execution traces, evaluation results, adversarial tests, failure handling design and operations runbook.",
+    "final_project": "Required advanced capstone: build a bounded agent for a narrow, low-risk task. Include implementation, allowed-tool list, validation, stop conditions, evaluation set, traces, security review, failure analysis and operator handover.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision after human feedback. Critical boundary, privacy, permission, reliability or reproducibility defects must be corrected before passing.",
+    "credential": "Kaizora Applied Certificate is awarded only after all lessons, module quizzes at 80%, final assessment at 85%, required practical evidence and a human-reviewed capstone at 80% are passed."
+  },
+  "certificate": {
+    "eligible": true,
+    "type": "Kaizora Applied Certificate",
+    "requirements": "Complete all lessons; pass each module quiz at 80%; score at least 85% on the final assessment; and earn at least 80% on the capstone after human review.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Problem definition and architecture",
+        "weight": 15,
+        "description": "Problem definition and architecture is demonstrated through capstone artefacts and independent review."
+      },
+      {
+        "criterion": "Tool use and task completion",
+        "weight": 25,
+        "description": "Tool use and task completion is demonstrated through capstone artefacts and independent review."
+      },
+      {
+        "criterion": "Reliability, validation and evaluation",
+        "weight": 20,
+        "description": "Reliability, validation and evaluation is demonstrated through capstone artefacts and independent review."
+      },
+      {
+        "criterion": "Security, permissions and human oversight",
+        "weight": 25,
+        "description": "Security, permissions and human oversight is demonstrated through capstone artefacts and independent review."
+      },
+      {
+        "criterion": "Documentation and cost reasoning",
+        "weight": 15,
+        "description": "Documentation and cost reasoning is demonstrated through capstone artefacts and independent review."
+      }
+    ]
+  },
+  "resources": [
+    {
+      "title": "LangGraph Documentation",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "language": "English",
+      "use": "Open-source framework documentation for stateful agent workflows and orchestration."
+    },
+    {
+      "title": "PydanticAI Documentation",
+      "url": "https://ai.pydantic.dev/",
+      "language": "English",
+      "use": "Python framework documentation for typed agent outputs and tool interfaces."
+    },
+    {
+      "title": "Ollama",
+      "url": "https://ollama.com/",
+      "language": "English",
+      "use": "Local model runner for optional no-paid-API experimentation."
+    },
+    {
+      "title": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "language": "English",
+      "use": "Optional hosted notebook environment. A standard notebook does not need a Colab API key."
+    }
+  ]
+}
