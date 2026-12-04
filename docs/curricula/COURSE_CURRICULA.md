@@ -261,7 +261,7 @@ Level calibration:
 **Assessment:** capstone rubric at 80%, final exam at 85%, human verification. Use mock ticket data and a no-paid-API path.
 
 ### C15 — AI for Spreadsheets and Finance
-**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 16–20 hours  
+**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 24 hours  
 **Learner outcome:** build reliable spreadsheet models and use AI without trusting unverified calculations.
 1. Spreadsheet structure, data types and validation.
 2. Formulas, references, lookup and error handling.
