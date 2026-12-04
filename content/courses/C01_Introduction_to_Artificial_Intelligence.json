@@ -33,7 +33,7 @@
           "lesson_number": "1.1",
           "lesson_title": "What Artificial Intelligence Actually Means",
           "estimated_minutes": 35,
-          "youtube_url": "https://www.youtube.com/watch?v=88xbqrB6qeA",
+          "youtube_url": "https://www.youtube.com/watch?v=bknUn7yMwNI",
           "simple_explanation": "Artificial intelligence is a field of computing focused on systems that perform tasks commonly associated with human abilities, such as recognising patterns, understanding language, making predictions or generating content. AI is not one product and it is not a conscious mind. Most AI used today is narrow AI: it is designed for a specific task or limited family of tasks. To inspect a system, ask what task it performs, what information it uses, what output it produces and who checks that output.",
           "step_by_step_guide": [
             "Write the four questions used to inspect an AI system.",
@@ -83,7 +83,7 @@
           "lesson_number": "1.2",
           "lesson_title": "Algorithms, Data and Computing Power",
           "estimated_minutes": 35,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=bknUn7yMwNI",
           "simple_explanation": "AI systems depend on data, algorithms or models, and computing resources. Data supplies examples or context. Algorithms define procedures for learning or inference. Compute provides processing capacity. Data quality and representation influence what a model can learn. More data does not automatically mean better data, and expensive hardware does not guarantee a useful result.",
           "step_by_step_guide": [
             "Draw a flow from input data to processing to output.",
@@ -1253,40 +1253,6 @@
     ]
   },
   "resources": [
-    {
-      "title": "Introduction to AI in Yoruba (Part 1)",
-      "url": "https://www.youtube.com/watch?v=88xbqrB6qeA",
-      "language": "Yoruba",
-      "subtitles": "English subtitles where available",
-      "use": "Optional language support for the AI definition."
-    },
-    {
-      "title": "Introduction to AI in Yoruba (Part 2)",
-      "url": "https://www.youtube.com/watch?v=xZpBqVfHk14",
-      "language": "Yoruba",
-      "subtitles": "English subtitles where available",
-      "use": "Optional language support for machine learning."
-    },
-    {
-      "title": "Introduction to AI in Yoruba (Part 3)",
-      "url": "https://www.youtube.com/watch?v=PDAJz4X1g6M",
-      "language": "Yoruba",
-      "subtitles": "English subtitles where available",
-      "use": "Optional support for recommender systems and applications."
-    },
-    {
-      "title": "Tech in Yoruba video library",
-      "url": "https://techinyoruba.com/",
-      "language": "Yoruba",
-      "subtitles": "English subtitles on many lessons",
-      "use": "Browse further AI and technology explainers."
-    },
-    {
-      "title": "Microsoft AI for Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "language": "Multiple languages including Nigerian Pidgin",
-      "use": "Optional extension with lessons, labs and quizzes."
-    },
     {
       "title": "KNIME Analytics Platform",
       "url": "https://www.knime.com/get-started",
