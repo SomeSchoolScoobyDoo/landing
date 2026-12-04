@@ -636,7 +636,7 @@ begin
   ) order by i.created_at desc), '[]'::jsonb)
   into v_invites
   from public.organization_invites i
-  join public.organization_units u on u.id = i.unit_id
+  left join public.organization_units u on u.id = i.unit_id
   where i.organization_id = p_organization_id
     and (public.can_manage_organization(p_organization_id) or public.can_manage_organization_unit(i.unit_id));
 
@@ -657,7 +657,8 @@ begin
   if v_user_id is null then raise exception 'Authentication required' using errcode = '28000'; end if;
   select * into v_invite from public.organization_invites where id = p_invite_id;
   if not found then return false; end if;
-  if not public.can_manage_organization(v_invite.organization_id) and not public.can_manage_organization_unit(v_invite.unit_id) then
+  if not public.can_manage_organization(v_invite.organization_id)
+    and (v_invite.unit_id is null or not public.can_manage_organization_unit(v_invite.unit_id)) then
     raise exception 'You cannot revoke this invitation' using errcode = '42501';
   end if;
   update public.organization_invites set revoked_at = now()
