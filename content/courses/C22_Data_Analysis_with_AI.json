@@ -1,0 +1,803 @@
+{
+  "course_id": "C22",
+  "title": "Data Analysis with AI",
+  "category": "Category 5: Data and Programming",
+  "level": "Intermediate",
+  "audience": "",
+  "estimated_duration": "24 hours",
+  "description": "Learn to move from a business question to a defensible data story. Use spreadsheets, Python and AI assistance to inspect, clean, analyse and visualise fictional datasets while checking calculations and documenting limitations.",
+  "what_you_will_need": [],
+  "learning_objectives": [],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_title": "Frame the Question and Inspect the Data",
+      "module_goal": "Define an analytical question and understand what the dataset can support.",
+      "lessons": [
+        {
+          "lesson_number": "1.1",
+          "lesson_title": "Turn a Business Question into an Analysis Plan",
+          "estimated_minutes": 132,
+          "youtube_url": "https://www.youtube.com/watch?v=CMEWVn1uZpQ",
+          "simple_explanation": "A useful analysis begins with a decision or question, not a chart or an AI prompt. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, define the decision, population, time period, metric and comparison before exploring the data.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from turn a business question into an analysis plan and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Define the decision, population, time period, metric and comparison before exploring the data.",
+            "Complete the exercise: Use a fictional sales scenario to define the question, metric, population and limitations.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Grain",
+              "meaning": "What one row in a dataset represents."
+            },
+            {
+              "term": "Metric",
+              "meaning": "A defined measurement used to answer a question."
+            },
+            {
+              "term": "Provenance",
+              "meaning": "Where data came from and how it was collected."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write an analysis brief",
+            "deliverables": [
+              "An analysis brief with one primary question and two supporting checks.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Use a fictional sales scenario to define the question, metric, population and limitations. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "An analysis brief with one primary question and two supporting checks.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": [
+              {
+                "question": "A team is working on \"Write a Data Story with Caveats\". Which action best supports the intended outcome?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "The lesson focuses on a responsible data story states what happened, why it matters and what the data cannot prove. and the action in the correct answer is the practical way to apply it."
+              },
+              {
+                "question": "Which evidence best shows that the work in \"Write a Data Story with Caveats\" is ready to hand over?",
+                "options": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "correct_answer": "",
+                "explanation": "A useful handover makes the result reproducible and shows how it was checked."
+              }
+            ]
+          }
+        },
+        {
+          "lesson_number": "1.2",
+          "lesson_title": "Inspect Columns, Types and Data Grain",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Understanding the unit of each row prevents incorrect totals and misleading joins. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, inspect column meanings, data types, units, missingness and the row grain before analysis.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from inspect columns, types and data grain and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Inspect column meanings, data types, units, missingness and the row grain before analysis.",
+            "Complete the exercise: Document the meaning, type, unit and possible issues for each column in a small dataset.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Grain",
+              "meaning": "What one row in a dataset represents."
+            },
+            {
+              "term": "Metric",
+              "meaning": "A defined measurement used to answer a question."
+            },
+            {
+              "term": "Provenance",
+              "meaning": "Where data came from and how it was collected."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a data dictionary",
+            "deliverables": [
+              "A data dictionary with a grain statement.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Document the meaning, type, unit and possible issues for each column in a small dataset. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A data dictionary with a grain statement.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 2,
+      "module_title": "Clean and Prepare Data",
+      "module_goal": "Prepare a reliable analysis view without destroying the original source.",
+      "lessons": [
+        {
+          "lesson_number": "2.1",
+          "lesson_title": "Handle Missing Values and Duplicates",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Missing and duplicate records can distort results, but they should be investigated rather than removed automatically. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, profile missingness and duplicates, define a documented treatment and preserve the raw source.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from handle missing values and duplicates and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Profile missingness and duplicates, define a documented treatment and preserve the raw source.",
+            "Complete the exercise: Clean a fictional orders dataset and record each change with a reason.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Missing value",
+              "meaning": "A field with no recorded value."
+            },
+            {
+              "term": "Duplicate",
+              "meaning": "A repeated record that may represent an error or a valid repeated event."
+            },
+            {
+              "term": "Outlier",
+              "meaning": "A value far from the typical pattern that needs investigation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a cleaning log",
+            "deliverables": [
+              "A cleaned analysis copy and a data-cleaning log.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Clean a fictional orders dataset and record each change with a reason. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A cleaned analysis copy and a data-cleaning log.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "2.2",
+          "lesson_title": "Check Ranges, Categories and Outliers",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Unexpected values may be errors, rare events or important signals. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, check valid ranges and category consistency, then flag unusual values for review.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from check ranges, categories and outliers and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Check valid ranges and category consistency, then flag unusual values for review.",
+            "Complete the exercise: Identify impossible dates, inconsistent category labels and unusually large amounts in a sample.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Missing value",
+              "meaning": "A field with no recorded value."
+            },
+            {
+              "term": "Duplicate",
+              "meaning": "A repeated record that may represent an error or a valid repeated event."
+            },
+            {
+              "term": "Outlier",
+              "meaning": "A value far from the typical pattern that needs investigation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a quality checklist",
+            "deliverables": [
+              "A quality checklist with flagged records and explanations.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Identify impossible dates, inconsistent category labels and unusually large amounts in a sample. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A quality checklist with flagged records and explanations.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 3,
+      "module_title": "Explore and Analyse",
+      "module_goal": "Use descriptive analysis to identify patterns without overstating causation.",
+      "lessons": [
+        {
+          "lesson_number": "3.1",
+          "lesson_title": "Summaries, Grouping and Comparisons",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "Counts, totals and averages answer different questions and depend on the data grain. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, choose a metric that matches the question and compare groups using consistent denominators.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from summaries, grouping and comparisons and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Choose a metric that matches the question and compare groups using consistent denominators.",
+            "Complete the exercise: Calculate sales totals and order counts by region, then explain why the two metrics tell different stories.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Descriptive statistic",
+              "meaning": "A summary such as count, median, mean or range."
+            },
+            {
+              "term": "Segmentation",
+              "meaning": "Grouping records by a meaningful category."
+            },
+            {
+              "term": "Correlation",
+              "meaning": "A measure of how two variables move together, not proof of causation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a grouped summary",
+            "deliverables": [
+              "A grouped analysis table with a short interpretation.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Calculate sales totals and order counts by region, then explain why the two metrics tell different stories. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A grouped analysis table with a short interpretation.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "3.2",
+          "lesson_title": "Find Patterns and Test Alternative Explanations",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A pattern may be caused by seasonality, sample size or a hidden variable. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, compare segments and time periods, check sample sizes and write at least one alternative explanation.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from find patterns and test alternative explanations and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Compare segments and time periods, check sample sizes and write at least one alternative explanation.",
+            "Complete the exercise: Investigate a fictional rise in sales and list what additional data would support or weaken the claim.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Descriptive statistic",
+              "meaning": "A summary such as count, median, mean or range."
+            },
+            {
+              "term": "Segmentation",
+              "meaning": "Grouping records by a meaningful category."
+            },
+            {
+              "term": "Correlation",
+              "meaning": "A measure of how two variables move together, not proof of causation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a pattern review",
+            "deliverables": [
+              "A pattern note with evidence and alternative explanations.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Investigate a fictional rise in sales and list what additional data would support or weaken the claim. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A pattern note with evidence and alternative explanations.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": [
+          {
+            "question": "Which sequence best supports the goal \"Define an analytical question and understand what the dataset can support.\"?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "The module goal is achieved through a deliberate sequence and verification."
+          },
+          {
+            "question": "Which artifact provides the strongest evidence of success?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Evidence should connect the deliverable to the criteria it must satisfy."
+          },
+          {
+            "question": "Which shortcut creates the greatest risk in this module?",
+            "options": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "correct_answer": "",
+            "explanation": "Verification is essential when tools can produce plausible but incorrect results."
+          }
+        ]
+      }
+    },
+    {
+      "module_number": 4,
+      "module_title": "Visualise and Communicate",
+      "module_goal": "Create clear charts and explain findings with context and limitations.",
+      "lessons": [
+        {
+          "lesson_number": "4.1",
+          "lesson_title": "Choose a Chart for the Question",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A chart should make the comparison or trend easy to see without distorting the data. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, choose bars for category comparisons, lines for time trends and scatterplots for relationships.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from choose a chart for the question and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Choose bars for category comparisons, lines for time trends and scatterplots for relationships.",
+            "Complete the exercise: Create three charts from the same fictional dataset and explain which question each one answers.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Chart encoding",
+              "meaning": "The way a chart maps data to position, length, colour or size."
+            },
+            {
+              "term": "Denominator",
+              "meaning": "The base quantity used to calculate a rate or percentage."
+            },
+            {
+              "term": "Uncertainty",
+              "meaning": "The limits on how confidently a result can be interpreted."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Build a chart set",
+            "deliverables": [
+              "Three labelled charts with a one-sentence purpose for each.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Create three charts from the same fictional dataset and explain which question each one answers. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "Three labelled charts with a one-sentence purpose for each.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "notes": "Open a free Colab notebook, copy the starter cell, run each task and paste your evidence into the LMS practical submission. No paid API key is required. Colab free compute availability and limits can change.",
+            "tasks": [
+              "Load synthetic monthly sales data.",
+              "Calculate revenue and month-over-month change.",
+              "Check missing or unusual values.",
+              "Create one chart with labelled axes.",
+              "Write three evidence-based findings and one limitation."
+            ],
+            "title": "Reproducible Data Analysis Lab",
+            "checks": [
+              {
+                "key": "months_analysed",
+                "expected": 6
+              },
+              {
+                "key": "chart_created",
+                "expected": true
+              },
+              {
+                "key": "findings_count",
+                "expected": 3
+              }
+            ],
+            "enabled": true,
+            "description": "Create a repeatable analysis with pandas and matplotlib using synthetic data. AI may help explain code, but you must verify every calculation and interpretation.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import pandas as pd\nimport matplotlib.pyplot as plt\nfrom io import StringIO\ncsv='''month,orders,average_order\nJan,20,12\nFeb,24,11\nMar,22,13\nApr,29,12\nMay,31,14\nJun,28,15\n'''\ndf=pd.read_csv(StringIO(csv))\ndf['revenue']=df.orders*df.average_order\ndf['change_pct']=df.revenue.pct_change()*100\nprint(df.to_string(index=False))\nax=df.plot(x='month',y='revenue',kind='line',marker='o',title='Synthetic monthly revenue')\nax.set_ylabel('Revenue units'); plt.show()\nfindings_count=3\nevidence={'months_analysed':len(df),'chart_created':True,'findings_count':findings_count}\nprint(evidence)\nassert evidence['months_analysed']==6"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "4.2",
+          "lesson_title": "Write a Data Story with Caveats",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A responsible data story states what happened, why it matters and what the data cannot prove. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, write a concise finding with the metric, comparison, time period, caveat and next action.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from write a data story with caveats and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Write a concise finding with the metric, comparison, time period, caveat and next action.",
+            "Complete the exercise: Turn a chart into a short memo for a non-technical reader and include one limitation.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Chart encoding",
+              "meaning": "The way a chart maps data to position, length, colour or size."
+            },
+            {
+              "term": "Denominator",
+              "meaning": "The base quantity used to calculate a rate or percentage."
+            },
+            {
+              "term": "Uncertainty",
+              "meaning": "The limits on how confidently a result can be interpreted."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare an insight memo",
+            "deliverables": [
+              "A one-page data story with a caveat and recommendation.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Turn a chart into a short memo for a non-technical reader and include one limitation. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "A one-page data story with a caveat and recommendation.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    },
+    {
+      "module_number": 5,
+      "module_title": "Use AI as an Analysis Assistant",
+      "module_goal": "Use AI to accelerate analysis while independently verifying calculations and claims.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Prompt AI for Analysis without Losing Control",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "AI can help explain formulas, suggest checks and draft code, but it can also invent patterns or use the wrong denominator. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, give ai the question, data dictionary and constraints, then verify every formula and claim independently.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from prompt ai for analysis without losing control and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Give AI the question, data dictionary and constraints, then verify every formula and claim independently.",
+            "Complete the exercise: Compare an AI-generated summary with the source table and mark every unsupported claim.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Reproducibility",
+              "meaning": "The ability to repeat an analysis and obtain the same result."
+            },
+            {
+              "term": "Hallucination",
+              "meaning": "A plausible-sounding output that is not supported by evidence."
+            },
+            {
+              "term": "Audit trail",
+              "meaning": "A record of inputs, decisions and transformations."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Review an AI analysis",
+            "deliverables": [
+              "An annotated AI analysis with verified and rejected claims.",
+              "A short note describing the decisions, checks and limitations."
+            ],
+            "instructions": "Compare an AI-generated summary with the source table and mark every unsupported claim. Start with a small, fictional or non-sensitive example. Record your assumptions, complete the work, then test one normal case and one edge case. Do not use private customer, employee or student data.",
+            "expected_outcome": "An annotated AI analysis with verified and rejected claims.",
+            "acceptance_criteria": [
+              "Another person can understand and review the deliverable.",
+              "The result meets the stated goal and includes at least one meaningful check.",
+              "Assumptions and limitations are recorded."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Build a Reproducible Analysis Notebook",
+          "estimated_minutes": 132,
+          "youtube_url": "",
+          "simple_explanation": "A notebook should show the question, source, transformations, outputs and limitations in a repeatable order. This matters because data analysis with ai work has to be understandable, testable and useful outside the lesson. In practice, organise the analysis into input, cleaning, analysis, visualisation and conclusion sections.. Do not treat a tool's output as evidence until you have checked it against the stated goal.",
+          "step_by_step_guide": [
+            "Write down the outcome you need from build a reproducible analysis notebook and the constraints that matter.",
+            "Identify the inputs, dependencies and assumptions before choosing a tool or method.",
+            "Apply this practice: Organise the analysis into input, cleaning, analysis, visualisation and conclusion sections.",
+            "Complete the exercise: Use the supplied fictional data to build a notebook with clear markdown explanations and reproducible outputs.",
+            "Check a normal case and an edge case, then record what worked and what still needs review."
+          ],
+          "key_terms": [
+            {
+              "term": "Reproducibility",
+              "meaning": "The ability to repeat an analysis and obtain the same result."
+            },
+            {
+              "term": "Hallucination",
+              "meaning": "A plausible-sounding output that is not supported by evidence."
+            },
+            {
+              "term": "Audit trail",
+              "meaning": "A record of inputs, decisions and transformations."
+            }
+          ],
+          "practical_exercise": {
+            "rubric": [
+              "Task understanding and relevance: 25 points",
+              "Practical quality and completeness: 30 points",
+              "Testing, evidence and accuracy: 25 points",
+              "Documentation, safety and cost awareness: 20 points"
+            ],
+            "task_title": "Reproducible Analysis Brief",
+            "deliverables": [
+              "Notebook or script, source register, chart, three findings, validation checks and limitations."
+            ],
+            "instructions": "Analyse a public or synthetic dataset and create a reproducible notebook with a clear question, calculations, chart and written findings.",
+            "pass_criteria": "Complete all listed deliverables and achieve at least 70/100 on the rubric. This is a lightweight badge project, not a certificate capstone.",
+            "expected_outcome": "Notebook or script, source register, chart, three findings, validation checks and limitations.",
+            "acceptance_criteria": [
+              "The work directly addresses the stated task and is understandable to another learner.",
+              "The submission includes the required artefact and at least one meaningful test or verification check.",
+              "The learner states assumptions, limitations and any risks.",
+              "The learner uses a free or low-cost tool path and does not rely on a paid subscription."
+            ],
+            "verification_required": false
+          },
+          "colab_lab": {
+            "tasks": [
+              "Load the fictional order rows into a DataFrame.",
+              "Count missing amounts and duplicate order IDs.",
+              "Create a clean analysis view without modifying the raw data.",
+              "Calculate North region revenue and valid row count.",
+              "Run the final verification cell."
+            ],
+            "title": "Data Cleaning and Grouped Analysis Notebook",
+            "checks": [
+              {
+                "key": "raw_rows",
+                "expected": 8
+              },
+              {
+                "key": "missing_amounts",
+                "expected": 1
+              },
+              {
+                "key": "duplicate_ids",
+                "expected": 1
+              },
+              {
+                "key": "north_revenue",
+                "expected": 220
+              },
+              {
+                "key": "valid_rows",
+                "expected": 6
+              }
+            ],
+            "enabled": true,
+            "description": "Use a free Colab notebook to clean fictional order records and verify a grouped total. Google Sheets or LibreOffice Calc can be used as a local alternative.",
+            "submit_code": "import requests\nif \"evidence\" not in globals():\n    raise RuntimeError(\"Run the lab cells first so the evidence object exists.\")\nresponse = requests.post(\n    \"__KAIZORA_ENDPOINT__\",\n    json={\"token\": \"__KAIZORA_TOKEN__\", \"evidence\": evidence},\n    timeout=30,\n)\nresponse.raise_for_status()\nprint(response.json())",
+            "starter_code": "import pandas as pd\norders = [\n    {\"id\":\"A1\",\"region\":\"North\",\"amount\":100},\n    {\"id\":\"A2\",\"region\":\"South\",\"amount\":80},\n    {\"id\":\"A3\",\"region\":\"North\",\"amount\":None},\n    {\"id\":\"A4\",\"region\":\"East\",\"amount\":90},\n    {\"id\":\"A2\",\"region\":\"South\",\"amount\":80},\n    {\"id\":\"A5\",\"region\":\"North\",\"amount\":120},\n    {\"id\":\"A6\",\"region\":\"East\",\"amount\":110},\n    {\"id\":\"A7\",\"region\":\"South\",\"amount\":70},\n]\ndf = pd.DataFrame(orders)\nmissing_amounts = int(df[\"amount\"].isna().sum())\nduplicate_ids = int(df.duplicated(subset=[\"id\"], keep=\"first\").sum())\nclean = df.drop_duplicates(subset=[\"id\"], keep=\"first\").dropna(subset=[\"amount\"]).copy()\nnorth_revenue = int(clean.loc[clean[\"region\"]==\"North\",\"amount\"].sum())\nevidence = {\"raw_rows\": int(len(df)), \"missing_amounts\": missing_amounts, \"duplicate_ids\": duplicate_ids, \"north_revenue\": north_revenue, \"valid_rows\": int(len(clean))}\nprint(df)\nprint(evidence)"
+          },
+          "lesson_quiz": {
+            "passing_score_percentage": 70,
+            "questions": []
+          }
+        }
+      ],
+      "module_quiz": {
+        "passing_score_percentage": 75,
+        "questions": []
+      }
+    }
+  ],
+  "final_assessment": {
+    "passing_score_percentage": 80,
+    "questions": [
+      {
+        "question": "A real project needs to define an analytical question and understand what the dataset can support.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to prepare a reliable analysis view without destroying the original source.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to use descriptive analysis to identify patterns without overstating causation.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to create clear charts and explain findings with context and limitations.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to use ai to accelerate analysis while independently verifying calculations and claims.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to define an analytical question and understand what the dataset can support.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to prepare a reliable analysis view without destroying the original source.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      },
+      {
+        "question": "A real project needs to use descriptive analysis to identify patterns without overstating causation.. What is the most defensible approach?",
+        "options": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "correct_answer": "",
+        "explanation": "The course emphasizes a repeatable workflow, evidence and responsible review."
+      }
+    ]
+  },
+  "completion_requirements": {
+    "complete_all_lessons": true,
+    "lesson_knowledge_checks": "Formative and repeatable. Module quizzes and the final knowledge assessment are graded.",
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete each lesson exercise and submit the evidence described in the lesson.",
+    "final_project": "Complete the applied project: Reproducible Analysis Brief. Submit the listed deliverables and demonstrate the stated acceptance criteria.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Correctness, privacy, safety, accessibility or evidence issues must be resolved before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
+  },
+  "certificate": {
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and complete the applied project with at least 75% on its rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
+  },
+  "project_rubric": {
+    "passing_score_percentage": 75,
+    "criteria": [
+      {
+        "criterion": "Task understanding and relevance",
+        "weight": 25,
+        "description": "Task understanding and relevance is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Practical quality and completeness",
+        "weight": 30,
+        "description": "Practical quality and completeness is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Testing, evidence and accuracy",
+        "weight": 25,
+        "description": "Testing, evidence and accuracy is demonstrated through the applied project and supporting evidence."
+      },
+      {
+        "criterion": "Documentation, safety and cost awareness",
+        "weight": 20,
+        "description": "Documentation, safety and cost awareness is demonstrated through the applied project and supporting evidence."
+      }
+    ]
+  },
+  "resources": []
+}
