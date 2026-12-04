@@ -1456,6 +1456,116 @@
         ],
         "correct_answer": "Clear accountability, assigned roles and operational controls",
         "explanation": "Governance needs accountable people and working processes."
+      },
+      {
+        "question": "A team cannot explain who is responsible when an AI-supported decision harms someone. Which control is missing?",
+        "options": [
+          "Named accountability and escalation ownership",
+          "A more colourful dashboard",
+          "A longer prompt",
+          "A faster GPU"
+        ],
+        "correct_answer": "Named accountability and escalation ownership",
+        "explanation": "Governance requires clear people and teams who own outcomes and incidents."
+      },
+      {
+        "question": "A model is used outside the population it was evaluated on. What is the key concern?",
+        "options": [
+          "The evidence may not generalise to the new population",
+          "The model becomes open source",
+          "The system automatically becomes fair",
+          "The original test score still guarantees performance"
+        ],
+        "correct_answer": "The evidence may not generalise to the new population",
+        "explanation": "Deployment context can differ from evaluation context."
+      },
+      {
+        "question": "Which is the best example of transparency to an affected user?",
+        "options": [
+          "Clearly disclosing AI involvement and explaining relevant limits and review routes",
+          "Hiding AI use in the terms",
+          "Publishing model weights only",
+          "Displaying a generic AI logo"
+        ],
+        "correct_answer": "Clearly disclosing AI involvement and explaining relevant limits and review routes",
+        "explanation": "Transparency should help affected people understand and question the system."
+      },
+      {
+        "question": "A risk review finds a severe failure mode with no effective mitigation. What should happen?",
+        "options": [
+          "Do not deploy or pause the use until the risk is addressed",
+          "Deploy anyway and monitor social media",
+          "Remove the risk from the report",
+          "Transfer responsibility to the model"
+        ],
+        "correct_answer": "Do not deploy or pause the use until the risk is addressed",
+        "explanation": "Unmitigated high-impact risks may require stopping or limiting deployment."
+      },
+      {
+        "question": "A team wants to reuse personal data for a new AI purpose. What must it check?",
+        "options": [
+          "Whether the new purpose is lawful, compatible and properly disclosed, with a valid basis and safeguards",
+          "Whether the data file is large enough",
+          "Whether the AI model likes the data",
+          "Whether the prompt is short"
+        ],
+        "correct_answer": "Whether the new purpose is lawful, compatible and properly disclosed, with a valid basis and safeguards",
+        "explanation": "Data reuse needs a legal and governance assessment."
+      },
+      {
+        "question": "Which practice best supports auditability?",
+        "options": [
+          "Keep records of system purpose, data sources, evaluations, changes, incidents and decisions",
+          "Delete all test results",
+          "Keep decisions only in private chats",
+          "Allow no one to review the model"
+        ],
+        "correct_answer": "Keep records of system purpose, data sources, evaluations, changes, incidents and decisions",
+        "explanation": "Auditability depends on reliable documentation."
+      },
+      {
+        "question": "A deepfake is circulating during an election period. What is a responsible response?",
+        "options": [
+          "Preserve evidence, verify through trusted channels and avoid amplifying unverified content",
+          "Forward it to everyone for awareness",
+          "Assume it is real if it looks clear",
+          "Use AI to make a more convincing version"
+        ],
+        "correct_answer": "Preserve evidence, verify through trusted channels and avoid amplifying unverified content",
+        "explanation": "Verification and non-amplification reduce harm."
+      },
+      {
+        "question": "Which statement about AI governance is most accurate?",
+        "options": [
+          "It combines policies, roles, processes, monitoring and accountability",
+          "It is only a document signed once",
+          "It is the same as model training",
+          "It removes all uncertainty"
+        ],
+        "correct_answer": "It combines policies, roles, processes, monitoring and accountability",
+        "explanation": "Governance must operate throughout the system lifecycle."
+      },
+      {
+        "question": "A vendor says its model is unbiased but provides no evidence. What should the buyer request?",
+        "options": [
+          "Relevant evaluation evidence, subgroup results, limitations and deployment conditions",
+          "A marketing slogan",
+          "A promise that errors are impossible",
+          "A list of celebrity customers"
+        ],
+        "correct_answer": "Relevant evaluation evidence, subgroup results, limitations and deployment conditions",
+        "explanation": "Claims should be supported by relevant, inspectable evidence."
+      },
+      {
+        "question": "Why is a human appeal route important in high-impact AI decisions?",
+        "options": [
+          "It gives affected people a way to challenge errors and seek review",
+          "It makes the model faster",
+          "It removes the need for fairness tests",
+          "It guarantees every appeal succeeds"
+        ],
+        "correct_answer": "It gives affected people a way to challenge errors and seek review",
+        "explanation": "Contestability is an important safeguard for affected people."
       }
     ]
   },
