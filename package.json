@@ -14,6 +14,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test:certificate-render": "node --experimental-strip-types --conditions=react-server scripts/verify-certificate-render.mjs",
+    "audit:course-videos": "node scripts/audit-course-videos.mjs",
     "validate:course-content": "node scripts/validate-course-json.mjs"
   },
   "dependencies": {
