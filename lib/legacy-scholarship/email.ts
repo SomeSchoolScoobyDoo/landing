@@ -96,10 +96,8 @@ export async function sendLegacyScholarshipEmail(
   member: Member,
   type: LegacyScholarshipEmailType,
 ): Promise<SendResult> {
-  let admin: ReturnType<typeof createAdminClient>;
-  try {
-    admin = createAdminClient();
-  } catch {
+  const admin = createAdminClient();
+  if (!admin) {
     return { status: "failed", detail: "The server-side Supabase service key is not configured." };
   }
 
