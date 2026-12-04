@@ -167,7 +167,7 @@
           "lesson_number": "2.1",
           "lesson_title": "Smartphone Video, Framing and Lighting",
           "estimated_minutes": 35,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=2Z5N4zxByRA",
           "simple_explanation": "A modern phone can produce useful video when the creator controls framing, focus, exposure, lighting and stability. Clean the lens, choose an orientation for the intended platform, keep the subject in a useful part of the frame and avoid distracting backgrounds. Window light can be effective. A tripod or stable support often improves footage more than buying a new phone.",
           "step_by_step_guide": [
             "Clean the camera lens and check storage.",
@@ -217,7 +217,7 @@
           "lesson_number": "2.2",
           "lesson_title": "Clean Audio and Voice Recording",
           "estimated_minutes": 40,
-          "youtube_url": "",
+          "youtube_url": "https://www.youtube.com/watch?v=P6KX7e8phJ4",
           "simple_explanation": "Viewers may tolerate simple visuals more easily than unclear speech. Record in a quiet space, keep a consistent microphone distance and monitor levels to avoid clipping. Use a phone headset or affordable external microphone if available. Noise reduction can help but cannot fully repair severe echo, distortion or poor recording. Always listen to the finished export with headphones or another device.",
           "step_by_step_guide": [
             "Record a short sample in a quiet room.",
@@ -1164,6 +1164,18 @@
       "url": "https://www.adobe.com/products/premiere.html",
       "language": "Multiple",
       "use": "Common subscription-based professional editing workflow."
+    },
+    {
+      "title": "Shoot Better Videos on Your Smartphone",
+      "url": "https://www.youtube.com/watch?v=2Z5N4zxByRA",
+      "language": "English",
+      "use": "English-language smartphone filming tutorial covering framing, lighting, sound and camera settings."
+    },
+    {
+      "title": "Film YouTube Videos with a Smartphone",
+      "url": "https://www.youtube.com/watch?v=P6KX7e8phJ4",
+      "language": "English",
+      "use": "English-language filming tutorial covering camera placement, settings, lighting and audio."
     }
   ]
 }
