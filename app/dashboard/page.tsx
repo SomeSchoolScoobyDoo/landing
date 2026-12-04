@@ -183,6 +183,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           <Link href="/certificates">My certificates</Link>
           <Link href="/workspace">My workspaces</Link>
           {isAcademyAdmin === true && <Link href="/admin/certificates">Certificate admin</Link>}
+          {isAcademyAdmin === true && <Link href="/admin/organisations">Organisation verification</Link>}
         </nav>
         <form action={signOutAction}><ActionSubmitButton className="signout-button" pendingLabel="Signing out…">Sign out</ActionSubmitButton></form>
       </header>
