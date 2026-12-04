@@ -93,6 +93,13 @@
                 "explanation": "Verification is required before relying on a plausible but conflicting result."
               }
             ]
+          },
+          "colab_lab": {
+            "notebook_path": "colab/C30_Classical_Machine_Learning_Lab.ipynb",
+            "notebook_url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C30_Classical_Machine_Learning_Lab.ipynb",
+            "objective": "Train and evaluate a baseline and a scikit-learn model on a public teaching dataset.",
+            "alternative": "Use a local Python environment with scikit-learn installed; CPU is sufficient.",
+            "requires_api_key": false
           }
         },
         {
@@ -1385,5 +1392,12 @@
       }
     ]
   },
-  "resources": []
+  "resources": [
+    {
+      "title": "Google Colab practical notebook",
+      "url": "https://github.com/SomeSchoolScoobyDoo/landing/blob/feat/kaizora-project-based-curricula/colab/C30_Classical_Machine_Learning_Lab.ipynb",
+      "language": "English",
+      "use": "Train and evaluate a baseline and a scikit-learn model on a public teaching dataset. Use a local Python environment with scikit-learn installed; CPU is sufficient."
+    }
+  ]
 }
