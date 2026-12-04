@@ -194,7 +194,7 @@ Level calibration:
 **Assessment:** workflow verification and human capstone review at 80%, final exam at 85%. Colab optional for the data-validation lab; no Colab API needed.
 
 ### C09 — APIs and Webhooks for Automation
-**Level:** Intermediate · **Current credential:** Badge · **Target effort:** 14–18 hours  
+**Level:** Beginner · **Current credential:** Badge · **Target effort:** 14–18 hours  
 **Learner outcome:** understand and safely connect services using HTTP APIs and webhooks.
 1. HTTP, URLs, methods, headers, status codes and JSON.
 2. Read API documentation and use public sandbox APIs.
