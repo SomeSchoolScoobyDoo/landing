@@ -4,8 +4,8 @@
   "category": "Category 1: AI Foundations",
   "level": "Beginner",
   "audience": "Beginner. Made for anyone who uses or will use AI tools at school, work, business or home. No technical background is needed.",
-  "estimated_duration": "About 11 hours in total. Spread it over 2 weeks at around 45 minutes a day.",
-  "description": "This course teaches you to use AI in ways that are fair, safe, honest and respectful of people's privacy. You will learn the core principles of responsible AI, how bias gets into AI and how it can be reduced, how to protect personal and confidential information, and the main questions about copyright, ownership and honest use. You will learn to recognise deepfake and voice cloning scams, understand human oversight and see how governments are writing AI rules. You will finish by studying real cases and writing your own responsible AI plan.",
+  "estimated_duration": "Approximately 22 to 28 hours including case analysis, risk reviews, governance exercises and the final responsible-AI assessment. Plan for 4 to 5 weeks.",
+  "description": "A practical course in responsible AI and AI safety. Learners assess fairness, privacy, transparency, reliability, misuse and governance risks, then produce a documented risk assessment and remediation plan.",
   "what_you_will_need": [
     {
       "item": "A laptop, desktop computer or smartphone",
@@ -189,7 +189,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which set lists core ideas of responsible AI?",
@@ -362,7 +362,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which is a source of AI bias?",
@@ -536,7 +536,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which of these is personal data?",
@@ -774,7 +774,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Who may own fully AI generated content?",
@@ -1076,7 +1076,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which is the best defence against a voice cloning scam?",
@@ -1250,7 +1250,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What is the value of studying real AI failures?",
@@ -1290,7 +1290,7 @@
     }
   ],
   "final_assessment": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 85,
     "questions": [
       {
         "question": "Which of these is NOT part of responsible AI?",
@@ -1401,20 +1401,147 @@
         ],
         "correct_answer": "Verify facts, remove private data and decide how to disclose AI help",
         "explanation": "Checking, privacy and honesty come before sending."
+      },
+      {
+        "question": "A hiring model has similar overall accuracy for all applicants but a much higher false rejection rate for one group. What should the organisation do?",
+        "options": [
+          "Investigate subgroup errors, pause harmful use where appropriate and assess mitigation and appeal routes",
+          "Publish only the overall accuracy",
+          "Assume the model is fair",
+          "Remove the appeal process"
+        ],
+        "correct_answer": "Investigate subgroup errors, pause harmful use where appropriate and assess mitigation and appeal routes",
+        "explanation": "Aggregate accuracy can hide disparate error patterns."
+      },
+      {
+        "question": "A staff member pastes identifiable client records into a public chatbot without authorisation. What is the best first response?",
+        "options": [
+          "Follow the organisation's incident process, limit further exposure and notify the responsible privacy/security team",
+          "Delete the chat and pretend nothing happened",
+          "Share the prompt with colleagues",
+          "Ask the chatbot to erase all copies"
+        ],
+        "correct_answer": "Follow the organisation's incident process, limit further exposure and notify the responsible privacy/security team",
+        "explanation": "An accidental disclosure needs a documented incident response."
+      },
+      {
+        "question": "A vendor refuses to explain how an AI decision can be challenged. What is the key governance concern?",
+        "options": [
+          "Lack of transparency and contestability",
+          "The user interface is too colourful",
+          "The model is open source",
+          "The system uses a database"
+        ],
+        "correct_answer": "Lack of transparency and contestability",
+        "explanation": "Affected people need meaningful ways to understand and challenge decisions."
+      },
+      {
+        "question": "A school wants to use an AI detector as the sole evidence of student misconduct. What is the safest recommendation?",
+        "options": [
+          "Do not use the detector as sole proof; require human review and independent evidence",
+          "Automatically punish every flagged student",
+          "Hide the detector's use",
+          "Increase the detector's confidence threshold and remove appeals"
+        ],
+        "correct_answer": "Do not use the detector as sole proof; require human review and independent evidence",
+        "explanation": "AI detection can be unreliable and should not replace due process."
+      },
+      {
+        "question": "A team publishes an AI policy but nobody owns monitoring or incident handling. What is missing?",
+        "options": [
+          "Clear accountability, assigned roles and operational controls",
+          "A longer slogan",
+          "More AI subscriptions",
+          "A public relations campaign"
+        ],
+        "correct_answer": "Clear accountability, assigned roles and operational controls",
+        "explanation": "Governance needs accountable people and working processes."
       }
     ]
   },
   "completion_requirements": {
     "complete_all_lessons": true,
-    "lesson_knowledge_checks": "Ungraded. They help you learn and can be repeated.",
-    "module_quiz_passing_score_percentage": 70,
-    "final_assessment_passing_score_percentage": 80,
-    "practical_exercises": "Recommended. You check your own work against the expected outcome. They are not graded."
+    "lesson_knowledge_checks": "Formative and repeatable; not a substitute for graded assessment.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Learners submit the defined evidence for all core practical exercises, not just lesson completion ticks.",
+    "final_project": "Required: submit the course portfolio using the project rubric.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision attempt is available after feedback. Critical accuracy, privacy, safety or integrity issues must be corrected before passing.",
+    "credential": "Certificate eligibility depends on passing every module quiz, the final assessment and the weighted project rubric. Watching lessons alone does not qualify."
   },
   "certificate": {
     "eligible": true,
     "type": "Certificate of completion",
-    "requirements": "Complete all lessons, pass every module quiz and pass the final assessment.",
-    "verification": "Each certificate carries a unique ID so anyone can check that it is genuine."
+    "requirements": "Complete every lesson; pass every module quiz at 80%; score at least 85% on the final assessment; submit all required practical evidence; and score at least 80% on the course project rubric. Lesson viewing alone does not qualify.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "resources": [
+    {
+      "title": "AI Literacy in Yoruba",
+      "url": "https://techinyoruba.com/",
+      "language": "Yoruba",
+      "subtitles": "English subtitles",
+      "use": "Optional language support for everyday AI risks and literacy."
+    },
+    {
+      "title": "Microsoft AI for Beginners: AI Ethics",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "language": "Multiple languages including Nigerian Pidgin",
+      "use": "Optional extension on AI ethics and responsible use."
+    },
+    {
+      "title": "AI Fairness 360",
+      "url": "https://aif360.res.ibm.com/",
+      "language": "English",
+      "use": "Open-source toolkit for examining and mitigating machine-learning bias."
+    },
+    {
+      "title": "Microsoft Presidio",
+      "url": "https://microsoft.github.io/presidio/",
+      "language": "English",
+      "use": "Open-source framework for detecting and anonymising sensitive data."
+    }
+  ],
+  "video_language_policy": "Core teaching remains available in English. Non-English videos are optional language-support resources and must not replace written explanations, practical instructions or assessment criteria. Include Nigerian language resources where a relevant, verifiable lesson exists.",
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Risk identification and context",
+        "weight": 15,
+        "description": "Identifies affected people, system purpose, foreseeable misuse and severity."
+      },
+      {
+        "criterion": "Fairness and impact analysis",
+        "weight": 20,
+        "description": "Identifies representation and subgroup risks and proposes meaningful evaluation."
+      },
+      {
+        "criterion": "Privacy and security controls",
+        "weight": 15,
+        "description": "Applies minimisation, access controls, retention and incident response."
+      },
+      {
+        "criterion": "Transparency and accountability",
+        "weight": 15,
+        "description": "Defines disclosure, ownership, oversight, documentation and appeal routes."
+      },
+      {
+        "criterion": "Safety and governance",
+        "weight": 15,
+        "description": "Proposes proportionate controls, monitoring, escalation and review."
+      },
+      {
+        "criterion": "Case analysis and evidence",
+        "weight": 10,
+        "description": "Uses facts from the case and distinguishes evidence from assumptions."
+      },
+      {
+        "criterion": "Communication and remediation",
+        "weight": 10,
+        "description": "Produces a practical action plan with owners, priorities and measurable checks."
+      }
+    ]
   }
 }
