@@ -237,7 +237,7 @@ Level calibration:
 **Assessment:** engineering capstone and practical review at 80%, final exam at 85%. Build a deterministic/mock path before optional model API integration.
 
 ### C13 — RAG and Vector Databases
-**Level:** Advanced · **Current credential:** Certificate · **Target effort:** 30–36 hours  
+**Level:** Advanced · **Current credential:** Certificate · **Target effort:** 42 hours  
 **Learner outcome:** build and evaluate a retrieval-augmented application with traceable sources.
 1. Retrieval problems, corpora, chunking and document processing.
 2. Embeddings, similarity and vector search concepts.
