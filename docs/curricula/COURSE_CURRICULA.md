@@ -167,7 +167,7 @@ Level calibration:
 **Assessment:** small brand identity pack and rationale. Include free/open-source design tools and ArtCraft where relevant; Concat is for editing workflows where useful. Current JSON says certificate, but database says badge: align the JSON to badge until credential settings are deliberately changed.
 
 ### C07 — AI-Powered Content Creation and Video Production
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–36 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 28–30 hours  
 **Learner outcome:** deliver a complete, rights-aware content package from brief to export.
 1. Audience, content goals, format, script and shot planning.
 2. Recording fundamentals: framing, lighting, sound and smartphone capture.
@@ -182,7 +182,7 @@ Level calibration:
 ## Category 3: Automation and Business Applications
 
 ### C08 — Workflow and Business Process Automation
-**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 25–28 hours  
+**Level:** Intermediate · **Current credential:** Certificate · **Target effort:** 25 hours  
 **Learner outcome:** map, build, test and document a reliable workflow.
 1. Process discovery, bottlenecks and automation suitability.
 2. Workflow design: triggers, inputs, outputs, conditions and exceptions.
