@@ -1,10 +1,10 @@
 {
-  "course_id": "6",
+  "course_id": "C06",
   "title": "AI Branding and Design",
   "category": "AI Content and Creativity",
   "level": "Intermediate",
   "audience": "Learners, creators, freelancers and small teams who need to plan and produce coherent brand identities using AI-assisted and conventional design workflows.",
-  "estimated_duration": "Approximately 30 to 38 hours including strategy, visual systems, tool practice, asset production, testing and capstone revision. Plan for 5 to 7 weeks.",
+  "estimated_duration": "Approximately 20 to 24 hours including guided lessons, design exercises, asset production, feedback and a practical brand identity project. Learners can complete it over 3 to 4 weeks.",
   "description": "An intermediate, project-based course in brand strategy and AI-assisted design. Learn to define an audience and position, create visual systems, use AI for research and concept exploration, work with open-source ArtCraft tools and common commercial platforms, and deliver a complete brand identity package.",
   "what_you_will_need": [
     "A phone or computer; a computer is strongly recommended for design production",
@@ -1055,22 +1055,22 @@
   "completion_requirements": {
     "complete_all_lessons": true,
     "lesson_knowledge_checks": "Formative and repeatable.",
-    "module_quiz_passing_score_percentage": 80,
-    "final_assessment_passing_score_percentage": 85,
-    "practical_exercises": "Required. Submit the core strategy, design, accessibility, toolchain and asset exercises.",
-    "final_project": "Required: complete the brand identity and handover capstone.",
-    "project_passing_score_percentage": 80,
-    "revision_policy": "One structured revision after feedback. Critical accessibility, rights or file-integrity issues must be corrected before passing.",
-    "credential": "Certificate requires all lessons, 80% on each module quiz, 85% on the final assessment and 80% on the capstone rubric."
+    "module_quiz_passing_score_percentage": 75,
+    "final_assessment_passing_score_percentage": 80,
+    "practical_exercises": "Complete the strategy, design, accessibility, toolchain and asset exercises. Submit the editable source files and exported assets.",
+    "final_project": "Required applied project: produce a compact brand identity kit and handover guide. It is a portfolio exercise for a Badge of Completion, not a professional certificate capstone.",
+    "project_passing_score_percentage": 75,
+    "revision_policy": "One revision after feedback. Critical accessibility, rights, export or file-integrity issues must be corrected before completion.",
+    "credential": "Badge of Completion is awarded after all lessons, module quizzes, final knowledge assessment and the applied brand identity project are completed. This course is not currently enabled for the Kaizora Applied Certificate."
   },
   "certificate": {
-    "eligible": true,
-    "type": "Certificate of completion",
-    "requirements": "Complete all lessons; pass each module quiz at 80%; score at least 85% on the final assessment; submit practical evidence; and earn at least 80% on the weighted brand identity capstone rubric.",
-    "verification": "Each certificate carries a unique ID that can be independently verified."
+    "eligible": false,
+    "type": "Badge of Completion",
+    "requirements": "Complete all lessons; pass module quizzes at 75%; score at least 80% on the final knowledge assessment; and submit the applied brand identity kit with at least 75% on the project rubric.",
+    "verification": "The learner's course completion badge is recorded in the Kaizora learner account."
   },
   "project_rubric": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 75,
     "criteria": [
       {
         "criterion": "Brand strategy and audience",
@@ -1112,7 +1112,9 @@
         "weight": 10,
         "description": "At least two meaningful revisions and clear explanation of decisions."
       }
-    ]
+    ],
+    "title": "Applied Brand Identity Project",
+    "description": "A portfolio-quality applied project for an intermediate badge course. It is not a professional certification capstone."
   },
   "resources": [
     {
