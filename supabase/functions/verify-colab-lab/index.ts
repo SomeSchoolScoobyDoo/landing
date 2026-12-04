@@ -1,11 +1,4 @@
-// This file runs in the Supabase Edge Functions Deno runtime, not in Next.js.
-// @ts-expect-error -- Deno resolves npm: imports when deploying the edge function.
 import { createClient } from "npm:@supabase/supabase-js@2";
-
-declare const Deno: {
-  env: { get(name: string): string | undefined };
-  serve(handler: (request: Request) => Promise<Response>): void;
-};
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -100,6 +93,19 @@ Deno.serve(async (request: Request) => {
     if (claimError) throw claimError;
     if (!claimed) return json({ error: "This lab session has already been submitted." }, 409);
 
+    const { data: prior, error: priorError } = await admin
+      .from("course_practical_submissions").select("id,status")
+      .eq("user_id", launch.user_id).eq("lesson_id", launch.lesson_id).eq("status", "approved").maybeSingle();
+    if (priorError) throw priorError;
+    if (!prior) {
+      const { error: submissionError } = await admin.from("course_practical_submissions").insert({
+        user_id: launch.user_id, course_id: launch.course_id, lesson_id: launch.lesson_id,
+        submission_text: "Colab lab verified. Required notebook checks passed. Evidence: " + JSON.stringify(evidence),
+        artifact_filename: "colab-lab-evidence.json", status: "approved", reviewed_by: null, reviewed_at: null,
+      });
+      if (submissionError) throw submissionError;
+    }
+
     const { data: existingProgress, error: progressReadError } = await admin
       .from("lesson_progress").select("id,completed_at")
       .eq("user_id", launch.user_id).eq("lesson_id", launch.lesson_id).maybeSingle();
@@ -118,7 +124,8 @@ Deno.serve(async (request: Request) => {
 
     return json({
       verified: true, completed: true, course: course.title, lesson: lesson.title,
-      message: "Your notebook evidence passed. Kaizora has recorded the practical lab evidence and marked this lesson complete.",
+      alreadyComplete: Boolean(prior),
+      message: "Your notebook evidence passed. Kaizora has recorded the practical submission and marked this lesson complete.",
     });
   } catch (error) {
     console.error("verify-colab-lab failed", error);
