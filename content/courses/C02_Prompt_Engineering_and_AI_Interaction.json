@@ -4,8 +4,8 @@
   "category": "Category 1: AI Foundations",
   "level": "Intermediate",
   "audience": "Intermediate. Made for people who are comfortable with browsers, files, email and everyday apps and who have tried an AI assistant at least a little. No coding is required.",
-  "estimated_duration": "About 24 hours in total. Spread it over 5 weeks at around 1 hour a day.",
-  "description": "This course teaches you to get reliable, high quality results from AI assistants. You will learn how models read tokens and layered instructions, then write prompts with clear objectives, context and constraints. You will use frameworks, role prompting, tags and structured output, then move to few-shot examples, step by step reasoning and prompt chains. You will manage context with reference documents and saved instructions, prompt with images and audio, and test and measure your prompts. In the final project you build a tested prompt library and document a real AI workflow.",
+  "estimated_duration": "Approximately 28 to 34 hours including practice, evaluation, portfolio work and the final project. Plan for 5 to 6 weeks.",
+  "description": "An intermediate, hands-on course in designing, testing and maintaining reliable prompts and AI workflows. Learners build a reusable prompt library, evaluate it against representative test cases and document safety, cost and reliability trade-offs.",
   "what_you_will_need": [
     {
       "item": "A laptop, desktop computer or tablet",
@@ -207,7 +207,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which statement about tokens is correct?",
@@ -402,7 +402,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which goal is the clearest?",
@@ -725,7 +725,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "In a five part framework, which part comes right after you receive the first output?",
@@ -995,7 +995,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Few-shot prompting means:",
@@ -1254,7 +1254,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "What is the context window?",
@@ -1449,7 +1449,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Multimodal means:",
@@ -1708,7 +1708,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "A good prompt test set includes:",
@@ -1967,7 +1967,7 @@
         }
       ],
       "module_quiz": {
-        "passing_score_percentage": 70,
+        "passing_score_percentage": 80,
         "questions": [
           {
             "question": "Which field is most useful in a prompt library entry?",
@@ -2029,7 +2029,7 @@
     }
   ],
   "final_assessment": {
-    "passing_score_percentage": 80,
+    "passing_score_percentage": 85,
     "questions": [
       {
         "question": "A pasted report and six follow-up questions make the late answers vague. What is the most likely cause?",
@@ -2250,20 +2250,135 @@
         ],
         "correct_answer": "Crop or remove personal details before uploading and avoid sharing ID documents",
         "explanation": "Remove sensitive details before sharing."
+      },
+      {
+        "question": "A prompt performs well on one example but fails on a different customer request. What should you do first?",
+        "options": [
+          "Add more adjectives to the prompt",
+          "Create a representative test set and identify the failure pattern",
+          "Assume the model is broken",
+          "Increase the subscription tier"
+        ],
+        "correct_answer": "Create a representative test set and identify the failure pattern",
+        "explanation": "Prompt quality must be evaluated across realistic cases, not one demonstration."
+      },
+      {
+        "question": "A prompt asks a model to summarise a contract but does not specify jurisdiction, audience or output structure. Which improvement is most useful?",
+        "options": [
+          "Add relevant context, task boundaries and a structured output format",
+          "Tell the model it is brilliant",
+          "Remove all constraints",
+          "Ask for a longer answer"
+        ],
+        "correct_answer": "Add relevant context, task boundaries and a structured output format",
+        "explanation": "Context and constraints reduce ambiguity."
+      },
+      {
+        "question": "A prompt library is used by a small team. Which practice makes it maintainable?",
+        "options": [
+          "Store prompts with purpose, owner, version, inputs, tests and known limitations",
+          "Keep all prompts in one person's chat history",
+          "Never revise prompts",
+          "Copy every output into production"
+        ],
+        "correct_answer": "Store prompts with purpose, owner, version, inputs, tests and known limitations",
+        "explanation": "A maintainable library needs documentation and repeatable tests."
+      },
+      {
+        "question": "A model is instructed to return JSON. What should the workflow do before using the result?",
+        "options": [
+          "Parse and validate the JSON against the expected schema",
+          "Assume the output is valid because it looks structured",
+          "Remove all quotation marks",
+          "Send it directly to customers"
+        ],
+        "correct_answer": "Parse and validate the JSON against the expected schema",
+        "explanation": "Structured output still needs validation before downstream use."
+      },
+      {
+        "question": "A prompt contains conflicting instructions from different sources. What is the best design response?",
+        "options": [
+          "Define instruction priority and remove the conflict",
+          "Add more conflicting rules",
+          "Hide the conflict from users",
+          "Use the longest instruction only"
+        ],
+        "correct_answer": "Define instruction priority and remove the conflict",
+        "explanation": "Instruction hierarchy and clarity are central to reliable prompting."
       }
     ]
   },
   "completion_requirements": {
     "complete_all_lessons": true,
-    "lesson_knowledge_checks": "Ungraded. They help you learn and can be repeated.",
-    "module_quiz_passing_score_percentage": 70,
-    "final_assessment_passing_score_percentage": 80,
-    "practical_exercises": "Recommended. You check your own work against the expected outcome. They are not graded and are not part of the final assessment."
+    "lesson_knowledge_checks": "Formative and repeatable; not a substitute for graded assessment.",
+    "module_quiz_passing_score_percentage": 80,
+    "final_assessment_passing_score_percentage": 85,
+    "practical_exercises": "Required. Learners submit the defined evidence for all core practical exercises, not just lesson completion ticks.",
+    "final_project": "Required: build and document a reusable prompt library and an evaluated AI workflow.",
+    "project_passing_score_percentage": 80,
+    "revision_policy": "One structured revision attempt is available after feedback. Critical accuracy, privacy, safety or integrity issues must be corrected before passing.",
+    "credential": "Certificate eligibility depends on passing every module quiz, the final assessment and the weighted project rubric. Watching lessons alone does not qualify."
   },
   "certificate": {
     "eligible": true,
     "type": "Certificate of completion",
-    "requirements": "Complete all lessons, pass every module quiz and pass the final assessment.",
-    "verification": "Each certificate carries a unique ID so anyone can check that it is genuine."
+    "requirements": "Complete every lesson; pass every module quiz at 80%; score at least 85% on the final assessment; submit all required practical evidence; and score at least 80% on the prompt library and AI workflow rubric. Lesson viewing alone does not qualify.",
+    "verification": "Each certificate carries a unique ID that can be independently verified."
+  },
+  "resources": [
+    {
+      "title": "ChatGPT explained in Yoruba",
+      "url": "https://techinyoruba.com/",
+      "language": "Yoruba",
+      "subtitles": "English subtitles on many lessons",
+      "use": "Optional support for understanding language models and prompt interactions."
+    },
+    {
+      "title": "Microsoft AI for Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "language": "Multiple languages including Nigerian Pidgin",
+      "use": "Optional multilingual extension and practice material."
+    }
+  ],
+  "video_language_policy": "Core teaching remains available in English. Non-English videos are optional language-support resources and must not replace written explanations, practical instructions or assessment criteria. Include Nigerian language resources where a relevant, verifiable lesson exists.",
+  "project_rubric": {
+    "passing_score_percentage": 80,
+    "criteria": [
+      {
+        "criterion": "Task analysis and prompt design",
+        "weight": 20,
+        "description": "Defines user, task, inputs, constraints, failure conditions and output contract."
+      },
+      {
+        "criterion": "Prompt library quality",
+        "weight": 15,
+        "description": "Reusable, clearly named, versioned prompts with examples and documentation."
+      },
+      {
+        "criterion": "Evaluation design",
+        "weight": 20,
+        "description": "At least 12 representative test cases, expected behaviours, scoring criteria and recorded failures."
+      },
+      {
+        "criterion": "Iteration and reliability",
+        "weight": 15,
+        "description": "Evidence of revisions based on test results; includes edge cases and regression checks."
+      },
+      {
+        "criterion": "Workflow integration",
+        "weight": 15,
+        "description": "Demonstrates a practical multi-step workflow with validated outputs and a human checkpoint."
+      },
+      {
+        "criterion": "Safety and cost awareness",
+        "weight": 10,
+        "description": "Avoids sensitive data, compares low-cost and paid model options, and documents limitations."
+      },
+      {
+        "criterion": "Explanation and handover",
+        "weight": 5,
+        "description": "Another learner can understand and reuse the library."
+      }
+    ]
   }
 }
