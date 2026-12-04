@@ -47,10 +47,12 @@ export function CreateInviteForm({
   organizationId,
   organizationType,
   units,
+  allowUnitAdmin = false,
 }: {
   organizationId: string;
   organizationType: "school" | "corporation";
   units: Unit[];
+  allowUnitAdmin?: boolean;
 }) {
   const [state, action, pending] = useActionState(createOrganizationInviteAction, initialState);
   const isSchool = organizationType === "school";
@@ -68,10 +70,10 @@ export function CreateInviteForm({
           {isSchool ? <>
             <option value="student">Student</option>
             <option value="lecturer">Lecturer</option>
-            <option value="class_admin">Class administrator</option>
+            {allowUnitAdmin && <option value="class_admin">Class administrator</option>}
           </> : <>
             <option value="employee">Team member</option>
-            <option value="team_lead">Team lead</option>
+            {allowUnitAdmin && <option value="team_lead">Team lead</option>}
           </>}
         </select>
       </label>
@@ -144,7 +146,7 @@ export function InviteList({
         return (
           <article className="workspace-invite-row" key={invite.id}>
             <div>
-              <strong>{invite.unit_name}</strong>
+              <strong>{invite.unit_name || "General workspace administration"}</strong>
               <span>{invite.invite_role.replaceAll("_", " ")}{invite.invited_email ? ` · ${invite.invited_email}` : " · Anyone with the link"}</span>
               <small>{invite.use_count}/{invite.max_uses} uses · expires {new Date(invite.expires_at).toLocaleDateString("en-NG", { day: "numeric", month: "short", year: "numeric" })}</small>
             </div>
