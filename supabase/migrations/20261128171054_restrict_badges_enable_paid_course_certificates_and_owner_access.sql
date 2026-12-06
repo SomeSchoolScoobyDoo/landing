@@ -80,6 +80,17 @@ update private.certificate_templates
 set is_active = (version = 'original-slide-v2')
 where version in ('original-slide-v1', 'original-slide-v2');
 
+-- Eagle Eye uses a separate, service-role-only allowlist. Keep it distinct
+-- from private.academy_admins, which is the source of approved academy admins.
+create table if not exists public.platform_admins (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  granted_at timestamptz not null default now(),
+  granted_by uuid references auth.users(id) on delete set null
+);
+alter table public.platform_admins enable row level security;
+revoke all on public.platform_admins from public, anon, authenticated;
+grant all on public.platform_admins to service_role;
+
 insert into public.platform_admins(user_id)
 select user_id from private.academy_admins
 on conflict (user_id) do nothing;
