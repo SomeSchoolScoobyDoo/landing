@@ -1,23 +1,33 @@
 {
   "what_you_will_need": [
     {
-      "item": "Phone or computer with a modern browser",
-      "details": "A larger screen helps compare layouts, but written lessons can be studied on a phone.",
-      "cost": "Free if already owned"
+      "item": "A laptop or desktop with a modern browser",
+      "details": "A larger screen is strongly recommended for layout, vector and video work. A phone can support reading and some Canva exercises, but the full capstone is best completed on a computer.",
+      "cost": "Use an existing device if available"
     },
     {
-      "item": "Free design workspace",
-      "details": "Use Canva Free, Penpot or another tool with a free tier.",
-      "cost": "Free option available"
+      "item": "A free design workspace",
+      "details": "Canva Free is the primary accessible option for guided layouts and brand collateral. Penpot or another free vector/interface tool may be used where suitable.",
+      "cost": "Free options available"
     },
     {
-      "item": "Fictional brand brief",
-      "details": "Use a made-up organisation or a project you have permission to design for.",
+      "item": "Optional ArtCraft applications",
+      "details": "Explore the official family at https://getartcraft.com/. ArtCraft Studio, PhotoCraft, VectorCraft, FigCraft, DesignCraft and WordCraft are introduced by task. Some apps are marked early alpha or in development. Do not depend on an experimental build for a deadline; use the listed fallback.",
+      "cost": "Free and open-source apps; AI generation may use credits"
+    },
+    {
+      "item": "Concat or an equivalent video editor",
+      "details": "Used only for the short motion/video deliverable. Concat is free and open source. Official site: https://concat.fun/ . Releases: https://github.com/jub0t/concat/releases . Check device compatibility and the current release before installing.",
       "cost": "Free"
     },
     {
-      "item": "Folder for design exports",
-      "details": "Keep drafts, final assets and source notes organised.",
+      "item": "A fictional or authorised brand brief",
+      "details": "Do not use confidential client information or create assets for a real organisation without permission.",
+      "cost": "Free"
+    },
+    {
+      "item": "A folder for source files and exports",
+      "details": "Keep editable projects, exports, source links, licence notes and review evidence organised.",
       "cost": "Free"
     }
   ],
@@ -28,125 +38,292 @@
   "category_slug": "ai-content-and-creativity",
   "level": "Intermediate",
   "access_type": "free",
-  "estimated_duration": "About 9 hours including guided design exercises and a small brand identity project.",
-  "description": "Learn to shape a clear visual identity and use AI design tools as assistants rather than substitutes for judgement. Build a practical brand brief, explore visual directions, create reusable assets and review them for consistency, accessibility and responsible use.",
-  "audience": "Beginners, creators and small teams who want to develop consistent visual communication without assuming that an AI-generated image is automatically good design.",
+  "estimated_duration": "Approximately 30 to 34 hours, including 24 guided lessons, practical exercises, a final knowledge assessment and a required integrated brand identity capstone.",
+  "description": "Develop a complete brand identity from strategy to professional handover. Research audiences and competitors, define positioning and brand voice, build a visual system, design an original logo family, create brand assets and collateral, use AI and open-source creative tools appropriately, produce branded short-form video, and document the identity in usable guidelines. The course emphasises human design judgement, accessibility, originality, licensing and real deliverables rather than one-click AI graphics.",
+  "audience": "Creators, aspiring brand designers, freelancers, marketers and small teams who want to plan, design and present coherent brand identities. Basic computer and browser confidence is expected. No prior professional design experience is required.",
   "learning_objectives": [
-    "Translate brand purpose and audience into a concise design brief.",
-    "Use AI to explore directions while checking accuracy, rights and suitability.",
-    "Choose colour, typography, imagery and layout with a reason.",
-    "Create a small, consistent set of brand assets.",
-    "Review designs for accessibility, legibility and cultural context."
+    "Explain the difference between a brand, brand identity, logo and brand reputation.",
+    "Research audiences, competitors and cultural context without relying on stereotypes.",
+    "Write a positioning statement, creative brief and brand voice guide.",
+    "Create moodboards and a visual system with accessible colour and typography rules.",
+    "Design an original logo family and prepare vector and raster exports.",
+    "Use AI tools for visual exploration while reviewing outputs for quality, accuracy and rights.",
+    "Select ArtCraft applications according to their actual functions and development status.",
+    "Apply the identity to social, print, presentation, interface and video touchpoints.",
+    "Edit a short branded video using Concat or a suitable alternative.",
+    "Prepare brand guidelines, an asset register and a professional handover.",
+    "Present and defend a complete brand identity capstone using evidence and acceptance criteria."
   ],
   "modules": [
     {
       "module_number": 1,
-      "module_title": "Brand Strategy Before Visuals",
-      "module_goal": "Define what the brand needs to communicate before selecting visual elements.",
+      "module_title": "Brand Strategy and Discovery",
+      "module_goal": "Define the brand problem, audience and positioning before making visual assets.",
       "lessons": [
         {
           "lesson_number": "1.1",
-          "lesson_title": "What a Brand Identity Actually Does",
-          "estimated_minutes": 50,
-          "simple_explanation": "A brand identity is the connected set of visual and verbal choices that helps people recognise an organisation and understand what it stands for. A logo is only one asset. Strong identity work begins with purpose, audience, promise and context. AI can organise ideas, but people must decide what the brand should mean.",
+          "lesson_title": "Branding Is More Than a Logo",
+          "estimated_minutes": 55,
+          "simple_explanation": "A brand is the meaning and experience people associate with an organisation. Identity is the deliberate system of verbal and visual signals that helps express that meaning. A logo is one recognisable identifier inside that larger system. Strong work starts with purpose, audience, offer, values and proof, not decoration.",
           "step_by_step_guide": [
-            "Write the brand purpose in one sentence.",
-            "Describe the audience and the problem the brand helps solve.",
-            "List three values that should be visible in the experience.",
-            "Separate verified facts from assumptions.",
-            "Write a short positioning statement."
+            "Separate brand, identity, image and reputation.",
+            "Write the organisation's purpose and core offer in plain language.",
+            "Describe the audience's needs, context and alternatives.",
+            "Identify the promise the organisation can credibly make.",
+            "Record the evidence that supports each brand claim."
           ],
           "key_terms": [
             {
+              "term": "Brand",
+              "meaning": "The associations and expectations people form around an organisation."
+            },
+            {
               "term": "Brand identity",
-              "meaning": "A connected system of visual and verbal choices used to express a brand."
+              "meaning": "The planned verbal and visual system used to express a brand."
             },
             {
-              "term": "Positioning",
-              "meaning": "The place a brand aims to occupy in the audience's mind compared with alternatives."
-            },
-            {
-              "term": "Audience",
-              "meaning": "The people a product or organisation is trying to reach."
+              "term": "Brand promise",
+              "meaning": "The value or experience an organisation commits to deliver."
             }
           ],
           "practical_exercise": {
-            "task_title": "Write a one-page brand brief",
-            "instructions": "Create a fictional organisation. State its purpose, audience, offer, three values, tone and one thing it should never communicate. Use AI to suggest missing questions, then verify the brief yourself.",
-            "expected_outcome": "A concise brand brief with a clear audience, purpose, offer and boundaries.",
+            "task_title": "Create a one-page brand foundation brief for a fictional Nigerian business, nonprofit or creator.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Purpose, audience, offer and differentiating value",
             "deliverables": [
-              "A concise brand brief with a clear audience, purpose, offer and boundaries."
+              "Purpose, audience, offer and differentiating value",
+              "Three values translated into observable behaviours",
+              "A promise supported by evidence and one clear boundary"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What should guide visual decisions first?",
+              "question": "What should come before logo design?",
               "options": [
-                "The brand purpose and audience",
-                "A popular colour trend",
-                "The designer's favourite font",
-                "A random AI suggestion"
+                "The brand purpose, audience and offer",
+                "A random colour palette",
+                "A trending font",
+                "An AI-generated symbol"
               ],
-              "correct_answer": "The brand purpose and audience",
-              "explanation": "Purpose and audience explain what the design must communicate."
+              "correct_answer": "The brand purpose, audience and offer",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         },
         {
           "lesson_number": "1.2",
-          "lesson_title": "Research the Audience and Context",
-          "estimated_minutes": 50,
-          "simple_explanation": "Visual choices are interpreted through context. A colour, symbol or phrase may carry different meanings across audiences. Research should use evidence rather than stereotypes. AI-generated audience summaries are hypotheses until checked against real information.",
+          "lesson_title": "Audience Research and Cultural Context",
+          "estimated_minutes": 55,
+          "simple_explanation": "Design decisions need evidence about the people who will encounter the brand. Demographics alone do not explain motivations, barriers, language, trust or context. AI can help organise research questions, but it must not invent customer evidence or flatten cultural differences into stereotypes.",
           "step_by_step_guide": [
-            "Identify where the audience encounters the brand.",
-            "Review three relevant competitors or alternatives.",
-            "Record visual patterns common in the category.",
-            "Identify one opportunity to be recognisable without copying.",
-            "List assumptions that need validation."
+            "Create audience segments from needs and behaviours, not stereotypes.",
+            "Write interview or survey questions that do not lead respondents.",
+            "Review where and how the audience encounters the brand.",
+            "Compare three alternatives using the same research criteria.",
+            "Mark assumptions that still need real-world validation."
           ],
           "key_terms": [
             {
-              "term": "Visual convention",
-              "meaning": "A design pattern audiences in a category have learned to recognise."
+              "term": "Audience insight",
+              "meaning": "An evidence-based understanding of a need, motivation or barrier."
             },
             {
-              "term": "Differentiation",
-              "meaning": "A meaningful way a brand is distinct from alternatives."
+              "term": "Persona",
+              "meaning": "A research-informed representation of a user group, not a fictional stereotype."
             },
             {
-              "term": "Assumption",
-              "meaning": "An idea treated as true before enough evidence has been collected."
+              "term": "Cultural context",
+              "meaning": "The social, linguistic and situational factors that affect interpretation."
             }
           ],
           "practical_exercise": {
-            "task_title": "Create an audience and competitor snapshot",
-            "instructions": "Compare three fictional or public brands using the same criteria: audience, promise, visual style, strengths and gaps. Do not copy logos or protected artwork.",
-            "expected_outcome": "A comparison table and three evidence-based design opportunities.",
+            "task_title": "Build a research snapshot for one audience segment and compare three competing or substitute brands.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "A primary audience profile based on stated needs",
             "deliverables": [
-              "A comparison table and three evidence-based design opportunities."
+              "A primary audience profile based on stated needs",
+              "Five neutral research questions",
+              "A competitor comparison and three evidence-backed opportunities"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "Why compare several alternatives before designing?",
+              "question": "Which is a sound research practice?",
               "options": [
-                "To understand category conventions and find a credible distinction",
-                "To copy the most popular logo",
-                "To avoid speaking to users",
-                "To make every brand look similar"
+                "Validate assumptions with real evidence",
+                "Treat generated personas as verified customers",
+                "Use stereotypes to save time",
+                "Copy competitor positioning"
               ],
-              "correct_answer": "To understand category conventions and find a credible distinction",
-              "explanation": "Comparison reveals conventions and opportunities without requiring imitation."
+              "correct_answer": "Validate assumptions with real evidence",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "1.3",
+          "lesson_title": "Positioning, Voice and Brand Personality",
+          "estimated_minutes": 55,
+          "simple_explanation": "Positioning explains who a brand serves, what problem it solves and why its offer is meaningfully different. Voice expresses the brand consistently in words. Personality should guide behaviour and language rather than becoming a list of vague adjectives.",
+          "step_by_step_guide": [
+            "Write a positioning statement naming audience, category, value and distinction.",
+            "Choose three personality traits and define how each appears in practice.",
+            "Create voice rules for formal, friendly and urgent situations.",
+            "List phrases the brand should use and avoid.",
+            "Check that claims are specific, truthful and supportable."
+          ],
+          "key_terms": [
+            {
+              "term": "Positioning statement",
+              "meaning": "A concise description of the audience, category, value and distinction."
+            },
+            {
+              "term": "Tone of voice",
+              "meaning": "The consistent character of a brand's written and spoken communication."
+            },
+            {
+              "term": "Proof point",
+              "meaning": "Evidence that supports a brand's promise or claim."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a positioning statement and a one-page verbal identity sheet.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Positioning statement and proof points",
+            "deliverables": [
+              "Positioning statement and proof points",
+              "Three personality traits with behavioural examples",
+              "Voice principles, sample copy and prohibited claims"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes positioning credible?",
+              "options": [
+                "A specific audience, value and supportable distinction",
+                "A list of fashionable adjectives",
+                "A claim that cannot be verified",
+                "A copied slogan"
+              ],
+              "correct_answer": "A specific audience, value and supportable distinction",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         }
@@ -154,112 +331,273 @@
     },
     {
       "module_number": 2,
-      "module_title": "Visual Systems and AI Exploration",
-      "module_goal": "Turn the brief into a coherent visual direction and use generative tools with clear constraints.",
+      "module_title": "Visual Identity Foundations",
+      "module_goal": "Build a visual direction with deliberate colour, typography, layout and image rules.",
       "lessons": [
         {
           "lesson_number": "2.1",
-          "lesson_title": "Colour, Contrast and Meaning",
+          "lesson_title": "Visual Research and Moodboards",
           "estimated_minutes": 50,
-          "simple_explanation": "A useful palette supports recognition and readability. Colour associations are not universal rules, and attractive combinations can still fail when text contrast is poor. Select colours for a purpose, then test them in actual layouts.",
+          "simple_explanation": "A moodboard communicates a direction through references, textures, colour, typography and composition. It is a research and alignment tool, not a finished identity and not permission to copy another designer's work.",
           "step_by_step_guide": [
-            "Choose a primary colour based on the brief.",
-            "Choose supporting and neutral colours.",
-            "Assign each colour a role such as background, accent or text.",
-            "Test text and control contrast at small sizes.",
-            "Check the palette in grayscale and on mobile."
+            "Collect references from varied sources with usage rights in mind.",
+            "Label what each reference contributes: colour, mood, type or composition.",
+            "Identify repeated patterns and avoid copying a single source.",
+            "Build two distinct visual directions from the brief.",
+            "Explain why one direction fits the audience and positioning."
           ],
           "key_terms": [
             {
-              "term": "Contrast ratio",
-              "meaning": "A numerical comparison of the luminance of two colours used to estimate readability."
+              "term": "Moodboard",
+              "meaning": "A curated visual collection that communicates a proposed direction."
             },
             {
-              "term": "Palette role",
-              "meaning": "The intended function a colour performs in a design system."
+              "term": "Art direction",
+              "meaning": "The decisions that establish the overall visual character of a project."
             },
             {
-              "term": "Accent colour",
-              "meaning": "A colour used sparingly to draw attention to selected elements."
+              "term": "Reference",
+              "meaning": "A source used to communicate an idea, not an asset to copy without permission."
             }
           ],
           "practical_exercise": {
-            "task_title": "Build a functional colour palette",
-            "instructions": "Create five colour swatches with names and roles. Test normal text and small labels against their backgrounds. Replace any pairing that is difficult to read.",
-            "expected_outcome": "A documented palette with tested text and background combinations.",
+            "task_title": "Create two moodboards for the same brief and write a rationale selecting one.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Two labelled visual directions",
             "deliverables": [
-              "A documented palette with tested text and background combinations."
+              "Two labelled visual directions",
+              "At least eight references with source notes",
+              "A selection rationale linked to audience and positioning"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What is the strongest reason to test colour contrast?",
+              "question": "What is a moodboard for?",
               "options": [
-                "To check whether important text remains readable",
-                "To make the palette contain more colours",
-                "To follow a trend",
-                "To make every element bright"
+                "Communicating and comparing a visual direction",
+                "Replacing audience research",
+                "Proving image ownership",
+                "Choosing a final logo automatically"
               ],
-              "correct_answer": "To check whether important text remains readable",
-              "explanation": "Contrast is a readability requirement, not merely decoration."
+              "correct_answer": "Communicating and comparing a visual direction",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         },
         {
           "lesson_number": "2.2",
-          "lesson_title": "Typography, Layout and Visual Hierarchy",
-          "estimated_minutes": 50,
-          "simple_explanation": "Typography and layout guide attention. A design system needs a small number of type roles, consistent spacing and clear hierarchy. AI can suggest combinations, but final choices must be tested with real content at realistic sizes.",
+          "lesson_title": "Colour Systems, Contrast and Accessibility",
+          "estimated_minutes": 55,
+          "simple_explanation": "A brand palette needs roles, not just attractive swatches. Define primary, secondary, accent, surface and text colours, then test combinations in actual layouts. Colour meanings vary by context and culture, and accessible contrast is a functional requirement.",
           "step_by_step_guide": [
-            "Choose a readable body typeface and a display typeface if needed.",
-            "Define heading, body, caption and button styles.",
-            "Set a spacing scale and alignment rules.",
-            "Create a simple layout with one clear focal point.",
-            "Test long labels and narrow screens."
+            "Choose palette roles based on the brand brief.",
+            "Create HEX values and document each colour's role.",
+            "Test text and interface contrast with a contrast checker.",
+            "Check the design in grayscale and at small sizes.",
+            "Provide non-colour cues for important information."
           ],
           "key_terms": [
             {
-              "term": "Visual hierarchy",
-              "meaning": "The order in which design elements attract attention."
+              "term": "Palette",
+              "meaning": "A defined set of colours used consistently across brand materials."
             },
             {
-              "term": "Typeface",
-              "meaning": "A family of letterforms with a consistent design."
+              "term": "Contrast ratio",
+              "meaning": "A measure comparing the luminance of foreground and background colours."
             },
             {
-              "term": "Spacing scale",
-              "meaning": "A repeatable set of spacing values used to create consistent layouts."
+              "term": "Semantic colour",
+              "meaning": "A colour assigned a consistent meaning such as success, warning or error."
             }
           ],
           "practical_exercise": {
-            "task_title": "Create a one-page style tile",
-            "instructions": "Build a style tile showing heading, body text, button, colour palette, spacing and one image treatment. Include a mobile-width version.",
-            "expected_outcome": "A reusable style tile that communicates the system clearly.",
+            "task_title": "Build a six-colour palette with role names and a contrast test sheet.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Primary, secondary, accent and neutral colours",
             "deliverables": [
-              "A reusable style tile that communicates the system clearly."
+              "Primary, secondary, accent and neutral colours",
+              "Readable text/background combinations",
+              "A note explaining cultural and accessibility considerations"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What does visual hierarchy help a viewer do?",
+              "question": "Why test contrast?",
               "options": [
-                "Understand what to notice first and what to do next",
-                "Identify the file format",
-                "Predict the designer's age",
-                "Count every colour equally"
+                "To ensure text and important elements remain perceivable",
+                "To make every colour equally bright",
+                "To add more colours",
+                "To follow a trend"
               ],
-              "correct_answer": "Understand what to notice first and what to do next",
-              "explanation": "Hierarchy guides attention and makes the intended action easier to find."
+              "correct_answer": "To ensure text and important elements remain perceivable",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "2.3",
+          "lesson_title": "Typography, Grid and Visual Hierarchy",
+          "estimated_minutes": 55,
+          "simple_explanation": "Typography gives a brand a recognisable voice and helps people navigate information. A practical system defines type roles, hierarchy, spacing and alignment. The system must work with real content, long names and small screens.",
+          "step_by_step_guide": [
+            "Select typefaces with suitable language and character support.",
+            "Define display, heading, body, caption and label styles.",
+            "Set a consistent spacing and alignment scale.",
+            "Create hierarchy using size, weight, spacing and placement.",
+            "Test the system with long text and mobile layouts."
+          ],
+          "key_terms": [
+            {
+              "term": "Typeface",
+              "meaning": "A designed family of characters with a consistent visual style."
+            },
+            {
+              "term": "Hierarchy",
+              "meaning": "The visual ordering that helps people understand what to notice first."
+            },
+            {
+              "term": "Grid",
+              "meaning": "A layout structure that aligns elements and creates consistency."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a style tile with type specimens, spacing rules and a mobile-width sample.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Type pairing and usage rules",
+            "deliverables": [
+              "Type pairing and usage rules",
+              "Heading and body hierarchy",
+              "Spacing/grid rules and a mobile test"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What creates useful visual hierarchy?",
+              "options": [
+                "Clear differences in scale, weight, spacing and placement",
+                "Using the same size for every element",
+                "Adding shadows everywhere",
+                "Using as many fonts as possible"
+              ],
+              "correct_answer": "Clear differences in scale, weight, spacing and placement",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         }
@@ -267,112 +605,273 @@
     },
     {
       "module_number": 3,
-      "module_title": "AI-Assisted Asset Creation",
-      "module_goal": "Generate and refine brand assets while protecting originality, accuracy and rights.",
+      "module_title": "Logo Design and Identity Systems",
+      "module_goal": "Design an original, usable logo system and connect it to a consistent visual identity.",
       "lessons": [
         {
           "lesson_number": "3.1",
-          "lesson_title": "Writing Design Prompts with Constraints",
-          "estimated_minutes": 50,
-          "simple_explanation": "A good design prompt describes the job, audience, format, visual direction and restrictions. Vague prompts produce generic outputs. A repeatable brief makes it easier to compare results and explain why one direction is better.",
+          "lesson_title": "Logo Types, Concepts and Sketching",
+          "estimated_minutes": 60,
+          "simple_explanation": "A logo may be a wordmark, lettermark, symbol, combination mark or emblem. The correct form depends on the name, audience, use cases and brand strategy. A useful concept is recognisable, appropriate and reproducible at different sizes.",
           "step_by_step_guide": [
-            "State the asset's purpose and audience.",
-            "Specify dimensions, placement and intended use.",
-            "Describe style using concrete visual attributes.",
-            "List exclusions such as copied logos or invented claims.",
-            "Generate variations and compare them against the brief."
+            "Study the five common logo structures and their trade-offs.",
+            "Generate concept keywords from the positioning statement.",
+            "Sketch multiple distinct concepts before polishing one.",
+            "Check silhouette, legibility and relevance without colour.",
+            "Reject clichés and symbols that misrepresent the organisation."
           ],
           "key_terms": [
             {
-              "term": "Prompt constraint",
-              "meaning": "A boundary that narrows the output toward a suitable result."
+              "term": "Wordmark",
+              "meaning": "A logo built primarily from a distinctive treatment of the brand name."
             },
             {
-              "term": "Reference image",
-              "meaning": "An image used to communicate a visual direction, subject to rights and permission."
+              "term": "Combination mark",
+              "meaning": "A logo pairing a symbol with a wordmark."
             },
             {
-              "term": "Iteration",
-              "meaning": "A deliberate cycle of testing and improving an output."
+              "term": "Scalability",
+              "meaning": "The ability of an identity asset to remain usable at different sizes."
             }
           ],
           "practical_exercise": {
-            "task_title": "Produce three controlled design directions",
-            "instructions": "Create three prompt variations for the same fictional brand asset. Change one variable at a time and compare the results against the brief.",
-            "expected_outcome": "Three labelled concepts and a short selection rationale.",
+            "task_title": "Sketch at least six concepts for one fictional brand and select two for refinement.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Six rough concepts with labels",
             "deliverables": [
-              "Three labelled concepts and a short selection rationale."
+              "Six rough concepts with labels",
+              "Two selected concepts with rationale",
+              "A note on small-size and one-colour performance"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "Why should a prompt include exclusions?",
+              "question": "Which logo type is primarily the brand name?",
               "options": [
-                "To prevent predictable unwanted outputs",
-                "To guarantee perfect results",
-                "To avoid reviewing the output",
-                "To make the prompt longer"
+                "Wordmark",
+                "Mascot",
+                "Emblem",
+                "Pattern"
               ],
-              "correct_answer": "To prevent predictable unwanted outputs",
-              "explanation": "Constraints help narrow results and make evaluation more consistent."
+              "correct_answer": "Wordmark",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         },
         {
           "lesson_number": "3.2",
-          "lesson_title": "Create a Consistent Asset Set",
-          "estimated_minutes": 50,
-          "simple_explanation": "A logo, social tile and presentation cover should look like parts of one identity. Consistency comes from shared type, colour, spacing and image rules, not from repeating the same graphic everywhere.",
+          "lesson_title": "Constructing Logos with Vector Tools",
+          "estimated_minutes": 65,
+          "simple_explanation": "Vector artwork uses paths and shapes that can scale without becoming pixelated. A logo should be built from clean geometry and editable paths where possible. Canva Free can support accessible beginner workflows; VectorCraft offers vector drawing and SVG/PDF export but is still listed as in development, so learners should keep a reliable fallback.",
           "step_by_step_guide": [
-            "Choose one approved visual direction.",
-            "Create an original logo or wordmark concept.",
-            "Apply the system to a social tile and document cover.",
-            "Check each asset at its intended size.",
-            "Export files with clear names and retain editable sources."
+            "Choose a tool that matches the learner's device and task.",
+            "Build simple geometry with shapes, paths and alignment guides.",
+            "Use typography carefully and convert or package fonts only where permitted.",
+            "Create positive, reversed and one-colour versions.",
+            "Export SVG and PDF where supported, plus transparent PNG previews."
           ],
           "key_terms": [
             {
-              "term": "Wordmark",
-              "meaning": "A logo made primarily from the brand name in a distinctive typographic treatment."
+              "term": "Vector",
+              "meaning": "Artwork defined by paths and mathematical shapes rather than a fixed pixel grid."
             },
             {
-              "term": "Asset family",
-              "meaning": "Related visual materials that share a design system."
+              "term": "Path",
+              "meaning": "A line or curve described by anchor points and handles."
             },
             {
-              "term": "Source file",
-              "meaning": "An editable project file used to maintain or revise a design."
+              "term": "Clear space",
+              "meaning": "The minimum empty area maintained around a logo."
             }
           ],
           "practical_exercise": {
-            "task_title": "Create a three-asset mini identity",
-            "instructions": "Deliver a logo or wordmark, a social announcement tile and a presentation cover. Use the same palette and typography roles across all three.",
-            "expected_outcome": "Three editable assets and exported previews.",
+            "task_title": "Build a simple logo or wordmark in Canva Free or a vector editor; optionally explore VectorCraft.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Editable source project",
             "deliverables": [
-              "Three editable assets and exported previews."
+              "Editable source project",
+              "SVG/PDF master where supported",
+              "Transparent PNG and monochrome versions"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What makes a set of brand assets feel consistent?",
+              "question": "Why use vector artwork for a logo?",
               "options": [
-                "Shared rules for colour, type, spacing and imagery",
-                "Using one image repeatedly",
-                "Making every asset the same size",
-                "Adding more decorative effects"
+                "It can scale cleanly across different sizes",
+                "It guarantees trademark approval",
+                "It always creates better ideas",
+                "It removes the need for testing"
               ],
-              "correct_answer": "Shared rules for colour, type, spacing and imagery",
-              "explanation": "A shared design system creates consistency while allowing different formats."
+              "correct_answer": "It can scale cleanly across different sizes",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "3.3",
+          "lesson_title": "Logo Variations, Clear Space and Misuse",
+          "estimated_minutes": 55,
+          "simple_explanation": "A professional identity includes responsive logo variations and rules for safe use. The primary logo may not fit every space, so create a compact version, icon or wordmark variation. Define minimum size, clear space, background use and examples of misuse.",
+          "step_by_step_guide": [
+            "Prepare primary, compact and icon variations where appropriate.",
+            "Define clear space using a repeatable measurement.",
+            "Test minimum size on mobile, print and social contexts.",
+            "Create light, dark and one-colour variants.",
+            "Document distortion, recolouring and background misuse to avoid."
+          ],
+          "key_terms": [
+            {
+              "term": "Responsive logo",
+              "meaning": "A logo system with variations for different sizes and contexts."
+            },
+            {
+              "term": "Minimum size",
+              "meaning": "The smallest size at which a logo remains legible and recognisable."
+            },
+            {
+              "term": "Logo lockup",
+              "meaning": "A fixed arrangement of logo elements such as symbol and wordmark."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Produce a logo usage sheet with variations and do/don't examples.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Primary and compact logo variants",
+            "deliverables": [
+              "Primary and compact logo variants",
+              "Clear-space and minimum-size rule",
+              "Light/dark versions and misuse examples"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the purpose of a responsive logo system?",
+              "options": [
+                "To preserve recognition across different contexts",
+                "To create unrelated logos for every platform",
+                "To avoid clear-space rules",
+                "To make the logo more complicated"
+              ],
+              "correct_answer": "To preserve recognition across different contexts",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         }
@@ -380,112 +879,1372 @@
     },
     {
       "module_number": 4,
-      "module_title": "Quality Review and Brand Handover",
-      "module_goal": "Evaluate design quality, document decisions and hand over assets responsibly.",
+      "module_title": "AI-Assisted Creative Production",
+      "module_goal": "Use generative tools for exploration and production support while retaining human judgement and rights checks.",
       "lessons": [
         {
           "lesson_number": "4.1",
-          "lesson_title": "Accessibility, Cultural Review and Rights",
-          "estimated_minutes": 50,
-          "simple_explanation": "Design quality includes legibility, representation, context and permission. AI-generated content can reproduce stereotypes, imitate recognisable styles or include inaccurate details. Human review must check these risks before use.",
+          "lesson_title": "Writing Visual Prompts and Art Direction",
+          "estimated_minutes": 55,
+          "simple_explanation": "Useful prompts describe the communication goal, audience, subject, composition, visual treatment, format and exclusions. A prompt is not a substitute for art direction: the learner must compare outputs against the brief and reject attractive but unsuitable results.",
           "step_by_step_guide": [
-            "Check text contrast and readable sizes.",
-            "Review symbols, people and cultural references in context.",
-            "Check image and font licences and tool terms.",
-            "Remove misleading claims and inaccurate visual details.",
-            "Record unresolved risks and obtain approval where required."
+            "State the purpose and audience of the asset.",
+            "Describe subject, composition, camera/view, lighting and visual treatment.",
+            "Specify aspect ratio, intended placement and text-safe areas.",
+            "Add exclusions for unwanted claims, logos, distortions and stereotypes.",
+            "Generate controlled variations and record why one is stronger."
           ],
           "key_terms": [
             {
-              "term": "Accessibility",
-              "meaning": "Designing so people with different abilities can perceive and use content."
+              "term": "Art direction",
+              "meaning": "A deliberate plan for the visual treatment of a creative output."
             },
             {
-              "term": "Licence",
-              "meaning": "Terms describing how an asset may legally be used."
+              "term": "Aspect ratio",
+              "meaning": "The proportional relationship between an image's width and height."
             },
             {
-              "term": "Representation",
-              "meaning": "How people, identities and communities are depicted."
+              "term": "Iteration",
+              "meaning": "A controlled cycle of generating, evaluating and refining work."
             }
           ],
           "practical_exercise": {
-            "task_title": "Run a responsible-design review",
-            "instructions": "Review your three assets for contrast, legibility, stereotypes, rights, accuracy and audience fit. Record a correction for each issue found.",
-            "expected_outcome": "A review log with evidence of corrections.",
+            "task_title": "Write and test three prompt variations for one campaign visual, changing one variable at a time.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "A reusable prompt brief",
             "deliverables": [
-              "A review log with evidence of corrections."
+              "A reusable prompt brief",
+              "Three labelled outputs",
+              "A comparison against the original brand brief"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What should happen before an AI-generated brand asset is published?",
+              "question": "What makes a visual prompt useful?",
               "options": [
-                "A human review of accuracy, rights, context and accessibility",
-                "Assume the tool has cleared every risk",
-                "Remove all source notes",
-                "Publish the first output"
+                "A clear purpose, subject, composition, format and constraints",
+                "A long list of unrelated adjectives",
+                "A request to copy a famous brand",
+                "No audience or usage context"
               ],
-              "correct_answer": "A human review of accuracy, rights, context and accessibility",
-              "explanation": "Human review catches problems an image generator cannot reliably judge."
+              "correct_answer": "A clear purpose, subject, composition, format and constraints",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         },
         {
           "lesson_number": "4.2",
-          "lesson_title": "Present and Handover the Brand Kit",
-          "estimated_minutes": 50,
-          "simple_explanation": "A useful handover explains how to use assets, where source files live and which decisions are approved. It should also state what the design does not cover so future users do not stretch the identity beyond its purpose.",
+          "lesson_title": "ArtCraft Studio and the Craft Apps",
+          "estimated_minutes": 60,
+          "simple_explanation": "ArtCraft is a family of separate tools, not one universal design application. ArtCraft Studio supports generative image and video scene creation. PhotoCraft focuses on layered image editing; VectorCraft on vector illustration; FigCraft on interface design; DesignCraft on page layout; and WordCraft on documents. Their development status differs, so choose by task and keep alternative tools available.",
           "step_by_step_guide": [
-            "Organise source and export files.",
-            "Create a one-page usage guide.",
-            "Show approved colours, typography and spacing.",
-            "Include examples of correct and incorrect use.",
-            "List file formats, known limitations and the next review date."
+            "Open https://getartcraft.com/ and distinguish ArtCraft Studio from the separate Craft Apps.",
+            "Use ArtCraft Studio at https://app.getartcraft.com/ to explore a campaign image or scene concept, checking generation costs and terms.",
+            "Use PhotoCraft at https://getartcraft.com/apps/photocraft for layered image correction and compositing when available; it is labelled early alpha.",
+            "Use VectorCraft at https://getartcraft.com/apps/vectorcraft for editable vector exploration and SVG/PDF output, noting its in-development status.",
+            "Use FigCraft at https://getartcraft.com/apps/figcraft for interface mockups, DesignCraft at https://getartcraft.com/apps/designcraft for page layout and WordCraft at https://getartcraft.com/apps/wordcraft for written guidelines; do not confuse their roles."
           ],
           "key_terms": [
             {
-              "term": "Brand guideline",
-              "meaning": "A document describing how to apply a brand identity consistently."
+              "term": "Generative model",
+              "meaning": "A model that creates new content from prompts or other inputs."
             },
             {
-              "term": "Handover",
-              "meaning": "The organised transfer of files, instructions and decisions to the next owner."
+              "term": "Raster image",
+              "meaning": "An image made from a grid of pixels."
             },
             {
-              "term": "Usage rule",
-              "meaning": "An instruction that helps people apply an asset correctly."
+              "term": "Vector illustration",
+              "meaning": "Artwork built from editable paths and shapes."
             }
           ],
           "practical_exercise": {
-            "task_title": "Deliver a mini brand kit",
-            "instructions": "Package the brief, style tile, three assets, usage guide, source files and review log. Explain how a future designer should update the kit without breaking consistency.",
-            "expected_outcome": "A complete, organised mini brand kit ready for review.",
+            "task_title": "Create a tool-selection matrix and use one suitable ArtCraft tool to produce or refine a brand asset.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "A task-to-tool matrix with reasons",
             "deliverables": [
-              "A complete, organised mini brand kit ready for review."
+              "A task-to-tool matrix with reasons",
+              "One exported creative asset or documented trial",
+              "A note on tool maturity, file formats and fallback options"
             ],
             "acceptance_criteria": [
-              "The result follows the brief and is understandable to another person.",
-              "The learner explains the choices made and checks the result."
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
             ],
             "verification_required": false
           },
           "lesson_quiz": [
             {
-              "question": "What belongs in a useful brand handover?",
+              "question": "Which ArtCraft tool is most appropriate for written brand guidelines?",
               "options": [
-                "Editable files, usage rules, exports and known limitations",
-                "Only a screenshot",
-                "A private password in a public guide",
-                "An unrelated font list"
+                "WordCraft",
+                "VectorCraft",
+                "PhotoCraft",
+                "FilmCraft"
               ],
-              "correct_answer": "Editable files, usage rules, exports and known limitations",
-              "explanation": "A handover lets another person use and maintain the identity safely."
+              "correct_answer": "WordCraft",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "4.3",
+          "lesson_title": "Image Editing, Compositing and Asset Preparation",
+          "estimated_minutes": 55,
+          "simple_explanation": "Generated or sourced images often need correction before publication. Editing includes cropping, retouching, masking, removing distractions, balancing colour and preparing consistent exports. Keep edits non-destructive where possible and preserve source files.",
+          "step_by_step_guide": [
+            "Inspect an image for artefacts, anatomy errors and inaccurate details.",
+            "Crop for the intended placement without losing essential context.",
+            "Use layers and masks for reversible edits where the tool supports them.",
+            "Match image treatment to the brand palette and visual direction.",
+            "Export web-ready versions and retain a high-quality source."
+          ],
+          "key_terms": [
+            {
+              "term": "Mask",
+              "meaning": "A non-destructive way to control which parts of a layer are visible."
+            },
+            {
+              "term": "Compositing",
+              "meaning": "Combining multiple visual elements into one coherent image."
+            },
+            {
+              "term": "Non-destructive editing",
+              "meaning": "Editing that preserves the original source or allows changes to be reversed."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare one campaign image for a website banner and a square social post.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Editable layered source where available",
+            "deliverables": [
+              "Editable layered source where available",
+              "Two correctly sized exports",
+              "A short quality-control note"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Why use layers and masks?",
+              "options": [
+                "To make edits reversible and easier to refine",
+                "To permanently flatten every element",
+                "To remove the original file",
+                "To guarantee copyright ownership"
+              ],
+              "correct_answer": "To make edits reversible and easier to refine",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_title": "Brand Collateral and Digital Applications",
+      "module_goal": "Apply the identity consistently to practical business materials and digital touchpoints.",
+      "lessons": [
+        {
+          "lesson_number": "5.1",
+          "lesson_title": "Social Media and Campaign Design",
+          "estimated_minutes": 55,
+          "simple_explanation": "Social graphics need a clear message, readable hierarchy and a repeatable system. A brand should not use one identical layout for every platform; it should preserve its identity while adapting to the format and audience behaviour.",
+          "step_by_step_guide": [
+            "Define the campaign objective and one primary message.",
+            "Choose the platform format and safe areas.",
+            "Create a reusable template with brand type and colour roles.",
+            "Design variations for announcement, education and promotion.",
+            "Check readability on a phone before exporting."
+          ],
+          "key_terms": [
+            {
+              "term": "Collateral",
+              "meaning": "Supporting materials that communicate a brand or campaign."
+            },
+            {
+              "term": "Template",
+              "meaning": "A reusable layout with consistent design rules."
+            },
+            {
+              "term": "Safe area",
+              "meaning": "The region where essential content remains visible after platform cropping."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create three coordinated social posts for one campaign using a reusable template.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Announcement, educational and promotional designs",
+            "deliverables": [
+              "Announcement, educational and promotional designs",
+              "Consistent type, colour and image rules",
+              "Platform-ready exports and editable sources"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should remain consistent across social posts?",
+              "options": [
+                "Core identity rules and message hierarchy",
+                "Every post's exact layout",
+                "The same photograph",
+                "The same headline regardless of context"
+              ],
+              "correct_answer": "Core identity rules and message hierarchy",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "5.2",
+          "lesson_title": "Print, Presentation and Document Design",
+          "estimated_minutes": 60,
+          "simple_explanation": "Brand identity must work beyond social media. Business cards, flyers, brochures, reports and presentations need appropriate page dimensions, readable typography and export settings. WordCraft can support editable written guidelines; DesignCraft is intended for page layout and publishing, while DeckCraft supports presentations. Their development status should be checked before use.",
+          "step_by_step_guide": [
+            "Choose the correct format and dimensions for the deliverable.",
+            "Set margins, bleed and safe areas when preparing print work.",
+            "Use hierarchy and grids to organise longer content.",
+            "Create a branded presentation cover and sample content slide.",
+            "Export a proof and check fonts, links, images and page order."
+          ],
+          "key_terms": [
+            {
+              "term": "Bleed",
+              "meaning": "Extra artwork beyond the trim edge to prevent unprinted slivers."
+            },
+            {
+              "term": "Margin",
+              "meaning": "The space between content and the page edge."
+            },
+            {
+              "term": "Master layout",
+              "meaning": "A reusable page structure applied across a document or presentation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a one-page flyer and a three-slide branded presentation sample.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Print-aware flyer PDF or clearly labelled digital alternative",
+            "deliverables": [
+              "Print-aware flyer PDF or clearly labelled digital alternative",
+              "Presentation cover and two content slides",
+              "Editable source files and export checks"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is bleed used for?",
+              "options": [
+                "To extend artwork beyond the trim edge for printing",
+                "To make text bolder",
+                "To reduce the file size",
+                "To centre a logo"
+              ],
+              "correct_answer": "To extend artwork beyond the trim edge for printing",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "5.3",
+          "lesson_title": "Brand Touchpoints and Digital Interface Basics",
+          "estimated_minutes": 55,
+          "simple_explanation": "A brand is experienced through websites, forms, product interfaces and customer communications. Digital touchpoints should reuse identity tokens while prioritising clarity, accessibility and task completion. FigCraft is suited to interface layouts and prototypes, not final logo production.",
+          "step_by_step_guide": [
+            "Map the main digital touchpoints in a customer journey.",
+            "Define reusable colour, typography and component tokens.",
+            "Create a simple landing-page or app screen layout.",
+            "Check contrast, focus, labels and responsive behaviour.",
+            "Test whether the design makes the next action obvious."
+          ],
+          "key_terms": [
+            {
+              "term": "Design token",
+              "meaning": "A named reusable value such as a colour, spacing or type size."
+            },
+            {
+              "term": "Component",
+              "meaning": "A reusable interface element with defined behaviour and appearance."
+            },
+            {
+              "term": "Prototype",
+              "meaning": "An interactive or visual model used to test a proposed experience."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create a branded landing-page hero and one supporting section in FigCraft or another interface design tool.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "A simple user flow or screen map",
+            "deliverables": [
+              "A simple user flow or screen map",
+              "Two interface sections using shared identity tokens",
+              "A short accessibility and usability review"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which tool in the ArtCraft family is designed for interface prototypes?",
+              "options": [
+                "FigCraft",
+                "WordCraft",
+                "PhotoCraft",
+                "SoundCraft"
+              ],
+              "correct_answer": "FigCraft",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "module_title": "Motion, Video and Campaign Storytelling",
+      "module_goal": "Extend brand identity into short-form video and motion assets without losing consistency.",
+      "lessons": [
+        {
+          "lesson_number": "6.1",
+          "lesson_title": "Motion Principles for Brand Communication",
+          "estimated_minutes": 50,
+          "simple_explanation": "Motion graphics add movement to type, shapes, logos and images. Good motion supports meaning and pacing. It should not distract from the message or create accessibility problems for people sensitive to movement.",
+          "step_by_step_guide": [
+            "Choose one communication goal for the motion asset.",
+            "Create a simple storyboard with beginning, middle and end.",
+            "Use timing, easing and transitions consistently.",
+            "Keep essential text visible long enough to read.",
+            "Provide a reduced-motion or static alternative when appropriate."
+          ],
+          "key_terms": [
+            {
+              "term": "Keyframe",
+              "meaning": "A point that defines a property's value at a specific time."
+            },
+            {
+              "term": "Easing",
+              "meaning": "The change in speed of an animated property over time."
+            },
+            {
+              "term": "Storyboard",
+              "meaning": "A sequence of visual frames used to plan a video or animation."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Storyboard a 10-second logo reveal or campaign bumper.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Six-frame storyboard",
+            "deliverables": [
+              "Six-frame storyboard",
+              "Timing and motion notes",
+              "A static fallback frame"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should motion do in a brand asset?",
+              "options": [
+                "Support the message and guide attention",
+                "Compete with the message",
+                "Make every element move",
+                "Replace readable text"
+              ],
+              "correct_answer": "Support the message and guide attention",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "6.2",
+          "lesson_title": "Editing Branded Video with Concat",
+          "estimated_minutes": 65,
+          "simple_explanation": "Concat is a free, open-source video editor designed for local editing. Its published feature set includes multi-track cutting, captions, titles, keyframes, effects, text-to-speech and background removal. It can be useful for short-form branded content, but learners should check the current release, device support and performance before choosing it for a deadline.",
+          "step_by_step_guide": [
+            "Download Concat only from https://concat.fun/ or its official releases at https://github.com/jub0t/concat/releases.",
+            "Create a project in the aspect ratio required by the platform.",
+            "Import footage and arrange clips on the timeline.",
+            "Add captions, branded titles and restrained transitions.",
+            "Review audio, spelling, pacing and export quality before delivery."
+          ],
+          "key_terms": [
+            {
+              "term": "Timeline",
+              "meaning": "A time-based workspace where video, audio and titles are arranged."
+            },
+            {
+              "term": "Caption",
+              "meaning": "Text representing spoken dialogue or other relevant audio."
+            },
+            {
+              "term": "Aspect ratio",
+              "meaning": "The width-to-height proportion of the video frame."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Edit a 20–30 second fictional brand introduction in Concat or a suitable alternative.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. For video editing, use Concat if it runs reliably on your device; otherwise use a suitable alternative and record the reason.",
+            "expected_outcome": "A short edited video with an opening and call to action",
+            "deliverables": [
+              "A short edited video with an opening and call to action",
+              "Readable captions and consistent branded titles",
+              "Exported MP4 and project/source file where available"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "Which task is Concat best suited for?",
+              "options": [
+                "Editing a branded short video with captions and titles",
+                "Creating a vector logo master",
+                "Writing a brand policy document",
+                "Building a spreadsheet"
+              ],
+              "correct_answer": "Editing a branded short video with captions and titles",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "6.3",
+          "lesson_title": "Campaign Variations and Content Adaptation",
+          "estimated_minutes": 55,
+          "simple_explanation": "A campaign may need a landscape video, vertical short, square graphic and email header. Adapt the composition to each format instead of blindly cropping one master. Keep the message, visual identity and call to action consistent.",
+          "step_by_step_guide": [
+            "Define the campaign message and call to action.",
+            "Choose the master asset and identify its focal point.",
+            "Recompose for vertical, square and landscape formats.",
+            "Check text-safe areas and platform interface overlays.",
+            "Compare all versions for message and identity consistency."
+          ],
+          "key_terms": [
+            {
+              "term": "Adaptation",
+              "meaning": "Reworking a creative asset for a different format or context."
+            },
+            {
+              "term": "Focal point",
+              "meaning": "The element intended to attract the viewer's attention first."
+            },
+            {
+              "term": "Call to action",
+              "meaning": "A clear instruction describing the next step for the audience."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Adapt one campaign into a vertical video, square graphic and landscape header.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Three platform-specific versions",
+            "deliverables": [
+              "Three platform-specific versions",
+              "A shared campaign message and CTA",
+              "A comparison showing what changed and why"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the best approach to multi-platform design?",
+              "options": [
+                "Recompose each format while preserving core identity and message",
+                "Stretch one image to every size",
+                "Remove the CTA on mobile",
+                "Use unrelated colours on each platform"
+              ],
+              "correct_answer": "Recompose each format while preserving core identity and message",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 7,
+      "module_title": "Brand Guidelines, Quality and Professional Handover",
+      "module_goal": "Evaluate the identity, document standards and prepare a professional handover.",
+      "lessons": [
+        {
+          "lesson_number": "7.1",
+          "lesson_title": "Writing a Practical Brand Guideline",
+          "estimated_minutes": 60,
+          "simple_explanation": "Brand guidelines help other people apply the identity consistently. A useful guide includes logo rules, palette values, typography, imagery, layout, tone of voice and examples. WordCraft can be used to prepare an editable DOCX or PDF guide.",
+          "step_by_step_guide": [
+            "Organise the guide around real user tasks.",
+            "Document logo versions, clear space and minimum size.",
+            "List colour values and typography roles.",
+            "Explain imagery, layout and voice rules with examples.",
+            "Include approved and incorrect applications."
+          ],
+          "key_terms": [
+            {
+              "term": "Brand guideline",
+              "meaning": "A document explaining how to use a brand identity consistently."
+            },
+            {
+              "term": "Usage specification",
+              "meaning": "A precise instruction describing how an asset should be applied."
+            },
+            {
+              "term": "Handover package",
+              "meaning": "The organised files and instructions transferred to the next owner."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Write a concise brand guideline document for the identity developed in this course.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Logo and spacing rules",
+            "deliverables": [
+              "Logo and spacing rules",
+              "Colour and typography specifications",
+              "Imagery, layout and voice rules with examples"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What makes a brand guideline useful?",
+              "options": [
+                "Clear rules, examples and editable source assets",
+                "Only a large logo on the cover",
+                "Unexplained colour swatches",
+                "A list of AI prompts only"
+              ],
+              "correct_answer": "Clear rules, examples and editable source assets",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "7.2",
+          "lesson_title": "Licensing, Copyright, Fonts and AI Disclosure",
+          "estimated_minutes": 60,
+          "simple_explanation": "A design can look original while containing assets the learner is not allowed to use. Review the terms for images, fonts, templates, stock assets and AI services. Keep records of sources, licences and approvals. Do not promise that AI-generated output is automatically copyrightable or exclusive.",
+          "step_by_step_guide": [
+            "Record the source and licence for every external asset.",
+            "Check commercial-use terms for fonts, templates and stock media.",
+            "Review the AI tool's terms and model-specific restrictions.",
+            "Avoid copying protected logos, characters or living artists' distinctive styles.",
+            "Document human edits, approvals and unresolved rights questions."
+          ],
+          "key_terms": [
+            {
+              "term": "Commercial licence",
+              "meaning": "Permission to use an asset in specified commercial contexts."
+            },
+            {
+              "term": "Attribution",
+              "meaning": "Credit required by some licences when using an asset."
+            },
+            {
+              "term": "Provenance",
+              "meaning": "A record of where an asset came from and how it was created or modified."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Create an asset register for the brand kit, recording source, licence and intended use.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Asset register with source links",
+            "deliverables": [
+              "Asset register with source links",
+              "Licence and permission notes",
+              "Disclosure note for AI-assisted elements where relevant"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should a designer do before commercial use of a font?",
+              "options": [
+                "Check the font licence and permitted use",
+                "Assume every free download allows commercial use",
+                "Remove the font creator's name",
+                "Ask AI whether the font is legal"
+              ],
+              "correct_answer": "Check the font licence and permitted use",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "7.3",
+          "lesson_title": "Design Critique, Testing and Iteration",
+          "estimated_minutes": 55,
+          "simple_explanation": "Professional review checks whether a design solves the brief, works at intended sizes and is understandable to its audience. Feedback should refer to evidence and specific design criteria rather than personal taste. Revise, test again and document remaining limitations.",
+          "step_by_step_guide": [
+            "Review the work against the original brief and acceptance criteria.",
+            "Test logo legibility at small sizes and in one colour.",
+            "Check contrast, spelling, alignment and export quality.",
+            "Ask a reviewer questions tied to the intended audience and task.",
+            "Prioritise changes by impact and record the final decisions."
+          ],
+          "key_terms": [
+            {
+              "term": "Design critique",
+              "meaning": "A structured review of design decisions against objectives and evidence."
+            },
+            {
+              "term": "Usability test",
+              "meaning": "An observation of people attempting a task with a design or product."
+            },
+            {
+              "term": "Iteration log",
+              "meaning": "A record of revisions, reasons and outcomes."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Conduct a structured self-review and revise at least three issues in the brand kit.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Completed review checklist",
+            "deliverables": [
+              "Completed review checklist",
+              "Before/after evidence for three revisions",
+              "A final decision log"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is useful design feedback?",
+              "options": [
+                "Specific observations tied to objectives and user needs",
+                "Personal preference with no explanation",
+                "A vague rating only",
+                "A request to copy another brand"
+              ],
+              "correct_answer": "Specific observations tied to objectives and user needs",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 8,
+      "module_title": "Integrated Brand Identity Capstone",
+      "module_goal": "Deliver a coherent, original brand identity system and defend its decisions with evidence.",
+      "lessons": [
+        {
+          "lesson_number": "8.1",
+          "lesson_title": "Project Planning and Creative Brief Approval",
+          "estimated_minutes": 55,
+          "simple_explanation": "The capstone begins with a client-style brief and a defined scope. Learners must identify the audience, business objective, deliverables, constraints, timeline and approval points before production. This prevents endless design changes and keeps the project measurable.",
+          "step_by_step_guide": [
+            "Choose a fictional organisation or a real organisation with permission.",
+            "Write the brief, audience, positioning and measurable communication objective.",
+            "List deliverables, formats, exclusions and deadlines.",
+            "Create a simple review schedule and approval checklist.",
+            "Confirm that the scope can be completed with available tools and devices."
+          ],
+          "key_terms": [
+            {
+              "term": "Scope",
+              "meaning": "The agreed boundaries and deliverables of a project."
+            },
+            {
+              "term": "Creative brief",
+              "meaning": "A document defining the purpose, audience, requirements and constraints of creative work."
+            },
+            {
+              "term": "Acceptance criteria",
+              "meaning": "Specific conditions that must be met for a deliverable to be accepted."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Prepare the capstone brief and production plan.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Approved one-page creative brief",
+            "deliverables": [
+              "Approved one-page creative brief",
+              "Deliverables and format checklist",
+              "Timeline, risks and review points"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What prevents scope confusion?",
+              "options": [
+                "A clear brief, deliverables and acceptance criteria",
+                "Starting design before agreeing the task",
+                "Adding unlimited deliverables",
+                "Avoiding written decisions"
+              ],
+              "correct_answer": "A clear brief, deliverables and acceptance criteria",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "8.2",
+          "lesson_title": "Build and Package the Complete Brand System",
+          "estimated_minutes": 90,
+          "simple_explanation": "The final identity must work as a connected system. It includes a logo family, colour and type rules, image direction, practical collateral and a short motion or video application. The learner should keep editable sources, export usable formats and explain tool choices.",
+          "step_by_step_guide": [
+            "Create and refine the logo family and usage variants.",
+            "Finalise the palette, typography and layout rules.",
+            "Prepare at least three collateral applications for different contexts.",
+            "Create one short motion or video asset using Concat or an equivalent editor.",
+            "Package source files, exports, guideline and asset register in a clear folder structure."
+          ],
+          "key_terms": [
+            {
+              "term": "Brand system",
+              "meaning": "A connected set of identity assets and rules used across touchpoints."
+            },
+            {
+              "term": "Source asset",
+              "meaning": "The editable original project used to create an exported deliverable."
+            },
+            {
+              "term": "Export specification",
+              "meaning": "The file format, dimensions and quality requirements for delivery."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Produce the complete brand identity package using tools selected for each task.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Primary logo and responsive variations in editable formats",
+            "deliverables": [
+              "Primary logo and responsive variations in editable formats",
+              "Palette, type and imagery specifications",
+              "Three collateral assets and one short motion/video application",
+              "Organised source files and export folder"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": false
+          },
+          "lesson_quiz": [
+            {
+              "question": "What is the strongest evidence of a complete identity system?",
+              "options": [
+                "A set of related assets governed by documented rules",
+                "One attractive logo only",
+                "A folder of unrelated AI images",
+                "A social post with no source file"
+              ],
+              "correct_answer": "A set of related assets governed by documented rules",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
+            }
+          ]
+        },
+        {
+          "lesson_number": "8.3",
+          "lesson_title": "Capstone Presentation and Professional Handover",
+          "estimated_minutes": 90,
+          "simple_explanation": "A professional handover lets another person understand the strategy, use the files and maintain the identity. Learners present the problem, research, design rationale, final assets, quality checks and limitations. They must show that the system works rather than merely showing attractive mockups.",
+          "step_by_step_guide": [
+            "Present the brief, audience insight and positioning.",
+            "Explain the selected visual direction and logo rationale.",
+            "Demonstrate the identity across digital, print and motion examples.",
+            "Submit the guideline, source files, exports and asset register.",
+            "Complete the self-audit and explain limitations or future improvements."
+          ],
+          "key_terms": [
+            {
+              "term": "Case study",
+              "meaning": "A documented account of the problem, process, decisions and outcome."
+            },
+            {
+              "term": "Handover",
+              "meaning": "The transfer of approved assets, instructions and source files."
+            },
+            {
+              "term": "Design rationale",
+              "meaning": "An explanation connecting design choices to the brief and evidence."
+            }
+          ],
+          "practical_exercise": {
+            "task_title": "Submit and present the full brand identity capstone for formal assessment.",
+            "instructions": "Complete this exercise using the fictional or authorised brand brief. Choose the tool that fits the task, keep an editable source where possible, and document your decisions. ",
+            "expected_outcome": "Brand strategy and research evidence",
+            "deliverables": [
+              "Brand strategy and research evidence",
+              "Logo family, visual system and applied collateral",
+              "Brand guideline, source files, exports and asset register",
+              "Short motion/video application and quality-control checklist",
+              "A concise presentation explaining decisions and limitations"
+            ],
+            "acceptance_criteria": [
+              "The deliverable meets the stated task and is appropriate for the intended audience.",
+              "The learner explains design decisions against the brief and records review evidence.",
+              "Editable source files and final exports are clearly named and organised."
+            ],
+            "verification_required": true
+          },
+          "lesson_quiz": [
+            {
+              "question": "What should a capstone presentation demonstrate?",
+              "options": [
+                "The brief, evidence, design rationale, final work and handover readiness",
+                "Only the final logo mockup",
+                "The number of prompts used",
+                "A list of favourite design tools"
+              ],
+              "correct_answer": "The brief, evidence, design rationale, final work and handover readiness",
+              "explanation": "This answer best meets the objective and design principles covered in the lesson."
+            },
+            {
+              "question": "Which action best demonstrates professional design practice in this lesson?",
+              "options": [
+                "Explain decisions against the brief and keep evidence",
+                "Submit only a screenshot with no source",
+                "Ignore the intended audience",
+                "Assume the first draft is final"
+              ],
+              "correct_answer": "Explain decisions against the brief and keep evidence",
+              "explanation": "Professional design decisions should be traceable to the brief, criteria and review evidence."
+            },
+            {
+              "question": "What should happen when the selected tool cannot reliably produce the required deliverable?",
+              "options": [
+                "Use a suitable alternative and preserve the required output quality",
+                "Lower the acceptance criteria without explanation",
+                "Submit an incomplete file",
+                "Pretend the tool worked"
+              ],
+              "correct_answer": "Use a suitable alternative and preserve the required output quality",
+              "explanation": "Tool choice serves the deliverable. A fallback is better than a broken handoff."
+            },
+            {
+              "question": "Which item strengthens a professional handover?",
+              "options": [
+                "Editable source files and clear usage notes",
+                "Only a compressed preview image",
+                "Unlabelled files",
+                "A prompt with no final assets"
+              ],
+              "correct_answer": "Editable source files and clear usage notes",
+              "explanation": "A handover should allow another person to inspect, reuse and maintain the work."
             }
           ]
         }
@@ -493,54 +2252,340 @@
     }
   ],
   "final_assessment": {
-    "title": "C13 Brand Identity Review",
-    "instructions": "Answer the questions using the design principles from the course. Then submit your mini brand kit for instructor feedback.",
+    "title": "C06 Professional Brand Identity Assessment",
+    "instructions": "Complete the knowledge assessment and submit the required capstone package. The knowledge score alone does not establish practical competence. The capstone must meet the stated acceptance criteria and include editable source evidence, exports, guideline and rights/asset records.",
     "questions": [
       {
-        "question": "Which statement is the best starting point for a design brief?",
+        "question": "What should come before logo design?",
         "options": [
-          "The audience, purpose and promise the brand needs to communicate",
-          "The most fashionable colour",
-          "A copied competitor logo",
-          "The first AI image"
+          "The brand purpose, audience and offer",
+          "A random colour palette",
+          "A trending font",
+          "An AI-generated symbol"
         ],
-        "correct_answer": "The audience, purpose and promise the brand needs to communicate",
-        "explanation": "A brief explains the communication problem before visual execution."
+        "correct_answer": "The brand purpose, audience and offer",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
       },
       {
-        "question": "A palette looks attractive but small text is difficult to read. What should change first?",
+        "question": "Which is a sound research practice?",
         "options": [
-          "Improve foreground and background contrast",
-          "Add more accent colours",
-          "Use a smaller font",
+          "Validate assumptions with real evidence",
+          "Treat generated personas as verified customers",
+          "Use stereotypes to save time",
+          "Copy competitor positioning"
+        ],
+        "correct_answer": "Validate assumptions with real evidence",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What makes positioning credible?",
+        "options": [
+          "A specific audience, value and supportable distinction",
+          "A list of fashionable adjectives",
+          "A claim that cannot be verified",
+          "A copied slogan"
+        ],
+        "correct_answer": "A specific audience, value and supportable distinction",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is a moodboard for?",
+        "options": [
+          "Communicating and comparing a visual direction",
+          "Replacing audience research",
+          "Proving image ownership",
+          "Choosing a final logo automatically"
+        ],
+        "correct_answer": "Communicating and comparing a visual direction",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Why test contrast?",
+        "options": [
+          "To ensure text and important elements remain perceivable",
+          "To make every colour equally bright",
+          "To add more colours",
+          "To follow a trend"
+        ],
+        "correct_answer": "To ensure text and important elements remain perceivable",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What creates useful visual hierarchy?",
+        "options": [
+          "Clear differences in scale, weight, spacing and placement",
+          "Using the same size for every element",
+          "Adding shadows everywhere",
+          "Using as many fonts as possible"
+        ],
+        "correct_answer": "Clear differences in scale, weight, spacing and placement",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Which logo type is primarily the brand name?",
+        "options": [
+          "Wordmark",
+          "Mascot",
+          "Emblem",
+          "Pattern"
+        ],
+        "correct_answer": "Wordmark",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Why use vector artwork for a logo?",
+        "options": [
+          "It can scale cleanly across different sizes",
+          "It guarantees trademark approval",
+          "It always creates better ideas",
+          "It removes the need for testing"
+        ],
+        "correct_answer": "It can scale cleanly across different sizes",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is the purpose of a responsive logo system?",
+        "options": [
+          "To preserve recognition across different contexts",
+          "To create unrelated logos for every platform",
+          "To avoid clear-space rules",
+          "To make the logo more complicated"
+        ],
+        "correct_answer": "To preserve recognition across different contexts",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What makes a visual prompt useful?",
+        "options": [
+          "A clear purpose, subject, composition, format and constraints",
+          "A long list of unrelated adjectives",
+          "A request to copy a famous brand",
+          "No audience or usage context"
+        ],
+        "correct_answer": "A clear purpose, subject, composition, format and constraints",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Which ArtCraft tool is most appropriate for written brand guidelines?",
+        "options": [
+          "WordCraft",
+          "VectorCraft",
+          "PhotoCraft",
+          "FilmCraft"
+        ],
+        "correct_answer": "WordCraft",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Why use layers and masks?",
+        "options": [
+          "To make edits reversible and easier to refine",
+          "To permanently flatten every element",
+          "To remove the original file",
+          "To guarantee copyright ownership"
+        ],
+        "correct_answer": "To make edits reversible and easier to refine",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What should remain consistent across social posts?",
+        "options": [
+          "Core identity rules and message hierarchy",
+          "Every post's exact layout",
+          "The same photograph",
+          "The same headline regardless of context"
+        ],
+        "correct_answer": "Core identity rules and message hierarchy",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is bleed used for?",
+        "options": [
+          "To extend artwork beyond the trim edge for printing",
+          "To make text bolder",
+          "To reduce the file size",
+          "To centre a logo"
+        ],
+        "correct_answer": "To extend artwork beyond the trim edge for printing",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Which tool in the ArtCraft family is designed for interface prototypes?",
+        "options": [
+          "FigCraft",
+          "WordCraft",
+          "PhotoCraft",
+          "SoundCraft"
+        ],
+        "correct_answer": "FigCraft",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What should motion do in a brand asset?",
+        "options": [
+          "Support the message and guide attention",
+          "Compete with the message",
+          "Make every element move",
+          "Replace readable text"
+        ],
+        "correct_answer": "Support the message and guide attention",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "Which task is Concat best suited for?",
+        "options": [
+          "Editing a branded short video with captions and titles",
+          "Creating a vector logo master",
+          "Writing a brand policy document",
+          "Building a spreadsheet"
+        ],
+        "correct_answer": "Editing a branded short video with captions and titles",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is the best approach to multi-platform design?",
+        "options": [
+          "Recompose each format while preserving core identity and message",
+          "Stretch one image to every size",
+          "Remove the CTA on mobile",
+          "Use unrelated colours on each platform"
+        ],
+        "correct_answer": "Recompose each format while preserving core identity and message",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What makes a brand guideline useful?",
+        "options": [
+          "Clear rules, examples and editable source assets",
+          "Only a large logo on the cover",
+          "Unexplained colour swatches",
+          "A list of AI prompts only"
+        ],
+        "correct_answer": "Clear rules, examples and editable source assets",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What should a designer do before commercial use of a font?",
+        "options": [
+          "Check the font licence and permitted use",
+          "Assume every free download allows commercial use",
+          "Remove the font creator's name",
+          "Ask AI whether the font is legal"
+        ],
+        "correct_answer": "Check the font licence and permitted use",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is useful design feedback?",
+        "options": [
+          "Specific observations tied to objectives and user needs",
+          "Personal preference with no explanation",
+          "A vague rating only",
+          "A request to copy another brand"
+        ],
+        "correct_answer": "Specific observations tied to objectives and user needs",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What prevents scope confusion?",
+        "options": [
+          "A clear brief, deliverables and acceptance criteria",
+          "Starting design before agreeing the task",
+          "Adding unlimited deliverables",
+          "Avoiding written decisions"
+        ],
+        "correct_answer": "A clear brief, deliverables and acceptance criteria",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What is the strongest evidence of a complete identity system?",
+        "options": [
+          "A set of related assets governed by documented rules",
+          "One attractive logo only",
+          "A folder of unrelated AI images",
+          "A social post with no source file"
+        ],
+        "correct_answer": "A set of related assets governed by documented rules",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "What should a capstone presentation demonstrate?",
+        "options": [
+          "The brief, evidence, design rationale, final work and handover readiness",
+          "Only the final logo mockup",
+          "The number of prompts used",
+          "A list of favourite design tools"
+        ],
+        "correct_answer": "The brief, evidence, design rationale, final work and handover readiness",
+        "explanation": "This answer best meets the objective and design principles covered in the lesson."
+      },
+      {
+        "question": "A client asks for a logo almost identical to a competitor. What should the designer do?",
+        "options": [
+          "Explain originality risks and develop a distinct concept",
+          "Copy it but change one colour",
+          "Hide the copying with AI",
+          "Skip the brief"
+        ],
+        "correct_answer": "Explain originality risks and develop a distinct concept",
+        "explanation": "Professional design protects originality and differentiates the brand."
+      },
+      {
+        "question": "A palette fails contrast checks for body text. What is the best response?",
+        "options": [
+          "Adjust the colour pairing and retest",
+          "Keep it because it looks attractive",
+          "Make text smaller",
           "Remove labels"
         ],
-        "correct_answer": "Improve foreground and background contrast",
-        "explanation": "The palette must support readable content."
+        "correct_answer": "Adjust the colour pairing and retest",
+        "explanation": "Readability and accessibility are functional requirements."
       },
       {
-        "question": "Which is the best use of competitor research?",
+        "question": "An AI image contains an inaccurate cultural symbol. What should happen?",
         "options": [
-          "Identify category patterns and gaps without copying protected work",
-          "Recreate the leading logo",
-          "Assume every competitor has the same audience",
-          "Skip audience research"
-        ],
-        "correct_answer": "Identify category patterns and gaps without copying protected work",
-        "explanation": "Research should inform differentiation rather than imitation."
-      },
-      {
-        "question": "An AI image includes an inaccurate cultural symbol. What is the responsible response?",
-        "options": [
-          "Remove or correct it and review the image in context",
+          "Correct or replace it and review in context",
           "Publish because it looks polished",
-          "Assume the model understands every culture",
-          "Hide the source file"
+          "Assume AI understands culture",
+          "Hide the source"
         ],
-        "correct_answer": "Remove or correct it and review the image in context",
-        "explanation": "Human review must check context and representation."
+        "correct_answer": "Correct or replace it and review in context",
+        "explanation": "Human review must check accuracy and cultural context."
+      },
+      {
+        "question": "A client requests a print flyer. Which detail matters?",
+        "options": [
+          "Correct dimensions, margins, bleed and print export",
+          "Only a compressed social JPG",
+          "A screenshot",
+          "An animated GIF"
+        ],
+        "correct_answer": "Correct dimensions, margins, bleed and print export",
+        "explanation": "Print deliverables require correct preparation."
+      },
+      {
+        "question": "An experimental ArtCraft app will not run on the learner's device. What is best?",
+        "options": [
+          "Use a reliable alternative and preserve the required deliverable",
+          "Skip the task",
+          "Submit an error screenshot",
+          "Lower the project standard"
+        ],
+        "correct_answer": "Use a reliable alternative and preserve the required deliverable",
+        "explanation": "The deliverable matters more than a particular app."
+      },
+      {
+        "question": "What is essential in a professional brand handover?",
+        "options": [
+          "Editable sources, final exports, usage rules and asset/licence notes",
+          "Only a logo preview",
+          "Only AI prompts",
+          "Unlabelled images"
+        ],
+        "correct_answer": "Editable sources, final exports, usage rules and asset/licence notes",
+        "explanation": "A handover should let another person maintain the identity."
       }
     ]
   },
-  "summary": "Develop a coherent brand identity and create consistent visual assets with AI-assisted design workflows."
+  "summary": "Plan, design, test and hand over a complete brand identity using human design judgement and carefully selected AI and open-source tools."
 }
