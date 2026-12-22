@@ -1,6 +1,7 @@
 import "server-only";
 
 import { createClient } from "@/lib/supabase/server";
+import { getLessonActivities } from "@/lib/courses/activities";
 
 const RESOURCE_BUCKET = "kaizora-learning-resources";
 const SIGNED_URL_SECONDS = 300;
@@ -79,7 +80,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .order("display_order", { ascending: true }),
     supabase
       .from("course_modules")
-      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status)")
+      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status, content, youtube_url, lesson_resources(id), assessments(id, status, assessment_type))")
       .eq("course_id", courseId)
       .eq("status", "published")
       .order("display_order", { ascending: true })
@@ -140,16 +141,35 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     );
 
   const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
+  const allLessonIds = navigation.map((item) => item.id);
+  const { data: activityProgressRows, error: activityProgressError } = allLessonIds.length
+    ? await supabase.from("lesson_activity_progress").select("lesson_id, activity_key").eq("user_id", auth.user.id).in("lesson_id", allLessonIds)
+    : { data: [], error: null };
+  if (activityProgressError) throw new Error("Activity progress could not be loaded.");
+  const completedActivities = new Set((activityProgressRows ?? []).map((row) => `${row.lesson_id}:${row.activity_key}`));
   const modules = (modulesResult.data ?? []).map((module) => ({
     id: module.id,
     module_number: module.module_number,
     title: module.title,
-    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({
-      id: item.id,
-      lesson_number: item.lesson_number,
-      title: item.title,
-      completed: completedLessonIds.has(item.id),
-    })),
+    lessons: (module.lessons ?? []).filter((item) => item.status === "published").map((item) => {
+      const assessment = (item.assessments ?? []).find((entry) => entry.status === "published" && entry.assessment_type === "lesson_quiz");
+      const activities = getLessonActivities({
+        content: item.content as Record<string, unknown> | null,
+        youtube_url: item.youtube_url,
+        hasResources: Boolean(item.lesson_resources?.length),
+        hasQuiz: Boolean(assessment),
+      }).map((activity) => ({
+        ...activity,
+        completed: completedActivities.has(`${item.id}:${activity.key}`),
+      }));
+      return {
+        id: item.id,
+        lesson_number: item.lesson_number,
+        title: item.title,
+        completed: completedLessonIds.has(item.id),
+        activities,
+      };
+    }),
   }));
   const totalLessonCount = navigation.length;
   const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;
