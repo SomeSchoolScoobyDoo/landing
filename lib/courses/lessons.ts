@@ -79,7 +79,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .order("display_order", { ascending: true }),
     supabase
       .from("course_modules")
-      .select("module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order)")
+      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status)")
       .eq("course_id", courseId)
       .eq("status", "published")
       .order("display_order", { ascending: true })
@@ -122,7 +122,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   }));
 
   const navigation: LessonNavigationItem[] = (modulesResult.data ?? [])
-    .flatMap((module) => (module.lessons ?? []).map((item) => ({
+    .flatMap((module) => (module.lessons ?? []).filter((item) => item.status === "published").map((item) => ({
       id: item.id,
       lesson_number: item.lesson_number,
       title: item.title,
