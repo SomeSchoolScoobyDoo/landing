@@ -37,7 +37,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -52,7 +52,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -63,7 +63,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
