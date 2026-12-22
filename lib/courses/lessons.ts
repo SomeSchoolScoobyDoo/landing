@@ -36,7 +36,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -51,7 +51,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -62,17 +62,16 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
   const [progressResult, resourcesResult, modulesResult] = await Promise.all([
     supabase
       .from("lesson_progress")
-      .select("completed_at")
-      .eq("lesson_id", lesson.id)
+      .select("lesson_id, completed_at")
       .eq("user_id", auth.user.id)
-      .maybeSingle(),
+      .not("completed_at", "is", null),
     supabase
       .from("lesson_resources")
       .select("id, title, description, storage_path")
@@ -140,7 +139,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       a.lesson_number.localeCompare(b.lesson_number, undefined, { numeric: true }),
     );
 
-  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
+  const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));\n  const modules = (modulesResult.data ?? []).map((module) => ({\n    id: module.id,\n    module_number: module.module_number,\n    title: module.title,\n    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({\n      id: item.id,\n      lesson_number: item.lesson_number,\n      title: item.title,\n      completed: completedLessonIds.has(item.id),\n    })),\n  }));\n  const totalLessonCount = navigation.length;\n  const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;\n  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
     user: auth.user,
