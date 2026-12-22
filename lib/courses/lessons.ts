@@ -8,6 +8,7 @@ const SIGNED_URL_SECONDS = 300;
 
 export type LessonContent = {
   simple_explanation?: string;
+  what_you_will_need?: string[];
   step_by_step_guide?: string[];
   key_terms?: { term: string; meaning: string }[];
   practical_exercise?: { task_title?: string; instructions?: string; expected_outcome?: string };
