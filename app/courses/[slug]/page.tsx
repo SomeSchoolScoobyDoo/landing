@@ -172,7 +172,11 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
             </div>
           ) : (
             <div className="course-enrolment-actions">
-              {course.access_type === "free" ? (
+              {previewModules.length === 0 ? (
+                <p className="course-signup-note" role="status">
+                  This course is still being prepared. Enrolment will open once its published lessons are available.
+                </p>
+              ) : course.access_type === "free" ? (
                 <>
                   <form action={enrollInCourseAction}>
                     <input type="hidden" name="courseSlug" value={course.slug} />
