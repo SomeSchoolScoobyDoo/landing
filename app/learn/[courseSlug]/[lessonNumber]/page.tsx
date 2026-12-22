@@ -70,7 +70,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
             <p className="lesson-meta">{lesson.estimated_minutes} minutes for this lesson · {completed ? "Completed" : "In progress"}</p>
 
             {activity.key === "overview" && (
-              <section><h2>What you'll learn</h2><p>{content.simple_explanation}</p>
+              <section><h2>What you&apos;ll learn</h2><p>{content.simple_explanation}</p>
                 {Array.isArray(content.what_you_will_need) && content.what_you_will_need.length > 0 && <><h3>What you will need</h3><ul>{content.what_you_will_need.map((item, index) => <li key={index}>{item}</li>)}</ul></>}
               </section>
             )}
