@@ -173,6 +173,9 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   }));
   const totalLessonCount = navigation.length;
   const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;
+  const allActivities = modules.flatMap((module) => module.lessons.flatMap((item) => item.activities));
+  const totalActivityCount = allActivities.length;
+  const completedActivityCount = allActivities.filter((activity) => activity.completed).length;
   const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
@@ -191,6 +194,8 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     modules,
     completedLessonCount,
     totalLessonCount,
+    completedActivityCount,
+    totalActivityCount,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
