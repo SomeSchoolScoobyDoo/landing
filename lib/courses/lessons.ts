@@ -139,7 +139,21 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       a.lesson_number.localeCompare(b.lesson_number, undefined, { numeric: true }),
     );
 
-  const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));\n  const modules = (modulesResult.data ?? []).map((module) => ({\n    id: module.id,\n    module_number: module.module_number,\n    title: module.title,\n    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({\n      id: item.id,\n      lesson_number: item.lesson_number,\n      title: item.title,\n      completed: completedLessonIds.has(item.id),\n    })),\n  }));\n  const totalLessonCount = navigation.length;\n  const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;\n  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
+  const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
+  const modules = (modulesResult.data ?? []).map((module) => ({
+    id: module.id,
+    module_number: module.module_number,
+    title: module.title,
+    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({
+      id: item.id,
+      lesson_number: item.lesson_number,
+      title: item.title,
+      completed: completedLessonIds.has(item.id),
+    })),
+  }));
+  const totalLessonCount = navigation.length;
+  const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;
+  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
     user: auth.user,
@@ -153,7 +167,10 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       content: LessonContent;
       course_modules: { id: string; module_number: number; title: string; courses: { id: string; slug: string; title: string } };
     },
-    completed: Boolean(progressResult.data?.completed_at),
+    completed: completedLessonIds.has(lesson.id),
+    modules,
+    completedLessonCount,
+    totalLessonCount,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
