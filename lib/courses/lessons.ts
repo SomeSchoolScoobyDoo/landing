@@ -36,7 +36,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -51,7 +51,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -62,17 +62,16 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
   const [progressResult, resourcesResult, modulesResult] = await Promise.all([
     supabase
       .from("lesson_progress")
-      .select("completed_at")
-      .eq("lesson_id", lesson.id)
+      .select("lesson_id, completed_at")
       .eq("user_id", auth.user.id)
-      .maybeSingle(),
+      .not("completed_at", "is", null),
     supabase
       .from("lesson_resources")
       .select("id, title, description, storage_path")
@@ -80,7 +79,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .order("display_order", { ascending: true }),
     supabase
       .from("course_modules")
-      .select("module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order)")
+      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status)")
       .eq("course_id", courseId)
       .eq("status", "published")
       .order("display_order", { ascending: true })
@@ -123,7 +122,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   }));
 
   const navigation: LessonNavigationItem[] = (modulesResult.data ?? [])
-    .flatMap((module) => (module.lessons ?? []).map((item) => ({
+    .flatMap((module) => (module.lessons ?? []).filter((item) => item.status === "published").map((item) => ({
       id: item.id,
       lesson_number: item.lesson_number,
       title: item.title,
@@ -140,6 +139,20 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       a.lesson_number.localeCompare(b.lesson_number, undefined, { numeric: true }),
     );
 
+  const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
+  const modules = (modulesResult.data ?? []).map((module) => ({
+    id: module.id,
+    module_number: module.module_number,
+    title: module.title,
+    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({
+      id: item.id,
+      lesson_number: item.lesson_number,
+      title: item.title,
+      completed: completedLessonIds.has(item.id),
+    })),
+  }));
+  const totalLessonCount = navigation.length;
+  const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;
   const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
@@ -154,7 +167,10 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       content: LessonContent;
       course_modules: { id: string; module_number: number; title: string; courses: { id: string; slug: string; title: string } };
     },
-    completed: Boolean(progressResult.data?.completed_at),
+    completed: completedLessonIds.has(lesson.id),
+    modules,
+    completedLessonCount,
+    totalLessonCount,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
