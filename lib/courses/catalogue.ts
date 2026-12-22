@@ -99,24 +99,39 @@ function createPublicCatalogueClient() {
 
 export async function getPublishedCatalogue() {
   let published: PublishedCourse[] = [];
+  let courseIdsWithPublishedModules = new Set<string>();
   try {
     const supabase = createPublicCatalogueClient();
-    const { data, error } = await supabase
-      .from("courses")
-      .select("id, category_id, slug, title, summary, description, difficulty, estimated_minutes, access_type, display_order, published_at, course_categories(id, slug, name, description, display_order)")
-      .eq("status", "published")
-      .order("display_order", { ascending: true })
-      .order("title", { ascending: true });
+    const [courseResult, moduleResult] = await Promise.all([
+      supabase
+        .from("courses")
+        .select("id, category_id, slug, title, summary, description, difficulty, estimated_minutes, access_type, display_order, published_at, course_categories(id, slug, name, description, display_order)")
+        .eq("status", "published")
+        .order("display_order", { ascending: true })
+        .order("title", { ascending: true }),
+      supabase
+        .from("course_modules")
+        .select("course_id")
+        .eq("status", "published"),
+    ]);
 
-    if (!error) published = (data ?? []) as PublishedCourse[];
+    // A published course record alone is not enough to make a course available.
+    // Only expose the enrolment path when at least one published learning module exists.
+    if (!courseResult.error && !moduleResult.error) {
+      published = (courseResult.data ?? []) as PublishedCourse[];
+      courseIdsWithPublishedModules = new Set(
+        (moduleResult.data ?? []).map((module) => module.course_id),
+      );
+    }
   } catch {
     // Keep the planned catalogue visible during a temporary database/configuration outage.
-    // Without a confirmed published database record, a course remains marked Coming soon.
+    // Without confirmed published course and module records, every course remains Coming soon.
   }
   const bySlug = new Map(published.map((course) => [course.slug, course]));
   const entries: CatalogueEntry[] = catalogueDefinition.map((entry) => {
     const course = bySlug.get(entry.slug) ?? null;
-    return { ...entry, course, status: course ? "available" : "coming_soon" };
+    const hasPublishedContent = Boolean(course && courseIdsWithPublishedModules.has(course.id));
+    return { ...entry, course, status: hasPublishedContent ? "available" : "coming_soon" };
   });
 
   const categories: PublishedCourseCategory[] = [...new Set(catalogueDefinition.map((entry) => entry.category))]
@@ -143,7 +158,19 @@ export async function getPublishedCourseBySlug(slug: string) {
     .maybeSingle();
 
   if (error) throw new Error("The course could not be loaded.");
-  return (data as PublishedCourse | null) ?? null;
+  if (!data) return null;
+
+  const { data: publishedModules, error: moduleError } = await supabase
+    .from("course_modules")
+    .select("id")
+    .eq("course_id", data.id)
+    .eq("status", "published")
+    .limit(1);
+
+  if (moduleError) throw new Error("Course availability could not be verified.");
+  if (!publishedModules?.length) return null;
+
+  return data as PublishedCourse;
 }
 
 export type PublicCoursePreviewRow = {
