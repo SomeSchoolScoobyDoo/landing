@@ -21,16 +21,12 @@ type Props = {
   courseSlug: string;
   modules: ModuleItem[];
   activeLessonId: string;
-  completedLessonCount: number;
-  totalLessonCount: number;
 };
 
 export function LearnerCourseSidebar({
   courseSlug,
   modules,
   activeLessonId,
-  completedLessonCount,
-  totalLessonCount,
 }: Props) {
   const [collapsed, setCollapsed] = useState(false);
   const [expandedModules, setExpandedModules] = useState<number[]>(() =>
@@ -79,25 +75,6 @@ export function LearnerCourseSidebar({
             <span aria-hidden="true">{collapsed ? "›" : "‹"}</span>
           </button>
         </div>
-
-        {!collapsed && (
-          <div className="learner-sidebar-progress" aria-label={`Course progress: ${percentage}%`}>
-            <div className="learner-sidebar-progress-copy">
-              <span>Course progress</span>
-              <strong>{percentage}%</strong>
-            </div>
-            <div
-              className="learner-sidebar-progress-track"
-              role="progressbar"
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-valuenow={percentage}
-            >
-              <span style={{ width: `${percentage}%` }} />
-            </div>
-            <small>{completedLessonCount} of {totalLessonCount} lessons completed</small>
-          </div>
-        )}
 
         <nav className="learner-sidebar-modules">
           {modules.map((module) => {
