@@ -33,10 +33,6 @@ export function LearnerCourseSidebar({
     modules.map((module) => module.module_number),
   );
   const [mobileOpen, setMobileOpen] = useState(false);
-  const percentage = totalLessonCount
-    ? Math.round((completedLessonCount / totalLessonCount) * 100)
-    : 0;
-
   function toggleModule(moduleNumber: number) {
     setExpandedModules((current) =>
       current.includes(moduleNumber)
