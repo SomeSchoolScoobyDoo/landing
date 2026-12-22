@@ -5,6 +5,7 @@ import { markLessonCompleteAction } from "@/app/learn/actions";
 import { getLessonForLearner } from "@/lib/courses/lessons";
 import { AssessmentQuiz } from "./assessment-quiz";
 import { LearnerNavigation } from "@/components/learner-navigation";
+import { LearnerCourseSidebar } from "@/components/learner-course-sidebar";
 import { ColabLabLauncher } from "@/components/colab-lab-launcher";
 
 type Props = { params: Promise<{ courseSlug: string; lessonNumber: string }> };
@@ -33,7 +34,7 @@ export default async function LessonPage({ params }: Props) {
         <Link className="brand" href="/" aria-label="Kaizora AI Academy home"><Image src="/kaizora-logo.svg" alt="" width={30} height={36} priority /><span>kaizora<span className="brand-light"> AI Academy</span></span></Link>
         <LearnerNavigation />
       </header>
-      <article className="lesson-content">
+      <div className="learner-learning-layout">\n        <LearnerCourseSidebar\n          courseSlug={courseSlug}\n          modules={result.modules}\n          activeLessonId={lesson.id}\n          completedLessonCount={result.completedLessonCount}\n          totalLessonCount={result.totalLessonCount}\n        />\n        <div className="learner-lesson-main">\n          <div className="learner-course-progress" aria-label={`Course progress: ${result.totalLessonCount ? Math.round((result.completedLessonCount / result.totalLessonCount) * 100) : 0}%`}>\n            <div className="learner-course-progress-copy"><span>Course progress</span><strong>{result.totalLessonCount ? Math.round((result.completedLessonCount / result.totalLessonCount) * 100) : 0}%</strong></div>\n            <div className="learner-course-progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={result.totalLessonCount ? Math.round((result.completedLessonCount / result.totalLessonCount) * 100) : 0}><span style={{ width: `${result.totalLessonCount ? Math.round((result.completedLessonCount / result.totalLessonCount) * 100) : 0}%` }} /></div>\n          </div>\n          <article className="lesson-content">
         <Link className="course-back-link" href={`/courses/${courseSlug}`}>← Back to course</Link>
         <p className="eyebrow">MODULE {lesson.course_modules.module_number}: {lesson.course_modules.title}</p>
         <h1>{lesson.lesson_number}. {lesson.title}</h1>
