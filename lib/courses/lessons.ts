@@ -152,7 +152,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   {
     const [badgeResult, certificateResult, profileResult] = await Promise.all([
       supabase.from("course_badges").select("id, course_title, badge_title, badge_description, issued_at").eq("user_id", auth.user.id).eq("course_id", courseId).maybeSingle(),
-      supabase.from("course_certificates").select("id, certificate_number, certificate_title, course_title_snapshot, issued_at, status").eq("user_id", auth.user.id).eq("course_id", courseId).eq("status", "valid").maybeSingle(),
+      supabase.from("course_certificates").select("id, certificate_number, certificate_title, course_title_snapshot, issued_at, status").eq("user_id", auth.user.id).eq("course_id", courseId).eq("status", "valid").order("issued_at", { ascending: false }).limit(1).maybeSingle(),
       supabase.from("profiles").select("full_name, certificate_display_name").eq("id", auth.user.id).maybeSingle(),
     ]);
     if (badgeResult.error || certificateResult.error || profileResult.error) {
