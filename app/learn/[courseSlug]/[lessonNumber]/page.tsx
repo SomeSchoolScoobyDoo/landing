@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { markActivityCompleteAction } from "@/app/learn/actions";
+import { markActivityCompleteAction, markLessonCompleteAction } from "@/app/learn/actions";
 import { getLessonActivities } from "@/lib/courses/activities";
 import { getLessonForLearner } from "@/lib/courses/lessons";
 import { AssessmentQuiz } from "./assessment-quiz";
@@ -45,6 +45,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
     : 0;
   const previousActivity = activityDefinitions[activityIndex - 1];
   const nextActivity = activityDefinitions[activityIndex + 1];
+  const isUnitEndActivity = !nextActivity || nextActivity.key === "certification";
 
   function activityLink(key: string) {
     return `/learn/${courseSlug}/${lesson.id}?activity=${key}`;
@@ -106,6 +107,20 @@ export default async function LessonPage({ params, searchParams }: Props) {
                     <input type="hidden" name="courseSlug" value={courseSlug} />
                     <input type="hidden" name="activityKey" value={activity.key} />
                     <button className="button button-primary" type="submit">Mark activity complete <span>→</span></button>
+                  </form>
+                )}
+              </div>
+            )}
+            {isUnitEndActivity && activity.key !== "certification" && (
+              <div className="lesson-completion-area">
+                {result.completed ? (
+                  <p className="lesson-completed-status" role="status">✓ Unit completed</p>
+                ) : (
+                  <form action={markLessonCompleteAction}>
+                    <input type="hidden" name="lessonId" value={lesson.id} />
+                    <input type="hidden" name="courseSlug" value={courseSlug} />
+                    <input type="hidden" name="activityKey" value={activity.key} />
+                    <button className="button button-primary" type="submit">Mark unit complete <span>→</span></button>
                   </form>
                 )}
               </div>
