@@ -1,7 +1,7 @@
 export type LessonActivity = {
   key: string;
   title: string;
-  kind: "overview" | "video" | "guide" | "key-terms" | "lab" | "exercise" | "resources" | "quiz" | "certification";
+  kind: "overview" | "video" | "guide" | "key-terms" | "lab" | "exercise" | "resources" | "quiz" | "final-assessment" | "certification";
 };
 
 type ActivityLesson = {
@@ -9,6 +9,7 @@ type ActivityLesson = {
   youtube_url?: string | null;
   hasResources?: boolean;
   hasQuiz?: boolean;
+  hasFinalAssessment?: boolean;
   includeCertification?: boolean;
 };
 
@@ -34,6 +35,7 @@ export function getLessonActivities(lesson: ActivityLesson): LessonActivity[] {
   }
   if (lesson.hasResources) activities.push({ key: "resources", title: "Learning resources", kind: "resources" });
   if (lesson.hasQuiz) activities.push({ key: "quiz", title: "Knowledge check", kind: "quiz" });
+  if (lesson.hasFinalAssessment) activities.push({ key: "final-assessment", title: "Final assessment", kind: "final-assessment" });
   if (lesson.includeCertification) activities.push({ key: "certification", title: "Course badge", kind: "certification" });
   return activities;
 }
