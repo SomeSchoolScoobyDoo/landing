@@ -8,6 +8,7 @@ import { AssessmentQuiz } from "./assessment-quiz";
 import { LearnerNavigation } from "@/components/learner-navigation";
 import { LearnerCourseSidebar } from "@/components/learner-course-sidebar";
 import { ColabLabLauncher } from "@/components/colab-lab-launcher";
+import { CourseCompletionBadge } from "@/components/course-completion-badge";
 
 type Props = {
   params: Promise<{ courseSlug: string; lessonNumber: string }>;
@@ -29,6 +30,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
     youtube_url: lesson.youtube_url,
     hasResources: result.resources.length > 0,
     hasQuiz: Boolean(result.assessment?.assessment_questions?.length),
+    includeCertification: result.nextLesson === null,
   });
   if (activityDefinitions.length === 0) notFound();
   const requestedActivity = activityDefinitions.find((item) => item.key === query.activity);
@@ -67,7 +69,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
             <p className="eyebrow">MODULE {lesson.course_modules.module_number}: {lesson.course_modules.title}</p>
             <p className="learner-activity-context">{lesson.lesson_number}. {lesson.title} <span>·</span> Activity {activityIndex + 1} of {activityDefinitions.length}</p>
             <h1>{activity.title}</h1>
-            <p className="lesson-meta">{lesson.estimated_minutes} minutes for this lesson · {completed ? "Completed" : "In progress"}</p>
+            {activity.key === "certification" ? <p className="lesson-meta">Final activity · Course completion</p> : <p className="lesson-meta">{lesson.estimated_minutes} minutes for this lesson · {completed ? "Completed" : "In progress"}</p>}
 
             {activity.key === "overview" && (
               <section><h2>What you&apos;ll learn</h2><p>{content.simple_explanation}</p>
@@ -96,7 +98,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
               <AssessmentQuiz assessmentId={result.assessment.id} lessonId={lesson.id} courseSlug={courseSlug} title={result.assessment.title} instructions={result.assessment.instructions} passingScore={result.assessment.passing_score_percentage} maxAttempts={result.assessment.max_attempts} attemptsUsed={result.assessmentAttempts.length} latestAttempt={result.assessmentAttempts[0] ?? null} questions={result.assessment.assessment_questions} />
             )}
 
-            {activity.key !== "quiz" && activity.key !== "exercise" && activity.key !== "lab" && (
+            {activity.key !== "quiz" && activity.key !== "exercise" && activity.key !== "lab" && activity.key !== "certification" && (
               <div className="lesson-completion-area">
                 {completed ? <p className="lesson-completed-status" role="status">✓ Activity completed</p> : (
                   <form action={markActivityCompleteAction}>
@@ -107,6 +109,42 @@ export default async function LessonPage({ params, searchParams }: Props) {
                   </form>
                 )}
               </div>
+            )}
+            {activity.key === "certification" && result.completion && (
+              <section className="learner-course-finish" aria-labelledby="course-finish-title">
+                <span className="learner-course-finish-mark" aria-hidden="true">✓</span>
+                <p className="eyebrow">YOU MADE IT</p>
+                <h2 id="course-finish-title">You&apos;ve reached the end of {result.completion.courseTitle}.</h2>
+                <p className="learner-course-finish-copy">That&apos;s the final activity in this course. Your learning progress is saved, and this is where your course achievement lives.</p>
+                {result.completion.courseBadge ? (
+                  <div className="learner-course-award">
+                    <h3>Your course badge</h3>
+                    <CourseCompletionBadge
+                      learnerName={result.completion.learnerName}
+                      courseTitle={result.completion.courseBadge.course_title}
+                      issuedAt={result.completion.courseBadge.issued_at}
+                    />
+                    <p>{result.completion.courseBadge.badge_description}</p>
+                    <Link className="button button-primary" href="/badges">View all my badges <span>→</span></Link>
+                  </div>
+                ) : result.completion.courseCertificate ? (
+                  <div className="learner-course-award">
+                    <h3>Your certificate is ready</h3>
+                    <p>{result.completion.courseCertificate.certificate_title}</p>
+                    <p className="learner-course-certificate-number">{result.completion.courseCertificate.certificate_number}</p>
+                    <Link className="button button-primary" href="/certificates">View my certificate <span>→</span></Link>
+                  </div>
+                ) : (
+                  <div className="learner-course-award learner-course-award-pending">
+                    <h3>Your course achievement</h3>
+                    <p>Your badge or certificate will appear here once the course&apos;s completion requirements have been recorded.</p>
+                    <div className="learner-course-award-links">
+                      <Link className="button button-primary" href="/badges">My badges <span>→</span></Link>
+                      {result.completion.certificateEnabled && <Link className="button button-secondary" href="/certificates">Check certificate eligibility</Link>}
+                    </div>
+                  </div>
+                )}
+              </section>
             )}
             <nav className="lesson-navigation" aria-label="Move between activities">
               {previousActivity && <Link href={activityLink(previousActivity.key)}>← {previousActivity.title}</Link>}
