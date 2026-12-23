@@ -30,7 +30,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
     youtube_url: lesson.youtube_url,
     hasResources: result.resources.length > 0,
     hasQuiz: Boolean(result.assessment?.assessment_questions?.length),
-    includeCertification: result.nextLesson === null,
+    includeCertification: result.isFinalLesson,
   });
   if (activityDefinitions.length === 0) notFound();
   const requestedActivity = activityDefinitions.find((item) => item.key === query.activity);
