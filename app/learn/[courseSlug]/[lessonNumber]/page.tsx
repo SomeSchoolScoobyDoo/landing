@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { markActivityCompleteAction } from "@/app/learn/actions";
 import { getLessonActivities } from "@/lib/courses/activities";
-import { getLessonForLearner } from "@/lib/courses/lessons";
+import { getCourseAssessmentForLearner, getLessonForLearner } from "@/lib/courses/lessons";
 import { AssessmentQuiz } from "./assessment-quiz";
 import { LearnerNavigation } from "@/components/learner-navigation";
 import { LearnerCourseSidebar } from "@/components/learner-course-sidebar";
@@ -30,12 +30,16 @@ export default async function LessonPage({ params, searchParams }: Props) {
     youtube_url: lesson.youtube_url,
     hasResources: result.resources.length > 0,
     hasQuiz: Boolean(result.assessment?.assessment_questions?.length),
+    hasFinalAssessment: result.hasFinalAssessment,
     includeCertification: result.nextLesson === null,
   });
   if (activityDefinitions.length === 0) notFound();
   const requestedActivity = activityDefinitions.find((item) => item.key === query.activity);
   const activity = requestedActivity ?? activityDefinitions[0];
   const activityIndex = activityDefinitions.findIndex((item) => item.key === activity.key);
+  const finalAssessmentResult = activity.key === "final-assessment"
+    ? await getCourseAssessmentForLearner(courseSlug, "final_assessment")
+    : null;
   const activityState = result.modules
     .flatMap((module) => module.lessons)
     .find((item) => item.id === lesson.id)?.activities.find((item) => item.key === activity.key);
@@ -94,11 +98,36 @@ export default async function LessonPage({ params, searchParams }: Props) {
             {activity.key === "resources" && result.resources.length > 0 && (
               <section><h2>Learning resources</h2><ul>{result.resources.map((resource) => <li key={resource.id}><strong>{resource.title}</strong>{resource.description && <p>{resource.description}</p>}<a href={resource.url} target="_blank" rel="noreferrer">Open resource ↗</a></li>)}</ul><p>Secure resource links expire after five minutes.</p></section>
             )}
+            {activity.key === "final-assessment" && finalAssessmentResult && (
+              finalAssessmentResult.assessment ? (
+                finalAssessmentResult.lockedReason ? (
+                  <section className="learner-activity-note" role="status">
+                    <h2>Complete the course requirements first</h2>
+                    <p>{finalAssessmentResult.lockedReason}</p>
+                  </section>
+                ) : (
+                  <AssessmentQuiz
+                    assessmentId={finalAssessmentResult.assessment.id}
+                    returnToLessonId={lesson.id}
+                    courseSlug={courseSlug}
+                    title={finalAssessmentResult.assessment.title}
+                    instructions={finalAssessmentResult.assessment.instructions}
+                    passingScore={finalAssessmentResult.assessment.passing_score_percentage}
+                    maxAttempts={finalAssessmentResult.assessment.max_attempts}
+                    attemptsUsed={finalAssessmentResult.assessmentAttempts.length}
+                    latestAttempt={finalAssessmentResult.assessmentAttempts[0] ?? null}
+                    questions={finalAssessmentResult.assessment.assessment_questions}
+                  />
+                )
+              ) : (
+                <section className="learner-activity-note"><p>The final assessment is not available right now.</p></section>
+              )
+            )}
             {activity.key === "quiz" && result.assessment && (
               <AssessmentQuiz assessmentId={result.assessment.id} lessonId={lesson.id} courseSlug={courseSlug} title={result.assessment.title} instructions={result.assessment.instructions} passingScore={result.assessment.passing_score_percentage} maxAttempts={result.assessment.max_attempts} attemptsUsed={result.assessmentAttempts.length} latestAttempt={result.assessmentAttempts[0] ?? null} questions={result.assessment.assessment_questions} />
             )}
 
-            {activity.key !== "quiz" && activity.key !== "exercise" && activity.key !== "lab" && activity.key !== "certification" && (
+            {activity.key !== "quiz" && activity.key !== "exercise" && activity.key !== "lab" && activity.key !== "final-assessment" && activity.key !== "certification" && (
               <div className="lesson-completion-area">
                 {completed ? <p className="lesson-completed-status" role="status">✓ Activity completed</p> : (
                   <form action={markActivityCompleteAction}>
