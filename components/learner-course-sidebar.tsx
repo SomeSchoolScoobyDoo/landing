@@ -27,7 +27,7 @@ type Props = {
 export function LearnerCourseSidebar({ courseSlug, modules, activeLessonId, activeActivityKey }: Props) {
   const [collapsed, setCollapsed] = useState(false);
   const [expandedModules, setExpandedModules] = useState<number[]>(() => modules.map((module) => module.module_number));
-  const [expandedLessons, setExpandedLessons] = useState<string[]>(() => [activeLessonId]);
+  const [expandedLessons, setExpandedLessons] = useState<string[]>(() => modules.flatMap((module) => module.lessons.map((lesson) => lesson.id)));
   const [mobileOpen, setMobileOpen] = useState(false);
 
   function toggleModule(moduleNumber: number) {
