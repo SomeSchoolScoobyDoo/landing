@@ -143,7 +143,8 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
 
   const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
   const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
-  const isFinalLesson = navigation.length > 0 && currentIndex === navigation.length - 1;
+  const finalLessonId = navigation[navigation.length - 1]?.id ?? null;
+  const isFinalLesson = Boolean(finalLessonId && finalLessonId === lesson.id);
 
   let courseBadge: { id: string; course_title: string; badge_title: string; badge_description: string; issued_at: string } | null = null;
   let courseCertificate: { id: string; certificate_number: string; certificate_title: string; course_title_snapshot: string; issued_at: string; status: string } | null = null;
@@ -179,7 +180,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
         youtube_url: item.youtube_url,
         hasResources: Boolean(item.lesson_resources?.length),
         hasQuiz: Boolean(assessment),
-        includeCertification: isFinalLesson && item.id === lesson.id,
+        includeCertification: item.id === finalLessonId,
       }).map((activity) => ({
         ...activity,
         completed: completedActivities.has(`${item.id}:${activity.key}`) ||
