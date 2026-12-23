@@ -38,7 +38,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, hasFinalAssessment: false, completion: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, completion: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -88,17 +88,13 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .order("module_number", { ascending: true }),
   ]);
 
-  const [{ data: assessmentData }, { data: finalAssessmentData, error: finalAssessmentError }] = await Promise.all([supabase
+  const { data: assessmentData } = await supabase
     .from("assessments")
     .select("id, title, instructions, passing_score_percentage, max_attempts, assessment_questions(id, question_number, prompt, options)")
     .eq("lesson_id", lesson.id)
     .eq("assessment_type", "lesson_quiz")
     .eq("status", "published")
-    .maybeSingle(),
-    supabase.from("assessments").select("id").eq("course_id", courseId).is("module_id", null).is("lesson_id", null).eq("assessment_type", "final_assessment").eq("status", "published").maybeSingle(),
-  ]);
-  if (finalAssessmentError) throw new Error("The final course assessment could not be checked.");
-  const hasFinalAssessment = Boolean(finalAssessmentData);
+    .maybeSingle();
 
   const assessment = assessmentData
     ? {
@@ -183,7 +179,6 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
         youtube_url: item.youtube_url,
         hasResources: Boolean(item.lesson_resources?.length),
         hasQuiz: Boolean(assessment),
-        hasFinalAssessment: isFinalLesson && item.id === lesson.id && hasFinalAssessment,
         includeCertification: isFinalLesson && item.id === lesson.id,
       }).map((activity) => ({
         ...activity,
@@ -223,7 +218,6 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     totalLessonCount,
     completedActivityCount,
     totalActivityCount,
-    hasFinalAssessment,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
