@@ -13,7 +13,6 @@ type Question = {
 type Props = {
   assessmentId: string;
   lessonId?: string;
-  returnToLessonId?: string;
   courseSlug: string;
   title: string;
   instructions: string;
@@ -64,7 +63,6 @@ export function AssessmentQuiz(props: Props) {
         <form action={submitAssessmentAction}>
           <input type="hidden" name="assessmentId" value={props.assessmentId} />
           {props.lessonId && <input type="hidden" name="lessonId" value={props.lessonId} />}
-          {props.returnToLessonId && <input type="hidden" name="returnToLessonId" value={props.returnToLessonId} /> }
           <input type="hidden" name="courseSlug" value={props.courseSlug} />
           <input type="hidden" name="answers" value={answerPayload} />
           {props.questions.map((question) => (
