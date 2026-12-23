@@ -91,12 +91,14 @@ export async function markActivityCompleteAction(data: FormData) {
 export async function submitAssessmentAction(data: FormData) {
   const assessmentId = String(data.get("assessmentId") ?? "");
   const lessonId = String(data.get("lessonId") ?? "");
+  const returnToLessonId = String(data.get("returnToLessonId") ?? "");
   const courseSlug = String(data.get("courseSlug") ?? "");
   const rawAnswers = String(data.get("answers") ?? "");
 
   if (
     !UUID_PATTERN.test(assessmentId) ||
     (lessonId.length > 0 && !UUID_PATTERN.test(lessonId)) ||
+    (returnToLessonId.length > 0 && !UUID_PATTERN.test(returnToLessonId)) ||
     !/^[a-z0-9-]{1,120}$/.test(courseSlug) ||
     rawAnswers.length > 50000
   ) {
@@ -150,6 +152,19 @@ export async function submitAssessmentAction(data: FormData) {
     throw new Error("This assessment requires a lesson context.");
   }
 
+  if (returnToLessonId && !lessonId) {
+    const { data: returnLesson, error: returnLessonError } = await supabase
+      .from("lessons")
+      .select("id, course_modules!inner(courses!inner(slug))")
+      .eq("id", returnToLessonId)
+      .eq("course_modules.courses.slug", courseSlug)
+      .eq("status", "published")
+      .maybeSingle();
+    if (returnLessonError || !returnLesson || assessment.assessment_type !== "final_assessment") {
+      throw new Error("The course completion destination could not be verified.");
+    }
+  }
+
   const { data: submission, error } = await supabase.rpc("submit_assessment", {
     p_assessment_id: assessmentId,
     p_answers: answers,
@@ -168,8 +183,18 @@ export async function submitAssessmentAction(data: FormData) {
       { onConflict: "user_id,lesson_id,activity_key" },
     );
   }
+  if (returnToLessonId && Array.isArray(submission) && submission[0]?.passed) {
+    await supabase.from("lesson_activity_progress").upsert(
+      { user_id: auth.user.id, lesson_id: returnToLessonId, activity_key: "final-assessment", completed_at: new Date().toISOString() },
+      { onConflict: "user_id,lesson_id,activity_key" },
+    );
+  }
   revalidatePath("/courses/" + courseSlug);
   revalidatePath("/dashboard");
+  if (returnToLessonId) {
+    revalidatePath("/learn/" + courseSlug + "/" + returnToLessonId);
+    redirect("/learn/" + courseSlug + "/" + returnToLessonId + "?activity=final-assessment&quiz=submitted");
+  }
   if (lessonId) {
     revalidatePath("/learn/" + courseSlug + "/" + lessonId);
     redirect("/learn/" + courseSlug + "/" + lessonId + "?activity=quiz&quiz=submitted");
