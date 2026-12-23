@@ -53,7 +53,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, completion: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -149,7 +149,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   let courseBadge: { id: string; course_title: string; badge_title: string; badge_description: string; issued_at: string } | null = null;
   let courseCertificate: { id: string; certificate_number: string; certificate_title: string; course_title_snapshot: string; issued_at: string; status: string } | null = null;
   let learnerName = "Learner";
-  if (isFinalLesson) {
+  {
     const [badgeResult, certificateResult, profileResult] = await Promise.all([
       supabase.from("course_badges").select("id, course_title, badge_title, badge_description, issued_at").eq("user_id", auth.user.id).eq("course_id", courseId).maybeSingle(),
       supabase.from("course_certificates").select("id, certificate_number, certificate_title, course_title_snapshot, issued_at, status").eq("user_id", auth.user.id).eq("course_id", courseId).eq("status", "valid").maybeSingle(),
