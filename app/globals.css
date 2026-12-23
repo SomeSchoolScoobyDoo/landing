@@ -546,3 +546,6 @@ html[data-theme="dark"] .learner-activity-note{background:#30291d;color:#f1dfbf}
   .learner-sidebar-activity{grid-template-columns:minmax(0,1fr) 20px}
   .learner-sidebar-activity-title{white-space:nowrap}
 }
+
+.learner-sidebar-activities-label{display:block;padding:3px 7px 2px 10px;color:#8a94a3;font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+html[data-theme="dark"] .learner-sidebar-activities-label{color:#aab5c5}
