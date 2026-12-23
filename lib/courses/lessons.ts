@@ -38,7 +38,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -53,18 +53,18 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const { data: lesson, error } = await supabase
     .from("lessons")
-    .select("id, lesson_number, title, estimated_minutes, youtube_url, content, course_modules!inner(id, module_number, title, courses!inner(id, slug, title))")
+    .select("id, lesson_number, title, estimated_minutes, youtube_url, content, course_modules!inner(id, module_number, title, courses!inner(id, slug, title, certificate_enabled))")
     .eq("id", lessonId)
     .eq("course_modules.courses.slug", courseSlug)
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
@@ -142,6 +142,27 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     );
 
   const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
+  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
+  const finalLessonId = navigation[navigation.length - 1]?.id ?? null;
+  const isFinalLesson = Boolean(finalLessonId && finalLessonId === lesson.id);
+
+  let courseBadge: { id: string; course_title: string; badge_title: string; badge_description: string; issued_at: string } | null = null;
+  let courseCertificate: { id: string; certificate_number: string; certificate_title: string; course_title_snapshot: string; issued_at: string; status: string } | null = null;
+  let learnerName = "Learner";
+  {
+    const [badgeResult, certificateResult, profileResult] = await Promise.all([
+      supabase.from("course_badges").select("id, course_title, badge_title, badge_description, issued_at").eq("user_id", auth.user.id).eq("course_id", courseId).maybeSingle(),
+      supabase.from("course_certificates").select("id, certificate_number, certificate_title, course_title_snapshot, issued_at, status").eq("user_id", auth.user.id).eq("course_id", courseId).eq("status", "valid").order("issued_at", { ascending: false }).limit(1).maybeSingle(),
+      supabase.from("profiles").select("full_name, certificate_display_name").eq("id", auth.user.id).maybeSingle(),
+    ]);
+    if (badgeResult.error || certificateResult.error || profileResult.error) {
+      throw new Error("Your course completion details could not be loaded. Please refresh.");
+    }
+    courseBadge = badgeResult.data;
+    courseCertificate = certificateResult.data;
+    learnerName = profileResult.data?.certificate_display_name?.trim() || profileResult.data?.full_name ||
+      (typeof auth.user.user_metadata.full_name === "string" ? auth.user.user_metadata.full_name : "Learner");
+  }
   const allLessonIds = navigation.map((item) => item.id);
   const { data: activityProgressRows, error: activityProgressError } = allLessonIds.length
     ? await supabase.from("lesson_activity_progress").select("lesson_id, activity_key").eq("user_id", auth.user.id).in("lesson_id", allLessonIds)
@@ -159,9 +180,11 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
         youtube_url: item.youtube_url,
         hasResources: Boolean(item.lesson_resources?.length),
         hasQuiz: Boolean(assessment),
+        includeCertification: item.id === finalLessonId,
       }).map((activity) => ({
         ...activity,
-        completed: completedActivities.has(`${item.id}:${activity.key}`),
+        completed: completedActivities.has(`${item.id}:${activity.key}`) ||
+          (activity.key === "certification" && Boolean(courseBadge || courseCertificate)),
       }));
       return {
         id: item.id,
@@ -177,7 +200,6 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const allActivities = modules.flatMap((module) => module.lessons.flatMap((item) => item.activities));
   const totalActivityCount = allActivities.length;
   const completedActivityCount = allActivities.filter((activity) => activity.completed).length;
-  const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
     user: auth.user,
@@ -189,7 +211,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       estimated_minutes: number;
       youtube_url: string | null;
       content: LessonContent;
-      course_modules: { id: string; module_number: number; title: string; courses: { id: string; slug: string; title: string } };
+      course_modules: { id: string; module_number: number; title: string; courses: { id: string; slug: string; title: string; certificate_enabled: boolean } };
     },
     completed: completedLessonIds.has(lesson.id),
     modules,
@@ -202,6 +224,14 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
     previousLesson: currentIndex > 0 ? navigation[currentIndex - 1] : null,
     nextLesson: currentIndex >= 0 && currentIndex < navigation.length - 1 ? navigation[currentIndex + 1] : null,
+    isFinalLesson,
+    completion: isFinalLesson ? {
+      courseBadge,
+      courseCertificate,
+      learnerName,
+      courseTitle: (lesson.course_modules as unknown as { courses: { title: string; certificate_enabled: boolean } }).courses.title,
+      certificateEnabled: (lesson.course_modules as unknown as { courses: { title: string; certificate_enabled: boolean } }).courses.certificate_enabled,
+    } : null,
   };
 }
 

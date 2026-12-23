@@ -11,6 +11,7 @@ const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3
 export async function markLessonCompleteAction(data: FormData) {
   const lessonId = String(data.get("lessonId") ?? "").trim();
   const courseSlug = String(data.get("courseSlug") ?? "");
+  const activityKey = String(data.get("activityKey") ?? "");
 
   if (!UUID_PATTERN.test(lessonId) || !/^[a-z0-9-]{1,120}$/.test(courseSlug)) {
     throw new Error("Invalid lesson progress request.");
@@ -42,7 +43,7 @@ export async function markLessonCompleteAction(data: FormData) {
   revalidatePath("/learn/" + courseSlug + "/" + lessonId);
   revalidatePath("/dashboard");
   revalidatePath("/badges");
-  redirect("/learn/" + courseSlug + "/" + lessonId + "?completed=1");
+  redirect("/learn/" + courseSlug + "/" + lessonId + (activityKey && /^[a-z0-9-]{1,80}$/.test(activityKey) ? "?activity=" + activityKey + "&completed=1" : "?completed=1"));
 }
 
 
