@@ -38,7 +38,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, completion: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -223,6 +223,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),
     previousLesson: currentIndex > 0 ? navigation[currentIndex - 1] : null,
     nextLesson: currentIndex >= 0 && currentIndex < navigation.length - 1 ? navigation[currentIndex + 1] : null,
+    isFinalLesson,
     completion: isFinalLesson ? {
       courseBadge,
       courseCertificate,
