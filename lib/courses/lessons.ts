@@ -1,12 +1,14 @@
 import "server-only";
 
 import { createClient } from "@/lib/supabase/server";
+import { getLessonActivities } from "@/lib/courses/activities";
 
 const RESOURCE_BUCKET = "kaizora-learning-resources";
 const SIGNED_URL_SECONDS = 300;
 
 export type LessonContent = {
   simple_explanation?: string;
+  what_you_will_need?: string[];
   step_by_step_guide?: string[];
   key_terms?: { term: string; meaning: string }[];
   practical_exercise?: { task_title?: string; instructions?: string; expected_outcome?: string };
@@ -36,7 +38,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const supabase = await createClient();
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
-    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: null, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
@@ -51,7 +53,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     throw new Error("Your course access could not be verified. Please refresh.");
   }
   if (!enrollment) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const { data: lesson, error } = await supabase
@@ -62,7 +64,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
@@ -79,7 +81,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
       .order("display_order", { ascending: true }),
     supabase
       .from("course_modules")
-      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status)")
+      .select("id, module_number, title, display_order, lessons(id, lesson_number, title, estimated_minutes, display_order, status, content, youtube_url, lesson_resources(id), assessments(id, status, assessment_type))")
       .eq("course_id", courseId)
       .eq("status", "published")
       .order("display_order", { ascending: true })
@@ -140,19 +142,41 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     );
 
   const completedLessonIds = new Set((progressResult.data ?? []).map((row) => row.lesson_id));
+  const allLessonIds = navigation.map((item) => item.id);
+  const { data: activityProgressRows, error: activityProgressError } = allLessonIds.length
+    ? await supabase.from("lesson_activity_progress").select("lesson_id, activity_key").eq("user_id", auth.user.id).in("lesson_id", allLessonIds)
+    : { data: [], error: null };
+  if (activityProgressError) throw new Error("Activity progress could not be loaded.");
+  const completedActivities = new Set((activityProgressRows ?? []).map((row) => `${row.lesson_id}:${row.activity_key}`));
   const modules = (modulesResult.data ?? []).map((module) => ({
     id: module.id,
     module_number: module.module_number,
     title: module.title,
-    lessons: navigation.filter((item) => item.module_number === module.module_number).map((item) => ({
-      id: item.id,
-      lesson_number: item.lesson_number,
-      title: item.title,
-      completed: completedLessonIds.has(item.id),
-    })),
+    lessons: (module.lessons ?? []).filter((item) => item.status === "published").map((item) => {
+      const assessment = (item.assessments ?? []).find((entry) => entry.status === "published" && entry.assessment_type === "lesson_quiz");
+      const activities = getLessonActivities({
+        content: item.content as Record<string, unknown> | null,
+        youtube_url: item.youtube_url,
+        hasResources: Boolean(item.lesson_resources?.length),
+        hasQuiz: Boolean(assessment),
+      }).map((activity) => ({
+        ...activity,
+        completed: completedActivities.has(`${item.id}:${activity.key}`),
+      }));
+      return {
+        id: item.id,
+        lesson_number: item.lesson_number,
+        title: item.title,
+        completed: completedLessonIds.has(item.id),
+        activities,
+      };
+    }),
   }));
   const totalLessonCount = navigation.length;
   const completedLessonCount = navigation.filter((item) => completedLessonIds.has(item.id)).length;
+  const allActivities = modules.flatMap((module) => module.lessons.flatMap((item) => item.activities));
+  const totalActivityCount = allActivities.length;
+  const completedActivityCount = allActivities.filter((activity) => activity.completed).length;
   const currentIndex = navigation.findIndex((item) => item.id === lesson.id);
 
   return {
@@ -171,6 +195,8 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     modules,
     completedLessonCount,
     totalLessonCount,
+    completedActivityCount,
+    totalActivityCount,
     assessment,
     assessmentAttempts: attemptRows ?? [],
     resources: resources.filter((resource): resource is NonNullable<typeof resource> => resource !== null),

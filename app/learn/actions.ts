@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getPublicCoursePreview } from "@/lib/courses/catalogue";
+import { getLessonActivities } from "@/lib/courses/activities";
 
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -44,6 +45,48 @@ export async function markLessonCompleteAction(data: FormData) {
   redirect("/learn/" + courseSlug + "/" + lessonId + "?completed=1");
 }
 
+
+export async function markActivityCompleteAction(data: FormData) {
+  const lessonId = String(data.get("lessonId") ?? "").trim();
+  const courseSlug = String(data.get("courseSlug") ?? "");
+  const activityKey = String(data.get("activityKey") ?? "");
+  if (!UUID_PATTERN.test(lessonId) || !/^[a-z0-9-]{1,120}$/.test(courseSlug) || !/^[a-z0-9-]{1,80}$/.test(activityKey)) {
+    throw new Error("Invalid activity progress request.");
+  }
+
+  const supabase = await createClient();
+  const { data: auth, error: authError } = await supabase.auth.getUser();
+  if (authError || !auth.user) redirect("/login");
+
+  const { data: lesson, error: lessonError } = await supabase
+    .from("lessons")
+    .select("id, content, youtube_url, course_modules!inner(courses!inner(slug))")
+    .eq("id", lessonId)
+    .eq("course_modules.courses.slug", courseSlug)
+    .maybeSingle();
+  if (lessonError || !lesson) throw new Error("This activity could not be verified.");
+
+  const [{ count: resourceCount }, { data: quiz }] = await Promise.all([
+    supabase.from("lesson_resources").select("id", { count: "exact", head: true }).eq("lesson_id", lessonId),
+    supabase.from("assessments").select("id").eq("lesson_id", lessonId).eq("assessment_type", "lesson_quiz").eq("status", "published").maybeSingle(),
+  ]);
+  const activities = getLessonActivities({
+    content: lesson.content as Record<string, unknown> | null,
+    youtube_url: lesson.youtube_url,
+    hasResources: (resourceCount ?? 0) > 0,
+    hasQuiz: Boolean(quiz),
+  });
+  const activity = activities.find((item) => item.key === activityKey);
+  if (!activity || activityKey === "quiz") throw new Error("This activity cannot be marked complete this way.");
+
+  const { error } = await supabase.from("lesson_activity_progress").upsert(
+    { user_id: auth.user.id, lesson_id: lessonId, activity_key: activityKey, completed_at: new Date().toISOString() },
+    { onConflict: "user_id,lesson_id,activity_key" },
+  );
+  if (error) throw new Error("Your activity progress could not be saved. Please try again.");
+  revalidatePath("/learn/" + courseSlug + "/" + lessonId);
+  redirect("/learn/" + courseSlug + "/" + lessonId + "?activity=" + activityKey + "&completed=1");
+}
 
 export async function submitAssessmentAction(data: FormData) {
   const assessmentId = String(data.get("assessmentId") ?? "");
@@ -107,7 +150,7 @@ export async function submitAssessmentAction(data: FormData) {
     throw new Error("This assessment requires a lesson context.");
   }
 
-  const { error } = await supabase.rpc("submit_assessment", {
+  const { data: submission, error } = await supabase.rpc("submit_assessment", {
     p_assessment_id: assessmentId,
     p_answers: answers,
   });
@@ -119,11 +162,17 @@ export async function submitAssessmentAction(data: FormData) {
     throw new Error("Your quiz could not be submitted. Check your answers and try again.");
   }
 
+  if (lessonId && Array.isArray(submission) && submission[0]?.passed) {
+    await supabase.from("lesson_activity_progress").upsert(
+      { user_id: auth.user.id, lesson_id: lessonId, activity_key: "quiz", completed_at: new Date().toISOString() },
+      { onConflict: "user_id,lesson_id,activity_key" },
+    );
+  }
   revalidatePath("/courses/" + courseSlug);
   revalidatePath("/dashboard");
   if (lessonId) {
     revalidatePath("/learn/" + courseSlug + "/" + lessonId);
-    redirect("/learn/" + courseSlug + "/" + lessonId + "?quiz=submitted");
+    redirect("/learn/" + courseSlug + "/" + lessonId + "?activity=quiz&quiz=submitted");
   }
   redirect("/courses/" + courseSlug + "?assessment=submitted");
 }
