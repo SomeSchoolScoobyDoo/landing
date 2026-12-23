@@ -64,7 +64,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
     .maybeSingle();
 
   if (error || !lesson) {
-    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: true, lesson: null, completed: false, resources: [], modules: [], completedLessonCount: 0, totalLessonCount: 0, completedActivityCount: 0, totalActivityCount: 0, previousLesson: null, nextLesson: null, isFinalLesson: false, completion: null };
   }
 
   const courseId = (lesson.course_modules as unknown as { courses: { id: string } }).courses.id;
