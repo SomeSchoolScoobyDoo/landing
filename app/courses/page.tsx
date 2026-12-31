@@ -4,7 +4,7 @@ import { getPublishedCatalogue, isSetupCourse } from "@/lib/courses/catalogue";
 import { Brand } from "@/components/brand";
 
 export const metadata: Metadata = {
-  title: "AI & Technology Courses | Kaizora AI Academy",
+  title: "AI & Technology Courses",
   description:
     "Explore practical AI and technology courses from Kaizora AI Academy in Nigeria, including AI foundations, prompt engineering, AI automation, software development, cybersecurity, data and emerging technology. Only Setup courses are currently open; all others are preview only while the academy is in production.",
   alternates: { canonical: "/courses" },
