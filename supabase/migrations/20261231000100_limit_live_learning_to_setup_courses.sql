@@ -21,7 +21,7 @@ $$;
 
 grant usage on schema private to authenticated;
 revoke all on function private.is_setup_course(uuid) from public, anon;
-grant execute on function private.is_setup_course(uuid) to authenticated;
+grant execute on function private.is_setup_course(uuid) to authenticated, service_role;
 
 -- Direct table inserts must not bypass the course enrolment workflow.
 drop policy if exists "Learners can enrol themselves in published courses" on public.course_enrollments;
@@ -290,7 +290,7 @@ $$;
 
 revoke all on function private.submit_assessment_unrestricted(uuid, jsonb) from public, anon, authenticated;
 revoke all on function public.submit_assessment(uuid, jsonb) from public, anon;
-grant execute on function public.submit_assessment(uuid, jsonb) to authenticated;
+grant execute on function public.submit_assessment(uuid, jsonb) to authenticated, service_role;
 
 -- Enforce the same restriction in the trusted enrolment RPC, not just in UI.
 create or replace function public.manage_course_enrollment(
@@ -325,7 +325,7 @@ $$;
 
 revoke all on function private.manage_course_enrollment(text, text) from public, anon, authenticated;
 revoke all on function public.manage_course_enrollment(text, text) from public, anon;
-grant execute on function public.manage_course_enrollment(text, text) to authenticated;
+grant execute on function public.manage_course_enrollment(text, text) to authenticated, service_role;
 
 -- Extend the same learner-only gate to practical work, lab launches, activity
 -- progress and course feedback. Restrictive policies combine with existing
