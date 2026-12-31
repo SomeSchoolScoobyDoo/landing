@@ -19,7 +19,7 @@ as $$
   );
 $$;
 
-grant usage on schema private to authenticated;
+grant usage on schema private to authenticated, service_role;
 revoke all on function private.is_setup_course(uuid) from public, anon;
 grant execute on function private.is_setup_course(uuid) to authenticated, service_role;
 
