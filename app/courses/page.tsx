@@ -1,11 +1,22 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { getPublishedCatalogue } from "@/lib/courses/catalogue";
+import { getPublishedCatalogue, isSetupCourse } from "@/lib/courses/catalogue";
 import { Brand } from "@/components/brand";
 
-export const metadata = {
-  title: "Explore Courses | Kaizora AI Academy",
+export const metadata: Metadata = {
+  title: "AI & Technology Courses | Kaizora AI Academy",
   description:
-    "Explore independent, practical courses in AI, automation, software, cybersecurity and emerging technology.",
+    "Explore practical AI and technology courses from Kaizora AI Academy in Nigeria, including AI foundations, prompt engineering, AI automation, software development, cybersecurity, data and emerging technology. Only Setup courses are currently open; all others are preview only while the academy is in production.",
+  alternates: { canonical: "/courses" },
+  openGraph: {
+    title: "AI & Technology Course Catalogue | Kaizora AI Academy",
+    description:
+      "Browse Kaizora's practical AI and technology curriculum. Setup courses are open; all other courses are preview only while the academy is in production.",
+    url: "https://www.kaizoraaiacademy.com/courses",
+    siteName: "Kaizora AI Academy",
+    type: "website",
+    locale: "en_NG",
+  },
 };
 
 function formatDuration(minutes: number) {
@@ -15,7 +26,7 @@ function formatDuration(minutes: number) {
 }
 
 export default async function CoursesPage() {
-  let catalogue;
+  let catalogue = null;
   try {
     catalogue = await getPublishedCatalogue();
   } catch {
@@ -23,77 +34,83 @@ export default async function CoursesPage() {
   }
 
   return (
-    <main>
+    <main className="production-courses-page">
       <header className="site-header">
         <Brand />
         <nav aria-label="Main navigation">
           <Link href="/">Home</Link>
           <Link href="/about">About</Link>
           <Link href="/learners">Learners</Link>
-          <Link href="/institutes">Institutes</Link>
-          <Link href="/organisations">Organisations</Link>
         </nav>
-        <Link className="header-link" href="/learners">For learners <span>↗</span></Link>
+        <Link className="header-link" href="/courses#setup-courses">Setup courses <span>↗</span></Link>
       </header>
+      <div className="production-tape" role="status"><span>IN PRODUCTION · SETUP COURSES OPEN · ALL OTHER COURSES PREVIEW ONLY</span></div>
 
-      <section className="catalogue-hero">
-        <p className="eyebrow">KAIZORA AI ACADEMY · COURSE CATALOGUE</p>
-        <h1>Choose what you want to <span>learn next.</span></h1>
-        <p>Independent, practical courses designed to help you build skills and apply them in the real world. There is no compulsory course order.</p>
-      </section>
-
-      <section className="catalogue-live section-wrap" aria-live="polite">
-        {!catalogue ? (
-          <div className="catalogue-empty">
-            <h2>Catalogue setup in progress</h2>
-            <p>The course catalogue is temporarily unavailable. You can still explore Kaizora and its public information pages while we restore the learning service.</p>
-          </div>
-        ) : catalogue.courses.length === 0 ? (
-          <div className="catalogue-empty">
-            <h2>Courses are being prepared.</h2>
-            <p>There are no published courses yet. New courses will appear here after they have been imported, reviewed and published.</p>
-          </div>
-        ) : (
-          <div className="catalogue-results">
-            <div className="catalogue-results-heading">
-              <div><p className="eyebrow">READY WHEN YOU ARE</p><h2>Explore the courses.</h2></div>
-              <span>{catalogue.courses.length} published {catalogue.courses.length === 1 ? "course" : "courses"}</span>
-            </div>
-            {catalogue.categories.map((category) => {
-              const courses = catalogue.courses.filter((course) => course.category_id === category.id);
-              if (courses.length === 0) return null;
-              return (
-                <section className="catalogue-category" key={category.id}>
-                  <div className="catalogue-category-heading">
-                    <div><h3>{category.name}</h3><p>{category.description}</p></div>
-                    <span>{courses.length} {courses.length === 1 ? "course" : "courses"}</span>
-                  </div>
-                  <div className="published-course-grid">
-                    {courses.map((course) => (
-                      <article className="published-course-card" key={course.id}>
-                        <p className="course-card-category">{category.name}</p>
-                        <h4>{course.title}</h4>
-                        <p className="course-card-summary">{course.summary || course.description}</p>
-                        <div className="course-card-meta">
-                          <span>{formatDuration(course.estimated_minutes)}</span>
-                          <span>{course.difficulty.replace("_", " ")}</span>
-                        </div>
-                        <Link href={`/courses/${course.slug}`}>View course <span aria-hidden="true">→</span></Link>
-                      </article>
-                    ))}
-                  </div>
-                </section>
-              );
-            })}
+      <section className="production-catalogue-hero">
+        <p className="production-kicker">KAIZORA AI ACADEMY · COURSE CATALOGUE</p>
+        <h1>Practical AI and technology learning, <em>built step by step.</em></h1>
+        <p>Explore a curriculum covering artificial intelligence, prompt engineering, AI-powered content, automation, software development, cybersecurity, data and emerging technology. The academy is currently in production, so access is being released in stages.</p>
+        {catalogue && (
+          <div className="catalogue-access-summary">
+            <span><b>{catalogue.availableCount}</b> Setup courses open</span>
+            <span><b>{catalogue.previewCount}</b> courses preview only</span>
+            <span><b>{catalogue.courses.length}</b> published catalogue entries</span>
           </div>
         )}
       </section>
 
-      <footer className="site-footer">
-        <Brand className="footer-brand" />
-        <p>Learn. Build. Apply.</p>
-        <span>© {new Date().getFullYear()} Kaizora AI Academy</span>
-      </footer>
+      <section className="catalogue-access-note" aria-label="Course availability notice">
+        <div className="note-stripe" />
+        <div><strong>PLEASE NOTE: THIS ACADEMY IS STILL IN PRODUCTION.</strong><p>Only courses in the Setup Courses category are currently available for enrolment and learning. Other courses are curriculum previews. Their lesson content, assessments and enrolment are not open yet.</p></div>
+      </section>
+
+      <section className="production-course-list" aria-live="polite">
+        {!catalogue ? (
+          <div className="catalogue-status-panel"><h2>Catalogue connection in progress</h2><p>The course catalogue is temporarily unavailable. Please check back while the public catalogue connection is being restored.</p></div>
+        ) : catalogue.courses.length === 0 ? (
+          <div className="catalogue-status-panel"><h2>Courses are being prepared.</h2><p>Course information will appear here as it is reviewed and published.</p></div>
+        ) : (
+          <>
+            {catalogue.categories.map((category) => {
+              const courses = catalogue.courses.filter((course) => course.category_id === category.id);
+              if (!courses.length) return null;
+              const setupCategory = category.name === "Setup Courses";
+              return (
+                <section className={`production-course-category ${setupCategory ? "available-category" : "preview-only-category"}`} key={category.id} id={setupCategory ? "setup-courses" : undefined}>
+                  <div className="production-course-category-heading">
+                    <div><p className="production-kicker">{setupCategory ? "AVAILABLE NOW" : "CURRICULUM PREVIEW"}</p><h2>{category.name}</h2><p>{category.description}</p></div>
+                    <span className={setupCategory ? "availability-open" : "availability-preview"}>{setupCategory ? "OPEN FOR LEARNING" : "PREVIEW ONLY"}</span>
+                  </div>
+                  <div className="production-course-grid">
+                    {courses.map((course) => {
+                      const available = isSetupCourse(course);
+                      return (
+                        <article className={`production-course-card ${available ? "course-available" : "course-preview-only"}`} key={course.id}>
+                          <div className="course-card-status-row">
+                            <span>{category.name}</span>
+                            <b className={available ? "availability-open" : "availability-preview"}>{available ? "AVAILABLE" : "PREVIEW ONLY"}</b>
+                          </div>
+                          <h3>{course.title}</h3>
+                          <p>{course.summary || course.description}</p>
+                          <div className="production-course-meta">
+                            <span>{formatDuration(course.estimated_minutes)}</span>
+                            <span>{course.difficulty.replace("_", " ")}</span>
+                          </div>
+                          <Link href={`/courses/${course.slug}`} className={available ? "course-open-link" : "course-preview-link"}>
+                            {available ? "View available course" : "View curriculum preview"} <span aria-hidden="true">→</span>
+                          </Link>
+                        </article>
+                      );
+                    })}
+                  </div>
+                </section>
+              );
+            })}
+          </>
+        )}
+      </section>
+
+      <footer className="site-footer"><Brand className="footer-brand" /><p>Learn. Build. Apply.</p><span>© {new Date().getFullYear()} Kaizora AI Academy</span></footer>
     </main>
   );
 }
