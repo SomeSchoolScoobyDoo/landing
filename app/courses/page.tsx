@@ -26,7 +26,7 @@ function formatDuration(minutes: number) {
 }
 
 export default async function CoursesPage() {
-  let catalogue = null;
+  let catalogue: Awaited<ReturnType<typeof getPublishedCatalogue>> | null = null;
   try {
     catalogue = await getPublishedCatalogue();
   } catch {
