@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
       keywords: [course.title, category, "AI courses in Nigeria", "practical technology education", "Kaizora AI Academy"],
     };
   } catch {
-    return { title: "Kaizora AI Academy Course Preview", robots: { index: false, follow: true } };
+    return { title: "Course Preview", robots: { index: false, follow: true } };
   }
 }
 
