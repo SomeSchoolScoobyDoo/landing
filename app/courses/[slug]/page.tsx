@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
   const { slug } = await params;
   try {
     const course = await getPublishedCourseBySlug(slug);
-    if (!course) return { title: "Course not found | Kaizora AI Academy", robots: { index: false, follow: false } };
+    if (!course) return { title: "Course not found", robots: { index: false, follow: false } };
     const category = course.course_categories?.[0]?.name ?? "Kaizora course";
     const available = isSetupCourse(course);
     const availabilityText = available
