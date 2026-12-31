@@ -327,4 +327,45 @@ revoke all on function private.manage_course_enrollment(text, text) from public,
 revoke all on function public.manage_course_enrollment(text, text) from public, anon;
 grant execute on function public.manage_course_enrollment(text, text) to authenticated;
 
+-- Extend the same learner-only gate to practical work, lab launches, activity
+-- progress and course feedback. Restrictive policies combine with existing
+-- policies using AND, preserving the current submission validation rules.
+
+create policy "Only Setup courses allow practical submissions"
+on public.course_practical_submissions
+as restrictive for insert to authenticated
+with check (private.is_setup_course(course_id));
+
+create policy "Only Setup courses allow Colab lab launches"
+on public.course_lab_launches
+as restrictive for insert to authenticated
+with check (private.is_setup_course(course_id));
+
+create policy "Only Setup courses allow lesson activity progress"
+on public.lesson_activity_progress
+as restrictive for all to authenticated
+using (
+  exists (
+    select 1
+    from public.lessons l
+    join public.course_modules m on m.id = l.module_id
+    where l.id = lesson_activity_progress.lesson_id
+      and private.is_setup_course(m.course_id)
+  )
+)
+with check (
+  exists (
+    select 1
+    from public.lessons l
+    join public.course_modules m on m.id = l.module_id
+    where l.id = lesson_activity_progress.lesson_id
+      and private.is_setup_course(m.course_id)
+  )
+);
+
+create policy "Only Setup courses allow course feedback"
+on public.course_feedback
+as restrictive for insert to authenticated
+with check (private.is_setup_course(course_id));
+
 commit;
