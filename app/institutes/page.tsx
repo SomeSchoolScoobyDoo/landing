@@ -1,19 +1,24 @@
 import type { Metadata } from "next";
 import { AudiencePage } from "@/components/marketing-shell";
-export const metadata: Metadata = { title: "For Institutes | Kaizora AI Academy", description: "Discover how institutes can use Kaizora to organise learning programmes and support learners." };
+
+export const metadata: Metadata = {
+  title: "For Institutes",
+  description: "Kaizora AI Academy is developing institutional learning workspaces for schools and training institutes. Explore the current AI and technology course catalogue while these tools remain in production.",
+};
+
 export default function InstitutesPage() {
   return <AudiencePage
-    eyebrow="FOR INSTITUTES"
-    title="Bring structured digital learning into"
-    accent="your institute."
-    description="A dedicated workspace for institutes to organise programmes, support learners and keep learning activity visible."
+    eyebrow="FOR INSTITUTES · IN DEVELOPMENT"
+    title="Structured digital learning for"
+    accent="institutes."
+    description="Institution workspaces are part of the Kaizora roadmap and are not open for use yet. We are developing tools for programme organisation, learner support and progress visibility."
     bullets={[
-      "Organise learners into classes with clear student rosters.",
-      "Give instructors and class administrators scoped access.",
-      "Monitor learner progress across classes and assigned courses.",
-      "Invite students with secure links that connect them to the right class.",
+      "Planned class and learner organisation for institute programmes.",
+      "Scoped access for instructors and class administrators.",
+      "Learner progress views across assigned courses.",
+      "Secure invitations that connect students to the right learning group.",
     ]}
-    cta="Open institute workspace"
-    href="/workspace?type=school"
+    cta="Explore the current course catalogue"
+    href="/courses"
   />;
 }
