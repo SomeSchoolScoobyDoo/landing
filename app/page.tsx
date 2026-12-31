@@ -1,169 +1,31 @@
-import type { Metadata } from "next";
 import Link from "next/link";
-import { MarketingShell } from "@/components/marketing-shell";
-import { getPublishedCatalogue, isSetupCourse } from "@/lib/courses/catalogue";
+import { courseCategories } from "@/lib/courses";
+import { Brand } from "@/components/brand";
 
-export const metadata: Metadata = {
-  title: "Practical AI & Technology Courses",
-  description:
-    "Kaizora AI Academy is a practical AI and technology learning platform in Nigeria. Explore AI literacy, prompt engineering, AI automation, software development, cybersecurity and more. The academy is in production: Setup courses are open and all other courses are preview only.",
-  keywords: [
-    "AI courses in Nigeria",
-    "artificial intelligence education",
-    "AI literacy",
-    "prompt engineering course",
-    "AI automation training",
-    "AI agents",
-    "software development",
-    "cybersecurity education",
-    "data literacy",
-    "practical technology courses",
-    "Kaizora AI Academy",
-  ],
-  alternates: { canonical: "/" },
-  openGraph: {
-    title: "Kaizora AI Academy | Practical AI & Technology Courses",
-    description:
-      "Practical learning in AI, automation, software and cybersecurity. Kaizora is in production: Setup courses are open; the wider catalogue is preview only.",
-    url: "https://www.kaizoraaiacademy.com/",
-    siteName: "Kaizora AI Academy",
-    type: "website",
-    locale: "en_NG",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Kaizora AI Academy | Practical AI & Technology Courses",
-    description:
-      "Explore practical AI and technology learning in Nigeria. Currently in production, with Setup courses open and the wider curriculum in preview.",
-  },
-};
-
-export default async function HomePage() {
-  let catalogue: Awaited<ReturnType<typeof getPublishedCatalogue>> | null = null;
-  try {
-    catalogue = await getPublishedCatalogue();
-  } catch {
-    catalogue = null;
-  }
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    name: "Kaizora AI Academy",
-    url: "https://www.kaizoraaiacademy.com/",
-    description:
-      "A practical AI and technology learning platform in Nigeria covering AI literacy, prompt engineering, AI automation, software development, cybersecurity, data and emerging technology.",
-    educationalCredentialAwarded: "Course completion badges and certificates where available",
-    areaServed: "Nigeria",
-    knowsAbout: [
-      "Artificial intelligence",
-      "Prompt engineering",
-      "AI automation",
-      "AI agents",
-      "Software development",
-      "Cybersecurity",
-      "Data literacy",
-      "Robotics",
-      "Voice AI",
-    ],
-  };
-
-  return (
-    <MarketingShell>
-      <main className="production-home">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-        />
-        <section className="production-hero">
-          <div className="production-hero-copy">
-            <p className="production-kicker"><span className="status-light" /> KAIZORA AI ACADEMY · IN PRODUCTION</p>
-            <h1>Learn AI. Build useful skills. <em>Put knowledge to work.</em></h1>
-            <p className="production-lede">
-              A practical learning platform for artificial intelligence, automation and modern technology.
-              Learn the foundations, work with real tools and develop skills you can apply beyond the classroom.
-            </p>
-            <div className="production-actions">
-              <Link className="production-primary" href="/courses#setup-courses">Explore available courses <span>→</span></Link>
-              <Link className="production-secondary" href="/courses#course-preview">Explore the curriculum preview ↗</Link>
-            </div>
-            <div className="production-stats">
-              <div><strong>{catalogue?.availableCount ?? 5}</strong><span>Setup courses open</span></div>
-              <div><strong>{catalogue?.previewCount ?? 32}</strong><span>Courses in preview</span></div>
-              <div><strong>01</strong><span>Academy in production</span></div>
-            </div>
-          </div>
-          <aside className="production-hero-panel">
-            <div className="panel-tape">CAUTION · DEVELOPMENT IN PROGRESS</div>
-            <p className="panel-label">CURRENT ACCESS STATUS</p>
-            <div className="access-status"><span className="access-dot live" /><div><strong>Setup courses</strong><small>Available to enrol in</small></div><b>OPEN</b></div>
-            <div className="access-status"><span className="access-dot preview" /><div><strong>All other courses</strong><small>Catalogue and curriculum previews only</small></div><b>PREVIEW</b></div>
-            <p className="panel-footnote">Course access is being released in stages. Preview labels are intentional, not broken links.</p>
-          </aside>
-        </section>
-
-        <section className="production-intro">
-          <p>BUILT AROUND PRACTICAL LEARNING</p>
-          <h2>Understand the idea. Use the tools. <em>Build something real.</em></h2>
-          <p>Kaizora connects clear explanations with guided practice, exercises and assessments. The goal is not to collect course videos. It is to help learners understand what they are doing and why it works.</p>
-        </section>
-
-        <section className="production-catalogue" id="course-preview">
-          <div className="production-section-heading">
-            <div><p className="production-kicker">THE KAIZORA CURRICULUM</p><h2>Explore the learning areas.</h2></div>
-            <p>The full curriculum is visible while the academy is being built. Only the Setup Courses are currently open for learning. Every other course is clearly marked Preview Only.</p>
-          </div>
-          {catalogue ? (
-            <div className="production-category-grid">
-              {catalogue.categories.map((category, index) => {
-                const courses = catalogue.courses.filter((course) => course.category_id === category.id);
-                if (!courses.length) return null;
-                const isSetupCategory = category.name === "Setup Courses";
-                return (
-                  <article className={`production-category-card ${isSetupCategory ? "setup-category" : "preview-category"}`} key={category.id} id={isSetupCategory ? "setup-courses" : undefined}>
-                    <div className="category-card-heading">
-                      <span className="category-number">{String(index + 1).padStart(2, "0")}</span>
-                      <span className={isSetupCategory ? "availability-open" : "availability-preview"}>{isSetupCategory ? "OPEN NOW" : "PREVIEW ONLY"}</span>
-                    </div>
-                    <h3>{category.name}</h3>
-                    <p>{category.description}</p>
-                    <ul>
-                      {courses.map((course) => (
-                        <li key={course.id}>
-                          <Link href={`/courses/${course.slug}`}>{course.title}</Link>
-                          <span>{isSetupCourse(course) ? "OPEN" : "PREVIEW"}</span>
-                        </li>
-                      ))}
-                    </ul>
-                    <Link className="category-view-link" href={isSetupCategory ? "/courses#setup-courses" : "/courses#course-preview"}>
-                      {isSetupCategory ? "View available courses" : "Browse preview catalogue"} <span>→</span>
-                    </Link>
-                  </article>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="catalogue-status-panel"><strong>Course catalogue is being prepared.</strong><p>The public curriculum will appear here as the catalogue connection is restored. Setup course access remains the only live learning route.</p></div>
-          )}
-        </section>
-
-        <section className="production-audience">
-          <div><p className="production-kicker">WHO KAIZORA IS FOR</p><h2>Built for independent learners. Designed to grow with institutions and teams.</h2></div>
-          <div className="audience-list">
-            <article><span>01</span><div><h3>Individual learners</h3><p>Build practical skills at your pace, follow structured lessons and track your learning progress.</p></div></article>
-            <article><span>02</span><div><h3>Schools and training institutes</h3><p>Institutional learning, instructor workflows and learner oversight are part of the platform roadmap.</p><small>IN DEVELOPMENT</small></div></article>
-            <article><span>03</span><div><h3>Companies and organisations</h3><p>Team learning and training coordination are being developed for organisations that want to grow digital capability.</p><small>IN DEVELOPMENT</small></div></article>
-          </div>
-        </section>
-
-        <section className="production-final-cta">
-          <div className="final-tape">PREVIEW MEANS PREVIEW · ACCESS IS LIMITED</div>
-          <p className="production-kicker">START WITH THE FOUNDATIONS</p>
-          <h2>Get your learning environment ready.</h2>
-          <p>Begin with the Setup Courses currently available on Kaizora. The wider AI and technology curriculum will open as it passes review and release checks.</p>
-          <Link className="production-primary" href="/courses#setup-courses">See the Setup Courses <span>→</span></Link>
-        </section>
-      </main>
-    </MarketingShell>
-  );
+export default function Home() {
+  return <main className="home-page"><div className="production-caution-tape" role="status"><span>⚠ CAUTION</span> KAIZORA IS IN PRODUCTION · SETUP COURSES OPEN · ALL OTHER COURSES PREVIEW ONLY <span>⚠ CAUTION</span></div>
+    <header className="site-header"><Brand/><nav aria-label="Main navigation"><Link href="/courses">Courses</Link><a href="#institutes">Institutes</a><a href="#organisations">Organisations</a></nav><Link className="header-link" href="/preview">View platform ↗</Link></header>
+    <section className="hero home-hero"><div className="hero-copy">
+      <p className="eyebrow"><span className="eyebrow-dot"/> KAIZORA AI ACADEMY</p>
+      <h1>Start with digital skills. Move into <span>AI and beyond.</span></h1>
+      <p className="hero-description">Kaizora currently has two published beginner courses: Computer and Internet Readiness, and AI Toolkit Setup. The platform is also being developed for schools and organisations that need structured training and progress oversight.</p>
+      <div className="hero-actions"><Link className="button button-primary" href="/courses">See available courses →</Link><Link className="text-link" href="/preview">Explore the platform preview</Link></div>
+      <div className="hero-proof"><div className="proof-item"><strong>2</strong><span>published courses</span></div><div className="proof-divider"/><div className="proof-item"><strong>22</strong><span>published lessons</span></div><div className="proof-divider"/><div className="proof-item"><strong>7</strong><span>mapped subject areas</span></div></div>
+      <p className="curriculum-note">Only published courses are available to enrol in. The wider subject map shows what is being developed, not a promise that every course is already live.</p>
+    </div><aside className="home-hero-note"><p className="note-kicker">How the learning is structured</p><ol>
+      <li><span>01</span><div><strong>Build the basics</strong><small>Start with the concepts and tools needed for the subject.</small></div></li>
+      <li><span>02</span><div><strong>Work through the material</strong><small>Follow lessons in a clear sequence and check your understanding.</small></div></li>
+      <li><span>03</span><div><strong>Use the skill</strong><small>Apply what you have learned to practical tasks and projects.</small></div></li>
+    </ol><p className="note-footer">CLEAR TEACHING. PRACTICE. PROGRESS YOU CAN FOLLOW.</p></aside></section>
+    <section className="intro-strip"><p>FOR INDIVIDUAL LEARNERS AND TEAMS</p><p>One learning platform, with spaces designed around how people study and work.</p></section>
+    <section className="catalogue section-wrap"><div className="section-heading"><div><p className="eyebrow">COURSE AREAS</p><h2>What you can <span>learn here.</span></h2></div><p className="section-note">The curriculum covers practical AI, creative work, automation, software, data, cybersecurity and emerging technology. Browse the live catalogue to see what is ready to study today.</p></div>
+      <div className="category-grid">{courseCategories.map((category,index)=><article className="category-card" key={category.name}><div className="category-top"><span className="category-index">{String(index+1).padStart(2,"0")}</span><span className="course-count">{category.courses.length} planned {category.courses.length===1?"course":"courses"}</span></div><h3>{category.name}</h3><p>{category.description}</p><ul>{category.courses.map(course=><li key={course.title}><span>{course.title}</span><small>{course.hours} hrs</small></li>)}</ul></article>)}</div>
+      <div className="catalogue-footer"><p>Want to start with a course that is already published?</p><Link className="text-link" href="/courses">Open the course catalogue →</Link></div>
+    </section>
+    <section className="independent-band"><div><p className="eyebrow">FOR INDIVIDUAL LEARNERS</p><h2>Learn at your pace.<br/>Know what comes <span>next.</span></h2></div><div className="independent-copy"><p>Choose a course, work through its modules and lessons, then check your understanding with assessments. Your learner space is designed to bring your enrolled courses and progress together.</p><p>Start with digital foundations and move into more specialised subjects as the catalogue grows.</p><Link className="text-link" href="/preview/student">See the student workspace →</Link></div></section>
+    <section className="institutions section-wrap" id="institutes"><div className="institution-card"><div><p className="eyebrow">FOR SCHOOLS AND TRAINING INSTITUTES</p><h2>Give your learners a clearer route from <span>class to practice.</span></h2><p>For schools, academies and training providers that need to organise learners, teaching groups and programmes in one place. The institute workspace is intended to give administrators and lecturers a view of participation, progress and assessment outcomes.</p><Link className="button button-primary" href="/preview/institute">Preview the institute workspace →</Link></div><div className="institution-side"><div className="institution-feature"><span>01</span><p>Organise learners into programmes and teaching groups</p></div><div className="institution-feature"><span>02</span><p>Give lecturers visibility into learner progress</p></div><div className="institution-feature"><span>03</span><p>Review participation and assessment outcomes</p></div><p className="institution-note">Institute administration is being developed. This preview is not a live school account.</p></div></div></section>
+    <section className="organisation-section section-wrap" id="organisations"><div className="organisation-card"><div><p className="eyebrow">FOR COMPANIES AND ORGANISATIONS</p><h2>Make staff learning easier to <span>coordinate.</span></h2><p>For employers and teams, the organisation workspace is intended to make internal training easier to assign and follow. Administrators should be able to organise people by team, track course participation and review learning outcomes.</p><Link className="button button-primary" href="/preview/organisation">Preview the organisation workspace →</Link></div><div className="organisation-points"><div><strong>Team-based learning</strong><span>Group employees by department or role.</span></div><div><strong>Training visibility</strong><span>See who has started and completed assigned learning.</span></div><div><strong>Progress reporting</strong><span>Review participation and assessment trends.</span></div><p>Organisation management is in development. This preview uses illustrative data.</p></div></div></section>
+    <section className="preview-band section-wrap"><div><p className="eyebrow">TAKE A LOOK AROUND</p><h2>See the platform from each side.</h2><p>Student, institute and organisation previews are available without creating an account. They use sample information and do not change real records.</p></div><div className="preview-band-links"><Link href="/preview/student">Student view →</Link><Link href="/preview/institute">Institute view →</Link><Link href="/preview/organisation">Organisation view →</Link></div></section>
+    <footer className="site-footer"><Brand className="footer-brand"/><p>Technology learning for people and teams.</p><span>© {new Date().getFullYear()} Kaizora AI Academy</span></footer>
+  </main>;
 }
