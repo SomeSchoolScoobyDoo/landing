@@ -2,14 +2,14 @@ import Link from "next/link";
 import { Brand } from "@/components/brand";
 
 const nav = [
-  ["About", "/about"], ["Courses", "/courses"], ["Learners", "/learners"],
+  ["Courses", "/courses"], ["About", "/about"], ["Learners", "/learners"],
   ["Institutes", "/institutes"], ["Organisations", "/organisations"],
-  ["Workspaces", "/workspace"], ["Pricing", "/pricing"],
 ];
 
 export function MarketingShell({ children }: { children: React.ReactNode }) {
   return <div className="marketing-site">
-    <header className="marketing-header"><Brand /><nav aria-label="Main navigation">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav><Link className="marketing-cta" href="/workspace">Open workspace <span>↗</span></Link></header>
+    <header className="marketing-header"><Brand /><nav aria-label="Main navigation">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav><Link className="marketing-cta" href="/courses">View courses <span>↗</span></Link></header>
+    <div className="production-tape" role="status"><span>KAIZORA IS IN PRODUCTION · ONLY SETUP COURSES ARE OPEN · ALL OTHER COURSES ARE PREVIEW ONLY</span></div>
     {children}
     <footer className="marketing-footer"><div><Brand /><p>Practical learning. Real work. Skills you can put to use.</p></div><nav aria-label="Footer navigation">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav><small>© {new Date().getFullYear()} Kaizora AI Academy</small></footer>
   </div>;
