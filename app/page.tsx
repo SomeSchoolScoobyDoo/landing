@@ -4,7 +4,7 @@ import { MarketingShell } from "@/components/marketing-shell";
 import { getPublishedCatalogue, isSetupCourse } from "@/lib/courses/catalogue";
 
 export const metadata: Metadata = {
-  title: "Kaizora AI Academy | Practical AI & Technology Courses",
+  title: "Practical AI & Technology Courses",
   description:
     "Kaizora AI Academy is a practical AI and technology learning platform in Nigeria. Explore AI literacy, prompt engineering, AI automation, software development, cybersecurity and more. The academy is in production: Setup courses are open and all other courses are preview only.",
   keywords: [
