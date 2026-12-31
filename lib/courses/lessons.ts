@@ -1,6 +1,7 @@
 import "server-only";
 
 import { createClient } from "@/lib/supabase/server";
+import { isCourseAvailableForLearning } from "@/lib/courses/catalogue";
 
 const RESOURCE_BUCKET = "kaizora-learning-resources";
 const SIGNED_URL_SECONDS = 300;
@@ -48,6 +49,10 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   const { data: auth, error: authError } = await supabase.auth.getUser();
   if (authError || !auth.user) {
     return { user: null, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null };
+  }
+
+  if (!(await isCourseAvailableForLearning(courseSlug))) {
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null, assessment: null, assessmentAttempts: [] };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase

@@ -1,19 +1,24 @@
 import type { Metadata } from "next";
 import { AudiencePage } from "@/components/marketing-shell";
-export const metadata: Metadata = { title: "For Organisations | Kaizora AI Academy", description: "Explore organisational learning and workforce development with Kaizora AI Academy." };
+
+export const metadata: Metadata = {
+  title: "For Organisations",
+  description: "Kaizora AI Academy is developing team learning and workforce training tools for organisations. Explore the AI and technology curriculum while organisational workspaces remain in production.",
+};
+
 export default function OrganisationsPage() {
   return <AudiencePage
-    eyebrow="FOR ORGANISATIONS"
-    title="Make learning part of how your team"
-    accent="grows."
-    description="A dedicated space for organisations to coordinate learning, support teams and connect development activity to practical outcomes."
+    eyebrow="FOR ORGANISATIONS · IN DEVELOPMENT"
+    title="Practical technology learning for"
+    accent="growing teams."
+    description="Organisational workspaces are still in development. The planned experience will help companies coordinate team learning, assign development pathways and connect training activity to practical outcomes."
     bullets={[
-      "Organise employees into teams with named team leads.",
-      "Give general administrators an organisation-wide progress view.",
-      "Assign practical learning pathways to each team.",
-      "Invite colleagues with secure links and verified team membership.",
+      "Planned employee teams and team-lead roles.",
+      "Organisation-wide learning oversight for administrators.",
+      "Assigned learning pathways for different teams.",
+      "Secure invitations and verified team membership.",
     ]}
-    cta="Open organisation workspace"
-    href="/workspace?type=corporation"
+    cta="Explore the current course catalogue"
+    href="/courses"
   />;
 }

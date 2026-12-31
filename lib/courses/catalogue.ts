@@ -25,6 +25,15 @@ export type PublishedCourse = {
   course_categories: PublishedCourseCategory[] | null;
 };
 
+export function isSetupCourse(course: Pick<PublishedCourse, "course_categories">): boolean {
+  return course.course_categories?.[0]?.name === "Setup Courses";
+}
+
+export async function isCourseAvailableForLearning(slug: string): Promise<boolean> {
+  const course = await getPublishedCourseBySlug(slug);
+  return Boolean(course && isSetupCourse(course));
+}
+
 function createPublicCatalogueClient() {
   const { url, key } = getSupabasePublicEnv();
   return createSupabaseClient(url, key, {
@@ -58,9 +67,15 @@ export async function getPublishedCatalogue() {
     throw new Error("The course catalogue is temporarily unavailable.");
   }
 
+  const categories = (categoriesResult.data ?? []) as PublishedCourseCategory[];
+  const courses = (coursesResult.data ?? []) as PublishedCourse[];
+  const availableCount = courses.filter(isSetupCourse).length;
+
   return {
-    categories: (categoriesResult.data ?? []) as PublishedCourseCategory[],
-    courses: (coursesResult.data ?? []) as PublishedCourse[],
+    categories,
+    courses,
+    availableCount,
+    previewCount: courses.length - availableCount,
   };
 }
 
