@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
       ? "This Setup course is currently open for enrolment."
       : "This course is currently preview only while Kaizora AI Academy is in production. Enrolment and lesson access are not open.";
     return {
-      title: `${course.title} | Kaizora AI Academy`,
+      title: course.title,
       description: `${course.summary || course.description} ${availabilityText}`.slice(0, 300),
       alternates: { canonical: `/courses/${course.slug}` },
       openGraph: {
