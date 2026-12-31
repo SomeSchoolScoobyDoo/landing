@@ -52,7 +52,7 @@ export async function getLessonForLearner(courseSlug: string, lessonId: string) 
   }
 
   if (!(await isCourseAvailableForLearning(courseSlug))) {
-    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null };
+    return { user: auth.user, enrolled: false, lesson: null, completed: false, resources: [], previousLesson: null, nextLesson: null, practicalSubmission: null, assessment: null, assessmentAttempts: [] };
   }
 
   const { data: enrollment, error: enrollmentError } = await supabase
