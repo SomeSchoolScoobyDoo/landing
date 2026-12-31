@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { isCourseAvailableForLearning } from "@/lib/courses/catalogue";
 
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -12,6 +13,10 @@ export async function markLessonCompleteAction(data: FormData) {
 
   if (!UUID_PATTERN.test(lessonId) || !/^[a-z0-9-]{1,120}$/.test(courseSlug)) {
     throw new Error("Invalid lesson progress request.");
+  }
+
+  if (!(await isCourseAvailableForLearning(courseSlug))) {
+    throw new Error("This course is currently preview-only. Learning access is limited to Setup Courses.");
   }
 
   const supabase = await createClient();
@@ -54,6 +59,10 @@ export async function submitAssessmentAction(data: FormData) {
     rawAnswers.length > 50000
   ) {
     throw new Error("Invalid assessment submission.");
+  }
+
+  if (!(await isCourseAvailableForLearning(courseSlug))) {
+    throw new Error("This course is currently preview-only. Assessments are not open yet.");
   }
 
   let answers: unknown;
@@ -115,6 +124,10 @@ export async function enrollInCourseAction(data: FormData) {
   const courseSlug = String(data.get("courseSlug") ?? "");
   if (!/^[a-z0-9-]{1,120}$/.test(courseSlug)) {
     throw new Error("Invalid course enrolment request.");
+  }
+
+  if (!(await isCourseAvailableForLearning(courseSlug))) {
+    throw new Error("This course is currently preview-only. Enrolment is limited to Setup Courses.");
   }
 
   const supabase = await createClient();
