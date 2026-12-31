@@ -78,9 +78,10 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     supabase.from("profiles").select("full_name").eq("id", user.id).maybeSingle(),
     supabase
       .from("course_enrollments")
-      .select("id, enrolled_at, courses!inner(id, slug, title, summary, estimated_minutes)")
+      .select("id, enrolled_at, courses!inner(id, slug, title, summary, estimated_minutes, course_categories!inner(name))")
       .eq("user_id", user.id)
       .eq("status", "active")
+      .eq("courses.course_categories.name", "Setup Courses")
       .order("enrolled_at", { ascending: false }),
     supabase.from("course_badges").select("id", { count: "exact", head: true }).eq("user_id", user.id),
     supabase.from("course_certificates").select("id", { count: "exact", head: true }).eq("user_id", user.id).eq("status", "issued"),
